@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-wine-lips-cabaret-fouf-867fd7@ccmtl.ca
+UID:2026-12-04-wine-lips-cabaret-fouf-a98393@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;TZID=America/Toronto:20261204T200000
+DTEND;TZID=America/Toronto:20261204T220000
 SUMMARY:Wine Lips @ Cabaret Fouf
 LOCATION:Cabaret Fouf\, Montréal
 URL:https://www.songkick.com/concerts/43457694-wine-lips-at-cabaret-fouf?ut
  m_medium=organic&utm_source=microformat
-DESCRIPTION:Heure à confirmer. Détails : http://www.songkick.com/concerts
- /43457694-wine-lips-at-cabaret-fouf?utm_medium=organic&utm_source=microfor
- mat\n(ccmtl.ca)
+DESCRIPTION:Soirée présentée par le festival Pouzza avec Wine Lips\, acc
+ ompagnés de Taxi Girls et de Métropole.\nDétails : https://lepointdeven
+ te.com/billets/wine-lips\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-the-pipeline-52012d@ccmtl.ca
+UID:2026-11-29-le-tracy-trash-show-a924f5@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:The Pipeline
-LOCATION:Infinithéâtre + Casa d'Italia\, Montréal
-URL:http://www.infinitheatre.com/the-pipeline
-DESCRIPTION:Heure à confirmer. Lectures publiques annuelles de pièces com
- plètes en développement\, issues du concours d'écriture Write-on-Q.\nD
- étails : http://www.infinitheatre.com/the-pipeline\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261129T213000
+DTEND;TZID=America/Toronto:20261129T233000
+SUMMARY:Le Tracy Trash Show
+LOCATION:Cabaret Mado\, Montréal
+URL:http://www.mado.qc.ca/
+DESCRIPTION:Spectacle festif et décalé du Tracy Trash Show.\nDétails : h
+ ttps://lepointdevente.com/billets/2026letracytrashshow\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -2,10 +2,10 @@
  "date": "2026-11-29",
  "regles": {
   "titre mal encodé": 8,
-  "heure improbable": 2,
+  "heure improbable": 1,
   "activité de plusieurs mois classée hors exposition": 1,
   "page de la sortie disparue": 14,
-  "date absente de la page officielle": 67,
+  "date absente de la page officielle": 66,
   "heures différentes selon les sources": 56
  },
  "journal": [
@@ -80,15 +80,6 @@
    "lieu": "Maison de la culture Notre-Dame-de-Grâce – Botrel",
    "source": "",
    "url": "https://montreal.ca/evenements/scene-trippers-dream-clippers-what-do-you-feel-what-do-you-make-real-nicole-crozier-114873"
-  },
-  {
-   "regle": "heure improbable",
-   "action": "heure 05:00 retirée",
-   "titre": "Nicole Jacobs - Sol Solide - floorwork vers l'acrobatie",
-   "date": "2026-11-30",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
   },
   {
    "regle": "heure improbable",
@@ -426,6 +417,15 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
+   "titre": "The Backstage",
+   "date": "2026-11-30",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/11/30/the-backstage"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
    "titre": "Nicole Jacobs – Sol Solide – floorwork vers l’acrobatie",
    "date": "2026-12-01",
    "lieu": "Studio 303",
@@ -440,15 +440,6 @@
    "lieu": "Studio 303",
    "source": "salles",
    "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "The Backstage",
-   "date": "2026-11-30",
-   "lieu": "Turbo Haüs",
-   "source": "salles",
-   "url": "https://turbohaus.ca/calendrier/2026/11/30/the-backstage"
   },
   {
    "regle": "date absente de la page officielle",
@@ -730,24 +721,6 @@
    "url": "https://ville.montreal-est.qc.ca/evenement/apprentis-scientifiques/2026-12-02/"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Off - Récital : Stick&Bow",
-   "date": "2026-12-02",
-   "lieu": "Lieu à confirmer",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-recital-stick-and-bow/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Krystina Marcoux, marimba, et Juan Sebastian Delgado, violoncelle · Off-Bach (gratuit)",
-   "date": "2026-12-02",
-   "lieu": "Espace Off-Bach (3487, boul. Saint-Laurent)",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-recital-stick-and-bow/"
-  },
-  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "Séraphine — séance",
@@ -836,6 +809,15 @@
    "lieu": "Quai des Brumes",
    "source": "songkick",
    "url": "https://quaidesbrumes.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Krystina Marcoux, marimba, et Juan Sebastian Delgado, violoncelle · Off-Bach (gratuit)",
+   "date": "2026-12-02",
+   "lieu": "Espace Off-Bach (3487, boul. Saint-Laurent)",
+   "source": "festival",
+   "url": "https://festivalbachmontreal.com/concerts/off-recital-stick-and-bow/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1343,9 +1325,9 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 143,
+  "date confirmée": 142,
   "lien mort remplacé": 14,
-  "date absente de la page": 67,
+  "date absente de la page": 66,
   "page illisible": 33
  },
  "controle": null,
@@ -1479,7 +1461,13 @@
   {
    "source": "sorstu.ca",
    "erreurs": 120,
-   "sorties": 1982,
+   "sorties": 1967,
+   "taux": 6.1
+  },
+  {
+   "source": "casadelpopolo.com",
+   "erreurs": 119,
+   "sorties": 1966,
    "taux": 6.1
   },
   {
@@ -1495,12 +1483,6 @@
    "taux": 6.0
   },
   {
-   "source": "casadelpopolo.com",
-   "erreurs": 119,
-   "sorties": 1967,
-   "taux": 6.0
-  },
-  {
    "source": "cinematheque.qc.ca",
    "erreurs": 26,
    "sorties": 484,
@@ -1508,7 +1490,7 @@
   }
  ],
  "recoupees": {
-  "total": 2431,
+  "total": 2410,
   "deux_sources_ou_plus": 213
  }
 }

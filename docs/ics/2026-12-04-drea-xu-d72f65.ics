@@ -21,14 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-drea-xu-698f82@ccmtl.ca
+UID:2026-12-04-drea-xu-d72f65@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;TZID=America/Toronto:20261204T191500
+DTEND;TZID=America/Toronto:20261204T211500
 SUMMARY:DREA XÙ
 LOCATION:Le Ministère\, Montréal
 URL:https://leministere.ca/
-DESCRIPTION:Heure à confirmer. Concert de métal de l'artiste DREA XÙ.\nD
- étails : https://leministere.ca/\n(ccmtl.ca)
+DESCRIPTION:DREA XÙ lance son single « pick me girl »\, avant un EP pré
+ vu en mai : concert avec groupe et titres inédits\, pendant lequel sera t
+ ourné son prochain clip\, dans une esthétique Y2K.\nDétails : https://l
+ epointdevente.com/billets/mns261204001\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
