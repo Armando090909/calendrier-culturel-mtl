@@ -21,15 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-28-juste-miben-mibenson-sylvain-d651c5@ccmtl.ca
+UID:2027-01-28-sortie-de-residence-yvette-cakpo-1adb86@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Juste Miben - Mibenson Sylvain
+DTSTART;TZID=America/Toronto:20270128T173000
+DTEND;TZID=America/Toronto:20270128T193000
+SUMMARY:Sortie de résidence - Yvette Cakpo
 LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/juste-miben-mibenson-sylvain-115699
-DESCRIPTION:Heure à confirmer. Venez découvrir l'humour allumé de Mibens
- on Sylvain!\nPrix : Payant\nDétails : https://montreal.ca/evenements/just
- e-miben-mibenson-sylvain-115699\n(ccmtl.ca)
+URL:https://montreal.ca/evenements/sortie-de-residence-yvette-cakpo-122477
+DESCRIPTION:Rencontrez l'artiste Yvette Cakpo lors d’une présentation de
+  son projet de résidence à la Fabricathèque du Sud-Ouest. Gratuit à Ma
+ rie-Uguay.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/sort
+ ie-de-residence-yvette-cakpo-122477\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

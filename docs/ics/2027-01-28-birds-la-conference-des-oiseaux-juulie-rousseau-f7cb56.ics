@@ -21,19 +21,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-28-birds-la-conference-des-oiseaux-juulie-rousseau-5ca50c@ccmtl
+UID:2027-01-28-birds-la-conference-des-oiseaux-juulie-rousseau-f7cb56@ccmtl
  .ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART;TZID=America/Toronto:20270128T193000
+DTEND;TZID=America/Toronto:20270128T213000
 SUMMARY:Birds - La conférence des oiseaux - Juulie Rousseau
 LOCATION:Lieu à confirmer\, Montréal
 URL:https://montreal.ca/evenements/birds-la-conference-des-oiseaux-juulie-r
  ousseau-110641
-DESCRIPTION:Heure à confirmer. Inspiré du conte perse de Farid Ud-Din Att
- ar\, ce spectacle interactif vous invite à un voyage musical où se renco
- ntrent cultures et philosophie.\nPrix : Gratuit\nDétails : https://montre
- al.ca/evenements/birds-la-conference-des-oiseaux-juulie-rousseau-110641\n(
- ccmtl.ca)
+DESCRIPTION:Inspiré du conte perse de Farid Ud-Din Attar\, ce spectacle in
+ teractif vous invite à un voyage musical où se rencontrent cultures et p
+ hilosophie.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/bir
+ ds-la-conference-des-oiseaux-juulie-rousseau-110641\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

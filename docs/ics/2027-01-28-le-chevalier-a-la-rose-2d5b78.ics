@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-28-le-chevalier-a-la-rose-164e08@ccmtl.ca
+UID:2027-01-28-le-chevalier-a-la-rose-2d5b78@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART;TZID=America/Toronto:20270128T140000
+DTEND;TZID=America/Toronto:20270128T160000
 SUMMARY:Le Chevalier à la rose
 LOCATION:Maison symphonique\, Montréal
 URL:https://www.placedesarts.com/evenement/der-rosenkavalier
-DESCRIPTION:Heure à confirmer. Opéra de Richard Strauss présenté à la 
- Maison symphonique avec l'Orchestre Métropolitain.\nDétails : https://ww
- w.placedesarts.com/evenement/der-rosenkavalier\n(ccmtl.ca)
+DESCRIPTION:Opéra de Richard Strauss présenté à la Maison symphonique a
+ vec l'Orchestre Métropolitain.\nPrix : 265 $\nDétails : https://am.ticke
+ tmaster.com/pda/fr-ca/buy/virtual-venue/TzdNMDEyOA==\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
