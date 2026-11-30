@@ -879,7 +879,83 @@ def page_ia(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
     if cfg.get("garder"):  # page générale : on ne garde que les titres qui correspondent (ex. « quiz|trivia »)
         evs = [e for e in evs if re.search(cfg["garder"], e["titre"] + " " + e.get("description", ""), re.I)]
         series = [x for x in series if re.search(cfg["garder"], x["titre"], re.I)]
+    if (cfg.get("url_fiche") or cfg.get("resume_fiche")) and not cfg.get("elargi"):
+        fiches_des_seances(evs, cfg)
     return evs, series
+
+
+def _description_fiche(html: str) -> str:
+    """Synopsis d'une fiche de film ou de spectacle : description des données structurées, sinon balise meta."""
+    for o in _objets_jsonld(html):
+        if isinstance(o, dict) and isinstance(o.get("description"), str) and len(o["description"].strip()) > 40:
+            return o["description"].strip()
+    soupe = BeautifulSoup(html, "html.parser")
+    # Section « Synopsis » de la page (le Pi retire les scripts, donc les données structurées, des pages qu'il envoie)
+    for t in soupe.find_all(string=re.compile(r"^\s*(Synopsis|R[ée]sum[ée])\s*:?\s*$", re.I)):
+        suite = t.find_next(string=lambda x: len(x.strip()) > 40)
+        if suite:
+            return re.sub(r"\s+", " ", suite).strip()
+    for attrs in ({"name": "description"}, {"property": "og:description"}):
+        m = soupe.find("meta", attrs=attrs)
+        if m and len((m.get("content") or "").strip()) > 40:
+            return m["content"].strip()
+    return ""
+
+
+FICHES_RESUMES = Path(__file__).parent / "cache" / "fiches_resumes.json"
+
+
+def fiches_des_seances(evs: list[dict], cfg: dict) -> None:
+    """(30 nov. 2026) Séances lues sur une page de programmation qui ne donne que titres et horaires.
+    « url_fiche » : [motif, remplacement] — l'adresse publiée pour chaque séance ne répond pas (Cinéma Public :
+    /seances/<film>-AAAA-MM-JJ-HHMM en 404) ; on la remplace par la fiche du film (/films/<film>/).
+    « resume_fiche » : le résumé vient de la fiche du film ou du spectacle (même site), lue une fois par semaine.
+    Site « par_le_pi » (ex. Cinémathèque, accord du 17 nov. 2026) : la fiche lue par le Pi à Montréal ; si elle n'y est
+    pas encore, elle est mise sur sa liste (pages_a_lire.json) et le résumé suit à la collecte suivante. La séance
+    elle-même (date, heure) reste celle de la page de programmation."""
+    if cfg.get("url_fiche"):
+        motif, rempl = cfg["url_fiche"]
+        for e in evs:
+            if re.search(motif, e.get("url") or ""):
+                e["url"] = re.sub(motif, rempl, e["url"])
+    if not cfg.get("resume_fiche"):
+        return
+    f = FICHES_RESUMES
+    memo = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    semaine = (date.today() - timedelta(days=7)).isoformat()
+    hote = urlparse(cfg["url"]).netloc
+    lues, trouves = 0, 0
+    for e in evs:
+        u = (e.get("url") or "").split("#")[0]
+        if e.get("description") or urlparse(u).netloc != hote or u.rstrip("/") == cfg["url"].rstrip("/"):
+            continue
+        m = memo.get(u)
+        if not (m and m.get("le", "") >= semaine) and lues < int(cfg.get("max_fiches", 40)):
+            html = page_mac(u) if cfg.get("par_le_pi") else None
+            if html is None and cfg.get("par_le_pi"):
+                BLOQUEES.add(u)
+            elif html is None:
+                lues += 1
+                try:
+                    html = telecharger(u, "text/html").text
+                except Exception as exc:
+                    if "403" in str(exc):
+                        BLOQUEES.add(u)
+                    html = None
+            if html:
+                memo[u] = {"le": date.today().isoformat(), "desc": _description_fiche(html)}
+    # Un même texte pour 3 fiches ou plus : la description générale du site, pas celle du film
+    freq: dict = {}
+    for u, m in memo.items():
+        if urlparse(u).netloc == hote and m.get("desc"):
+            freq[m["desc"]] = freq.get(m["desc"], 0) + 1
+    for e in evs:
+        m = memo.get((e.get("url") or "").split("#")[0])
+        if not e.get("description") and m and m.get("desc") and freq.get(m["desc"], 0) < 3:
+            e["description"] = m["desc"]
+            trouves += 1
+    f.write_text(json.dumps(memo, ensure_ascii=False), encoding="utf-8")
+    DIAG.append(f"résumés pris sur la fiche de chaque séance : {trouves} sur {len(evs)} ({lues} fiches lues)")
 
 
 def resume_page(html: str) -> str:
