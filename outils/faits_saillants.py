@@ -548,8 +548,12 @@ h2{{margin:0;font-size:{min(tt, 92)}px;line-height:.95;font-weight:900;letter-sp
     # image qui ne se charge pas (site qui refuse, adresse morte) : même mise en page que sans image
     css += "\n.sansimg .vis{display:none}\n.sansimg h2{font-size:%dpx}" % _taille_titre(e["titre"], 130)
     decouv = f'<span class="dec">{T("découverte", "discovery")}</span>' if p.get("mode") == "découverte" else ""
-    # l'affiche garde ses proportions et prend le plus de place possible dans le cadre (même une petite image)
-    ajuste = "var w=this.naturalWidth,h=this.naturalHeight,r=Math.min(936/w,600/h);this.style.width=(w*r)+'px';this.style.height=(h*r)+'px'"
+    # l'affiche garde ses proportions et prend le plus de place possible dans le cadre, sans être agrandie plus de 1,4
+    # fois (30 nov. 2026 : la photo Songkick des Louanges, agrandie ~3 fois, était pixélisée) ; trop petite même ainsi :
+    # la carte passe sans image plutôt qu'avec une image floue
+    ajuste = ("var w=this.naturalWidth,h=this.naturalHeight,r=Math.min(936/w,600/h,1.4);"
+              "if(w*r<420&&h*r<320){document.body.classList.add('sansimg');return}"
+              "this.style.width=(w*r)+'px';this.style.height=(h*r)+'px'")
     vis = (f'<div class="vis"><div class="cad"><img src="{escape(img)}" alt="" onload="{ajuste}" onerror="document.body.classList.add(&#39;sansimg&#39;)">{decouv}'
            + (f'<span class="cr">{escape(credit)}</span>' if credit else "") + "</div></div>")
     return page2(1080, 1350, f"""{vis}<div class="in">
