@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-new-year-s-eve-eve-comedy-show-at-lord-william-pub-0e9d1d@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261230T200000
+DTEND;TZID=America/Toronto:20261230T220000
+SUMMARY:New Year's Eve (Eve) Comedy Show at Lord William Pub
+LOCATION:Lord William Pub\, Montréal
+URL:https://www.laughitoffmtl.ca/fr/spectacles/mercredi/new-year-s-eve-eve-
+ comedy-show-at-lord-william-pub-december-30
+DESCRIPTION:Spectacle d'humour en anglais pour la veille du Jour de l'An\, 
+ à Griffintown.\nPrix : Dès 10 $\nDétails : https://www.laughitoffmtl.ca
+ /fr/spectacles/mercredi/new-year-s-eve-eve-comedy-show-at-lord-william-pub
+ -december-30\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

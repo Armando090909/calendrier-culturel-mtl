@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-23-vernissage-de-l-exposition-le-pouls-du-monde-oli-s-11b3b1@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Vernissage de l'exposition Le pouls du monde - Oli Sorenson
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/vernissage-de-lexposition-le-pouls-du-mo
+ nde-oli-sorenson-123203
+DESCRIPTION:Heure à confirmer. Le samedi 23 janvier de 14 h à 16 h\, Oli 
+ Sorenson sera présent pour le vernissage de l’exposition Le pouls du mo
+ nde où il présente de nouvelles oeuvres\nPrix : Gratuit\nDétails : http
+ s://montreal.ca/evenements/vernissage-de-lexposition-le-pouls-du-monde-oli
+ -sorenson-123203\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
