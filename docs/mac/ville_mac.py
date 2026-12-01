@@ -161,7 +161,7 @@ def main():
     if ESSAI:
         print(json.dumps(res, ensure_ascii=False, indent=1)[:3000])
         return
-    ok = envoyer(jeton, CHEMIN, res, 30, f"Fiches de la Ville lues depuis Montréal ({lues})") if res else True
+    ok = envoyer(jeton, CHEMIN, res, 120, f"Fiches de la Ville lues depuis Montréal ({lues})") if res else True
     ok = pages_bloquees(jeton, aujourd) and ok
     if ok:
         open(fait, "w").write(aujourd)
