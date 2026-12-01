@@ -4,8 +4,8 @@
   "titre mal encodé": 11,
   "heure improbable": 1,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 79,
-  "page de la sortie disparue": 16,
+  "date absente de la page officielle": 91,
+  "page de la sortie disparue": 17,
   "heures différentes selon les sources": 52
  },
  "journal": [
@@ -982,6 +982,123 @@
    "url": "https://www.cinemamoderne.com/films/details/cinema-montreal-marie-madeleine/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Molotov Mtl + Authority Fails + Random Assault + Contrebande",
+   "date": "2026-12-04",
+   "lieu": "café de la ligne verte",
+   "source": "askapunk",
+   "url": "https://montreal.askapunk.net/event/molotov-mtl-authority-fails-random-assault-contrebande"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Pavel Kolesnikov & Samson Tsoy, duo piano",
+   "date": "2026-12-04",
+   "lieu": "Salle Bourgie",
+   "source": "festival",
+   "url": "https://festivalbachmontreal.com/concerts/pavel-kolesnikov-samson-tsoy-duo-piano/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "COUPLE OUVERT LIVE",
+   "date": "2026-12-04",
+   "lieu": "Club Soda",
+   "source": "salles",
+   "url": "https://clubsoda.ca/fr/evenements/couple-ouvert-live"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Colocs",
+   "date": "2026-12-04",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/les-colocs/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Nameless Friends @ Turbo Haus",
+   "date": "2026-12-04",
+   "lieu": "Turbo Haüs",
+   "source": "songkick",
+   "url": "https://turbohaus.ca/calendrier/2026/12/4/nameless-friends--g-string--puberty-well"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Un Noël folk d'Arielle Soucy",
+   "date": "2026-12-04",
+   "lieu": "Salle Pauline-Julien",
+   "source": "salles",
+   "url": "https://pauline-julien.com/artistes/arielle-soucy/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Soirée de danse",
+   "date": "2026-12-04",
+   "lieu": "Tango Libre",
+   "source": "salles",
+   "url": "https://tangolibre.ca/activites/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Chronovisor — séance",
+   "date": "2026-12-04",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/chronovisor-2026-12-04-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "La bola negra",
+   "date": "2026-12-04",
+   "lieu": "Cinéma Moderne",
+   "source": "salles",
+   "url": "https://www.cinemamoderne.com/films/details/la-bola-negra/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Friday Night Comedy (Deli 9 PM)",
+   "date": "2026-12-04",
+   "lieu": "Deli, Gare Centrale",
+   "source": "salles",
+   "url": "https://www.comedyville.ca/sktevents/friday-night-boom-comedy-show-early/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Vendredis X-Larges du Café Campus",
+   "date": "2026-12-04",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/vendredis-x-large"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "DREA XÙ",
+   "date": "2026-12-04",
+   "lieu": "Le Ministère",
+   "source": "salles",
+   "url": "https://leministere.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "THE LOVE CATS PROJECT | THE CURE TRIBUTE",
+   "date": "2026-12-04",
+   "lieu": "Le Ministère",
+   "source": "salles",
+   "url": "https://leministere.ca/evenements"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "10:00 gardée (montreal.ca), 11:00 écartée (montreal.ca)",
    "titre": "Tire-toi une bûche! - Théâtre des Petites Âmes",
@@ -1451,11 +1568,10 @@
   }
  ],
  "contreverif": {
-  "date absente de la page": 79,
-  "date confirmée": 153,
-  "lien mort remplacé": 16,
-  "page illisible": 46,
-  "non relues (limite)": 50
+  "date absente de la page": 91,
+  "date confirmée": 183,
+  "lien mort remplacé": 17,
+  "page illisible": 53
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1479,9 +1595,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 424,
+   "erreurs": 425,
    "sorties": 947,
-   "taux": 44.8
+   "taux": 44.9
   },
   {
    "source": "tortueberlue.com",
