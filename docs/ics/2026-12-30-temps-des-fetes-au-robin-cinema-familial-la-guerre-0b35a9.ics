@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-30-temps-des-fetes-au-robin-cinema-familial-la-guerre-0b35a9@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261230T103000
+DTEND;TZID=America/Toronto:20261230T123000
+SUMMARY:Temps des Fêtes au Robin : cinéma familial\, La Guerre des tuques
+LOCATION:Parc La Fontaine\, Montréal
+URL:https://robindesbois.ca/programmation_events/%f0%9f%8e%84-temps-des-fet
+ es-au-robin-film-pour-tous-%f0%9f%8e%84-30-decembre/
+DESCRIPTION:Matinée cinéma familiale autour du classique québécois La G
+ uerre des tuques\, sur une bataille de boules de neige entre enfants.\nPri
+ x : Gratuit\nDétails : https://robindesbois.ca/programmation_events/%f0%9
+ f%8e%84-temps-des-fetes-au-robin-film-pour-tous-%f0%9f%8e%84-30-decembre/\
+ n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

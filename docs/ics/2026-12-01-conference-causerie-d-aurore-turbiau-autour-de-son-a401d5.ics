@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-01-conference-causerie-d-aurore-turbiau-autour-de-son-a401d5@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261201T180000
+DTEND;TZID=America/Toronto:20261201T200000
+SUMMARY:Conférence-causerie d'Aurore Turbiau autour de son ouvrage «Engag
+ ées: littératures féministes en France et au Québec (1969-1985)»
+LOCATION:Librairie Zone Libre\, Montréal
+URL:https://evenements.uqam.ca/evenements/conference-causerie-d-aurore-turb
+ iau-autour-de-son-plus-recent-ouvrage-engagees-litteratures-feministes-en-
+ france-et-au-quebec-1969-1985/34843?date=2026-12-01_18-00-00
+DESCRIPTION:Causerie avec l'autrice autour de son livre sur les littératur
+ es féministes au Québec et en France.\nDétails : https://evenements.uqa
+ m.ca/evenements/conference-causerie-d-aurore-turbiau-autour-de-son-plus-re
+ cent-ouvrage-engagees-litteratures-feministes-en-france-et-au-quebec-1969-
+ 1985/34843?date=2026-12-01_18-00-00\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
