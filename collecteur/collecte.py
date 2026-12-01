@@ -1585,9 +1585,11 @@ def main() -> int:
         # de représentations en JavaScript ou dans un cadre de billetterie), puis la page de la billetterie elle-même.
         # Horaire déjà lu mais périmé (la page ne montrait que la première représentation, ex. Centaur) alors que le
         # spectacle est encore à l'affiche : relu une fois, en passant par la billetterie
-        ancien = {} if RAPIDE else (memo_h.get(cle) or {})
+        # (1er déc. 2026) « ancien_h » et non « ancien » : ce nom écrasait la publication précédente, et les archives
+        # ne recevaient plus rien depuis le 6 novembre
+        ancien_h = {} if RAPIDE else (memo_h.get(cle) or {})
         # (relu tous les 3 jours tant que le spectacle est à l'affiche, pas une seule fois)
-        if ancien and not ancien.get("jours") and ancien.get("dates") and max(ancien["dates"]) < aujourd.isoformat() \
+        if ancien_h and not ancien_h.get("jours") and ancien_h.get("dates") and max(ancien_h["dates"]) < aujourd.isoformat() \
                 and (memo_h.get(cle + "|v5") or "") < (aujourd - timedelta(days=3)).isoformat():
             memo_h[cle] = {}
             memo_h[cle + "|v5"] = aujourd.isoformat()
