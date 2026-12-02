@@ -4,14 +4,17 @@
  "evenements": 2574,
  "expositions": 181,
  "nouvelles_salles": [
-  "CentreBell",
-  "Les Étoiles"
+  "Cafétéria Chez Valère"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
-   "erreurs": 0,
-   "exemples_erreurs": [],
+   "lues": 12,
+   "erreurs": 12,
+   "exemples_erreurs": [
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/activite-libre-anjou-au-chaud-121829",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/atelier-participatif-comprendre-notre-cerveau-pour-m",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/carnet-v01-carnet-de-voyage-illustre-verdun-avec-lar"
+   ],
    "completees_par_mac": 666,
    "heures_trouvees": 659,
    "salles_trouvees": 668
@@ -45,25 +48,415 @@
    "2027-01-22 : « Guy Nantel, Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel : Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)"
   ],
+  "catalogues": [
+   {
+    "nom": "Basset",
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Stefano Corbo"
+   },
+   {
+    "nom": "Les Petits Trous de Balle"
+   },
+   {
+    "nom": "Mr Spirale",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre pop ≠ metal"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Jules' Quartet"
+   },
+   {
+    "nom": "Yamato & la fin du monde",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Canette"
+   },
+   {
+    "nom": "Anthony D'Alessandro",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : anthony d alessandro plays george gershwin",
+      "genre concordant : jazz",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : anthony d alessandro plays george gershwin",
+      "genre concordant : jazz",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : anthony d alessandro plays george gershwin",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Swing Sisters Orchestra"
+   },
+   {
+    "nom": "Amrita Saini",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Veronica Chasnoff"
+   },
+   {
+    "nom": "Croc Jazz",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Chœur Muzi Chorale"
+   },
+   {
+    "nom": "LA CLASH PODCAST"
+   },
+   {
+    "nom": "BÉTON ARMÉ",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Jacob Chung",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : jazz",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : jazz",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Source Heureuse",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Requin Marteau",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Corazón de Femme"
+   },
+   {
+    "nom": "KILL CHAIN",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : metal"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : metal"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album never been yours)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Joshua Isaac an the Dying Wishes"
+   },
+   {
+    "nom": "Fuzion"
+   },
+   {
+    "nom": "Los Lesbanos"
+   },
+   {
+    "nom": "Cynical"
+   },
+   {
+    "nom": "Seelonce",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk ≠ metal"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Shalabi",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Charuest"
+   },
+   {
+    "nom": "Caloia"
+   },
+   {
+    "nom": "Katamina"
+   },
+   {
+    "nom": "Olivier Perrault"
+   },
+   {
+    "nom": "Mark Desmarais"
+   },
+   {
+    "nom": "Steph & Friends"
+   },
+   {
+    "nom": "Franck Chevrier",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk ≠ metal"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk ≠ metal"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Jean Michel Pilc",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album alive set 1)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "maison de disques : justin time",
+      "genre concordant : jazz"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "maison de disques : justin time"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Latex Destiny"
+   },
+   {
+    "nom": "These Guys",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre hiphop/monde ≠ metal"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "The Enemy Is a Computer"
+   },
+   {
+    "nom": "POWER DROP",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "BACK TO DIE"
+   },
+   {
+    "nom": "MIGRACION ANIMAL"
+   },
+   {
+    "nom": "Bones In The Sand"
+   },
+   {
+    "nom": "Love Guns"
+   }
+  ],
   "qualite": {
-   "regles": 60,
+   "regles": 166,
    "contreverif": {
-    "non relues (limite)": 402
+    "date confirmée": 176,
+    "date absente de la page": 89,
+    "page illisible": 50,
+    "lien mort remplacé": 13,
+    "non relues (limite)": 74
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Le National (8 pages essayées)",
+   "non réparée : La Mèche courte (festival jeune public) (8 pages essayées)",
+   "non réparée : Café Campus / Petit Campus (8 pages essayées)",
+   "non réparée : Galerie Lacerte art contemporain (8 pages essayées)"
+  ],
   "etapes": {
-   "archives_ajouts": 83,
+   "archives_ajouts": 0,
    "evenements": 2574,
-   "sans_heure": 93,
+   "sans_heure": 59,
    "lieu_a_confirmer": 18,
    "fiches_ville_pi": 1223,
    "liens_salle": {
-    "agregateur": 390,
-    "salle introuvable : agrégateur gardé": 182,
-    "page du spectacle chez la salle": 72,
-    "accueil du site de la salle": 136,
-    "pages lues": 0
+    "agregateur": 383,
+    "salle introuvable : agrégateur gardé": 181,
+    "page du spectacle chez la salle": 78,
+    "accueil du site de la salle": 124,
+    "pages lues": 136
    }
   }
  },
@@ -775,7 +1168,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
+    "aucun événement trouvé dans 1500 caractères de texte : https://www.librairieleuguelionne.com/",
+    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
   {
@@ -856,7 +1250,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -865,7 +1259,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -874,7 +1269,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -926,7 +1322,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
+    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1106,7 +1504,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
+    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
+    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
    ]
   },
   {
@@ -1115,7 +1514,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
+    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
+    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
    ]
   },
   {
@@ -1313,7 +1713,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
+    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
+    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
    ]
   },
   {
@@ -1562,7 +1963,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 4 (https://cafecampus.com/)"
    ]
   },
   {
@@ -1671,7 +2073,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (403 Client Error: Forbidden for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
+    "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
   },
   {
@@ -2898,7 +3300,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3251,7 +3653,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
+    "lue dans le navigateur (automatique) : https://image-nation.org",
+    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3323,8 +3726,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
+    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
+    "aucun événement trouvé dans 4775 caractères de texte : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 2 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3388,7 +3792,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://metropolisbleu.org"
+    "lue dans le navigateur (automatique) : https://metropolisbleu.org",
+    "page presque vide (79 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
+    "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
    ]
   },
   {
@@ -3527,8 +3933,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
    ]
   },
   {
@@ -3642,7 +4048,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (40 caractères ; site en JavaScript ?) : https://osheaga.com",
+    "lue dans le navigateur (automatique) : https://osheaga.com",
+    "aucun événement trouvé dans 4123 caractères de texte : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3707,7 +4114,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://quartiersdanses.com"
+    "lue dans le navigateur (automatique) : https://quartiersdanses.com",
+    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
    ]
   },
   {
