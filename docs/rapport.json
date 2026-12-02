@@ -1,28 +1,26 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "statut": "publié",
- "evenements": 2585,
- "expositions": 182,
- "nouvelles_salles": [],
+ "evenements": 2574,
+ "expositions": 181,
+ "nouvelles_salles": [
+  "CentreBell",
+  "Les Étoiles"
+ ],
  "notes": {
   "fiches_ville": {
-   "lues": 15,
-   "erreurs": 15,
-   "exemples_erreurs": [
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/cineclub-passerelles-interculturelles-sur-les-toits-",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/cinema-famille-la-guerre-des-tuques-117629",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/cinema-famille-mission-noel-117628"
-   ],
-   "completees_par_mac": 671,
-   "heures_trouvees": 663,
-   "salles_trouvees": 681
+   "lues": 0,
+   "erreurs": 0,
+   "exemples_erreurs": [],
+   "completees_par_mac": 666,
+   "heures_trouvees": 659,
+   "salles_trouvees": 668
   },
   "redites_retirees": [
-   "2026-12-01 : « Contes et comptines » (Bibliothèque publique de Pointe-Claire - Centrale) = « Contes et comptines » (Pointe-Claire Public Library - Central)",
-   "2026-12-01 : « Tuesday Night Comedy (Open Mic Stand-Up) » (McKibbin's) = « TUESDAY Night Pro Stand-Up Comedy | The Main Comed » (Bootlegger Cocktail Bar & Cuisine Montréal)",
-   "2026-12-03 : « Programmation non précisée » (Théâtre du Nouveau Monde) = « Programmation non précisée » (Théâtre de l'île)",
+   "2026-12-02 : « MUJER - Flavia Garcia et José Maria Gianelli » (Centre Sanaaq) = « MUJER — Argentine Music Show » (Centre Sanaaq)",
    "2026-12-03 : « Off The Cuff Comedy (crowdwork et improvisation) » (Deli Planet) = « Montreal Off The Cuff Comedy » (Comedyville)",
-   "2026-12-04 : « GS DE LA LIQS 4-5-6 Décembre Forfait billet » (All venues) = « GS DE LA LIQS » (La Sala Rossa)",
+   "2026-12-04 : « 4 DÉCEMBRE 2026 — Théâtre Fairmount » (Théâtre Fairmount) = « 4 DÉCEMBRE 2026 — Bar le Ritz PDB » (Bar Le Ritz PDB)",
+   "2026-12-04 : « GS DE LA LIQS 4-5-6 Décembre Forfait billet » (Tous les lieux) = « GS DE LA LIQS » (La Sala Rossa)",
    "2026-12-04 : « Friday Night Comedy (Early Show) » (Deli Planet) = « Friday Night Comedy (Deli 9 PM) » (Deli, Gare Centrale)",
    "2026-12-04 : « Friday Late Night Comedy (Pro-Am edgy) » (Estrella) = « Friday Night Comedy (Deli 9 PM) » (Deli, Gare Centrale)",
    "2026-12-05 : « Brico-contes (3 à 6 ans) » (FabricARThèque du Vieux-Saint-Laurent) = « Brico-contes du samedi » (Bibliothèque)",
@@ -35,6 +33,8 @@
    "2026-12-11 : « Friday Late Night Comedy (Pro-Am edgy) » (Estrella) = « Friday Night Comedy (Early Show) » (Deli Planet)",
    "2026-12-12 : « Le Casse-Noisette Irlandais / The Irish Nutcracker » (Théâtre Desjardins) = « Casse-Noisette » (Salle Wilfrid-Pelletier)",
    "2026-12-12 : « Saturday Night Comedy (Regular Early Show) » (Deli Planet) = « Saturday After Dusk Comedy (Earlier Show) » (Estrella)",
+   "2026-12-13 : « Murmurosi - Noël dans le parc » (Parc La Fontaine) = « Murmurosi – Musique traditionnelle ukrainienne » (Parc La Fontaine)",
+   "2026-12-13 : « Grosse Isle - Noël dans le parc » (Parc La Fontaine) = « Grosse Isle – Trad irlando-québécois » (Parc La Fontaine)",
    "2026-12-17 : « Thursday Night Pro/Am Comedy » (Comedyville) = « Thursday Night Comedy » (Deli Planet)",
    "2026-12-18 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
    "2026-12-27 : « Nicolas Noël | Entre deux mondes » (Place des Arts) = « Nicolas Noël | Entre deux mondes » (Duceppe)",
@@ -45,59 +45,36 @@
    "2027-01-22 : « Guy Nantel, Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel : Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)"
   ],
-  "catalogues": [
-   {
-    "nom": "John Klepko",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "POWER DROP",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "CAPITOL BLUE"
-   },
-   {
-    "nom": "NORTHERN TRAILS",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
-   "regles": 173,
+   "regles": 60,
    "contreverif": {
-    "date absente de la page": 91,
-    "date confirmée": 183,
-    "lien mort remplacé": 17,
-    "page illisible": 53
+    "non relues (limite)": 402
    },
    "controle": null
+  },
+  "etapes": {
+   "archives_ajouts": 83,
+   "evenements": 2574,
+   "sans_heure": 93,
+   "lieu_a_confirmer": 18,
+   "fiches_ville_pi": 1223,
+   "liens_salle": {
+    "agregateur": 390,
+    "salle introuvable : agrégateur gardé": 182,
+    "page du spectacle chez la salle": 72,
+    "accueil du site de la salle": 136,
+    "pages lues": 0
+   }
   }
  },
  "alerte": null,
  "sources": [
   {
    "source": "Ville de Montréal – événements publics",
-   "evenements": 906,
+   "evenements": 877,
    "series": 69,
    "erreur": null,
-   "note": "repris du 2026-12-01",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "colonnes du fichier : titre, url_fiche, description, date_debut, date_fin, type_evenement, public_cible, emplacement, inscription, cout, arrondissement, titre_adresse, adresse_principale, adresse_secondaire, code_postal, lat, long, X, Y"
    ]
@@ -107,27 +84,27 @@
    "evenements": 18,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
-   "evenements": 327,
+   "evenements": 334,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/1/?contexte=tous",
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/2/?contexte=tous",
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/3/?contexte=tous",
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/4/?contexte=tous",
-    "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/5/?contexte=tous",
+    "IA en échec (réponse sans JSON lisible) : https://sorstu.ca/calendrier-spectacles/decembre-2026/5/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/6/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/7/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/8/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/9/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/10/?contexte=tous",
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/11/?contexte=tous",
-    "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/12/?contexte=tous"
+    "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/12/?contexte=tous",
+    "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/13/?contexte=tous"
    ]
   },
   {
@@ -687,7 +664,7 @@
    "evenements": 4,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 7 (https://theatreplaza.ca/evenements/)"
    ]
@@ -725,10 +702,10 @@
   },
   {
    "source": "Cinéma Public",
-   "evenements": 42,
+   "evenements": 39,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "L'Illusion, Théâtre de marionnettes",
@@ -787,7 +764,7 @@
    "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-25",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 6 (https://www.tortueberlue.com/calendrier-automne-et-noel-2026/)"
    ]
@@ -798,8 +775,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1501 caractères de texte : https://www.librairieleuguelionne.com/",
-    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
    ]
   },
   {
@@ -880,7 +856,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -889,8 +865,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
-    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -899,25 +874,25 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
-    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
    ]
   },
   {
    "source": "Théâtre Bouches Décousues",
-   "evenements": 6,
-   "series": 1,
+   "evenements": 2,
+   "series": 2,
    "erreur": null,
-   "note": "repris du 2026-11-25",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 2 (https://theatrebouchesdecousues.com/calendrier)",
-    "récolte mince (2) : recherche élargie à https://theatrebouchesdecousues.com/spectacles, https://theatrebouchesdecousues.com/spectacles/tournees-en-biblio, https://theatrebouchesdecousues.com/spectacles/repertoire-spectacles, https://theatrebouchesdecousues.com/spectacles/en-attendant-la-cloche",
+    "récolte mince (3) : recherche élargie à https://theatrebouchesdecousues.com/spectacles, https://theatrebouchesdecousues.com/spectacles/tournees-en-biblio, https://theatrebouchesdecousues.com/spectacles/repertoire-spectacles, https://theatrebouchesdecousues.com/spectacles/ma-petite-boule-damour",
     "aucun événement trouvé dans 7269 caractères de texte : https://theatrebouchesdecousues.com/spectacles",
     "annonces à venir dans la page : 6 (https://theatrebouchesdecousues.com/spectacles)",
     "aucun événement trouvé dans 6248 caractères de texte : https://theatrebouchesdecousues.com/spectacles/tournees-en-biblio",
     "annonces à venir dans la page : 2 (https://theatrebouchesdecousues.com/spectacles/tournees-en-biblio)",
     "aucun événement trouvé dans 9080 caractères de texte : https://theatrebouchesdecousues.com/spectacles/repertoire-spectacles",
-    "annonces à venir dans la page : 0 (https://theatrebouchesdecousues.com/spectacles/repertoire-spectacles)"
+    "annonces à venir dans la page : 0 (https://theatrebouchesdecousues.com/spectacles/repertoire-spectacles)",
+    "annonces à venir dans la page : 1 (https://theatrebouchesdecousues.com/spectacles/ma-petite-boule-damour)"
    ]
   },
   {
@@ -951,9 +926,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
-    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
-    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
    ]
   },
   {
@@ -961,7 +934,7 @@
    "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-25",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://lesfoutoukours.com/fr/calendrier/"
    ]
@@ -1133,8 +1106,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
-    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
    ]
   },
   {
@@ -1143,8 +1115,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
-    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
    ]
   },
   {
@@ -1164,31 +1135,31 @@
   },
   {
    "source": "LESPACEMAKER – événements",
-   "evenements": 58,
+   "evenements": 59,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "LESPACEMAKER – formations",
-   "evenements": 67,
+   "evenements": 65,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Montréal centre-ville – événements",
-   "evenements": 10,
+   "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Cinémathèque québécoise – programmation",
@@ -1342,8 +1313,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
-    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
    ]
   },
   {
@@ -1487,22 +1457,22 @@
   },
   {
    "source": "ma.to (musique live)",
-   "evenements": 9,
+   "evenements": 15,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-27",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 15 (https://ma.to/events/montreal/anytime/live-music)"
+    "annonces à venir dans la page : 14 (https://ma.to/events/montreal/anytime/live-music)"
    ]
   },
   {
    "source": "evenko (concerts)",
-   "evenements": 14,
+   "evenements": 13,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 508 (https://evenko.ca/fr/evenements)"
+    "annonces à venir dans la page : 515 (https://evenko.ca/fr/evenements)"
    ]
   },
   {
@@ -1510,23 +1480,26 @@
    "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5, https://theatrefairmount.com/vnements/under-the-lights-theatre-fairmount/20261203-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3-2nad3, https://theatrefairmount.com/vnements/under-the-lights-theatre-fairmount/20261203-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3",
-    "page longue lue en 6 morceaux : https://theatrefairmount.com/"
+    "page longue lue en 6 morceaux : https://theatrefairmount.com/",
+    "aucun événement trouvé dans 988 caractères de texte : https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5",
+    "annonces à venir dans la page : 2 (https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5)",
+    "récolte mince (10) : recherche élargie à https://theatrefairmount.com/vnements/mixtape-90-s-theatre-fairmount/20261204-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3-8dhc4"
    ]
   },
   {
    "source": "Club Soda",
-   "evenements": 25,
+   "evenements": 27,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://clubsoda.ca/fr/evenements, https://clubsoda.ca/fr/billetterie/horaire, https://clubsoda.ca/fr/evenements/montreal-vs-tampa-2decembre",
     "lue dans le navigateur (automatique) : https://clubsoda.ca/",
     "annonces à venir dans la page : 8 (https://clubsoda.ca/)",
-    "annonces à venir dans la page : 45 (https://clubsoda.ca/fr/evenements)",
+    "annonces à venir dans la page : 49 (https://clubsoda.ca/fr/evenements)",
     "aucun événement trouvé dans 917 caractères de texte : https://clubsoda.ca/fr/billetterie/horaire",
     "annonces à venir dans la page : 0 (https://clubsoda.ca/fr/billetterie/horaire)"
    ]
@@ -1536,12 +1509,10 @@
    "evenements": 12,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "pages de programmation lues aussi : http://www.barleritzpdb.com/vnements/danceparty2000-bar-le-ritz-pdb/202601127-25bhh-ngtlb-c2xwh-egb2b-hwn-p2crlo-ghd7x, http://www.barleritzpdb.com/vnements/uk-calling-bar-le-ritz-pdb/20261204-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz, http://www.barleritzpdb.com/vnements/weekends-nev-bar-le-ritz-pdb/20261205-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-57dsd",
-    "page longue lue en 6 morceaux : http://www.barleritzpdb.com/",
-    "annonces à venir dans la page : 2 (http://www.barleritzpdb.com/vnements/danceparty2000-bar-le-ritz-pdb/202601127-25bhh-ngtlb-c2xwh-egb2b-hwn-p2crlo-ghd7x)",
-    "récolte mince (11) : recherche élargie à http://www.barleritzpdb.com/vnements/palomine-bar-le-ritz-pdb/20261211-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-jsalhl"
+    "pages de programmation lues aussi : http://www.barleritzpdb.com/vnements/uk-calling-bar-le-ritz-pdb/20261204-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz, http://www.barleritzpdb.com/vnements/weekends-nev-bar-le-ritz-pdb/20261205-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-57dsd, http://www.barleritzpdb.com/vnements/palomine-bar-le-ritz-pdb/20261211-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-jsalhl",
+    "page longue lue en 6 morceaux : http://www.barleritzpdb.com/"
    ]
   },
   {
@@ -1549,26 +1520,26 @@
    "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-25",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "pages de programmation lues aussi : https://www.foufouneselectriques.com/export-events/4434_0/?nonce=3ec90db1fc, https://www.foufouneselectriques.com/export-events/4589_0/?nonce=3ec90db1fc, https://www.foufouneselectriques.com/export-events/4585_0/?nonce=3ec90db1fc",
+    "pages de programmation lues aussi : https://www.foufouneselectriques.com/export-events/4619_0/?nonce=6f8b61d6e6, https://www.foufouneselectriques.com/export-events/4621_0/?nonce=6f8b61d6e6, https://www.foufouneselectriques.com/export-events/4623_0/?nonce=6f8b61d6e6",
     "annonces à venir dans la page : 5 (https://foufouneselectriques.com/)",
-    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4434_0/?nonce=3ec90db1fc",
-    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4589_0/?nonce=3ec90db1fc",
-    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4585_0/?nonce=3ec90db1fc"
+    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4619_0/?nonce=6f8b61d6e6",
+    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4621_0/?nonce=6f8b61d6e6",
+    "page illisible (Error: Page.goto: net::ERR_ABORTED at https://www.foufouneselectriques.com/expor) : https://www.foufouneselectriques.com/export-events/4623_0/?nonce=6f8b61d6e6"
    ]
   },
   {
    "source": "Newspeak",
-   "evenements": 15,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://newspeakmtl.com/evenements/2026-12-04-loukeman, https://newspeakmtl.com/evenements/2026-12-04-loukeman?format=ical, https://newspeakmtl.com/evenements/2026-12-05-riot-ten",
     "page longue lue en 5 morceaux : https://newspeakmtl.com/",
     "annonces à venir dans la page : 1 (https://newspeakmtl.com/evenements/2026-12-04-loukeman?format=ical)",
-    "récolte mince (14) : recherche élargie à https://newspeakmtl.com/evenements/2026-12-05-riot-ten?format=ical",
+    "récolte mince (15) : recherche élargie à https://newspeakmtl.com/evenements/2026-12-05-riot-ten?format=ical",
     "annonces à venir dans la page : 1 (https://newspeakmtl.com/evenements/2026-12-05-riot-ten?format=ical)"
    ]
   },
@@ -1577,7 +1548,7 @@
    "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://piranhabar.ca/events",
     "page presque vide (248 caractères ; site en JavaScript ?) : https://piranhabar.ca/",
@@ -1591,8 +1562,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
-    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
    ]
   },
   {
@@ -1701,7 +1671,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
+    "page illisible (403 Client Error: Forbidden for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
   },
   {
@@ -1882,26 +1852,24 @@
   },
   {
    "source": "Upstairs Jazz Bar & Grill",
-   "evenements": 10,
+   "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "pages de programmation lues aussi : https://www.upstairsjazz.com/calendar-2/, https://www.upstairsjazz.com/calendar/, https://www.upstairsjazz.com/events/clay-wilkinson-quartet/",
-    "aucun événement trouvé dans 3490 caractères de texte : https://www.upstairsjazz.com/",
-    "annonces à venir dans la page : 1 (https://www.upstairsjazz.com/)",
-    "aucun événement trouvé dans 2281 caractères de texte : https://www.upstairsjazz.com/events/clay-wilkinson-quartet/",
-    "annonces à venir dans la page : 1 (https://www.upstairsjazz.com/events/clay-wilkinson-quartet/)"
+    "pages de programmation lues aussi : https://www.upstairsjazz.com/calendar-2/, https://www.upstairsjazz.com/calendar/, https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-7/",
+    "annonces à venir dans la page : 5 (https://www.upstairsjazz.com/)",
+    "annonces à venir dans la page : 1 (https://www.upstairsjazz.com/events/upstairs-jam-session-hosted-by-jim-doxas-with-special-guest-7/)"
    ]
   },
   {
    "source": "Dièse Onze",
-   "evenements": 46,
+   "evenements": 43,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 18 (http://www.dieseonze.com/calendrier.php?l=fr)"
+    "annonces à venir dans la page : 17 (http://www.dieseonze.com/calendrier.php?l=fr)"
    ]
   },
   {
@@ -1909,14 +1877,14 @@
    "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://www.balattou.com/",
     "pages de programmation lues aussi : https://www.balattou.com/concerts-a-l-annee, https://www.balattou.com/copie-de-syli-d-or-2, https://www.balattou.com/event-details/waleed-kush-afro-jazz",
     "aucun événement trouvé dans 2507 caractères de texte : https://www.balattou.com/",
     "annonces à venir dans la page : 6 (https://www.balattou.com/)",
     "page lue depuis Montréal (ordinateur) : https://www.balattou.com/concerts-a-l-annee",
-    "annonces à venir dans la page : 14 (https://www.balattou.com/concerts-a-l-annee)",
+    "annonces à venir dans la page : 10 (https://www.balattou.com/concerts-a-l-annee)",
     "page lue depuis Montréal (ordinateur) : https://www.balattou.com/copie-de-syli-d-or-2",
     "aucun événement trouvé dans 1823 caractères de texte : https://www.balattou.com/copie-de-syli-d-or-2",
     "annonces à venir dans la page : 36 (https://www.balattou.com/copie-de-syli-d-or-2)",
@@ -1927,10 +1895,10 @@
   },
   {
    "source": "Cabaret Jazz L'Entracte",
-   "evenements": 4,
+   "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 5 (https://www.entractejazz.org/)"
    ]
@@ -1948,10 +1916,10 @@
   },
   {
    "source": "Le Balcon",
-   "evenements": 28,
+   "evenements": 29,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://www.lebalcon.ca/",
     "pages de programmation lues aussi : https://www.lebalcon.ca/programme-fidelite",
@@ -1963,43 +1931,40 @@
   },
   {
    "source": "Robin des Bois (parc La Fontaine)",
-   "evenements": 18,
+   "evenements": 20,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "page longue lue en 4 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content"
+    "page longue lue en 3 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content"
    ]
   },
   {
    "source": "Turbo Haüs",
-   "evenements": 16,
+   "evenements": 26,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://turbohaus.ca/cal",
     "aucun événement trouvé dans 2664 caractères de texte : https://turbohaus.ca/",
     "annonces à venir dans la page : 0 (https://turbohaus.ca/)",
-    "annonces à venir dans la page : 24 (https://turbohaus.ca/cal)"
+    "annonces à venir dans la page : 0 (https://turbohaus.ca/cal)"
    ]
   },
   {
    "source": "Quai des Brumes",
-   "evenements": 2,
+   "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
-   "diagnostic": [
-    "récolte mince (1) : recherche élargie à https://quaidesbrumes.ca/evenements/rachel-dara-loche-nisse-monster-niivi-2/"
-   ]
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Le Ministère",
    "evenements": 20,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://leministere.ca/evenements, https://leministere.ca/evenements/drea-xu, https://leministere.ca/evenements/the-cure-tribute",
     "lue dans le navigateur (automatique) : https://leministere.ca/",
@@ -2009,16 +1974,16 @@
   },
   {
    "source": "Le Belmont",
-   "evenements": 7,
+   "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://www.lebelmont.ca/",
     "pages de programmation lues aussi : https://www.lebelmont.ca/evenements",
     "annonces à venir dans la page : 3 (https://www.lebelmont.ca/)",
     "page lue depuis Montréal (ordinateur) : https://www.lebelmont.ca/evenements",
-    "annonces à venir dans la page : 7 (https://www.lebelmont.ca/evenements)"
+    "annonces à venir dans la page : 5 (https://www.lebelmont.ca/evenements)"
    ]
   },
   {
@@ -2026,7 +1991,7 @@
    "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page longue lue en 8 morceaux : https://www.ausgangplaza.com/evenements"
    ]
@@ -2097,40 +2062,40 @@
   },
   {
    "source": "Cinéma Moderne",
-   "evenements": 46,
+   "evenements": 38,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "page longue lue en 8 morceaux : https://www.cinemamoderne.com/horaire/"
+    "page longue lue en 3 morceaux : https://www.cinemamoderne.com/horaire/"
    ]
   },
   {
    "source": "Casa del Popolo – La Toscadura",
-   "evenements": 7,
+   "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 8 (https://casadelpopolo.com/fr/events/la-toscadura)"
+    "annonces à venir dans la page : 11 (https://casadelpopolo.com/fr/events/la-toscadura)"
    ]
   },
   {
    "source": "Casa del Popolo – P'tit Ours",
-   "evenements": 20,
+   "evenements": 19,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 23 (https://casadelpopolo.com/fr/events/ptit-ours)"
    ]
   },
   {
    "source": "Casa del Popolo – La Sotterenea",
-   "evenements": 15,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 19 (https://casadelpopolo.com/fr/events/la-sotterenea)"
    ]
@@ -2140,10 +2105,10 @@
    "evenements": 10,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page illisible (403 Client Error: Forbidden for url: https://ra.co/events/ca/montreal) : https://ra.co/events/ca/montreal",
-    "page illisible : données du 2026-11-27 conservées"
+    "page illisible : données du 2026-11-30 conservées"
    ]
   },
   {
@@ -2151,7 +2116,7 @@
    "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 11 (https://bardatcha.ca/)"
    ]
@@ -2605,10 +2570,10 @@
   },
   {
    "source": "Casa del Popolo / Sala Rossa",
-   "evenements": 192,
+   "evenements": 194,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://casadelpopolo.com/fr, https://casadelpopolo.com/fr/events/casa-del-popolo, https://casadelpopolo.com/fr/events/la-sala-rossa",
     "page longue lue en 4 morceaux : https://casadelpopolo.com/",
@@ -2622,10 +2587,10 @@
    "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page illisible (page redirigée vers une autre ville (https://casadelpopolo.com/fr/events/ptit-ou) : https://ursamtl.com/",
-    "page illisible : données du 2026-11-27 conservées"
+    "page illisible : données du 2026-11-30 conservées"
    ]
   },
   {
@@ -2653,30 +2618,30 @@
   },
   {
    "source": "Quai des Brumes (billetterie)",
-   "evenements": 5,
+   "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 10 (https://lepointdevente.com/lieux/lequaidesbrumes)"
    ]
   },
   {
    "source": "Café Campus (billetterie)",
-   "evenements": 5,
+   "evenements": 6,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 8 (https://lepointdevente.com/lieux/cafecampus)"
+    "annonces à venir dans la page : 10 (https://lepointdevente.com/lieux/cafecampus)"
    ]
   },
   {
    "source": "Café Campus et Petit Campus – shows (billetterie)",
-   "evenements": 23,
+   "evenements": 22,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://lepointdevente.com/tickets/cafecampusshows"
    ]
@@ -2686,25 +2651,25 @@
    "evenements": 3,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/lieux/turbohaus-2)"
+    "annonces à venir dans la page : 5 (https://lepointdevente.com/lieux/turbohaus-2)"
    ]
   },
   {
    "source": "Théâtre Rialto (billetterie)",
-   "evenements": 6,
+   "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "aucun événement trouvé dans 5504 caractères de texte : https://lepointdevente.com/lieux/theatre-rialto",
+    "aucun événement trouvé dans 5520 caractères de texte : https://lepointdevente.com/lieux/theatre-rialto",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/lieux/theatre-rialto)",
-    "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/1l2261205001, https://lepointdevente.com/billets/61z261130001",
-    "aucun événement trouvé dans 5448 caractères de texte : https://lepointdevente.com/gestion/",
+    "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
+    "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)",
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/billets/61z261130001)"
+    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
   {
@@ -2725,17 +2690,17 @@
   },
   {
    "source": "L'Escogriffe (billetterie)",
-   "evenements": 9,
+   "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "annonces à venir dans la page : 3 (https://lepointdevente.com/lieux/bar-spectacle-l-escogriffe)",
-    "récolte mince (3) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/1l2261205001, https://lepointdevente.com/billets/61z261130001",
-    "aucun événement trouvé dans 5448 caractères de texte : https://lepointdevente.com/gestion/",
+    "récolte mince (3) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
+    "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)",
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/billets/61z261130001)"
+    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
   {
@@ -2750,18 +2715,18 @@
   },
   {
    "source": "Ausgang Plaza (billetterie)",
-   "evenements": 6,
+   "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "aucun événement trouvé dans 5763 caractères de texte : https://lepointdevente.com/lieux/ausgang-plaza",
+    "aucun événement trouvé dans 5779 caractères de texte : https://lepointdevente.com/lieux/ausgang-plaza",
     "annonces à venir dans la page : 2 (https://lepointdevente.com/lieux/ausgang-plaza)",
-    "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/1l2261205001, https://lepointdevente.com/billets/61z261130001",
-    "aucun événement trouvé dans 5448 caractères de texte : https://lepointdevente.com/gestion/",
+    "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
+    "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)",
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/billets/61z261130001)"
+    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
   {
@@ -2792,12 +2757,12 @@
   },
   {
    "source": "Club Balattou (billetterie)",
-   "evenements": 11,
+   "evenements": 12,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 11 (https://lepointdevente.com/lieux/club-balattou)"
+    "annonces à venir dans la page : 12 (https://lepointdevente.com/lieux/club-balattou)"
    ]
   },
   {
@@ -2821,9 +2786,9 @@
    "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/lieux/lebelmont)",
+    "annonces à venir dans la page : 5 (https://lepointdevente.com/lieux/lebelmont)",
     "chute brutale (1 au lieu de 6) : sorties de la lecture du 2026-11-25 conservées"
    ]
   },
@@ -2839,10 +2804,10 @@
   },
   {
    "source": "Soirées quiz (hebdomadaires)",
-   "evenements": 100,
+   "evenements": 102,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Ligues d'improvisation (hebdomadaires)",
@@ -2856,14 +2821,14 @@
    "evenements": 122,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Ateliers hebdomadaires",
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "ma.to – communauté (quiz, trivia)",
@@ -2918,14 +2883,14 @@
    "evenements": 1,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-01"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30"
+   "note": "repris du 2026-12-02"
   },
   {
    "source": "Festival · ELEKTRA",
@@ -2933,7 +2898,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -2942,8 +2907,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 6254 caractères de texte : https://compagnietheatrecreole.ca/festitheatrecreole/",
-    "annonces à venir dans la page : 0 (https://compagnietheatrecreole.ca/festitheatrecreole/)"
+    "page illisible (HTTPSConnectionPool(host='compagnietheatrecreole.ca', port=443): Read timed out.) : https://compagnietheatrecreole.ca/festitheatrecreole/"
    ]
   },
   {
@@ -2993,23 +2957,14 @@
   },
   {
    "source": "Festival · Festival Bach",
-   "evenements": 25,
+   "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
+    "aucun événement trouvé dans 11670 caractères de texte : https://festivalbachmontreal.com/programmation/",
     "annonces à venir dans la page : 47 (https://festivalbachmontreal.com/programmation/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/oratorio-de-noel-osm/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/sir-andras-schiff-piano/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-concert-dominique-beausejour-ostiguy-marie-begin/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/chris-thile-mandoline/)",
-    "annonces à venir dans la page : 5 (https://festivalbachmontreal.com/concerts/off-mini-conference-luc-beausejour-26-5/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-concert-marie-nadeau-tristan-best-kerry-bursey/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/ensemble-correspondances/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-lheure-de-la-decouverte-mcgill-2/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-concert-tristan-longval-gagne-piano/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-lheure-de-la-decouverte-udm/)",
-    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/off-invite-special-chris-thile/)"
+    "chute brutale (0 au lieu de 17) : sorties de la lecture du 2026-11-30 conservées"
    ]
   },
   {
@@ -3296,8 +3251,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://image-nation.org",
-    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
+    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3318,10 +3272,10 @@
   },
   {
    "source": "Festival · Noël dans le parc",
-   "evenements": 61,
+   "evenements": 64,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://noeldansleparc.com/programmation-2025/, https://noeldansleparc.com/parc-lafontaine/",
     "annonces à venir dans la page : 2 (https://noeldansleparc.com)",
@@ -3335,7 +3289,7 @@
    "evenements": 40,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://igloofest.ca/fr/festival, https://igloofest.ca/fr/nouvelles/prog-2027, https://igloofest.ca/fr/nouvelles/les-igloofetes-reviennent",
     "annonces à venir dans la page : 4 (https://igloofest.ca)",
@@ -3344,9 +3298,9 @@
     "annonces à venir dans la page : 12 (https://igloofest.ca/fr/nouvelles/prog-2027)",
     "aucun événement trouvé dans 1420 caractères de texte : https://igloofest.ca/fr/nouvelles/les-igloofetes-reviennent",
     "annonces à venir dans la page : 4 (https://igloofest.ca/fr/nouvelles/les-igloofetes-reviennent)",
-    "annonces à venir dans la page : 3 (https://igloofest.ca/fr/festival/2027-week-end-1)",
+    "annonces à venir dans la page : 9 (https://igloofest.ca/fr/festival/2027-week-end-3)",
     "annonces à venir dans la page : 5 (https://igloofest.ca/fr/festival/2027-week-end-2)",
-    "annonces à venir dans la page : 9 (https://igloofest.ca/fr/festival/2027-week-end-3)"
+    "annonces à venir dans la page : 3 (https://igloofest.ca/fr/festival/2027-week-end-1)"
    ]
   },
   {
@@ -3354,13 +3308,13 @@
    "evenements": 0,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons, https://www.luminomtl.com/fr/activites/experiences/lumipano",
-    "aucun événement trouvé dans 1956 caractères de texte : https://luminomtl.com",
+    "aucun événement trouvé dans 1976 caractères de texte : https://luminomtl.com",
     "annonces à venir dans la page : 2 (https://luminomtl.com)",
-    "annonces à venir dans la page : 0 (https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons)",
-    "annonces à venir dans la page : 1 (https://www.luminomtl.com/fr/activites/experiences/lumipano)"
+    "annonces à venir dans la page : 2 (https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons)",
+    "annonces à venir dans la page : 0 (https://www.luminomtl.com/fr/activites/experiences/lumipano)"
    ]
   },
   {
@@ -3369,8 +3323,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
-    "aucun événement trouvé dans 3599 caractères de texte : https://www.montrealenlumiere.com",
+    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
     "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
    ]
   },
@@ -3440,14 +3393,14 @@
   },
   {
    "source": "Festival · Jamais Lu",
-   "evenements": 8,
+   "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "aucun événement trouvé dans 7461 caractères de texte : https://jamaislu.com",
     "annonces à venir dans la page : 5 (https://jamaislu.com)",
-    "chute brutale (0 au lieu de 8) : sorties de la lecture du 2026-11-27 conservées"
+    "chute brutale (0 au lieu de 7) : sorties de la lecture du 2026-11-27 conservées"
    ]
   },
   {
@@ -3511,8 +3464,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://piknicelectronik.com/fr/billets-programmation, https://piknicelectronik.com/fr/programmation, https://piknicelectronik.com/fr/programmation-off-piknic",
-    "aucun événement trouvé dans 2427 caractères de texte : https://piknicelectronik.com",
-    "annonces à venir dans la page : 10 (https://piknicelectronik.com)"
+    "aucun événement trouvé dans 2403 caractères de texte : https://piknicelectronik.com",
+    "annonces à venir dans la page : 8 (https://piknicelectronik.com)"
    ]
   },
   {
@@ -3574,8 +3527,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
    ]
   },
   {
@@ -3646,8 +3599,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "pages de programmation lues aussi : https://www.hahaha.com/fr/public/spectacles-247/, https://www.hahaha.com/fr/public/spectacles-247?lang=fr, https://www.hahaha.com/fr/public/detail/shows/galas-juste-pour-rire-gatineau-%E2%80%93-avantpremiere--929",
-    "aucun événement trouvé dans 5039 caractères de texte : https://hahaha.com",
+    "pages de programmation lues aussi : https://www.hahaha.com/fr/public/spectacles-247/, https://www.hahaha.com/fr/public/spectacles-247?lang=fr, https://www.hahaha.com/fr/public/detail/shows/galas-juste-pour-rire-gatineau-%E2%80%93-avantpremiere--929/",
+    "aucun événement trouvé dans 5189 caractères de texte : https://hahaha.com",
     "annonces à venir dans la page : 0 (https://hahaha.com)"
    ]
   },
@@ -3689,8 +3642,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://osheaga.com",
-    "aucun événement trouvé dans 3718 caractères de texte : https://osheaga.com",
+    "page presque vide (40 caractères ; site en JavaScript ?) : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3765,7 +3717,7 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://festival-fil.qc.ca/calendrier-2026/, https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/, https://festival-fil.qc.ca/2026-cinema/",
-    "aucun événement trouvé dans 5295 caractères de texte : https://festival-fil.qc.ca",
+    "aucun événement trouvé dans 5402 caractères de texte : https://festival-fil.qc.ca",
     "annonces à venir dans la page : 0 (https://festival-fil.qc.ca)"
    ]
   },
@@ -3848,7 +3800,7 @@
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-02",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.montrealcomiccon.com/artistes/?guests_type=cinema-fr, https://www.montrealcomiccon.com/horaire-2/, https://www.montrealcomiccon.com/salle-dexposition/",
     "annonces à venir dans la page : 2 (https://www.montrealcomiccon.com)",
@@ -3858,7 +3810,7 @@
     "lue dans le navigateur (automatique) : https://www.montrealcomiccon.com/horaire-2/",
     "page presque vide (539 caractères ; site en JavaScript ?) : https://www.montrealcomiccon.com/horaire-2/",
     "annonces à venir dans la page : 0 (https://www.montrealcomiccon.com/horaire-2/)",
-    "aucun événement trouvé dans 10308 caractères de texte : https://www.montrealcomiccon.com/salle-dexposition/",
+    "aucun événement trouvé dans 10340 caractères de texte : https://www.montrealcomiccon.com/salle-dexposition/",
     "annonces à venir dans la page : 0 (https://www.montrealcomiccon.com/salle-dexposition/)"
    ]
   },

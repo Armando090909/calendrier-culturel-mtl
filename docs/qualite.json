@@ -1,23 +1,13 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "regles": {
-  "titre mal encodé": 11,
+  "titre mal encodé": 13,
   "heure improbable": 1,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 91,
-  "page de la sortie disparue": 17,
-  "heures différentes selon les sources": 52
+  "heures différentes selon les sources": 44,
+  "heure par défaut d'un agrégateur": 1
  },
  "journal": [
-  {
-   "regle": "titre mal encodé",
-   "action": "corrigé",
-   "titre": "Violence du corps de l’autre — séance",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/violence-du-corps-de-lautre-2026-12-01-1530"
-  },
   {
    "regle": "titre mal encodé",
    "action": "corrigé",
@@ -35,6 +25,24 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-03-1800"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "5@7 Vernissage – Stefano Corbo",
+   "date": "2026-12-03",
+   "lieu": "Quai des Brumes",
+   "source": "salles",
+   "url": "https://quaidesbrumes.ca/evenements/57-vernissage-stefano-corbo/"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Yamato & la fin du monde + Canette",
+   "date": "2026-12-03",
+   "lieu": "Quai des Brumes",
+   "source": "salles",
+   "url": "https://quaidesbrumes.ca/evenements/yamato-la-fin-du-monde-canette/"
   },
   {
    "regle": "titre mal encodé",
@@ -93,6 +101,15 @@
   {
    "regle": "titre mal encodé",
    "action": "corrigé",
+   "titre": "Le Noël d’Ernest et Célestine — séance",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-13-1030"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
    "titre": "Liz Miele’s new stand up hour « Live Laugh Leave »",
    "date": "2026-12-18",
    "lieu": "Théâtre Sainte-Catherine",
@@ -127,978 +144,6 @@
    "url": "https://150montroyal.ca/"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Exposition : La diplomatie culturelle entre le Canada et l'Asie de l'Est",
-   "date": "2026-12-01",
-   "lieu": "Théâtre Lionel-Groulx",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/exposition-la-diplomatie-culturelle-entre-le-canada-et-lasie-de-lest-40"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Curiosa : fantasmer le passé",
-   "date": "2026-12-01",
-   "lieu": "Bibliothèque des lettres et sciences humaines, Pavillon Samuel-Bronfman",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/curiosa-fantasmer-le-passe-83"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Exposition : D'amours et d'amitiés",
-   "date": "2026-12-01",
-   "lieu": "Pavillon de la Faculté de l'aménagement",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/exposition-damours-et-damities-2"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Gouverner l'intelligence artificielle : enjeux juridiques, réglementaires et stratégiques",
-   "date": "2026-12-01",
-   "lieu": "Pavillon Maximilien-Caron",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/gouverner-lintelligence-artificielle-enjeux-juridiques-reglementaires-et-strategiques"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nicole Jacobs – Sol Solide – floorwork vers l'acrobatie",
-   "date": "2026-12-01",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nicole Jacobs - Sol Solide - floorwork vers l'acrobatie (journée 2)",
-   "date": "2026-12-02",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nicole Jacobs – Sol Solide – floorwork vers l'acrobatie",
-   "date": "2026-12-03",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nicole Jacobs – Sol Solide – floorwork vers l'acrobatie",
-   "date": "2026-12-04",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/nicole-jacobs-sol-solide-floorwork-vers-lacrobatie-26-27-fr/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "The Struggle for Mother Water — séance",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/the-struggle-for-mother-water-2026-12-01-1000"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Conversation avec Bob Rae",
-   "date": "2026-12-01",
-   "lieu": "Salle 104",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/conversation-avec-bob-rae"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Off - L'Heure de la découverte UdM",
-   "date": "2026-12-01",
-   "lieu": "Université de Montréal",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-lheure-de-la-decouverte-udm/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Minotaure (VOSTF)",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/minotaure/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Violence du corps de l’autre — séance",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/violence-du-corps-de-lautre-2026-12-01-1530"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Tristan Longval-Gagné, piano · Off-Bach (gratuit)",
-   "date": "2026-12-01",
-   "lieu": "Espace Off-Bach (3487, boul. Saint-Laurent)",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-concert-tristan-longval-gagne-piano/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "The History of Concrete (VOA)",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/the-history-of-concrete/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Mystique X Ellégance X Moodz – Whacking",
-   "date": "2026-12-01",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/mystique-x-ellegance-whacking-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Concert atelier d'improvisation - Classe de Jean-Marc Bouchard",
-   "date": "2026-12-01",
-   "lieu": "Salle Serge-Garant",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/concert-atelier-dimprovisation-classe-de-jean-marc-bouchard-1"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Minotaure — séance",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/minotaure-2026-12-01-1800"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Concert de violon - Classe de Marie Bégin",
-   "date": "2026-12-01",
-   "lieu": "Salle Jean-Papineau-Couture",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/concert-de-violon-classe-de-marie-begin-2"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Duo Pithy Cats avec Adam Goulet (jazz) – 2e étage",
-   "date": "2026-12-01",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Mark & the Shufflers (jazz) – 1er étage",
-   "date": "2026-12-01",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Elizabeth Cormier & Co (jazz) – 2e étage",
-   "date": "2026-12-02",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Elodie Miron & Band (jazz) – 1er étage",
-   "date": "2026-12-02",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jeffrey Simons & Band (blues) – 1er étage",
-   "date": "2026-12-03",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Sam Orsini (jazz contemporain) – 2e étage",
-   "date": "2026-12-03",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Solane by Starlight Trio Swing (jazz) – 2e étage",
-   "date": "2026-12-04",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "« Influence » par G.L. Chambers & Band (blues, rock) – 1er étage",
-   "date": "2026-12-04",
-   "lieu": "Modavie",
-   "source": "recurrents",
-   "url": "https://modavie.com/en/live-music/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Suzanne va sortir",
-   "date": "2026-12-01",
-   "lieu": "La Licorne",
-   "source": "sorstu",
-   "url": "https://theatrelalicorne.com/pieces/suzanne/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Suzanne va sortir",
-   "date": "2026-12-02",
-   "lieu": "La Licorne",
-   "source": "sorstu",
-   "url": "https://theatrelalicorne.com/pieces/suzanne/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Suzanne va sortir",
-   "date": "2026-12-03",
-   "lieu": "La Licorne",
-   "source": "sorstu",
-   "url": "https://theatrelalicorne.com/pieces/suzanne/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Suzanne va sortir",
-   "date": "2026-12-04",
-   "lieu": "La Licorne",
-   "source": "sorstu",
-   "url": "https://theatrelalicorne.com/pieces/suzanne/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Voyage voyage",
-   "date": "2026-12-01",
-   "lieu": "Théâtre Denise-Pelletier",
-   "source": "theatre",
-   "url": "https://www.denise-pelletier.qc.ca/pieces/voyage-voyage/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Voyage voyage",
-   "date": "2026-12-03",
-   "lieu": "Théâtre Denise-Pelletier",
-   "source": "theatre",
-   "url": "https://www.denise-pelletier.qc.ca/pieces/voyage-voyage/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Voyage voyage",
-   "date": "2026-12-04",
-   "lieu": "Théâtre Denise-Pelletier",
-   "source": "theatre",
-   "url": "https://www.denise-pelletier.qc.ca/pieces/voyage-voyage/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Une soirée jazz et musiques du monde",
-   "date": "2026-12-01",
-   "lieu": "Salle Claude-Champagne",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/une-soiree-jazz-et-musiques-du-monde-2"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Groupe Entourage Lecture Publique",
-   "date": "2026-12-01",
-   "lieu": "Théâtre La Comédie de Montréal",
-   "source": "salles",
-   "url": "https://www.lacomedie.ca/spectacle/groupe-entourage-lecture-publique/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Napoleon",
-   "date": "2026-12-01",
-   "lieu": "Piranha Bar",
-   "source": "sorstu",
-   "url": "https://piranhabar.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Violence du corps de l'autre (VOSTA)",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/violence-du-corps-de-lautre/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "NAZA — séance",
-   "date": "2026-12-01",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/naza-2026-12-01-2045"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Mardis Rétro du Café Campus",
-   "date": "2026-12-01",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/soiree/mardis-retro"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Open-Mic",
-   "date": "2026-12-01",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://lebordel.ca/spectacles/open-mic/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "The Struggle for Mother Water — séance",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/the-struggle-for-mother-water-2026-12-02-1100"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Homles — séance",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/homles-2026-12-02-1515"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "LECTURE SERIES: Poetry as Constitutional Language in Early Modern East Asian Diplomacy",
-   "date": "2026-12-02",
-   "lieu": "Trottier Building, ENGTR 2100",
-   "source": "salles",
-   "url": "https://www.mcgill.ca/channels/channels/event/lecture-series-poetry-constitutional-language-early-modern-east-asian-diplomacy-375834"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Off - L'Heure de la découverte McGill",
-   "date": "2026-12-02",
-   "lieu": "Université de Montréal",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-lheure-de-la-decouverte-mcgill-2/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Séraphine — séance",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/seraphine-2026-12-02-1800"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Queen at Sea (VOA)",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/queen-at-sea/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Slow Dating Montréal #242 (Gay - Tous âges 20+) 💙",
-   "date": "2026-12-02",
-   "lieu": "La graine brûlée",
-   "source": "salles",
-   "url": "https://luma.com/slow-dating-242"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Ensemble Murmurosi · Chants polyphoniques d'hiver",
-   "date": "2026-12-02",
-   "lieu": "Église Saint-Enfant-Jésus-du-Mile-End",
-   "source": "salles",
-   "url": "https://centredesmusiciensdumonde.com/programmation/concerts-intimes/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Festival International Bach Montréal : Ensemble Correspondances – Bach, le feu de la jeune",
-   "date": "2026-12-02",
-   "lieu": "Salle Bourgie",
-   "source": "salles",
-   "url": "https://panm360.com/en/agenda/festival-international-bach-montreal-ensemble-correspondances-bach-le-feu-de-la-jeunesse-a-la-salle-bourgie/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "MONTRÉAL VS. TAMPA",
-   "date": "2026-12-02",
-   "lieu": "Club Soda",
-   "source": "salles",
-   "url": "https://clubsoda.ca/fr/evenements/montreal-vs-tampa-2decembre"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Ben et Jarrod",
-   "date": "2026-12-02",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Ben Lefebvre",
-   "date": "2026-12-03",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Frères D'Armes",
-   "date": "2026-12-04",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Alice Doesn't Live Here Anymore (VOA)",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/alice-doesnt-live-here-anymore/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Jim Queen — séance",
-   "date": "2026-12-02",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/jim-queen-2026-12-02-2115"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jojo Worthington @ Quai des Brumes",
-   "date": "2026-12-02",
-   "lieu": "Quai des Brumes",
-   "source": "songkick",
-   "url": "https://quaidesbrumes.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Krystina Marcoux, marimba, et Juan Sebastian Delgado, violoncelle · Off-Bach (gratuit)",
-   "date": "2026-12-02",
-   "lieu": "Espace Off-Bach (3487, boul. Saint-Laurent)",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-recital-stick-and-bow/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Operations Management Seminar: Hyeongseo Park",
-   "date": "2026-12-03",
-   "lieu": "1001 rue Sherbrooke Ouest",
-   "source": "salles",
-   "url": "https://www.mcgill.ca/channels/channels/event/operations-management-seminar-hyeongseo-park-375825"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Là où tout se rassemble — séance",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/la-ou-tout-se-rassemble-2026-12-03-1415"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Off - Récital : Dominique Beauséjour-Ostiguy, violoncelle et Marie Bégin, violon",
-   "date": "2026-12-03",
-   "lieu": "Clavier",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-concert-dominique-beausejour-ostiguy-marie-begin/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "6 portraits néoréalistes — séance",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/6-portraits-neorealistes-2026-12-03-1615"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Mitali Banerjee Ruths launches Glam Popstar Surprise!",
-   "date": "2026-12-03",
-   "lieu": "Librairie Drawn & Quarterly",
-   "source": "salles",
-   "url": "https://mtl.drawnandquarterly.com/events"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Off - Invité spécial : Chris Thile",
-   "date": "2026-12-03",
-   "lieu": "Lieu à confirmer",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/off-invite-special-chris-thile/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Naza (VOSTA)",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/naza/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Benjamin Herrero – Réappropriation du corps",
-   "date": "2026-12-03",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/benjamin-herrero-reappropriation-du-corps-26-27-fr/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "La meilleure façon, c’est par accident — séance",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-03-1800"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Atelier de modèle vivant",
-   "date": "2026-12-03",
-   "lieu": "Livart",
-   "source": "recurrents",
-   "url": "https://lelivart.com/produit/atelier-de-modele-vivant-les-jeudis-18h30-a-20h30/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Book Crush #22 - Just Friends - Anglo 📚",
-   "date": "2026-12-03",
-   "lieu": "Espace Together",
-   "source": "salles",
-   "url": "https://luma.com/book-crush-22"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Social Hangout - Norma Miller trivia night",
-   "date": "2026-12-03",
-   "lieu": "Cat's Corner",
-   "source": "salles",
-   "url": "https://www.catscorner.ca/what-we-do-1"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Downtown Stomp - soirée danse sociale swing",
-   "date": "2026-12-04",
-   "lieu": "Cat's Corner",
-   "source": "salles",
-   "url": "https://www.catscorner.ca/what-we-do-1"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "CamusLéon",
-   "date": "2026-12-03",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "CamusLéon",
-   "date": "2026-12-04",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Lara Oundjian – senseCorps () formsTemporel",
-   "date": "2026-12-03",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/lara-oundjian-sensecorps-formstemporel-26-27-fr/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Le Vivier : Tim Brady & Alexis Diamond – MARS: Signs of Life (Création mondiale)",
-   "date": "2026-12-03",
-   "lieu": "Théâtre Centaur",
-   "source": "salles",
-   "url": "https://centaurtheatre.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Le Vivier : Tim Brady & Alexis Diamond – MARS: Signs of Life (Création mondiale)",
-   "date": "2026-12-04",
-   "lieu": "Théâtre Centaur",
-   "source": "salles",
-   "url": "https://centaurtheatre.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Once Upon a Time in Harlem (VOA)",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/once-upon-a-time-in-harlem/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Love, Peach Blossom — Live Theatre Performance",
-   "date": "2026-12-03",
-   "lieu": "Tuesday Night Café",
-   "source": "salles",
-   "url": "https://www.mcgill.ca/channels/channels/event/love-peach-blossom-live-theatre-performance-375835"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "CRUSH",
-   "date": "2026-12-04",
-   "lieu": "Théâtre Centaur",
-   "source": "sorstu",
-   "url": "https://centaurtheatre.com/shows/crush/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Martin Perizzolo",
-   "date": "2026-12-03",
-   "lieu": "Théâtre Desjardins",
-   "source": "salles",
-   "url": "https://evenko.ca/fr/evenements/theatre-desjardins/martin-perizzolo"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "OSER RIRE POUR ELLES | SPECTACLE D'HUMOUR-BÉNÉFICE CONTRE LA VIOLENCE CONJUGALE",
-   "date": "2026-12-03",
-   "lieu": "Club Soda",
-   "source": "salles",
-   "url": "https://clubsoda.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Montreal Off The Cuff Comedy",
-   "date": "2026-12-03",
-   "lieu": "Comedyville",
-   "source": "salles",
-   "url": "https://www.comedyville.ca/sktevents/off-the-cuff-comedy-montreal/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "The History of Concrete — séance",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/the-history-of-concrete-2026-12-03-2030"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "L'EMPIRE MUSICAL",
-   "date": "2026-12-03",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "sorstu",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "L'EMPIRE MUSICAL",
-   "date": "2026-12-04",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "sorstu",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Maxime Gervais et Les Petits Trous de Balle // Monsieur Spirale & les Anges",
-   "date": "2026-12-03",
-   "lieu": "Turbo Haüs",
-   "source": "salles",
-   "url": "https://turbohaus.ca/calendrier/2026/12/3/maxime-gervais--les-petits-trous-de-balle--mr-spirale--les-anges"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "REGG And FRIENDS",
-   "date": "2026-12-03",
-   "lieu": "La Cabine Comédie Club",
-   "source": "salles",
-   "url": "https://lacabinecomedie.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Jeudis 2000 du Café Campus",
-   "date": "2026-12-03",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/soiree/jeudis-2000"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jim Queen",
-   "date": "2026-12-03",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/jim-queen/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "De la House : Lost Heroes, G L O W Z I et Lexis",
-   "date": "2026-12-03",
-   "lieu": "Système",
-   "source": "salles",
-   "url": "https://www.systememtl.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "De la House : Le 10ème anniversaire de La Rama au Système",
-   "date": "2026-12-04",
-   "lieu": "Système",
-   "source": "salles",
-   "url": "https://www.systememtl.com/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Vieille corneille — séance",
-   "date": "2026-12-04",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/vieille-corneille-2026-12-04-1645"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Girl Crush Club *Montréal* #13 👯‍♀️",
-   "date": "2026-12-04",
-   "lieu": "Espace Together",
-   "source": "salles",
-   "url": "https://luma.com/girl-crush-club-13"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Pauline Julien : femme pays — séance",
-   "date": "2026-12-04",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/pauline-julien-femme-pays-2026-12-04-1800"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Marie Madeleine",
-   "date": "2026-12-04",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/cinema-montreal-marie-madeleine/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Molotov Mtl + Authority Fails + Random Assault + Contrebande",
-   "date": "2026-12-04",
-   "lieu": "café de la ligne verte",
-   "source": "askapunk",
-   "url": "https://montreal.askapunk.net/event/molotov-mtl-authority-fails-random-assault-contrebande"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Pavel Kolesnikov & Samson Tsoy, duo piano",
-   "date": "2026-12-04",
-   "lieu": "Salle Bourgie",
-   "source": "festival",
-   "url": "https://festivalbachmontreal.com/concerts/pavel-kolesnikov-samson-tsoy-duo-piano/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "COUPLE OUVERT LIVE",
-   "date": "2026-12-04",
-   "lieu": "Club Soda",
-   "source": "salles",
-   "url": "https://clubsoda.ca/fr/evenements/couple-ouvert-live"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Colocs",
-   "date": "2026-12-04",
-   "lieu": "Théâtre La Comédie de Montréal",
-   "source": "salles",
-   "url": "https://www.lacomedie.ca/spectacle/les-colocs/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nameless Friends @ Turbo Haus",
-   "date": "2026-12-04",
-   "lieu": "Turbo Haüs",
-   "source": "songkick",
-   "url": "https://turbohaus.ca/calendrier/2026/12/4/nameless-friends--g-string--puberty-well"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Un Noël folk d'Arielle Soucy",
-   "date": "2026-12-04",
-   "lieu": "Salle Pauline-Julien",
-   "source": "salles",
-   "url": "https://pauline-julien.com/artistes/arielle-soucy/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Soirée de danse",
-   "date": "2026-12-04",
-   "lieu": "Tango Libre",
-   "source": "salles",
-   "url": "https://tangolibre.ca/activites/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Chronovisor — séance",
-   "date": "2026-12-04",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/chronovisor-2026-12-04-2030"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "La bola negra",
-   "date": "2026-12-04",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/films/details/la-bola-negra/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Friday Night Comedy (Deli 9 PM)",
-   "date": "2026-12-04",
-   "lieu": "Deli, Gare Centrale",
-   "source": "salles",
-   "url": "https://www.comedyville.ca/sktevents/friday-night-boom-comedy-show-early/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Vendredis X-Larges du Café Campus",
-   "date": "2026-12-04",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/soiree/vendredis-x-large"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "DREA XÙ",
-   "date": "2026-12-04",
-   "lieu": "Le Ministère",
-   "source": "salles",
-   "url": "https://leministere.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "THE LOVE CATS PROJECT | THE CURE TRIBUTE",
-   "date": "2026-12-04",
-   "lieu": "Le Ministère",
-   "source": "salles",
-   "url": "https://leministere.ca/evenements"
-  },
-  {
    "regle": "heures différentes selon les sources",
    "action": "10:00 gardée (montreal.ca), 11:00 écartée (montreal.ca)",
    "titre": "Tire-toi une bûche! - Théâtre des Petites Âmes",
@@ -1127,24 +172,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "15:00 gardée (sorstu.ca), 16:00 écartée (sorstu.ca)",
-   "titre": "Marie-Pierre Daigle",
-   "date": "2026-12-05",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/marie-pierre-daigle/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (sorstu.ca), 20:30 écartée (sorstu.ca)",
-   "titre": "Carnaval Abraxas",
-   "date": "2026-12-05",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/carnaval-abraxas/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (sorstu.ca), 19:30 écartée (songkick.com)",
    "titre": "Porcelain",
    "date": "2026-12-10",
@@ -1154,12 +181,12 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (montreal.askapunk.net), 19:00 écartée (songkick.com)",
-   "titre": "Some Became Hollow Tubes + Nümonia + Burn It Down",
+   "action": "20:00 gardée (sorstu.ca), 19:00 écartée (songkick.com)",
+   "titre": "Some Became Hollow Tubes",
    "date": "2026-12-13",
    "lieu": "Casa del Popolo",
-   "source": "askapunk",
-   "url": "https://montreal.askapunk.net/event/some-became-hollow-tubes-numonia-burn-it-down"
+   "source": "sorstu",
+   "url": "https://sorstu.ca/artiste/some-became-hollow-tubes/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1169,24 +196,6 @@
    "lieu": "Foufounes Électriques",
    "source": "sorstu",
    "url": "https://sorstu.ca/artiste/tyler-hilton/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:00 gardée (sorstu.ca), 14:30 écartée (songkick.com)",
-   "titre": "Noël, une tradition en chanson",
-   "date": "2026-12-01",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/noel-une-tradition-en-chanson/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (sorstu.ca), 19:00 écartée (songkick.com)",
-   "titre": "Napoleon",
-   "date": "2026-12-01",
-   "lieu": "Piranha Bar",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/napoleon/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1208,30 +217,21 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "14:30 gardée (duceppe.com), 15:15 écartée (sorstu.ca)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-05",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (duceppe.com), 20:00 écartée (sorstu.ca)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-05",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "14:30 gardée (duceppe.com), 15:00 écartée (sorstu.ca)",
    "titre": "Janette repas-spectacle sur la scène",
    "date": "2026-12-06",
    "lieu": "Duceppe",
    "source": "theatre",
    "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (placedesarts.com), 20:00 écartée (sorstu.ca)",
+   "titre": "Dumas | Piano voix diapos",
+   "date": "2026-12-12",
+   "lieu": "Place des Arts",
+   "source": "salles",
+   "url": "https://www.placedesarts.com/en/event/dumas"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1271,15 +271,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "19:00 gardée (evenko.ca), 19:30 écartée (sorstu.ca)",
-   "titre": "DragonForce",
-   "date": "2026-12-01",
-   "lieu": "MTELUS",
-   "source": "salles",
-   "url": "https://evenko.ca/fr/evenements/mtelus/dragonforce?code=e008482"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (theatrefairmount.com), 19:00 écartée (sorstu.ca)",
    "titre": "MIXTAPE 90s",
    "date": "2026-12-04",
@@ -1309,15 +300,6 @@
    "regle": "heures différentes selon les sources",
    "action": "14:30 gardée (casinos.lotoquebec.com), 14:00 écartée (sorstu.ca)",
    "titre": "Noël une tradition en chanson",
-   "date": "2026-12-01",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "salles",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/noel-une-tradition-en-chanson"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:30 gardée (casinos.lotoquebec.com), 14:00 écartée (sorstu.ca)",
-   "titre": "Noël une tradition en chanson",
    "date": "2026-12-02",
    "lieu": "Cabaret du Casino de Montréal",
    "source": "salles",
@@ -1331,6 +313,15 @@
    "lieu": "P'tit Ours",
    "source": "salles",
    "url": "https://casadelpopolo.com/fr/events/2026-12-06-heavy-trip-negative-capabilities-present-magic-tuber-stringband-genevieve-heistek-jesse-eckerlin"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (casadelpopolo.com), 19:00 écartée (songkick.com)",
+   "titre": "Nick Schofield with special guest Moon Mullins (NYC)",
+   "date": "2026-12-06",
+   "lieu": "P'tit Ours",
+   "source": "salles",
+   "url": "https://casadelpopolo.com/fr/events/2026-12-06-nick-schofield-with-special-guest-moon-mullins-nyc"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1514,24 +505,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "13:00 gardée (noeldansleparc.com), 11:00 écartée (sorstu.ca)",
-   "titre": "Marie-Pierre Daigle Trad",
-   "date": "2026-12-05",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:30 gardée (noeldansleparc.com), 15:00 écartée (sorstu.ca)",
-   "titre": "Marie-Pierre Daigle Trad",
-   "date": "2026-12-05",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "17:00 gardée (mtl.drawnandquarterly.com), 18:30 écartée (fbdm-mcaf.ca)",
    "titre": "Chris Ware launches The Acme Novelty Library # 21",
    "date": "2026-12-05",
@@ -1565,13 +538,19 @@
    "lieu": "Duceppe",
    "source": "theatre",
    "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heure par défaut d'un agrégateur",
+   "action": "12:00 écartée, 20:00 gardée",
+   "titre": "Nick Schofield with special guest Moon Mullins (NYC)",
+   "date": "2026-12-06",
+   "lieu": "P'tit Ours",
+   "source": "salles",
+   "url": "https://ursamtl.com/fr/events/2026-12-06-nick-schofield-with-special-guest-moon-mullins-nyc"
   }
  ],
  "contreverif": {
-  "date absente de la page": 91,
-  "date confirmée": 183,
-  "lien mort remplacé": 17,
-  "page illisible": 53
+  "non relues (limite)": 402
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1583,21 +562,15 @@
   },
   {
    "source": "balattou.com",
-   "erreurs": 233,
-   "sorties": 236,
-   "taux": 98.7
+   "erreurs": 245,
+   "sorties": 248,
+   "taux": 98.8
   },
   {
    "source": "dansedanse.ca",
    "erreurs": 66,
-   "sorties": 135,
-   "taux": 48.9
-  },
-  {
-   "source": "cinemapublic.ca",
-   "erreurs": 425,
-   "sorties": 947,
-   "taux": 44.9
+   "sorties": 137,
+   "taux": 48.2
   },
   {
    "source": "tortueberlue.com",
@@ -1606,22 +579,22 @@
    "taux": 43.8
   },
   {
-   "source": "espacestdenis.com",
-   "erreurs": 73,
-   "sorties": 226,
-   "taux": 32.3
+   "source": "cinemapublic.ca",
+   "erreurs": 431,
+   "sorties": 986,
+   "taux": 43.7
   },
   {
    "source": "centredesmusiciensdumonde.com",
-   "erreurs": 21,
-   "sorties": 66,
-   "taux": 31.8
+   "erreurs": 22,
+   "sorties": 70,
+   "taux": 31.4
   },
   {
-   "source": "fbdm-mcaf.ca",
-   "erreurs": 29,
-   "sorties": 113,
-   "taux": 25.7
+   "source": "espacestdenis.com",
+   "erreurs": 73,
+   "sorties": 253,
+   "taux": 28.9
   },
   {
    "source": "zeffy.com",
@@ -1630,58 +603,58 @@
    "taux": 25.0
   },
   {
+   "source": "fbdm-mcaf.ca",
+   "erreurs": 29,
+   "sorties": 117,
+   "taux": 24.8
+  },
+  {
    "source": "legesu.com",
-   "erreurs": 45,
-   "sorties": 238,
-   "taux": 18.9
+   "erreurs": 46,
+   "sorties": 250,
+   "taux": 18.4
   },
   {
    "source": "quaidesbrumes.ca",
-   "erreurs": 14,
-   "sorties": 82,
-   "taux": 17.1
+   "erreurs": 16,
+   "sorties": 93,
+   "taux": 17.2
   },
   {
    "source": "piranhabar.ca",
-   "erreurs": 26,
-   "sorties": 154,
+   "erreurs": 27,
+   "sorties": 160,
    "taux": 16.9
   },
   {
    "source": "beaconsfield.ca",
-   "erreurs": 21,
-   "sorties": 134,
-   "taux": 15.7
-  },
-  {
-   "source": "theatrefairmount.com",
-   "erreurs": 41,
-   "sorties": 308,
-   "taux": 13.3
+   "erreurs": 22,
+   "sorties": 139,
+   "taux": 15.8
   },
   {
    "source": "eventbrite.com",
-   "erreurs": 52,
-   "sorties": 400,
-   "taux": 13.0
+   "erreurs": 55,
+   "sorties": 416,
+   "taux": 13.2
+  },
+  {
+   "source": "theatrefairmount.com",
+   "erreurs": 42,
+   "sorties": 317,
+   "taux": 13.2
   },
   {
    "source": "panm360.com",
    "erreurs": 47,
-   "sorties": 376,
-   "taux": 12.5
-  },
-  {
-   "source": "foufouneselectriques.com",
-   "erreurs": 12,
-   "sorties": 97,
-   "taux": 12.4
+   "sorties": 386,
+   "taux": 12.2
   },
   {
    "source": "theatresaintecatherine.com",
-   "erreurs": 56,
-   "sorties": 477,
-   "taux": 11.7
+   "erreurs": 59,
+   "sorties": 499,
+   "taux": 11.8
   },
   {
    "source": "mtelus.com",
@@ -1690,44 +663,50 @@
    "taux": 11.5
   },
   {
+   "source": "foufouneselectriques.com",
+   "erreurs": 12,
+   "sorties": 106,
+   "taux": 11.3
+  },
+  {
    "source": "casinos.lotoquebec.com",
-   "erreurs": 24,
-   "sorties": 250,
-   "taux": 9.6
+   "erreurs": 25,
+   "sorties": 266,
+   "taux": 9.4
   },
   {
    "source": "duceppe.com",
-   "erreurs": 56,
-   "sorties": 789,
-   "taux": 7.1
+   "erreurs": 61,
+   "sorties": 830,
+   "taux": 7.3
   },
   {
    "source": "sorstu.ca",
-   "erreurs": 132,
-   "sorties": 2031,
-   "taux": 6.5
+   "erreurs": 136,
+   "sorties": 2060,
+   "taux": 6.6
+  },
+  {
+   "source": "casadelpopolo.com",
+   "erreurs": 135,
+   "sorties": 2225,
+   "taux": 6.1
   },
   {
    "source": "spectaculos.ca",
    "erreurs": 20,
-   "sorties": 318,
-   "taux": 6.3
-  },
-  {
-   "source": "casadelpopolo.com",
-   "erreurs": 129,
-   "sorties": 2145,
-   "taux": 6.0
+   "sorties": 328,
+   "taux": 6.1
   },
   {
    "source": "lepointdevente.com",
-   "erreurs": 170,
-   "sorties": 2872,
+   "erreurs": 172,
+   "sorties": 2925,
    "taux": 5.9
   }
  ],
  "recoupees": {
-  "total": 2585,
-  "deux_sources_ou_plus": 233
+  "total": 2574,
+  "deux_sources_ou_plus": 234
  }
 }

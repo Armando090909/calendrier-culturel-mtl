@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-07-corazon-de-femme-ae1e5b@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Corazón de Femme
+LOCATION:Quai des Brumes\, Montréal
+URL:https://toto-de-la-ossa.bloomtickets.ca/event/4421?fbclid=IwY2xjawV8beR
+ leHRuA2FlbQIxMABwZG9mAWJyaWQRMWJTNUVuNWx3MTFFdDdtbkVzcnRjBmFwcF9pZBAyMjIwM
+ zkxNzg4MjAwODkyAAEfSeorL9MFikMGaf1p0dB6-OXfxdqog2i7HpYpjaTddExnJ5u8C5k37Ms
+ V-H0_aem_6S9NM3Y7LAyddG-jfBdpEw
+DESCRIPTION:Heure à confirmer. CORAZÓN DE FEMME Les grandes voix féminin
+ es de la chanson latine Et si les plus belles chansons d’amour latino-am
+ éricaines se racontaient en français ? Mariana en français & Los Santos
+  vous…\nDétails : https://toto-de-la-ossa.bloomtickets.ca/event/4421?fb
+ clid=IwY2xjawV8beRleHRuA2FlbQIxMABwZG9mAWJyaWQRMWJTNUVuNWx3MTFFdDdtbkVzcnR
+ jBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfSeorL9MFikMGaf1p0dB6-OXfxdqog2i7HpYpj
+ aTddExnJ5u8C5k37MsV-H0_aem_6S9NM3Y7LAyddG-jfBdpEw\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
