@@ -1,20 +1,16 @@
 {
  "date": "2026-12-02",
  "statut": "publié",
- "evenements": 2574,
+ "evenements": 2571,
  "expositions": 181,
  "nouvelles_salles": [
-  "Cafétéria Chez Valère"
+  "Salle de spectacle Jacques-Maurice"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 12,
-   "erreurs": 12,
-   "exemples_erreurs": [
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/activite-libre-anjou-au-chaud-121829",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/atelier-participatif-comprendre-notre-cerveau-pour-m",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/carnet-v01-carnet-de-voyage-illustre-verdun-avec-lar"
-   ],
+   "lues": 0,
+   "erreurs": 0,
+   "exemples_erreurs": [],
    "completees_par_mac": 666,
    "heures_trouvees": 659,
    "salles_trouvees": 668
@@ -23,7 +19,8 @@
    "2026-12-02 : « MUJER - Flavia Garcia et José Maria Gianelli » (Centre Sanaaq) = « MUJER — Argentine Music Show » (Centre Sanaaq)",
    "2026-12-03 : « Off The Cuff Comedy (crowdwork et improvisation) » (Deli Planet) = « Montreal Off The Cuff Comedy » (Comedyville)",
    "2026-12-04 : « 4 DÉCEMBRE 2026 — Théâtre Fairmount » (Théâtre Fairmount) = « 4 DÉCEMBRE 2026 — Bar le Ritz PDB » (Bar Le Ritz PDB)",
-   "2026-12-04 : « GS DE LA LIQS 4-5-6 Décembre Forfait billet » (Tous les lieux) = « GS DE LA LIQS » (La Sala Rossa)",
+   "2026-12-04 : « GS DE LA LIQS 4-5-6 Décembre, forfait billet » (Tous les lieux) = « GS DE LA LIQS » (La Sala Rossa)",
+   "2026-12-04 : « Mike Clay - Noël dans le parc » (Parc La Fontaine) = « Vendredi 20h15 / Mike Clay » (Parc La Fontaine)",
    "2026-12-04 : « Friday Night Comedy (Early Show) » (Deli Planet) = « Friday Night Comedy (Deli 9 PM) » (Deli, Gare Centrale)",
    "2026-12-04 : « Friday Late Night Comedy (Pro-Am edgy) » (Estrella) = « Friday Night Comedy (Deli 9 PM) » (Deli, Gare Centrale)",
    "2026-12-05 : « Brico-contes (3 à 6 ans) » (FabricARThèque du Vieux-Saint-Laurent) = « Brico-contes du samedi » (Bibliothèque)",
@@ -36,8 +33,6 @@
    "2026-12-11 : « Friday Late Night Comedy (Pro-Am edgy) » (Estrella) = « Friday Night Comedy (Early Show) » (Deli Planet)",
    "2026-12-12 : « Le Casse-Noisette Irlandais / The Irish Nutcracker » (Théâtre Desjardins) = « Casse-Noisette » (Salle Wilfrid-Pelletier)",
    "2026-12-12 : « Saturday Night Comedy (Regular Early Show) » (Deli Planet) = « Saturday After Dusk Comedy (Earlier Show) » (Estrella)",
-   "2026-12-13 : « Murmurosi - Noël dans le parc » (Parc La Fontaine) = « Murmurosi – Musique traditionnelle ukrainienne » (Parc La Fontaine)",
-   "2026-12-13 : « Grosse Isle - Noël dans le parc » (Parc La Fontaine) = « Grosse Isle – Trad irlando-québécois » (Parc La Fontaine)",
    "2026-12-17 : « Thursday Night Pro/Am Comedy » (Comedyville) = « Thursday Night Comedy » (Deli Planet)",
    "2026-12-18 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
    "2026-12-27 : « Nicolas Noël | Entre deux mondes » (Place des Arts) = « Nicolas Noël | Entre deux mondes » (Duceppe)",
@@ -48,415 +43,29 @@
    "2027-01-22 : « Guy Nantel, Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel : Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)"
   ],
-  "catalogues": [
-   {
-    "nom": "Basset",
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Stefano Corbo"
-   },
-   {
-    "nom": "Les Petits Trous de Balle"
-   },
-   {
-    "nom": "Mr Spirale",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre pop ≠ metal"
-     ]
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Jules' Quartet"
-   },
-   {
-    "nom": "Yamato & la fin du monde",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Canette"
-   },
-   {
-    "nom": "Anthony D'Alessandro",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "album nommé sur la page : anthony d alessandro plays george gershwin",
-      "genre concordant : jazz",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "album nommé sur la page : anthony d alessandro plays george gershwin",
-      "genre concordant : jazz",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "album nommé sur la page : anthony d alessandro plays george gershwin",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Swing Sisters Orchestra"
-   },
-   {
-    "nom": "Amrita Saini",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Veronica Chasnoff"
-   },
-   {
-    "nom": "Croc Jazz",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Chœur Muzi Chorale"
-   },
-   {
-    "nom": "LA CLASH PODCAST"
-   },
-   {
-    "nom": "BÉTON ARMÉ",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Jacob Chung",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : jazz",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : jazz",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Source Heureuse",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Requin Marteau",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Corazón de Femme"
-   },
-   {
-    "nom": "KILL CHAIN",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : metal"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : metal"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album never been yours)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Joshua Isaac an the Dying Wishes"
-   },
-   {
-    "nom": "Fuzion"
-   },
-   {
-    "nom": "Los Lesbanos"
-   },
-   {
-    "nom": "Cynical"
-   },
-   {
-    "nom": "Seelonce",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre folk ≠ metal"
-     ]
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Shalabi",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Charuest"
-   },
-   {
-    "nom": "Caloia"
-   },
-   {
-    "nom": "Katamina"
-   },
-   {
-    "nom": "Olivier Perrault"
-   },
-   {
-    "nom": "Mark Desmarais"
-   },
-   {
-    "nom": "Steph & Friends"
-   },
-   {
-    "nom": "Franck Chevrier",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre folk ≠ metal"
-     ]
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre folk ≠ metal"
-     ]
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Jean Michel Pilc",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur apple (album alive set 1)"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "maison de disques : justin time",
-      "genre concordant : jazz"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "maison de disques : justin time"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Latex Destiny"
-   },
-   {
-    "nom": "These Guys",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre hiphop/monde ≠ metal"
-     ]
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "The Enemy Is a Computer"
-   },
-   {
-    "nom": "POWER DROP",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "BACK TO DIE"
-   },
-   {
-    "nom": "MIGRACION ANIMAL"
-   },
-   {
-    "nom": "Bones In The Sand"
-   },
-   {
-    "nom": "Love Guns"
-   }
-  ],
   "qualite": {
-   "regles": 166,
+   "regles": 170,
    "contreverif": {
-    "date confirmée": 176,
+    "date confirmée": 175,
     "date absente de la page": 89,
-    "page illisible": 50,
+    "page illisible": 49,
     "lien mort remplacé": 13,
-    "non relues (limite)": 74
+    "non relues (limite)": 79
    },
    "controle": null
   },
-  "reparations": [
-   "non réparée : Le National (8 pages essayées)",
-   "non réparée : La Mèche courte (festival jeune public) (8 pages essayées)",
-   "non réparée : Café Campus / Petit Campus (8 pages essayées)",
-   "non réparée : Galerie Lacerte art contemporain (8 pages essayées)"
-  ],
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2574,
-   "sans_heure": 59,
+   "evenements": 2571,
+   "sans_heure": 56,
    "lieu_a_confirmer": 18,
    "fiches_ville_pi": 1223,
    "liens_salle": {
-    "agregateur": 383,
-    "salle introuvable : agrégateur gardé": 181,
-    "page du spectacle chez la salle": 78,
-    "accueil du site de la salle": 124,
-    "pages lues": 136
+    "agregateur": 385,
+    "salle introuvable : agrégateur gardé": 187,
+    "page du spectacle chez la salle": 72,
+    "accueil du site de la salle": 126,
+    "pages lues": 0
    }
   }
  },
@@ -481,7 +90,7 @@
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
-   "evenements": 334,
+   "evenements": 349,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -1168,8 +777,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1500 caractères de texte : https://www.librairieleuguelionne.com/",
-    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
    ]
   },
   {
@@ -1250,7 +858,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -1259,8 +867,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
-    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -1269,8 +876,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
-    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
    ]
   },
   {
@@ -1322,9 +928,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
-    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
-    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
    ]
   },
   {
@@ -1504,8 +1108,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
-    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
    ]
   },
   {
@@ -1514,8 +1117,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
-    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
    ]
   },
   {
@@ -1713,8 +1315,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
-    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
    ]
   },
   {
@@ -1858,7 +1459,7 @@
   },
   {
    "source": "ma.to (musique live)",
-   "evenements": 15,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -1868,7 +1469,7 @@
   },
   {
    "source": "evenko (concerts)",
-   "evenements": 13,
+   "evenements": 20,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -1886,7 +1487,7 @@
     "pages de programmation lues aussi : https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5, https://theatrefairmount.com/vnements/under-the-lights-theatre-fairmount/20261203-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3-2nad3, https://theatrefairmount.com/vnements/under-the-lights-theatre-fairmount/20261203-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3",
     "page longue lue en 6 morceaux : https://theatrefairmount.com/",
     "aucun événement trouvé dans 988 caractères de texte : https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5",
-    "annonces à venir dans la page : 2 (https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5)",
+    "annonces à venir dans la page : 1 (https://theatrefairmount.com/vnements/venna-theatre-fairmount/20261130-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-lche5)",
     "récolte mince (10) : recherche élargie à https://theatrefairmount.com/vnements/mixtape-90-s-theatre-fairmount/20261204-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-tt7z3-8dhc4"
    ]
   },
@@ -1900,7 +1501,7 @@
     "pages de programmation lues aussi : https://clubsoda.ca/fr/evenements, https://clubsoda.ca/fr/billetterie/horaire, https://clubsoda.ca/fr/evenements/montreal-vs-tampa-2decembre",
     "lue dans le navigateur (automatique) : https://clubsoda.ca/",
     "annonces à venir dans la page : 8 (https://clubsoda.ca/)",
-    "annonces à venir dans la page : 49 (https://clubsoda.ca/fr/evenements)",
+    "annonces à venir dans la page : 32 (https://clubsoda.ca/fr/evenements)",
     "aucun événement trouvé dans 917 caractères de texte : https://clubsoda.ca/fr/billetterie/horaire",
     "annonces à venir dans la page : 0 (https://clubsoda.ca/fr/billetterie/horaire)"
    ]
@@ -1963,8 +1564,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
-    "annonces à venir dans la page : 4 (https://cafecampus.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
    ]
   },
   {
@@ -2266,12 +1866,15 @@
   },
   {
    "source": "Dièse Onze",
-   "evenements": 43,
+   "evenements": 110,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 17 (http://www.dieseonze.com/calendrier.php?l=fr)"
+    "annonces à venir dans la page : 0 (http://www.dieseonze.com/calendrier.php?l=fr)",
+    "récolte mince (43) : recherche élargie à http://www.dieseonze.com/evenements.php?l=fr, http://www.dieseonze.com/programmation/2026-12-1/alex-bellegarde-trio-invite-jacques-kuba-seguin-jam-session.html",
+    "annonces à venir dans la page : 16 (http://www.dieseonze.com/evenements.php?l=fr)",
+    "annonces à venir dans la page : 15 (http://www.dieseonze.com/programmation/2026-12-1/alex-bellegarde-trio-invite-jacques-kuba-seguin-jam-session.html)"
    ]
   },
   {
@@ -2286,7 +1889,7 @@
     "aucun événement trouvé dans 2507 caractères de texte : https://www.balattou.com/",
     "annonces à venir dans la page : 6 (https://www.balattou.com/)",
     "page lue depuis Montréal (ordinateur) : https://www.balattou.com/concerts-a-l-annee",
-    "annonces à venir dans la page : 10 (https://www.balattou.com/concerts-a-l-annee)",
+    "annonces à venir dans la page : 11 (https://www.balattou.com/concerts-a-l-annee)",
     "page lue depuis Montréal (ordinateur) : https://www.balattou.com/copie-de-syli-d-or-2",
     "aucun événement trouvé dans 1823 caractères de texte : https://www.balattou.com/copie-de-syli-d-or-2",
     "annonces à venir dans la page : 36 (https://www.balattou.com/copie-de-syli-d-or-2)",
@@ -2333,7 +1936,7 @@
   },
   {
    "source": "Robin des Bois (parc La Fontaine)",
-   "evenements": 20,
+   "evenements": 19,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -2489,7 +2092,7 @@
    "erreur": null,
    "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 23 (https://casadelpopolo.com/fr/events/ptit-ours)"
+    "annonces à venir dans la page : 22 (https://casadelpopolo.com/fr/events/ptit-ours)"
    ]
   },
   {
@@ -2499,7 +2102,7 @@
    "erreur": null,
    "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 19 (https://casadelpopolo.com/fr/events/la-sotterenea)"
+    "annonces à venir dans la page : 20 (https://casadelpopolo.com/fr/events/la-sotterenea)"
    ]
   },
   {
@@ -2972,7 +2575,7 @@
   },
   {
    "source": "Casa del Popolo / Sala Rossa",
-   "evenements": 194,
+   "evenements": 195,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -3035,7 +2638,7 @@
    "erreur": null,
    "note": "repris du 2026-12-02",
    "diagnostic": [
-    "annonces à venir dans la page : 10 (https://lepointdevente.com/lieux/cafecampus)"
+    "annonces à venir dans la page : 9 (https://lepointdevente.com/lieux/cafecampus)"
    ]
   },
   {
@@ -3070,7 +2673,7 @@
     "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
     "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
@@ -3101,7 +2704,7 @@
     "récolte mince (3) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
     "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
@@ -3127,7 +2730,7 @@
     "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam, https://lepointdevente.com/billets/1l2261205001",
     "aucun événement trouvé dans 5464 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
-    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
+    "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/1l2261205001)"
    ]
   },
@@ -3300,7 +2903,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3309,7 +2912,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (HTTPSConnectionPool(host='compagnietheatrecreole.ca', port=443): Read timed out.) : https://compagnietheatrecreole.ca/festitheatrecreole/"
+    "aucun événement trouvé dans 6254 caractères de texte : https://compagnietheatrecreole.ca/festitheatrecreole/",
+    "annonces à venir dans la page : 0 (https://compagnietheatrecreole.ca/festitheatrecreole/)"
    ]
   },
   {
@@ -3653,8 +3257,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://image-nation.org",
-    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
+    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3675,7 +3278,7 @@
   },
   {
    "source": "Festival · Noël dans le parc",
-   "evenements": 64,
+   "evenements": 60,
    "series": 1,
    "erreur": null,
    "note": "repris du 2026-12-02",
@@ -3701,8 +3304,8 @@
     "annonces à venir dans la page : 12 (https://igloofest.ca/fr/nouvelles/prog-2027)",
     "aucun événement trouvé dans 1420 caractères de texte : https://igloofest.ca/fr/nouvelles/les-igloofetes-reviennent",
     "annonces à venir dans la page : 4 (https://igloofest.ca/fr/nouvelles/les-igloofetes-reviennent)",
-    "annonces à venir dans la page : 9 (https://igloofest.ca/fr/festival/2027-week-end-3)",
     "annonces à venir dans la page : 5 (https://igloofest.ca/fr/festival/2027-week-end-2)",
+    "annonces à venir dans la page : 9 (https://igloofest.ca/fr/festival/2027-week-end-3)",
     "annonces à venir dans la page : 3 (https://igloofest.ca/fr/festival/2027-week-end-1)"
    ]
   },
@@ -3715,9 +3318,9 @@
    "diagnostic": [
     "pages de programmation lues aussi : https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons, https://www.luminomtl.com/fr/activites/experiences/lumipano",
     "aucun événement trouvé dans 1976 caractères de texte : https://luminomtl.com",
-    "annonces à venir dans la page : 2 (https://luminomtl.com)",
-    "annonces à venir dans la page : 2 (https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons)",
-    "annonces à venir dans la page : 0 (https://www.luminomtl.com/fr/activites/experiences/lumipano)"
+    "annonces à venir dans la page : 1 (https://luminomtl.com)",
+    "annonces à venir dans la page : 1 (https://www.luminomtl.com/fr/activites/oeuvres-exterieures/les-scintillons)",
+    "annonces à venir dans la page : 1 (https://www.luminomtl.com/fr/activites/experiences/lumipano)"
    ]
   },
   {
@@ -3726,9 +3329,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
-    "aucun événement trouvé dans 4775 caractères de texte : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 2 (https://www.montrealenlumiere.com)"
+    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3792,9 +3394,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://metropolisbleu.org",
-    "page presque vide (79 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
-    "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
+    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://metropolisbleu.org"
    ]
   },
   {
@@ -3870,8 +3470,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://piknicelectronik.com/fr/billets-programmation, https://piknicelectronik.com/fr/programmation, https://piknicelectronik.com/fr/programmation-off-piknic",
-    "aucun événement trouvé dans 2403 caractères de texte : https://piknicelectronik.com",
-    "annonces à venir dans la page : 8 (https://piknicelectronik.com)"
+    "aucun événement trouvé dans 2427 caractères de texte : https://piknicelectronik.com",
+    "annonces à venir dans la page : 10 (https://piknicelectronik.com)"
    ]
   },
   {
@@ -3933,8 +3533,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
    ]
   },
   {
@@ -4048,8 +3648,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://osheaga.com",
-    "aucun événement trouvé dans 4123 caractères de texte : https://osheaga.com",
+    "page presque vide (40 caractères ; site en JavaScript ?) : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -4114,8 +3713,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://quartiersdanses.com",
-    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
+    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://quartiersdanses.com"
    ]
   },
   {
@@ -4125,7 +3723,7 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://festival-fil.qc.ca/calendrier-2026/, https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/, https://festival-fil.qc.ca/2026-cinema/",
-    "aucun événement trouvé dans 5402 caractères de texte : https://festival-fil.qc.ca",
+    "aucun événement trouvé dans 5283 caractères de texte : https://festival-fil.qc.ca",
     "annonces à venir dans la page : 0 (https://festival-fil.qc.ca)"
    ]
   },
