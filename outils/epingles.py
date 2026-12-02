@@ -5,7 +5,6 @@ du logo (docs/logos/morceaux/) qui dépassent des bords. Sortie : outils/reseaux
 Rendu par .github/workflows/apercu-reseaux.yml (les polices viennent de Google Fonts)."""
 import base64
 import sys
-from html import escape
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent

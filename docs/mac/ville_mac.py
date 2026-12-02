@@ -228,7 +228,7 @@ def pages_bloquees(jeton, aujourd):
     journal(f"Pages de salles lues : {len(res)} ; refusées : {len(refus)}.")
     for r in refus:
         journal(f"  refusée : {r}")
-    msg = f"Pages de salles lues depuis Montréal ({len(res)})" + (f"\n\nRefusées :\n" + "\n".join(refus[:60]) if refus else "")
+    msg = f"Pages de salles lues depuis Montréal ({len(res)})" + ("\n\nRefusées :\n" + "\n".join(refus[:60]) if refus else "")
     return envoyer(jeton, "collecteur/cache/pages_mac.json", res, 3, msg) if res else True
 
 

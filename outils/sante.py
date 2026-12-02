@@ -10,6 +10,12 @@ Problèmes suivis :
 - des salles qui n'annoncent que 3 sorties ou moins, même après la recherche élargie aux pages de programmation de leur
   site (2 collectes de suite) : un seul avis, tenu à jour, avec la liste des salles à chercher à la main.
 
+Garde-fous (1er déc. 2026), signalés dès la 1re collecte : une étape qui cesse de travailler sans erreur visible
+(archives vides du 6 au 30 nov., fiches de la Ville effacées par le Pi le 1er déc.) :
+- aucune activité archivée depuis 2 jours ;
+- une forte hausse des fiches sans heure ou « Lieu à confirmer » d'un jour à l'autre ;
+- une mémoire (collecteur/cache/*.json) qui perd plus de 30 % de ses entrées d'un coup.
+
 Mémoire : collecteur/cache/sante.json. Lancé par la collecte (GH_TOKEN fourni), avant l'enregistrement.
 """
 import json
@@ -31,6 +37,52 @@ JOURS_MINCE = 21
 def gh(*args):
     r = subprocess.run(["gh", *args], capture_output=True, text=True)
     return r.returncode, (r.stdout or r.stderr).strip()
+
+
+def tailles_caches() -> dict:
+    """Nombre d'entrées des mémoires de la collecte (dictionnaires ou listes JSON de plus de 100 entrées)."""
+    out = {}
+    for f in sorted((RACINE / "collecteur" / "cache").glob("*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        n = len(d) if isinstance(d, (dict, list)) else 0
+        if n >= 100:
+            out[f.name] = n
+    return out
+
+
+def garde_fous(rapport, etat, jour) -> dict:
+    out = {}
+    et = (rapport.get("notes") or {}).get("etapes") or {}
+    hier = etat.get("etapes") or {}
+    # archives : au moins un ajout tous les 2 jours (plusieurs collectes par jour : seule la 1re du jour archive)
+    if et.get("archives_ajouts"):
+        etat["archives_dernier_ajout"] = jour
+    dernier = etat.get("archives_dernier_ajout")
+    if et and dernier and (date.fromisoformat(jour) - date.fromisoformat(dernier)).days >= 2:
+        out["garde:archives"] = ("Les archives ne reçoivent plus rien",
+                                 f"Aucune activité passée archivée depuis le {dernier} (étape « archives » : {et.get('archives_ajouts')}).",
+                                 "Vérifier l'étape des archives dans collecte.py (archiver_publication_precedente).")
+    for cle, nom in (("sans_heure", "sans heure"), ("lieu_a_confirmer", "« Lieu à confirmer »")):
+        a, b = hier.get(cle), et.get(cle)
+        if a is not None and b is not None and b > max(1.5 * a, a + 60):
+            out[f"garde:{cle}"] = (f"Forte hausse des fiches {nom}",
+                                   f"{b} fiches {nom} aujourd'hui, contre {a} à la collecte précédente.",
+                                   "Chercher la source ou la mémoire qui a changé (souvent une mémoire effacée ou une page "
+                                   "lue autrement).")
+    avant, maintenant = etat.get("caches") or {}, tailles_caches()
+    perdus = [f"{f} : {avant[f]} → {n}" for f, n in maintenant.items()
+              if avant.get(f, 0) >= 100 and n < 0.7 * avant[f]]
+    perdus += [f"{f} : {avant[f]} → fichier absent ou vide" for f in avant if f not in maintenant and avant[f] >= 100]
+    if perdus:
+        out["garde:caches"] = ("Une mémoire de la collecte a perdu beaucoup d'entrées",
+                               "Mémoires réduites de plus de 30 % depuis la collecte précédente :\n" + "\n".join(f"- {p}" for p in perdus),
+                               "Vérifier qui a écrit le fichier (git log) ; le rétablir depuis l'historique si c'est une erreur.")
+    etat["etapes"] = et or hier
+    etat["caches"] = maintenant
+    return out
 
 
 def problemes(rapport, data, etat):
@@ -129,10 +181,11 @@ def main():
         return
     ouverts = etat.get("ouverts", {})  # clé -> {"depuis", "jours", "issue"}
     actuels = problemes(rapport, data, etat)
+    actuels.update(garde_fous(rapport, etat, jour))
     for cle, (titre, detail, action) in actuels.items():
         p = ouverts.setdefault(cle, {"depuis": jour, "jours": 0, "issue": None})
         p["jours"] += 1
-        seuil = 1 if cle.startswith(("robots:", "total")) else 1 if cle == "mince" else JOURS_AVANT_AVIS  # « mince » : les 3 semaines sont comptées salle par salle
+        seuil = 1 if cle.startswith(("robots:", "total", "garde:")) else 1 if cle == "mince" else JOURS_AVANT_AVIS  # « mince » : les 3 semaines sont comptées salle par salle
         if cle == "mince" and p["issue"]:  # avis déjà ouvert : sa liste est tenue à jour
             gh("issue", "edit", str(p["issue"]), "--body", f"{detail}\n\n**Mis à jour** : {jour}.\n\n**À faire** : {action}")
         if p["jours"] >= seuil and not p["issue"]:

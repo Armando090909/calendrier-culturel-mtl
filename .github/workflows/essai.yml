@@ -7,7 +7,7 @@ name: Essai de la collecte
 on:
   push:
     branches-ignore: [main]
-    paths: ["collecteur/*.py", "collecteur/*.yaml", "collecteur/*.json", "outils/sante.py", ".github/workflows/**"]
+    paths: ["collecteur/**.py", "collecteur/*.yaml", "collecteur/*.json", "outils/*.py", "docs/mac/*.py", ".github/workflows/**"]
   workflow_dispatch:
 
 jobs:
@@ -36,6 +36,10 @@ jobs:
 
       - name: Tests
         run: python -m unittest discover -s collecteur/tests
+
+      # (1er déc. 2026) noms non définis, variables inutilisées, importations mortes : refusés avant la vraie collecte
+      - name: Relecture du code (ruff)
+        run: pip install ruff==0.6.9 && ruff check --select F,E9 collecteur outils docs/mac
 
       - name: Fichiers de réglages lisibles
         run: |

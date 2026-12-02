@@ -13,7 +13,6 @@ from urllib.parse import urljoin, urlparse
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "collecteur"))
 import connecteurs as c  # noqa: E402
-import yaml  # noqa: E402
 
 AGREGATEURS = ("songkick.com", "sorstu.ca", "ra.co", "eventbrite", "montreal.ca", "festapp.io", "lepointdevente.com",
                "ma.to", "luma.com", "askapunk", "zeffy.com", "restomontreal", "panm360", "tuxedobillet", "facebook.com",

@@ -503,6 +503,23 @@ def completer_par_fiche_propre(events: list[dict], reglages: dict) -> tuple[int,
     return trouvees, lues
 
 
+def archiver_publication_precedente(sortie: Path, aujourd) -> int | None:
+    """Les événements passés de la publication précédente (docs/data.json, encore intact à ce moment) rejoignent les
+    archives du mois. Fonction à part (1er déc. 2026) : du 6 au 30 nov., une variable du même nom réutilisée plus
+    haut dans main() l'avait vidée sans erreur visible. Renvoie le nombre d'ajouts (None : échec)."""
+    try:
+        precedente = json.loads(sortie.read_text(encoding="utf-8")) if sortie.exists() else None
+        if not precedente:
+            return 0
+        n = archives.ajouter(precedente.get("events", []), aujourd.isoformat(), sortie.parent / "archives",
+                             precedente.get("lieux"))
+        print(f"Archives : {n} événements passés ajoutés.")
+        return n
+    except Exception as exc:
+        print(f"Archives en échec : {exc}")
+        return None
+
+
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     reglages = conf.get("reglages", {})
@@ -1496,11 +1513,12 @@ def main() -> int:
                     ajout = [dict(l, source="manuel") for l in regle["liens"]]
                     e["liens"] = (ajout + [l for l in e.get("liens", []) if l["url"] not in {a["url"] for a in ajout}])[:8]
     # Lien vers la salle (28 nov. 2026) : un clic mène au site de la salle ; l'agrégateur seulement si la salle est introuvable
+    st_liens = None
     try:
         import lien_officiel
-        st = lien_officiel.officialiser(events, sources, telecharger, aujourd, lectures=0 if RAPIDE else 600,
+        st_liens = lien_officiel.officialiser(events, sources, telecharger, aujourd, lectures=0 if RAPIDE else 600,
                                         ia_ok=ia.disponible() and not RAPIDE)
-        print(f"Liens vers la salle : {st}")
+        print(f"Liens vers la salle : {st_liens}")
     except Exception as exc:
         print(f"Liens vers la salle en échec : {exc}")
     for e in events:
@@ -1732,12 +1750,7 @@ def main() -> int:
         "expos": expos,
         "lieux": {n: lieux.coord(n) for n in sorted(utilises)},
     }
-    if ancien:  # les événements passés de la publication précédente rejoignent les archives du mois
-        try:
-            n_arch = archives.ajouter(ancien.get("events", []), aujourd.isoformat(), SORTIE.parent / "archives", ancien.get("lieux"))
-            print(f"Archives : {n_arch} événements passés ajoutés.")
-        except Exception as exc:
-            print(f"Archives en échec : {exc}")
+    n_arch = archiver_publication_precedente(SORTIE, aujourd)
     agenda.publier(events, SORTIE.parent / "ics")  # un fichier .ics par événement (ajout direct au calendrier)
     try:  # disparitions depuis la publication précédente (sorties à venir qui ne sont plus au calendrier)
         # référence : la publication de la veille, gardée à la première écriture du jour (les écritures suivantes du
@@ -1793,6 +1806,12 @@ def main() -> int:
             print(f"Découverte en échec : {exc}")
     if connecteurs.ROBOTS_REFUS:  # pages que leur site demande aux robots de ne pas lire (mode observer)
         notes["robots_refus"] = dict(sorted(connecteurs.ROBOTS_REFUS.items(), key=lambda x: -x[1])[:60])
+    # (1er déc. 2026) compteurs des étapes, comparés d'une collecte à l'autre par outils/sante.py (garde-fous) : une
+    # étape qui ne fait plus rien sans erreur (archives vides, fiches perdues) est repérée le lendemain
+    notes["etapes"] = {"archives_ajouts": n_arch, "evenements": len(events),
+                       "sans_heure": sum(1 for e in events if not e.get("heure")),
+                       "lieu_a_confirmer": sum(1 for e in events if e.get("lieu") == "Lieu à confirmer"),
+                       "fiches_ville_pi": len(mac), "liens_salle": st_liens}
     RAPPORT.write_text(json.dumps({"date": aujourd.isoformat(), "statut": "publié", "evenements": len(events),
                                    "expositions": len(expos), "nouvelles_salles": sorted(set(nouveaux_lieux)),
                                    "notes": notes, "alerte": ia.ALERTE, "sources": rapport}, ensure_ascii=False, indent=1), encoding="utf-8")

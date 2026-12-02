@@ -441,7 +441,7 @@ def _alts(s, jpgs):
 SELECTIONS = DOSSIER / "selections"
 ETAPE = os.environ.get("ETAPE", "")  # « apercu » (dimanche), « consignes » (réponse dans l'avis), sinon publication
 PROPRIO = DEPOT.split("/")[0]
-AIDE = f"""**Sans réponse de ta part, tout part lundi matin.** Pour changer quelque chose, réponds ici (une consigne par ligne) :
+AIDE = """**Sans réponse de ta part, tout part lundi matin.** Pour changer quelque chose, réponds ici (une consigne par ligne) :
 
 | Tu écris | Effet |
 |---|---|
@@ -542,7 +542,7 @@ def _resume_selection(s, sha, semaine):
     fests = ", ".join(f["nom"] for f in s["festivals"]) or "aucun"
     noms = sorted(j.name for j in (DOSSIER / semaine / "fr").glob("*.jpg"))
     carrousel = " ".join(f'<img src="{img("fr", n)}" width="160">' for n in noms if n[0].isdigit())
-    return (f"### La sélection\n" + "\n".join(lignes)
+    return ("### La sélection\n" + "\n".join(lignes)
             + f"\n\n**Festivals :** {fests}\n**Salle de la semaine :** {s['salle']['lieu'] if s.get('salle') else 'aucune'}\n\n"
             f"### Threads et Bluesky (FR et EN)\n<img src=\"{img('fr', 'c1-a-voir.jpg')}\" width=\"300\"> "
             f"<img src=\"{img('en', 'c1-a-voir.jpg')}\" width=\"300\">\n\n"

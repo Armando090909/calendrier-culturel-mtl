@@ -2,7 +2,6 @@
 Salon du livre, ELEKTRA. Sources : festapp.io (CINEMANIA), festivalbachmontreal.com/programmation, jambase (M pour Montréal),
 mtl.org. Ensuite, la collecte automatique prend le relais (collecteur/festivals.py)."""
 import json
-import re
 import sys
 from pathlib import Path
 

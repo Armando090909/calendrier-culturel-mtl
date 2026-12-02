@@ -187,7 +187,7 @@ class TestAutres(unittest.TestCase):
                "x,Galerie Rouge,webcal://g.org/cal.ics,Galerie Rouge,123 rue X,Arts visuels,a@b.c,Oui\n")
         with mock.patch.object(connecteurs, "telecharger", return_value=Rep(cal)):
             cfgs = connecteurs.calendriers_soumis({"url": "x"})
-        self.assertEqual((cfgs[0]["url"], cfg_lieu := cfgs[0]["lieu"], cfgs[0]["adresse"]),
+        self.assertEqual((cfgs[0]["url"], cfgs[0]["lieu"], cfgs[0]["adresse"]),
                          ("webcal://g.org/cal.ics", "Galerie Rouge", "123 rue X"))
 
     def test_urls_modele(self):

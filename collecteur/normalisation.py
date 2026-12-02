@@ -562,7 +562,7 @@ def corriger_heure_festapp(jour: str, heure: str | None) -> str | None:
     constaté le 27 oct. 2026 sur 212 séances de CINEMANIA et Coup de cœur comparées au site. On remet l'heure de Montréal."""
     if not heure or not re.fullmatch(r"\d{2}:\d{2}", heure):
         return heure
-    from datetime import datetime, timedelta
+    from datetime import datetime
     from zoneinfo import ZoneInfo
     d = datetime.fromisoformat(f"{jour}T{heure}")
     ecart = -ZoneInfo("America/Montreal").utcoffset(d)
