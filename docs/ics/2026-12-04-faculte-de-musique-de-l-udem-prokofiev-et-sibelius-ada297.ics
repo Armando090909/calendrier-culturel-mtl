@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-04-faculte-de-musique-de-l-udem-prokofiev-et-sibelius-ada297@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261204T193000
+DTEND;TZID=America/Toronto:20261204T213000
+SUMMARY:Faculté de Musique de l'UdeM : Prokofiev et Sibelius – élan sym
+ phonique à la salle Claude-Champagne
+LOCATION:Salle Claude-Champagne\, Montréal
+URL:https://panm360.com/en/agenda/faculte-de-musique-de-ludem-prokofiev-et-
+ sibelius-elan-symphonique-a-la-salle-claude-champagne/
+DESCRIPTION:Concert symphonique d'étudiants et professeurs de la Faculté 
+ de musique de l'UdeM\, avec des œuvres de Prokofiev et Sibelius.\nDétail
+ s : https://musiqueumontreal.tuxedobillet.com/main/OUM%20-%20Prokofiev%20e
+ t%20Sibelius%20:%20%C3%A9lan%20symphonique/20261204193000\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

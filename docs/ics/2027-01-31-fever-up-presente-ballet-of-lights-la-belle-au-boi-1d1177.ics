@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-31-fever-up-presente-ballet-of-lights-la-belle-au-boi-1d1177@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270131T160000
+DTEND;TZID=America/Toronto:20270131T180000
+SUMMARY:Fever Up présente Ballet of Lights: La Belle au bois dormant dans 
+ un spectacle étincelant
+LOCATION:Théâtre Rialto\, Montréal
+URL:https://www.theatrerialto.ca/calendrier/2026/6/14/fever-up-prsente-ball
+ et-of-lights-la-belle-au-bois-dormant-dans-un-spectacle-tincelant-yg2fe-pw
+ n7d-dzp44
+DESCRIPTION:Relecture du conte de La Belle au bois dormant en ballet mis en
+  valeur par un spectacle lumineux.\nPrix : 41\,90 $\nDétails : https://fe
+ verup.com/m/192121\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

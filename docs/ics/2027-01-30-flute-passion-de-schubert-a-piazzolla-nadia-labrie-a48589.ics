@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-30-flute-passion-de-schubert-a-piazzolla-nadia-labrie-a48589@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270130T150000
+DTEND;TZID=America/Toronto:20270130T170000
+SUMMARY:Flûte passion : De Schubert à Piazzolla - Nadia Labrie et Hugo La
+ renas
+LOCATION:Bibliothèque de Cartierville\, Montréal
+URL:https://montreal.ca/evenements/flute-passion-de-schubert-piazzolla-nadi
+ a-labrie-et-hugo-larenas-123217
+DESCRIPTION:Entre romantisme\, tango\, jazz et couleurs espagnoles\, Nadia 
+ Labrie et Hugo Larenas nous entraînent dans un parcours musical riche en 
+ contrastes.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/flu
+ te-passion-de-schubert-piazzolla-nadia-labrie-et-hugo-larenas-123217\n(ccm
+ tl.ca)
+END:VEVENT
+END:VCALENDAR

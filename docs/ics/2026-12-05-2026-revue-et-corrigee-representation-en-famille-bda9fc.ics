@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-05-2026-revue-et-corrigee-representation-en-famille-bda9fc@ccmt
+ l.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261205T200000
+DTEND;TZID=America/Toronto:20261205T220000
+SUMMARY:2026 revue et corrigée (représentation en famille)
+LOCATION:Théâtre du Rideau Vert\, Montréal
+URL:https://rideauvert.qc.ca/piece/2026-revue-et-corrigee/
+DESCRIPTION:Revue satirique de fin d'année\, proposée en représentation 
+ destinée aux familles\, mise en scène par Léane Labrèche-Dor.\nDétail
+ s : https://rideauvert.tuxedobillet.com/Rideau%20Vert/2026-revue-et-corrig
+ ee/20261205200000\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
