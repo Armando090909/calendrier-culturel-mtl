@@ -4,9 +4,9 @@
   "titre mal encodé": 13,
   "heure improbable": 1,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 105,
+  "date absente de la page officielle": 104,
   "page de la sortie disparue": 14,
-  "heures différentes selon les sources": 56,
+  "heures différentes selon les sources": 64,
   "heure par défaut d'un agrégateur": 1
  },
  "journal": [
@@ -553,24 +553,6 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Ben Lefebvre",
-   "date": "2026-12-03",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Frères D'Armes",
-   "date": "2026-12-04",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "CRUSH",
    "date": "2026-12-04",
    "lieu": "Théâtre Centaur",
@@ -697,24 +679,6 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "L'Empire Musical",
-   "date": "2026-12-03",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "salles",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "L'EMPIRE MUSICAL",
-   "date": "2026-12-05",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "sorstu",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "Montreal Off The Cuff Comedy",
    "date": "2026-12-03",
    "lieu": "Comedyville",
@@ -729,6 +693,24 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/the-history-of-concrete-2026-12-03-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "L'EMPIRE MUSICAL",
+   "date": "2026-12-03",
+   "lieu": "Cabaret du Casino de Montréal",
+   "source": "sorstu",
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "L'EMPIRE MUSICAL",
+   "date": "2026-12-05",
+   "lieu": "Cabaret du Casino de Montréal",
+   "source": "sorstu",
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
   },
   {
    "regle": "date absente de la page officielle",
@@ -814,29 +796,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
+   "titre": "Charles Brunet",
    "date": "2026-12-05",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-05",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-06",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+   "lieu": "Théâtre Desjardins",
+   "source": "sorstu",
+   "url": "https://www.theatredesjardins.com/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -868,11 +832,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-05",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/janette/"
+   "titre": "Frères D'Armes",
+   "date": "2026-12-04",
+   "lieu": "La Chapelle Scènes contemporaines",
+   "source": "sorstu",
+   "url": "https://www.lachapelle.org/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -887,7 +851,7 @@
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
    "titre": "Janette",
-   "date": "2026-12-06",
+   "date": "2026-12-05",
    "lieu": "Duceppe",
    "source": "theatre",
    "url": "https://duceppe.com/janette/"
@@ -958,7 +922,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Friday Night Comedy (Deli)",
+   "titre": "Friday Night Comedy",
    "date": "2026-12-04",
    "lieu": "Comedyville",
    "source": "salles",
@@ -1093,6 +1057,33 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
+   "titre": "Janette repas-spectacle sur la scène",
+   "date": "2026-12-05",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette repas-spectacle sur la scène",
+   "date": "2026-12-05",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-06",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
    "titre": "Baobab",
    "date": "2026-12-05",
    "lieu": "Maison Théâtre",
@@ -1174,7 +1165,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Saturday Comedy Show (Deli 7 PM)",
+   "titre": "Saturday Comedy Show",
    "date": "2026-12-05",
    "lieu": "Comedyville",
    "source": "salles",
@@ -1308,8 +1299,44 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (duceppe.com), 19:30 écartée (duceppe.com)",
+   "titre": "Janette",
+   "date": "2026-12-04",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "15:00 gardée (duceppe.com), 14:30 écartée (duceppe.com)",
+   "titre": "Janette",
+   "date": "2026-12-05",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (duceppe.com), 19:30 écartée (duceppe.com)",
+   "titre": "Janette",
+   "date": "2026-12-05",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "14:30 gardée (duceppe.com), 15:00 écartée (sorstu.ca)",
-   "titre": "Janette repas-spectacle sur la scène",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-06",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (duceppe.com), 15:00 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
    "date": "2026-12-06",
    "lieu": "Duceppe",
    "source": "theatre",
@@ -1318,7 +1345,52 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "19:00 gardée (duceppe.com), 19:30 écartée (sorstu.ca)",
-   "titre": "Janette repas-spectacle sur la scène",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-08",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (duceppe.com), 19:30 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-08",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (duceppe.com), 15:00 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-06",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (duceppe.com), 19:30 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-08",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (duceppe.com), 15:00 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
+   "date": "2026-12-06",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (duceppe.com), 19:30 écartée (duceppe.com)",
+   "titre": "Janette (repas-spectacle sur scène)",
    "date": "2026-12-08",
    "lieu": "Duceppe",
    "source": "theatre",
@@ -1340,12 +1412,12 @@
    "date": "2026-12-31",
    "lieu": "Estrella",
    "source": "salles",
-   "url": "https://www.eventbrite.com/e/montreal-new-years-eve-comedy-2026-prime-show-estrella-tickets-2003750278021?aff=oddtdtcreator"
+   "url": "https://www.eventbrite.com/e/montreal-new-years-eve-comedy-2026-prime-show-estrella-tickets-2003750278021"
   },
   {
    "regle": "heures différentes selon les sources",
    "action": "22:15 gardée (eventbrite.com), 22:00 écartée (mtlcomedyclub.com)",
-   "titre": "Friday Late Night Comedy",
+   "titre": "Friday Late Night Comedy (Late Night Edgy pro-am Show in English)",
    "date": "2026-12-04",
    "lieu": "Estrella",
    "source": "salles",
@@ -1354,7 +1426,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "19:00 gardée (eventbrite.com), 21:00 écartée (mtlcomedyclub.com)",
-   "titre": "Saturday Sundown Comedy",
+   "titre": "Saturday Sundown Comedy (very Early show in english)",
    "date": "2026-12-05",
    "lieu": "Deli Planet",
    "source": "salles",
@@ -1386,15 +1458,6 @@
    "lieu": "MTELUS",
    "source": "salles",
    "url": "https://evenko.ca/fr/evenements/mtelus/virtual-riot-blanke?code=e008671"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:30 gardée (casinos.lotoquebec.com), 21:00 écartée (sorstu.ca)",
-   "titre": "L'Empire Musical",
-   "date": "2026-12-03",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "salles",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1687,7 +1750,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "14:30 gardée (duceppe.com), 15:00 écartée (placedesarts.com)",
-   "titre": "Janette repas-spectacle sur la scène",
+   "titre": "Janette (repas-spectacle sur scène)",
    "date": "2026-12-06",
    "lieu": "Duceppe",
    "source": "theatre",
@@ -1696,7 +1759,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "19:00 gardée (duceppe.com), 19:30 écartée (placedesarts.com)",
-   "titre": "Janette repas-spectacle sur la scène",
+   "titre": "Janette (repas-spectacle sur scène)",
    "date": "2026-12-08",
    "lieu": "Duceppe",
    "source": "theatre",
@@ -1732,10 +1795,10 @@
  ],
  "contreverif": {
   "date confirmée": 191,
-  "date absente de la page": 105,
+  "date absente de la page": 104,
   "lien mort remplacé": 14,
   "page illisible": 53,
-  "non relues (limite)": 68
+  "non relues (limite)": 72
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1772,14 +1835,14 @@
   {
    "source": "centredesmusiciensdumonde.com",
    "erreurs": 22,
-   "sorties": 76,
-   "taux": 28.9
+   "sorties": 77,
+   "taux": 28.6
   },
   {
    "source": "espacestdenis.com",
    "erreurs": 73,
-   "sorties": 281,
-   "taux": 26.0
+   "sorties": 283,
+   "taux": 25.8
   },
   {
    "source": "zeffy.com",
@@ -1814,13 +1877,13 @@
   {
    "source": "beaconsfield.ca",
    "erreurs": 22,
-   "sorties": 144,
-   "taux": 15.3
+   "sorties": 143,
+   "taux": 15.4
   },
   {
    "source": "eventbrite.com",
    "erreurs": 58,
-   "sorties": 431,
+   "sorties": 429,
    "taux": 13.5
   },
   {
@@ -1844,7 +1907,7 @@
   {
    "source": "theatresaintecatherine.com",
    "erreurs": 61,
-   "sorties": 522,
+   "sorties": 523,
    "taux": 11.7
   },
   {
@@ -1861,20 +1924,20 @@
   },
   {
    "source": "casinos.lotoquebec.com",
-   "erreurs": 26,
-   "sorties": 283,
-   "taux": 9.2
+   "erreurs": 25,
+   "sorties": 281,
+   "taux": 8.9
   },
   {
    "source": "duceppe.com",
-   "erreurs": 66,
-   "sorties": 874,
-   "taux": 7.6
+   "erreurs": 75,
+   "sorties": 872,
+   "taux": 8.6
   },
   {
    "source": "sorstu.ca",
    "erreurs": 143,
-   "sorties": 2103,
+   "sorties": 2094,
    "taux": 6.8
   },
   {
@@ -1892,12 +1955,12 @@
   {
    "source": "lepointdevente.com",
    "erreurs": 174,
-   "sorties": 2979,
+   "sorties": 2980,
    "taux": 5.8
   }
  ],
  "recoupees": {
-  "total": 2633,
-  "deux_sources_ou_plus": 267
+  "total": 2625,
+  "deux_sources_ou_plus": 262
  }
 }
