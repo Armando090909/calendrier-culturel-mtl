@@ -21,18 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-23-northern-trails-avec-laurence-doire-justin-legacy-2b6248@ccm
- tl.ca
+UID:2027-01-23-northern-trails-de8c45@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:NORTHERN TRAILS avec Laurence DOIRE\, Justin LEGACY et Jordan LEVES
- QUE
+DTSTART;TZID=America/Toronto:20270123T180000
+DTEND;TZID=America/Toronto:20270123T200000
+SUMMARY:Northern Trails
 LOCATION:Théâtre St-Denis\, Montréal
-URL:https://espacestdenis.com/fr/programmation/
-DESCRIPTION:Heure à confirmer. Concert réunissant Laurence Doire\, Justin
-  Legacy et Jordan Levesque.\nPrix : 85\,73 à 250 $\nDétails : https://es
- pacestdenis.ticketpro.ca/fr/pages/NOB2026/performances/NOB16LS26\n(ccmtl.c
- a)
+URL:https://espacestdenis.com/fr/programmation/new-orleans-blues/
+DESCRIPTION:Concert de Northern Trails avec Laurence Doire\, Justin Legacy 
+ et Jordan Levesque.\nDétails : https://espacestdenis.ticketpro.ca/fr/page
+ s/NOB2026/performances/NOB16LS26\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

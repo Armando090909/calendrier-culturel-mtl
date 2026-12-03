@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-midnight-mass-8cf140@ccmtl.ca
+UID:2026-12-10-black-xmas-974ac9@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Midnight Mass
+DTSTART;TZID=America/Toronto:20261210T220000
+DTEND;TZID=America/Toronto:20261211T000000
+SUMMARY:Black Xmas
 LOCATION:Le Red Room\, Montréal
-URL:https://www.leredroom.com/
-DESCRIPTION:Heure à confirmer. Soirée festive inspirée de la messe de mi
- nuit de Noël\, en musique électronique.\nPrix : 11\,83 à 17\,09 $\nDét
- ails : https://www.simpletix.com/e/midnight-mass-tickets-301753\n(ccmtl.ca
- )
+URL:https://www.stagelinetickets.com/s/eventfly-2-show
+DESCRIPTION:Soirée sombre et électronique sur le thème de Noël\, pour c
+ élébrer les Fêtes en club.\nPrix : 15 $\nDétails : https://www.stageli
+ netickets.com/s/eventfly-2-show\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
