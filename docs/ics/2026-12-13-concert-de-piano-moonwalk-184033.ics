@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-14-morality-bites-f435ff@ccmtl.ca
+UID:2026-12-13-concert-de-piano-moonwalk-184033@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:MORALITY BITES!
-LOCATION:Théâtre Centaur\, Montréal
-URL:https://centaurtheatre.com/fr/shows/morality-bites/
-DESCRIPTION:Heure à confirmer. Série de courtes pièces inhabituelles où
-  des dilemmes moraux sont traités avec une bonne dose d'humour.\nDétails
-  : https://centaurtheatre.com/fr/shows/morality-bites/\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261213T150000
+DTEND;TZID=America/Toronto:20261213T170000
+SUMMARY:Concert de Piano : Moonwalk
+LOCATION:Place des Arts\, Montréal
+URL:https://www.placedesarts.com/programmation
+DESCRIPTION:Concert de piano consacré à des reprises pop.\nDétails : htt
+ ps://www.placedesarts.com/avant-de-faire-une-transaction/conditions-de-ven
+ te-billetterie-et-services\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

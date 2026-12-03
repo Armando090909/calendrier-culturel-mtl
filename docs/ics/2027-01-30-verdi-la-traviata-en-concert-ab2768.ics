@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-31-chinese-new-year-canada-gala-phoenix-26ba48@ccmtl.ca
+UID:2027-01-30-verdi-la-traviata-en-concert-ab2768@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Chinese New Year Canada Gala | Phoenix
-LOCATION:Salle Wilfrid-Pelletier\, Montréal
-URL:https://www.placedesarts.com/en/event/chinese-new-year-canada-gala-phoe
- nix
-DESCRIPTION:Heure à confirmer. Gala de danse et de musique asiatiques cél
- ébrant le Nouvel An chinois.\nDétails : https://www.placedesarts.com/en/
- event/chinese-new-year-canada-gala-phoenix\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270130T193000
+DTEND;TZID=America/Toronto:20270130T213000
+SUMMARY:Verdi : La Traviata en concert
+LOCATION:Maison symphonique\, Montréal
+URL:https://www.placedesarts.com/evenement/verdi-traviata-concert
+DESCRIPTION:Version en concert de l'opéra romantique La Traviata de Verdi.
+ \nPrix : 149\,52 $\nDétails : https://am.ticketmaster.com/pda/fr-ca/buy/q
+ uickbuy?id=ODQ0MQ==\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

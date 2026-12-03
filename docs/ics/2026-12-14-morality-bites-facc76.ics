@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-31-le-chevalier-a-la-rose-06c0a2@ccmtl.ca
+UID:2026-12-14-morality-bites-facc76@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Le Chevalier à la rose
-LOCATION:Maison symphonique\, Montréal
-URL:https://www.placedesarts.com/evenement/der-rosenkavalier
-DESCRIPTION:Heure à confirmer. Opéra de Richard Strauss présenté avec l
- 'Opéra de Montréal et l'Orchestre Métropolitain.\nPrix : 265 $\nDétail
- s : https://am.ticketmaster.com/pda/fr-ca/buy/virtual-venue/TzdNMDEyOA==\n
- (ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261214T193000
+DTEND;TZID=America/Toronto:20261214T213000
+SUMMARY:MORALITY BITES!
+LOCATION:Théâtre Centaur\, Montréal
+URL:https://centaurtheatre.com/fr/shows/morality-bites/
+DESCRIPTION:Série de courtes pièces inhabituelles où des dilemmes moraux
+  sont traités avec une bonne dose d'humour.\nPrix : Gratuit\nDétails : h
+ ttps://centaurtheatre.com/fr/billetterie/mon-compte/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

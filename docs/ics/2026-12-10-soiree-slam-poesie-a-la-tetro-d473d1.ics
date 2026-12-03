@@ -21,17 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10-soiree-slam-poesie-a-la-tetro-10c2d2@ccmtl.ca
+UID:2026-12-10-soiree-slam-poesie-a-la-tetro-d473d1@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;TZID=America/Toronto:20261210T190000
+DTEND;TZID=America/Toronto:20261210T210000
 SUMMARY:Soirée slam & poésie à La Tétro
 LOCATION:La Tétro\, Montréal
 URL:https://www.festivaldelapoesiedemontreal.com/fr/actualites/soiree-slam-
  poesie-a-la-tetro
-DESCRIPTION:Heure à confirmer. Soirée de slam et de poésie présentée p
- ar le Festival de la poésie de Montréal\, le 10 décembre.\nPrix : Contr
- ibution volontaire\nDétails : https://cdn.ca.yapla.com/company/CPYMuTrQ27
- XDb7V54UJyVXt/asset/files/fpm2026_programme.pdf\n(ccmtl.ca)
+DESCRIPTION:Soirée de slam et de poésie présentée par le Festival de la
+  poésie de Montréal\, le 10 décembre.\nPrix : Contribution volontaire\n
+ Détails : https://www.festivaldelapoesiedemontreal.com/fr/actualites\n(cc
+ mtl.ca)
 END:VEVENT
 END:VCALENDAR
