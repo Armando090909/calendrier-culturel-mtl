@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-30-portes-ouvertes-de-l-espace-du-coeur-nomade-d42cc0@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270130T100000
+DTEND;TZID=America/Toronto:20270130T120000
+SUMMARY:Portes ouvertes de l'Espace du Coeur-Nomade
+LOCATION:Espace du Cœur-Nomade\, Montréal
+URL:https://montreal.ca/evenements/portes-ouvertes-de-lespace-du-coeur-noma
+ de-123553
+DESCRIPTION:Découvrez les détails des journées portes ouvertes de l'Espa
+ ce du Coeur-Nomade\, la première bibliothèque et espace culturel interar
+ rondissements de Montréal !\nPrix : Gratuit\nDétails : https://montreal.
+ ca/evenements/portes-ouvertes-de-lespace-du-coeur-nomade-123553\n(ccmtl.ca
+ )
+END:VEVENT
+END:VCALENDAR

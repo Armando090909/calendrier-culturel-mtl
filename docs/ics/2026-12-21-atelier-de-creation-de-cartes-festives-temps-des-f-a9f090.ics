@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-21-atelier-de-creation-de-cartes-festives-temps-des-f-a9f090@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261221T140000
+DTEND;TZID=America/Toronto:20261221T160000
+SUMMARY:Atelier de création de cartes festives (Temps des Fêtes au Robin 
+ des Bois)
+LOCATION:Robin des Bois\, Montréal
+URL:https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&
+ _fields=title,link,content
+DESCRIPTION:Atelier de bricolage où l'on fabrique et personnalise des cart
+ es de souhaits pour les Fêtes\, ouvert aux 6 ans et plus.\nPrix : 5 $ à 
+ 10 $\nDétails : https://robindesbois.ca/wp-json/wp/v2/programmation_event
+ s?per_page=20&_fields=title\,link\,content\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
