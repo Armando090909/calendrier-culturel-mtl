@@ -6,7 +6,7 @@ name: Réseaux sociaux
 on:
   schedule:
     - cron: "23 13-21 * * 1"   # lundi, chaque heure de 8 h 23 à 16 h 23 (Montréal, hiver) : la première qui démarre publie
-    - cron: "7 13-14 * * 0"    # dimanche 8 h 07 et 9 h 07 : aperçu envoyé pour approbation (toute la journée pour le regarder)
+    - cron: "7 13-14 * * 6"    # samedi 8 h 07 et 9 h 07 : aperçu envoyé pour approbation (5 déc. 2026, Alexandre : la fin de semaine pour le regarder)
   issue_comment:
     types: [created]           # réponse dans l'avis d'aperçu : consignes appliquées tout de suite
   push:
@@ -73,7 +73,7 @@ jobs:
           PUBLIER: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.essai)) && 'essai' || 'oui' }}
           FORCER: ${{ inputs.forcer && '1' || '0' }}
           SEULEMENT: ${{ inputs.seulement }}
-          ETAPE: ${{ github.event_name == 'issue_comment' && 'consignes' || (github.event.schedule == '7 13-14 * * 0' || inputs.etape == 'apercu') && 'apercu' || '' }}
+          ETAPE: ${{ github.event_name == 'issue_comment' && 'consignes' || (github.event.schedule == '7 13-14 * * 6' || inputs.etape == 'apercu') && 'apercu' || '' }}
           NUMERO_AVIS: ${{ github.event.issue.number }}
           COMMENTAIRE: ${{ github.event.comment.body }}
         run: |
