@@ -1702,6 +1702,20 @@ def main() -> int:
         or (re.search(r"(?i)d[ée]voil|communiqu|/actualit|/news/|/blogu?e?/|/presse/", x.get("url", "")) and not x.get("horaire")))]
     print(f"Séries retirées (sans salle, saison déjà détaillée ou annonce de saison) : {avant_n - len(expos)}")
 
+    # (5 déc. 2026) salle sans adresse connue : une date de tournée à l'étranger (« Surveillée et punie en tournée »
+    # à Kampnagel, Hambourg, choisie pour les publications) ou une salle hors du Québec lue par un agrégateur
+    # (Rogers Place, UBC) n'a rien à faire au calendrier. Gardé : la salle d'une source de salle elle-même.
+    salles_des_sources = {s_.get("lieu") for s_ in sources if s_.get("lieu")}
+    hors = [e for e in events if e.get("lieu") not in ("Lieu à confirmer", None) and lieux.coord(e["lieu"]) is None
+            and e["lieu"] not in salles_des_sources
+            and (re.search(r"(?i)\btourn[ée]e\b|\btour\b", e.get("titre", "")) or e.get("source") == "sorstu")]  # (Songkick : déjà limité à Montréal)
+    for e in hors:
+        rejeter("salle inconnue (tournée ou agrégateur) : peut-être hors de l'île", e, e.get("lieu", ""))
+    if hors:
+        ids_h = {id(e) for e in hors}
+        events = [e for e in events if id(e) not in ids_h]
+    print(f"Salle inconnue (tournée ou agrégateur) écartée : {len(hors)}")
+
     affiches_bloquees(events + expos)
     print(f"[{datetime.now():%H:%M:%S}] résumés…", flush=True)
     nettoyer_resumes(events + expos)
