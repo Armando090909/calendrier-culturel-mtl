@@ -1,14 +1,18 @@
 {
  "date": "2026-12-05",
  "statut": "publié",
- "evenements": 2460,
- "expositions": 180,
+ "evenements": 2465,
+ "expositions": 182,
  "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
-   "erreurs": 0,
-   "exemples_erreurs": [],
+   "lues": 15,
+   "erreurs": 15,
+   "exemples_erreurs": [
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/cafe-philo-avec-jean-pierre-lepage-120928",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/club-de-lecture-de-roxboro-en-anglais-122256",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/club-de-tricot-maille-maille-122695"
+   ],
    "completees_par_mac": 615,
    "heures_trouvees": 606,
    "salles_trouvees": 628
@@ -44,25 +48,101 @@
    "2027-01-09 : « Mariana Mazza - Foie Gras » (Centre Pierre-Peladeau) = « Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)"
   ],
+  "catalogues": [
+   {
+    "nom": "Charlotte Van Dyke",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre pop ≠ jazz"
+     ]
+    }
+   },
+   {
+    "nom": "Step One",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre electro/rock ≠ jazz"
+     ]
+    }
+   },
+   {
+    "nom": "9Mania"
+   },
+   {
+    "nom": "Zéphyr Bielinski",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Trio Malka"
+   },
+   {
+    "nom": "Katamina"
+   },
+   {
+    "nom": "Le Trio Java"
+   },
+   {
+    "nom": "Harmonie de Lachine"
+   },
+   {
+    "nom": "SEYDINA NDIAYE",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 64,
+   "regles": 136,
    "contreverif": {
-    "non relues (limite)": 315
+    "date confirmée": 187,
+    "date absente de la page": 55,
+    "lien mort remplacé": 17,
+    "page illisible": 49,
+    "non relues (limite)": 8
    },
    "controle": null
   },
+  "reparations": [
+   "réparée : Musée des Hospitalières → https://museedeshospitalieres.qc.ca/calendrier-culturel-decembre-2026/ (7)",
+   "non réparée : Arsenal art contemporain (expositions) (8 pages essayées)",
+   "réparée : Espace La Risée → https://www.espacelarisee.com/evenements (2)",
+   "non réparée : OFFTA (8 pages essayées)"
+  ],
+  "robots_refus": {
+   "www.linkedin.com/shareArticle": 5,
+   "pinterest.com/pin/create/button/": 5
+  },
   "etapes": {
-   "archives_ajouts": 139,
-   "evenements": 2460,
-   "sans_heure": 67,
+   "archives_ajouts": 0,
+   "evenements": 2465,
+   "sans_heure": 50,
    "lieu_a_confirmer": 11,
    "fiches_ville_pi": 1249,
    "liens_salle": {
     "agregateur": 379,
-    "accueil du site de la salle": 136,
-    "page du spectacle chez la salle": 81,
-    "salle introuvable : agrégateur gardé": 162,
-    "pages lues": 0
+    "accueil du site de la salle": 131,
+    "page du spectacle chez la salle": 88,
+    "salle introuvable : agrégateur gardé": 160,
+    "pages lues": 156
    }
   }
  },
@@ -765,7 +845,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
+    "aucun événement trouvé dans 1499 caractères de texte : https://www.librairieleuguelionne.com/",
+    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
   {
@@ -845,7 +926,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -854,7 +935,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -863,7 +945,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -911,7 +994,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
+    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1093,7 +1178,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
+    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
+    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
    ]
   },
   {
@@ -1102,7 +1188,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
+    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
+    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
    ]
   },
   {
@@ -1301,7 +1388,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
+    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
+    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
    ]
   },
   {
@@ -1553,7 +1641,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
    ]
   },
   {
@@ -1662,7 +1751,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
+    "page illisible (403 Client Error: Ip Forbidden for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
   },
   {
@@ -2885,7 +2974,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3239,7 +3328,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
+    "lue dans le navigateur (automatique) : https://image-nation.org",
+    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3311,8 +3401,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
+    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
+    "aucun événement trouvé dans 5043 caractères de texte : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 3 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3376,8 +3467,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (0 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
-    "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
+    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://metropolisbleu.org"
    ]
   },
   {
@@ -3515,8 +3605,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
    ]
   },
   {
@@ -3630,8 +3720,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "pages de programmation lues aussi : https://osheaga.com/fr/programmation, https://osheaga.com/fr/programmation/horaire, https://osheaga.com/fr/programmation/horaire?date=2026-07-31",
-    "aucun événement trouvé dans 1758 caractères de texte : https://osheaga.com",
+    "lue dans le navigateur (automatique) : https://osheaga.com",
+    "aucun événement trouvé dans 4123 caractères de texte : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3696,7 +3786,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
+    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://quartiersdanses.com"
    ]
   },
   {

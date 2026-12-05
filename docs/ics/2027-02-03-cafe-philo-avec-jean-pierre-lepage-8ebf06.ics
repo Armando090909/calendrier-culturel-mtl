@@ -21,18 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-03-cafe-philo-avec-jean-pierre-lepage-0417a3@ccmtl.ca
+UID:2027-02-03-cafe-philo-avec-jean-pierre-lepage-8ebf06@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART;TZID=America/Toronto:20270203T183000
+DTEND;TZID=America/Toronto:20270203T203000
 SUMMARY:Café philo avec Jean-Pierre Lepage
 LOCATION:Lieu à confirmer\, Montréal
 URL:https://montreal.ca/evenements/cafe-philo-avec-jean-pierre-lepage-12092
  8
-DESCRIPTION:Heure à confirmer. Venez réfléchir et discuter sur des thèm
- es proposés par Jean-Pierre Lepage\, professeur de philo à la retraite. 
- Chaque mois à la bibliothèque de L'Île-des-Soeurs\nPrix : Gratuit\nDét
- ails : https://montreal.ca/evenements/cafe-philo-avec-jean-pierre-lepage-1
- 20928\n(ccmtl.ca)
+DESCRIPTION:Venez réfléchir et discuter sur des thèmes proposés par Jea
+ n-Pierre Lepage\, professeur de philo à la retraite. Chaque mois à la bi
+ bliothèque de L'Île-des-Soeurs\nPrix : Gratuit\nDétails : https://montr
+ eal.ca/evenements/cafe-philo-avec-jean-pierre-lepage-120928\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

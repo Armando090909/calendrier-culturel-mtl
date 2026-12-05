@@ -21,14 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-vieux-bureau-de-poste-8c651c@ccmtl.ca
+UID:2026-12-05-vieux-bureau-de-poste-2da6cb@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;TZID=America/Toronto:20261205T200000
+DTEND;TZID=America/Toronto:20261205T220000
 SUMMARY:Vieux bureau de poste
 LOCATION:Vieux bureau de poste\, Montréal
 URL:https://sorstu.ca/calendrier-spectacles/decembre-2026/5/?contexte=tous
-DESCRIPTION:Heure à confirmer. Détails : https://sorstu.ca/calendrier-spe
- ctacles/decembre-2026/5/?contexte=tous\n(ccmtl.ca)
+DESCRIPTION:Détails : https://sorstu.ca/calendrier-spectacles/decembre-202
+ 6/5/?contexte=tous\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

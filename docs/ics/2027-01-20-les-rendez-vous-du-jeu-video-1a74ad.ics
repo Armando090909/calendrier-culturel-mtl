@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-03-kairos-film-64ccb2@ccmtl.ca
+UID:2027-01-20-les-rendez-vous-du-jeu-video-1a74ad@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Kaïros - Film
-LOCATION:Bibliothèque Frontenac\, Montréal
-URL:https://montreal.ca/evenements/kairos-film-123576
-DESCRIPTION:Heure à confirmer. Venez voir la projection du film Kaïros gr
- atuitement à la Maison de la Culture Janine-Sutto.\nPrix : Gratuit\nDéta
- ils : https://montreal.ca/evenements/kairos-film-123576\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270120T160000
+DTEND;TZID=America/Toronto:20270120T180000
+SUMMARY:Les rendez-vous du jeu vidéo
+LOCATION:Benny Fab\, Montréal
+URL:https://montreal.ca/evenements/les-rendez-vous-du-jeu-video-123869
+DESCRIPTION:Jeux vidéos pour les enfants.\nPrix : Gratuit\nDétails : http
+ s://montreal.ca/evenements/les-rendez-vous-du-jeu-video-123869\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
