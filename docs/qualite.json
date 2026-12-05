@@ -4,8 +4,8 @@
   "titre mal encodé": 11,
   "heure improbable": 1,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 55,
-  "page de la sortie disparue": 17,
+  "date absente de la page officielle": 56,
+  "page de la sortie disparue": 18,
   "heures différentes selon les sources": 50,
   "heure par défaut d'un agrégateur": 1
  },
@@ -776,6 +776,24 @@
    "url": "https://turbohaus.ca/calendrier/2026/12/8/soire-open-has"
   },
   {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "The History of Concrete — séance",
+   "date": "2026-12-08",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/the-history-of-concrete-2026-12-08-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Mardis Rétro du Café Campus",
+   "date": "2026-12-08",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/mardis-retro"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "10:00 gardée (montreal.ca), 11:00 écartée (montreal.ca)",
    "titre": "Tire-toi une bûche! - Théâtre des Petites Âmes",
@@ -1236,11 +1254,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 186,
-  "date absente de la page": 55,
-  "lien mort remplacé": 17,
-  "page illisible": 49,
-  "non relues (limite)": 8
+  "date confirmée": 192,
+  "date absente de la page": 56,
+  "lien mort remplacé": 18,
+  "page illisible": 49
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1264,9 +1281,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 515,
+   "erreurs": 516,
    "sorties": 1095,
-   "taux": 47.0
+   "taux": 47.1
   },
   {
    "source": "tortueberlue.com",
