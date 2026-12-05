@@ -5,6 +5,7 @@
   "hors de l'île": 220,
   "série mise de côté : trop peu d'information (salle inconnue)": 103,
   "série : hors de l'île": 41,
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 15,
   "série remplacée par ses dates précises": 13,
   "fiche isolée remplacée par la série du spectacle": 9,
   "retirée à la main (corrections.json)": 9,
@@ -225,6 +226,18 @@
   "série : pas culturelle ou sans titre": {
    "mot « marche des fetes » dans le titre": 1,
    "mot « marche de noel » dans le titre": 1
+  },
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": {
+   "Kampnagel": 3,
+   "Halles de Schaerbeek": 3,
+   "Chapelle du Rang 1": 2,
+   "Vieux bureau de poste": 1,
+   "Salle de spectacle Jacques-Maurice": 1,
+   "Rogers Place": 1,
+   "Vieux couvent de Saint-Prime": 1,
+   "Rucher Boltonnois": 1,
+   "Station Mont Tremblant": 1,
+   "UBC - Doug Mitchell Thunderbird Sports Centre": 1
   }
  },
  "exemples": {
@@ -1844,10 +1857,132 @@
     "url": "https://sorstu.ca/artiste/emilie-perreault/",
     "source": "sorstu"
    }
+  ],
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": [
+   {
+    "titre": "Vieux bureau de poste",
+    "date": "2026-12-05",
+    "lieu": "Vieux bureau de poste",
+    "url": "https://sorstu.ca/calendrier-spectacles/decembre-2026/5/?contexte=tous",
+    "source": "sorstu",
+    "detail": "Vieux bureau de poste"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-09",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Kampnagel"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-10",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Kampnagel"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-11",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Kampnagel"
+   },
+   {
+    "titre": "Etienne Coppée - Un petit spectacle de Noël",
+    "date": "2026-12-12",
+    "lieu": "Chapelle du Rang 1",
+    "url": "https://sorstu.ca/artiste/etienne-coppee/",
+    "source": "sorstu",
+    "detail": "Chapelle du Rang 1"
+   },
+   {
+    "titre": "Le Petite Prince",
+    "date": "2026-12-12",
+    "lieu": "Salle de spectacle Jacques-Maurice",
+    "url": "https://sorstu.ca/artiste/le-petite-prince/",
+    "source": "sorstu",
+    "detail": "Salle de spectacle Jacques-Maurice"
+   },
+   {
+    "titre": "Rush - Fifty Something",
+    "date": "2026-12-12",
+    "lieu": "Rogers Place",
+    "url": "https://sorstu.ca/artiste/rush/",
+    "source": "sorstu",
+    "detail": "Rogers Place"
+   },
+   {
+    "titre": "Ariane Roy",
+    "date": "2026-12-12",
+    "lieu": "Vieux couvent de Saint-Prime",
+    "url": "https://sorstu.ca/artiste/ariane-roy/",
+    "source": "sorstu",
+    "detail": "Vieux couvent de Saint-Prime"
+   },
+   {
+    "titre": "Etienne Coppée",
+    "date": "2026-12-12",
+    "lieu": "Chapelle du Rang 1",
+    "url": "https://sorstu.ca/artiste/etienne-coppee/",
+    "source": "sorstu",
+    "detail": "Chapelle du Rang 1"
+   },
+   {
+    "titre": "Pierre Flynn",
+    "date": "2026-12-12",
+    "lieu": "Rucher Boltonnois",
+    "url": "https://sorstu.ca/artiste/pierre-flynn/",
+    "source": "sorstu",
+    "detail": "Rucher Boltonnois"
+   },
+   {
+    "titre": "Qualité Motel",
+    "date": "2026-12-12",
+    "lieu": "Station Mont Tremblant",
+    "url": "https://www.tremblant.ca/",
+    "source": "sorstu",
+    "detail": "Station Mont Tremblant"
+   },
+   {
+    "titre": "Victoria Monét",
+    "date": "2026-12-12",
+    "lieu": "UBC - Doug Mitchell Thunderbird Sports Centre",
+    "url": "https://sorstu.ca/artiste/victoria-monet/",
+    "source": "sorstu",
+    "detail": "UBC - Doug Mitchell Thunderbird Sports Centre"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-21",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Halles de Schaerbeek"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-22",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Halles de Schaerbeek"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-23",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "source": "theatre",
+    "detail": "Halles de Schaerbeek"
+   }
   ]
  },
  "disparues": {
-  "total": 49,
+  "total": 58,
   "liste": [
    {
     "titre": "102 : COUTURE │ SURJETTEUSE INDUSTRIELLE",
@@ -1934,6 +2069,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-09",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
+   },
+   {
     "titre": "Couture - Séances libres",
     "date": "2026-12-10",
     "lieu": "Bibliothèque Marc-Favreau",
@@ -1946,6 +2088,13 @@
     "lieu": "Théâtre Desjardins",
     "url": "https://www.theatredesjardins.com/programmation/dominic-paquet-jcomprends-la-game/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-10",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
    },
    {
     "titre": "Ateliers créatifs",
@@ -1990,6 +2139,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2026-12-11",
+    "lieu": "Kampnagel",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
+   },
+   {
     "titre": "Samedis racontés",
     "date": "2026-12-12",
     "lieu": "Bibliothèque L'Octogone",
@@ -2002,6 +2158,13 @@
     "lieu": "Elgin and Winter Garden Theatre Centre",
     "url": "https://sorstu.ca/artiste/robert-lepage/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Etienne Coppée - Un petit spectacle de Noël",
+    "date": "2026-12-12",
+    "lieu": "Chapelle du Rang 1",
+    "url": "https://sorstu.ca/artiste/etienne-coppee/",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
    },
    {
     "titre": "Le chat du Père Noël",
@@ -2032,11 +2195,25 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Rush - Fifty Something",
+    "date": "2026-12-12",
+    "lieu": "Rogers Place",
+    "url": "https://sorstu.ca/artiste/rush/",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
+   },
+   {
     "titre": "Spectacle de danse",
     "date": "2026-12-12",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Ariane Roy",
+    "date": "2026-12-12",
+    "lieu": "Vieux couvent de Saint-Prime",
+    "url": "https://sorstu.ca/artiste/ariane-roy/",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
    },
    {
     "titre": "Bruce Guthro's Songwriters' Circle",
@@ -2191,6 +2368,27 @@
     "lieu": "L'Entrepôt – maison de la culture de Lachine",
     "url": "https://montreal.ca/evenements/notes-et-brioches-nos-jeunes-musiciens-de-luniversite-de-montreal-122571",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-21",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-22",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
+   },
+   {
+    "titre": "Surveillée et punie en tournée",
+    "date": "2027-01-23",
+    "lieu": "Halles de Schaerbeek",
+    "url": "https://theatreprospero.com/programmation/pieces/surveillee-et-punie-en-tournee",
+    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
    }
   ]
  }
