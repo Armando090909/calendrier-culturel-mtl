@@ -1,30 +1,15 @@
 {
  "ouverts": {
-  "champ:ra.co:heure": {
-   "depuis": "2026-11-30",
-   "jours": 5,
-   "issue": 32
-  },
-  "champ:leministere.ca:heure": {
-   "depuis": "2026-11-30",
-   "jours": 5,
-   "issue": 33
-  },
-  "champ:calendrier.umontreal.ca:salle": {
-   "depuis": "2026-12-04",
-   "jours": 1,
-   "issue": null
-  },
   "mince": {
    "depuis": "2026-12-04",
-   "jours": 1,
+   "jours": 2,
    "issue": 34
   }
  },
  "sources_ok": {
-  "Ville de Montréal – événements publics": 889,
+  "Ville de Montréal – événements publics": 891,
   "Ask A Punk (DIY, punk, hardcore)": 20,
-  "Sors-tu? (14 prochains jours)": 407,
+  "Sors-tu? (14 prochains jours)": 338,
   "Songkick (concerts, 2 mois)": 224,
   "Espace GO": 2,
   "TNM": 5,
@@ -96,8 +81,8 @@
   "Théâtre Paradoxe": 4,
   "Salle Joseph-Rouleau (Jeunesses Musicales)": 3,
   "Cat's Corner (danse swing)": 4,
-  "LESPACEMAKER – événements": 64,
-  "LESPACEMAKER – formations": 61,
+  "LESPACEMAKER – événements": 63,
+  "LESPACEMAKER – formations": 64,
   "Cinéma au Cinoche": 4,
   "Montréal centre-ville – événements": 9,
   "Cinémathèque québécoise – programmation": 41,
@@ -215,7 +200,7 @@
   "Le Balattou (billetterie, 2e page)": 10,
   "Le Belmont (billetterie)": 1,
   "Maison culturelle et communautaire de Montréal-Nord (billetterie)": 5,
-  "Soirées quiz (hebdomadaires)": 105,
+  "Soirées quiz (hebdomadaires)": 107,
   "Ligues d'improvisation (hebdomadaires)": 9,
   "Musique live hebdomadaire (Modavie)": 122,
   "Ateliers hebdomadaires": 8,
@@ -265,7 +250,6 @@
   "Théâtre Maisonneuve (découverte)": 203
  },
  "totaux": {
-  "2026-11-21": 3108,
   "2026-11-22": 2947,
   "2026-11-23": 2868,
   "2026-11-24": 2866,
@@ -278,9 +262,10 @@
   "2026-12-01": 2579,
   "2026-12-02": 2574,
   "2026-12-03": 2631,
-  "2026-12-04": 2576
+  "2026-12-04": 2576,
+  "2026-12-05": 2460
  },
- "dernier_jour": "2026-12-04",
+ "dernier_jour": "2026-12-05",
  "minces_depuis": {
   "Librairie L'Euguélionne": "2026-11-13",
   "Le Système (RA)": "2026-11-13",
@@ -312,38 +297,39 @@
   "Turbo Haüs": "2026-12-02",
   "Le Livart – activités": "2026-12-03",
   "Upstairs Jazz Bar & Grill": "2026-12-04",
-  "Quai des Brumes": "2026-12-04"
+  "Quai des Brumes": "2026-12-04",
+  "Eastern Bloc": "2026-12-05"
  },
- "archives_dernier_ajout": "2026-12-04",
+ "archives_dernier_ajout": "2026-12-05",
  "etapes": {
-  "archives_ajouts": 126,
-  "evenements": 2576,
-  "sans_heure": 53,
-  "lieu_a_confirmer": 33,
+  "archives_ajouts": 139,
+  "evenements": 2460,
+  "sans_heure": 67,
+  "lieu_a_confirmer": 11,
   "fiches_ville_pi": 1249,
   "liens_salle": {
-   "agregateur": 412,
-   "page du spectacle chez la salle": 86,
-   "salle introuvable : agrégateur gardé": 185,
-   "accueil du site de la salle": 141,
+   "agregateur": 379,
+   "accueil du site de la salle": 136,
+   "page du spectacle chez la salle": 81,
+   "salle introuvable : agrégateur gardé": 162,
    "pages lues": 0
   }
  },
  "caches": {
-  "artistes.json": 2777,
-  "champs_ia.json": 794,
-  "classes_ia.json": 136,
-  "decouverte.json": 10416,
-  "empreintes.json": 8256,
-  "heures.json": 2710,
-  "heures_billetterie.json": 362,
-  "heures_fiches.json": 222,
-  "horaires.json": 258,
-  "images_salles.json": 113,
-  "lien_officiel.json": 354,
-  "qualite_contreverif.json": 582,
-  "styles.json": 1528,
-  "traductions_en.json": 1263,
+  "artistes.json": 2794,
+  "champs_ia.json": 832,
+  "classes_ia.json": 138,
+  "decouverte.json": 10562,
+  "empreintes.json": 8324,
+  "heures.json": 2722,
+  "heures_billetterie.json": 370,
+  "heures_fiches.json": 230,
+  "horaires.json": 262,
+  "images_salles.json": 115,
+  "lien_officiel.json": 369,
+  "qualite_contreverif.json": 566,
+  "styles.json": 1536,
+  "traductions_en.json": 1530,
   "ville_mac.json": 1249,
   "ville_pages.json": 341
  }
