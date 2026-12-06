@@ -351,7 +351,8 @@ def choisir(data, debut, etat):
             print(f"  salle demandée « {prefs['salle']} » : aucune sortie cette semaine, choix habituel")
     for lieu, es in ([] if salle else sorted(par_lieu.items(), key=lambda x: (x[0] in deja, -sum(score(e) for e in x[1]) / len(x[1]), x[0]))):
         dis = Counter(e["discipline"] for e in es)
-        if lieu == "Lieu à confirmer" or not 3 <= len(es) <= 12:
+        # (5 déc. 2026) « Casa + Sala + Sott » : un nom groupé de plusieurs salles, pas une salle
+        if lieu == "Lieu à confirmer" or " + " in lieu or not 3 <= len(es) <= 12:
             continue
         if sum(n for d, n in dis.items() if d in SALLES_BARS) < 0.7 * len(es) or len({e["date"] for e in es}) < 3:
             continue

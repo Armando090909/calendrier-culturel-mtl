@@ -840,7 +840,12 @@ def doublons_du_jour(events: list[dict]) -> tuple[list[dict], list[str]]:
                     continue
                 connues = not inconnu(a) and not inconnu(b)
                 meme_salle = connues and lieux_proches(a["lieu"], b["lieu"])
-                if not meme_spectacle(a, b, strict=connues and not meme_salle):
+                # (5 déc. 2026) Songkick titre « Artiste @ Salle » : même salle, même jour, même heure qu'une fiche d'une
+                # autre source = le même concert, même sous un autre titre (« Voisinages – Le Vent du Nord »,
+                # « 29e édition de La Veillée de l'avant-Veille »)
+                sk = "songkick" in (a.get("source"), b.get("source")) and a.get("source") != b.get("source")
+                meme_soir_sk = sk and meme_salle and a.get("heure") and a.get("heure") == b.get("heure")
+                if not meme_soir_sk and not meme_spectacle(a, b, strict=connues and not meme_salle):
                     continue
                 if connues and not meme_salle and a.get("heure") and b.get("heure"):
                     ha, hb = (int(x[:2]) * 60 + int(x[3:5]) for x in (a["heure"], b["heure"]))
