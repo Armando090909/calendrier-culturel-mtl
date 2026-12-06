@@ -651,11 +651,15 @@ def main() -> int:
                     av_e, av_s = a_venir(c.get("evenements", [])), a_venir(c.get("series", []))
                     n_av, n_nv = len(av_e) + len(av_s), len(a_venir(e)) + len(a_venir(sr))
                     garde_du = c.get("garde_du") or c.get("date", "")
-                    if n_av >= 6 and n_nv < 0.5 * n_av and garde_du >= (aujourd - timedelta(days=7)).isoformat():
+                    # (6 déc. 2026) Sors-tu? : 2 pages-jours sur 14 illisibles par l'IA, 36 sorties disparues sans
+                    # alerte (perte < 50 %). Une page en échec suffit maintenant pour garder la lecture précédente.
+                    page_ko = any(d.startswith("IA en échec") for d in connecteurs.DIAG)
+                    if n_av >= 6 and (n_nv < 0.5 * n_av or page_ko) \
+                            and garde_du >= (aujourd - timedelta(days=7)).isoformat():
                         cles = {(plat(x.get("titre", ""))[:40], x.get("date") or x.get("debut")) for x in e + sr}
                         e = e + [x for x in av_e if (plat(x.get("titre", ""))[:40], x.get("date")) not in cles]
                         sr = sr + [x for x in av_s if (plat(x.get("titre", ""))[:40], x.get("debut")) not in cles]
-                        connecteurs.DIAG.append(f"chute brutale ({n_nv} au lieu de {n_av}) : sorties de la lecture du "
+                        connecteurs.DIAG.append(f"{'page en échec' if page_ko else 'chute brutale'} ({n_nv} au lieu de {n_av}) : sorties de la lecture du "
                                                 f"{garde_du} conservées")
                         print(f"  CHUTE BRUTALE : {n_nv} sorties à venir au lieu de {n_av} ; lecture du {garde_du} conservée")
                         s["_garde_du"] = garde_du
