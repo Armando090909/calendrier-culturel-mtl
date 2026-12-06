@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-03-kairos-un-film-de-jennifer-alleyn-21d510@ccmtl.ca
+UID:2027-02-03-kairos-un-film-de-jennifer-alleyn-f47a3e@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART;TZID=America/Toronto:20270203T140000
+DTEND;TZID=America/Toronto:20270203T160000
 SUMMARY:Kaïros - Un film de Jennifer Alleyn
 LOCATION:Bibliothèque Frontenac\, Montréal
 URL:https://montreal.ca/evenements/kairos-un-film-de-jennifer-alleyn-123576
-DESCRIPTION:Heure à confirmer. Venez voir la projection du film Kaïros gr
- atuitement à la Maison de la Culture Janine-Sutto.\nPrix : Gratuit\nDéta
- ils : https://montreal.ca/evenements/kairos-un-film-de-jennifer-alleyn-123
- 576\n(ccmtl.ca)
+DESCRIPTION:Venez voir la projection du film Kaïros gratuitement à la Mai
+ son de la Culture Janine-Sutto.\nPrix : Gratuit\nDétails : https://montre
+ al.ca/evenements/kairos-un-film-de-jennifer-alleyn-123576\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

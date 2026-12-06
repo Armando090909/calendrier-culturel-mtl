@@ -3,15 +3,16 @@
  "statut": "publié",
  "evenements": 2247,
  "expositions": 173,
- "nouvelles_salles": [
-  "Auditorium - MC Mercier",
-  "Place Bell"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
-   "erreurs": 0,
-   "exemples_erreurs": [],
+   "lues": 9,
+   "erreurs": 9,
+   "exemples_erreurs": [
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/feu-toute-et-veronique-bilodeau-122469",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/fondu-au-noir-etre-noire-au-canada-cohorte-francopho",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/kairos-un-film-de-jennifer-alleyn-123576"
+   ],
    "completees_par_mac": 563,
    "heures_trouvees": 555,
    "salles_trouvees": 565
@@ -39,25 +40,131 @@
    "2027-01-09 : « Mariana Mazza - Foie Gras » (Centre Pierre-Peladeau) = « Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)"
   ],
+  "catalogues": [
+   {
+    "nom": "Paradise",
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "George Serafini"
+   },
+   {
+    "nom": "Martin Carpentier",
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : classique"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Louis-Philippe Marsolais",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "maison de disques : atma classique",
+      "genre concordant : classique"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "maison de disques : atma classique",
+      "genre concordant : classique"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "maison de disques : atma classique"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "FEU TOUTE !",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Véronique Bilodeau",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Zal Sissokho",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : racines",
+      "genre concordant : jazz"
+     ],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 51,
+   "regles": 106,
    "contreverif": {
-    "non relues (limite)": 230
+    "date confirmée": 138,
+    "lien mort remplacé": 16,
+    "date absente de la page": 39,
+    "page illisible": 37
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Bistro à Jojo (8 pages essayées)",
+   "non réparée : Bain Mathieu (8 pages essayées)",
+   "non réparée : Le Château (Ciné-Théâtre) (8 pages essayées)",
+   "non réparée : Qu'en dit Raton? (8 pages essayées)"
+  ],
+  "decouverte": [],
   "etapes": {
-   "archives_ajouts": 204,
+   "archives_ajouts": 0,
    "evenements": 2247,
-   "sans_heure": 60,
+   "sans_heure": 50,
    "lieu_a_confirmer": 11,
    "fiches_ville_pi": 1265,
    "liens_salle": {
     "agregateur": 322,
-    "page du spectacle chez la salle": 70,
-    "accueil du site de la salle": 110,
-    "salle introuvable : agrégateur gardé": 142,
-    "pages lues": 0
+    "page du spectacle chez la salle": 71,
+    "accueil du site de la salle": 112,
+    "salle introuvable : agrégateur gardé": 139,
+    "pages lues": 90
    }
   }
  },
@@ -760,7 +867,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
+    "aucun événement trouvé dans 1501 caractères de texte : https://www.librairieleuguelionne.com/",
+    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
   {
@@ -840,7 +948,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -849,7 +957,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -858,7 +967,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -906,7 +1016,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
+    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1088,7 +1200,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
+    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
+    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
    ]
   },
   {
@@ -1097,7 +1210,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
+    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
+    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
    ]
   },
   {
@@ -1296,7 +1410,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
+    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
+    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
    ]
   },
   {
@@ -1547,7 +1662,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
    ]
   },
   {
@@ -1656,7 +1772,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
+    "page illisible (403 Client Error: Forbidden for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
   },
   {
@@ -2882,7 +2998,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3236,7 +3352,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
+    "lue dans le navigateur (automatique) : https://image-nation.org",
+    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3308,8 +3425,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
+    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
+    "aucun événement trouvé dans 5043 caractères de texte : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 3 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3511,8 +3629,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
    ]
   },
   {
@@ -3626,8 +3744,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "pages de programmation lues aussi : https://osheaga.com/fr/programmation, https://osheaga.com/fr/programmation/horaire, https://osheaga.com/fr/programmation/horaire?date=2026-07-31",
-    "aucun événement trouvé dans 1758 caractères de texte : https://osheaga.com",
+    "lue dans le navigateur (automatique) : https://osheaga.com",
+    "aucun événement trouvé dans 4123 caractères de texte : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
