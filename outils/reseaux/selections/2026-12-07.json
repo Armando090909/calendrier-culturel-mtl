@@ -112,30 +112,25 @@
    "mode": "connu"
   },
   {
-   "k": "social",
+   "k": "danse",
    "e": {
+    "titre": "Danses d'hiver – Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
+    "lieu": "Tangente",
+    "discipline": "danse",
+    "url": "https://tangentedanse.ca/en/event/alexandre-morin-jessica-muszynski/",
+    "resume": "Soirée de danse contemporaine réunissant plusieurs chorégraphes, présentée par l'École de danse contemporaine de Montréal.",
+    "resume_en": "Contemporary dance evening featuring several choreographers, presented by the École de danse contemporaine de Montréal.",
     "date": "2026-12-11",
-    "heure": "18:30",
-    "discipline": "social",
-    "titre": "Slow Dating Montréal #247 (Anglo - Hetero 30-45)",
-    "lieu": "Espace Together",
-    "url": "https://luma.com/slow-dating-247",
+    "heure": "19:00",
     "complet": false,
     "jeunePublic": false,
     "source": "salles",
-    "prix": "34.49 $",
-    "billets": "https://luma.com/slow-dating-247",
-    "confirmations": 1,
-    "affiche": {
-     "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5d/536628c6-b2a8-4c1f-ab67-25accf2102a1.png",
-     "credit": "luma.com",
-     "lien": "https://luma.com/slow-dating-247"
-    },
-    "ics": "2026-12-11-slow-dating-montreal-247-anglo-hetero-30-45-0fc739"
+    "image": "https://ccmtl.ca/affiches/danses-d-hiver-edcm.jpg",
+    "prix": "25 $"
    },
-   "accroche": "Tente le slow dating en tête-à-tête, pour anglophones hétéros de 30 à 45 ans.",
-   "accroche_en": "Try slow dating face-to-face, for straight anglophones aged 30 to 45.",
-   "mode": "connu"
+   "accroche": "Les élèves de 2e année de l'École de danse contemporaine de Montréal dans des chorégraphies d'Alexandre Morin et Jessica Muszynski.",
+   "accroche_en": "Second-year students of the École de danse contemporaine de Montréal in choreographies by Alexandre Morin and Jessica Muszynski.",
+   "mode": "découverte"
   },
   {
    "k": "musique",
@@ -482,19 +477,8 @@
     "compte": "oussaoui",
     "sur": false,
     "source": "https://www.instagram.com/oussaoui/",
-    "qui": "Oussama Fares"
-   }
-  },
-  "social": {
-   "salle": {
-    "compte": "thetogether.club",
-    "sur": true,
-    "source": "https://luma.com/slow-dating-247"
-   },
-   "artiste": {
-    "compte": "espacetogether",
-    "sur": false,
-    "source": "https://luma.com/slow-dating-247"
+    "qui": "Oussama Fares",
+    "confirme": true
    }
   },
   "theatre": {
@@ -528,6 +512,19 @@
    "ajouts": [
     "lasalarossa"
    ]
+  },
+  "danse": {
+   "salle": {
+    "compte": "tangentedanse",
+    "sur": true,
+    "source": "https://tangentedanse.ca/en/event/alexandre-morin-jessica-muszynski/"
+   },
+   "artiste": {
+    "compte": "edcmtl",
+    "sur": true,
+    "source": "https://edcm.ca/en/school/about-us",
+    "qui": "École de danse contemporaine de Montréal"
+   }
   }
  },
  "createurs": {
@@ -567,15 +564,6 @@
    ],
    "source": "https://lebordel.ca/spectacles/oussama-fares/"
   },
-  "social": {
-   "liste": [
-    {
-     "nom": "Together Club",
-     "role": "organisateur (présentateur de l'événement)"
-    }
-   ],
-   "source": "https://luma.com/montreal"
-  },
   "theatre": {
    "liste": [
     {
@@ -601,6 +589,35 @@
     }
    ],
    "source": "https://panm360.com/en/?p=140083"
+  },
+  "danse": {
+   "liste": [
+    {
+     "nom": "Alexandre Morin",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Jessica Muszynski",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Jean-François Gilède",
+     "role": "extrait en ouverture (diplômé de l'EDCM)"
+    },
+    {
+     "nom": "Mathilde Heuzé",
+     "role": "extrait en ouverture (diplômée de l'EDCM)"
+    },
+    {
+     "nom": "Lisa Davies",
+     "role": "direction artistique"
+    },
+    {
+     "nom": "20 interprètes, élèves de 2e année",
+     "role": "danse"
+    }
+   ],
+   "source": "https://tangentedanse.ca/en/event/alexandre-morin-jessica-muszynski/"
   }
  },
  "_statut": "ok",
