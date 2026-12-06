@@ -138,30 +138,39 @@
    "mode": "connu"
   },
   {
-   "k": "cinema",
+   "k": "musique",
    "e": {
     "date": "2026-12-12",
-    "heure": "12:30",
-    "discipline": "cinema",
-    "titre": "La meilleure façon, c’est par accident — séance",
-    "lieu": "Cinéma Public",
-    "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-12-1230",
+    "heure": "20:00",
+    "discipline": "musique",
+    "titre": "PONTEIX",
+    "lieu": "Le Verre Bouteille",
+    "url": "https://sorstu.ca/artiste/ponteix/",
     "complet": false,
     "jeunePublic": false,
-    "source": "salles",
-    "prix": "12 $",
-    "billets": "https://cinemapublic.ticketacces.net/fr/organisation/achat/index.cfm?RepresentationID=94880",
+    "source": "sorstu",
+    "resume": "Concert indie du groupe PONTEIX à la salle Verre Bouteille.",
     "confirmations": 1,
-    "affiche": {
-     "url": "https://cinemapublic.ca/wp-content/uploads/2026/09/meilleure_facon_02.jpeg",
-     "credit": "cinemapublic.ca",
-     "lien": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-12-1230"
-    },
-    "ics": "2026-12-12-la-meilleure-facon-cest-par-accident-seance-94a00e"
+    "style": "rock",
+    "liens": [
+     {
+      "type": "soundcloud",
+      "url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A455850024&color=%23944255&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+      "source": "page"
+     },
+     {
+      "type": "spotify",
+      "url": "https://open.spotify.com/artist/1v0LRrF0AKvsTKrzNqVTEl",
+      "source": "musicbrainz",
+      "nom": "Ponteix"
+     }
+    ],
+    "resume_en": "Indie concert by the band PONTEIX at Salle Verre Bouteille.",
+    "ics": "2026-12-12-ponteix-cd673e"
    },
-   "accroche": "Un documentaire où une cinéaste fouille ses archives vidéo pour retrouver son père adoptif disparu.",
-   "accroche_en": "A documentary in which a filmmaker searches her video archives for her late adoptive father.",
-   "mode": "connu"
+   "accroche": "Un concert rock indie du groupe PONTEIX.",
+   "accroche_en": "An indie rock show by the band PONTEIX.",
+   "mode": "découverte"
   },
   {
    "k": "theatre",
@@ -480,13 +489,6 @@
     "source": "https://luma.com/slow-dating-247"
    }
   },
-  "cinema": {
-   "salle": {
-    "compte": "cinemapublicmtl",
-    "sur": true,
-    "source": "https://cinemapublic.ca/"
-   }
-  },
   "theatre": {
    "salle": {
     "compte": "theatre4sous",
@@ -499,7 +501,8 @@
     "source": "https://www.instagram.com/evelynerompre/",
     "qui": "Évelyne Rompré"
    }
-  }
+  },
+  "musique": {}
  },
  "createurs": {
   "expo": {
@@ -546,39 +549,6 @@
     }
    ],
    "source": "https://luma.com/montreal"
-  },
-  "cinema": {
-   "liste": [
-    {
-     "nom": "Noémie D. Leclerc",
-     "role": "réalisation, scénario"
-    },
-    {
-     "nom": "Hubert Lenoir",
-     "role": "musique originale"
-    },
-    {
-     "nom": "Marcel Leclerc",
-     "role": "distribution"
-    },
-    {
-     "nom": "Annie Leclerc",
-     "role": "distribution"
-    },
-    {
-     "nom": "Carole Méthot",
-     "role": "distribution"
-    },
-    {
-     "nom": "Antoine Bégin",
-     "role": "distribution"
-    },
-    {
-     "nom": "Maxence Girard",
-     "role": "distribution"
-    }
-   ],
-   "source": "https://www.cinemaletapisrouge.com/film/la-meilleure-fa%C3%A7on-cest-par-accident"
   },
   "theatre": {
    "liste": [
