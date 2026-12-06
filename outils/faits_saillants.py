@@ -67,8 +67,9 @@ def nom_de_base(titre: str) -> str:
     return _p(titre)[:40]
 
 
-# (5 déc. 2026, Alexandre) salles d'un même complexe, présentées ensemble comme salle de la semaine
-GROUPES_SALLES = {l: "Casa + Sala + Sott" for l in ("Casa del Popolo", "La Sala Rossa", "La Sotterenea", "Casa + Sala + Sott")}
+# Salles présentées ensemble comme salle de la semaine (aucune : Alexandre préfère une seule salle d'un complexe,
+# 5 déc. 2026 ; les noms groupés comme « Casa + Sala + Sott » sont écartés)
+GROUPES_SALLES: dict[str, str] = {}
 
 
 def _soirees(es: list, lieu: str) -> list:
