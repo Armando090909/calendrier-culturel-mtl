@@ -701,12 +701,46 @@ def pages_programmation(html: str, url: str, debut: date, n: int = 3) -> list[st
     return [l for l, _ in sorted(notes.items(), key=lambda kv: -kv[1])][:n]
 
 
+def pages_du_plan(cfg: dict) -> list[str]:
+    """(5 déc. 2026) « plan_du_site: motif » : les pages d'événements les plus récentes du plan du site (sitemap) dont
+    l'adresse du plan contient le motif (ex. « mec-events » pour Modern Events Calendar). Pour les calendriers en
+    JavaScript qui n'affichent que quelques soirées (Quai des Brumes : 7 sur une trentaine)."""
+    motif, n = cfg["plan_du_site"], int(cfg.get("max_plan", 40))
+    p = urlparse(cfg["url"])
+    racine = f"{p.scheme}://{p.netloc}/"
+    try:
+        robots = telecharger(racine + "robots.txt", "text/plain").text
+    except Exception:
+        robots = ""
+    index = re.findall(r"(?im)^sitemap:\s*(\S+)", robots) or [racine + "wp-sitemap.xml"]
+    plans = []
+    for x in index:
+        try:
+            plans += re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", telecharger(x, "application/xml").text)
+        except Exception:
+            continue
+    urls = []
+    for x in [x for x in plans if motif in x]:  # les plans d'un même type sont dans l'ordre : le dernier est le plus récent
+        try:
+            urls += re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", telecharger(x, "application/xml").text)
+        except Exception:
+            continue
+    return urls[-n:][::-1]
+
+
 def page_ia(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
     if not ia.disponible():
         print("  (sautée : pas de clé ANTHROPIC_API_KEY)")
         return [], []
     evs, series = [], []
     pages = list(urls_modele(cfg, debut, fin))
+    if cfg.get("plan_du_site"):
+        try:
+            du_plan = [u for u in pages_du_plan(cfg) if u not in pages]
+            pages += du_plan
+            DIAG.append(f"plan du site : {len(du_plan)} pages d'événements ajoutées")
+        except Exception as exc:
+            DIAG.append(f"plan du site illisible : {str(exc)[:80]}")
     vues, suivis = set(pages), set()
     premiere = {}  # html de la première page lue : son menu sert à élargir la recherche si la récolte est mince
     for url in pages:
