@@ -1744,9 +1744,16 @@ def main() -> int:
 
     # (5 déc. 2026, Alexandre : doublons anglais-français) la Place des Arts publie chaque spectacle en français et en
     # anglais (« The Nutcracker » = « Casse-Noisette », « Handel's Messiah ») : la page française suffit
-    def _anglais_pda(x):
+    # (6 déc. 2026) seulement quand la version française est là, même salle, même jour, même heure : la Place des Arts
+    # donne parfois SEULEMENT la page anglaise (O Christmas Tea, Broue…) ; 40 spectacles avaient disparu le 6 déc.
+    def _en_pda(x):
         u = urlparse(x.get("url") or "")
         return u.netloc.endswith("placedesarts.com") and u.path.startswith("/en/")
+    _fr_pda = {(x.get("lieu"), x.get("date") or x.get("debut"), x.get("heure")) for x in events + expos
+               if not _en_pda(x) and "placedesarts.com" in (x.get("url") or "")}
+
+    def _anglais_pda(x):
+        return _en_pda(x) and (x.get("lieu"), x.get("date") or x.get("debut"), x.get("heure")) in _fr_pda
     n_en = sum(1 for x in events + expos if _anglais_pda(x))
     for x in [x for x in events + expos if _anglais_pda(x)]:
         rejeter("page anglaise de la Place des Arts (la page française est lue)", x, x.get("url", ""))
