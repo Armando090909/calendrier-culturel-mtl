@@ -166,7 +166,8 @@
      }
     ],
     "resume_en": "Indie concert by the band PONTEIX at Salle Verre Bouteille.",
-    "ics": "2026-12-12-ponteix-cd673e"
+    "ics": "2026-12-12-ponteix-cd673e",
+    "image": "affiches/ponteix.jpg"
    },
    "accroche": "Un concert rock indie du groupe PONTEIX.",
    "accroche_en": "An indie rock show by the band PONTEIX.",
@@ -502,7 +503,14 @@
     "qui": "Évelyne Rompré"
    }
   },
-  "musique": {}
+  "musique": {
+   "artiste": {
+    "compte": "_ponteix_",
+    "sur": true,
+    "source": "https://ponteix.bandcamp.com/",
+    "qui": "PONTEIX (Mario Lepage)"
+   }
+  }
  },
  "createurs": {
   "expo": {
@@ -562,6 +570,15 @@
     }
    ],
    "source": "https://quatsous.com/programmation/saison-2026-2027/tout-ca"
+  },
+  "musique": {
+   "liste": [
+    {
+     "nom": "Mario Lepage (PONTEIX)",
+     "role": "auteur-compositeur-interprète"
+    }
+   ],
+   "source": "https://panm360.com/en/?p=140083"
   }
  },
  "_statut": "ok",
