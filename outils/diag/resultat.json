@@ -1,432 +1,529 @@
 {
- "https://quaidesbrumes.ca/robots.txt": {
-  "statut": 200,
-  "simple_images": {
-   "og": null,
-   "img": [],
-   "iframes": [],
-   "calendriers": []
-  },
-  "simple": {
-   "taille": 115,
-   "texte": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nSitemap: https://quaidesbrumes.ca/wp-sitemap.xml",
-   "courriels": [],
-   "contact": [],
-   "jsonld": [],
-   "heures": [],
-   "liens": [],
-   "menu": []
-  },
-  "navigateur_images": {
-   "og": null,
-   "img": [],
-   "iframes": [],
-   "calendriers": []
-  },
-  "navigateur": {
-   "taille": 115,
-   "texte": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nSitemap: https://quaidesbrumes.ca/wp-sitemap.xml",
-   "courriels": [],
-   "contact": [],
-   "jsonld": [],
-   "heures": [],
-   "liens": [],
-   "menu": []
-  }
- },
- "https://quaidesbrumes.ca/sitemap_index.xml": {
-  "statut": 404,
-  "octets": 63271,
-  "fichier": "sitemap_index.xml"
- },
- "https://quaidesbrumes.ca/wp-sitemap.xml": {
-  "statut": 200,
-  "octets": 813,
-  "fichier": "wp-sitemap.xml"
- },
- "https://quaidesbrumes.ca/sitemap.xml": {
-  "statut": 200,
-  "octets": 813,
-  "fichier": "sitemap.xml"
- },
- "https://quaidesbrumes.ca/calendrier/": {
+ "https://www.bistroajojo.com/livemusic": {
   "appels": [
    {
-    "url": "https://quaidesbrumes.ca/calendrier/",
+    "url": "https://www.bistroajojo.com/livemusic",
     "type": "document",
     "statut": 200,
     "debut": ""
    },
    {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/js/events.js?ver=6.5.1",
+    "url": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
     "type": "script",
     "statut": 200,
     "debut": ""
    },
    {
-    "url": "https://quaidesbrumes.ca/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "url": "https://www.bistroajojo.com/_api/v1/access-tokens",
+    "type": "fetch",
+    "statut": 200,
+    "debut": "{\"hs\":1019417926,\"visitorId\":\"e67c0ed4-05ca-4f8b-bb63-48718455198b\",\"svSession\":\"04f05cb7c51ffd8c7e009dd31e9447f6ed799925e98485344dbbce2edd28719fbb2ee613a4384cc744de84400d43d2ed1e60994d53964e647acf431e4f798bcd67260017a5ff896e2a74a3831912aa7a914b602fa507b7aabab23cf20860ec671674b0ebe2cdd58c0fd4a7f7674c418a8da22338d2da8b9d8a0e2a41b33f9baf0b62ede275252baa5570fd5e6de47c11\",\"ctToken\":\"ZXN2V0RzemM0LUREbGlFenBRQlNxRXdSbW12bHV2eENhSV9GTW1EaUpnSXx7InVzZXJBZ2VudCI6Ik1vemlsbGEvNS4wIChjb21wYXRpYmxlOyBDYWxlbmRyaWVyQ3VsdHVyZWxNVEwvMS4wOyAraHR0cHM6Ly9jY210bC5jYTsgcHJvamV0IGLDqW7DqXZvbGUgc2FucyBidXQgbHVjcmF0aW"
+   },
+   {
+    "url": "https://browser.sentry-cdn.com/7.120.3/bundle.tracing.es5.min.js",
     "type": "script",
     "statut": 200,
     "debut": ""
    },
    {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/sticky-header-effects-for-elementor/assets/js/she-header.js?ver=2.2.3",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/js/frontend.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/js/mec-general-calendar.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/js/jquery.typewatch.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/featherlight/featherlight.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltip.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/colorbrightness/colorbrightness.min.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/lity/lity.min.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.4.2",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.5",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.0.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/owl-carousel/owl.carousel.min.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/select2/select2.full.min.js?ver=6.5.1",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.5",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.5",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.4.2",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor-pro/assets/js/preloaded-elements-handlers.min.js?ver=3.4.2",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.5",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/chunks/section-stretched-section.min.js?ver=4.3.5",
-    "type": "script",
-    "statut": 200,
-    "debut": ""
-   },
-   {
-    "url": "https://quaidesbrumes.ca/cdn-cgi/rum?",
+    "url": "https://www.bistroajojo.com/_api/tag-manager/api/v1/tags/sites/c717c9c1-6a3e-4e4b-9af5-2995d9e719ed?wixSite=false&htmlsiteId=4fb5e932-31df-48a0-9ec9-661234c9f41a&language=fr",
     "type": "xhr",
+    "statut": 200,
+    "debut": "{\"tags\":[{\"id\":\"5d6b2dbd-51fa-48aa-95ca-4ed450d1f7a5\",\"name\":\"appMarketEmbed\",\"content\":\"<script type=\\\"module\\\" accesstoken=\\\"true\\\" crossorigin=\\\"\\\" src=\\\"https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js\\\"></script>\\n<script type=\\\"module\\\" crossorigin=\\\"\\\" src=\\\"https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js\\\"></script>\\n<link rel=\\\"modulepreload\\\" crossorigin=\\\"\\\" href=\\\"https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext"
+   },
+   {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "fetch",
     "statut": 204,
     "debut": ""
    },
    {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.5",
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "fetch",
+    "statut": 204,
+    "debut": ""
+   },
+   {
+    "url": "https://plugin.eventscalendar.co/widget.html?pageId=i4bej&compId=comp-lw7ztuwi2&viewerCompId=comp-lw7ztuwi2&siteRevision=151&viewMode=site&deviceType=desktop&locale=fr&tz=America%2FToronto&regionalLanguage=fr&width=979&height=564&instance=xi3dZWCiOWIIz62qADkKMjqwRgwbyO6zMSdT51FZ_4A.eyJpbnN0YW5jZUlkIjoiMTNkN2M2ODQtNzdhYi0wMWI1LTBmZDgtYTNkMjVmZjA3Yjc5IiwiYXBwRGVmSWQiOiIxMzNiYjExZS1iM2RiLTdlM2ItNDliY",
+    "type": "document",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/npm/js-md5@0.7.2/src/md5.min.js",
     "type": "script",
     "statut": 200,
     "debut": ""
    },
    {
-    "url": "https://quaidesbrumes.ca/wp-content/plugins/elementor/assets/js/chunks/text-editor.min.js?ver=4.3.5",
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/fingerprintjs2/2.1.5/fingerprint2.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://panorama.wixapps.net/api/v1/bulklog",
+    "type": "fetch",
+    "statut": 204,
+    "debut": ""
+   },
+   {
+    "url": "https://dist.eventscalendar.co/embed.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://inffuse.eventscalendar.co/js/v0.1/calendar/data?exclude=events&_referrer=https%3A%2F%2Fwww.bistroajojo.com%2F",
+    "type": "fetch",
+    "statut": 200,
+    "debut": "{\"platform\": \"wix\", \"server\": \"https://inffuse.eventscalendar.co\", \"alias\": null, \"app\": {\"data\": {}, \"meta\": {\"id\": \"calendar\"}}, \"demo_mode\": false, \"view_mode\": \"site\", \"billing_service\": \"\", \"editing\": false, \"wix\": {\"compId\": \"comp-lw7ztuwi2\", \"load_sdk\": false, \"load_ui\": false, \"demo_mode\": false}, \"quotas\": {}, \"site\": {\"meta\": {\"id\": \"13d7c684-77ab-01b5-0fd8-a3d25ff07b79\", \"created\": 1429829681000, \"platform\": \"wix\", \"key_name\": \"13d7c684-77ab-01b5-0fd8-a3d25ff07b79\", \"user_id\": \"user_Jo3psNeRIZvm4nFJQQYHF\", \"plan\": \"premium\", \"plan_override\": null, \"domain\": \"http://bistroajojomontre"
+   },
+   {
+    "url": "https://inffuse.eventscalendar.co/api/v0.1/projects/proj_Kc954zP3E3CGX5voTxxTD/data/public/events?user=user_Jo3psNeRIZvm4nFJQQYHF&app=calendar",
+    "type": "fetch",
+    "statut": 200,
+    "debut": "{\"result\": true, \"value\": [{\"endHour\": 3, \"allday\": false, \"end\": \"1438819200000\", \"description\": \"Trio Blues / Rock\", \"title\": \"FREDY FREEDOM\", \"dateonly\": false, \"endMinutes\": 0, \"start\": \"1438732800000\", \"startMinutes\": 30, \"startHour\": 22}, {\"endHour\": 3, \"allday\": false, \"end\": \"1438905600000\", \"description\": \"Full Band Blues / Funk / Rock\", \"title\": \"KENNY DUPREE\", \"dateonly\": false, \"endMinutes\": 0, \"start\": \"1438819200000\", \"startMinutes\": 30, \"startHour\": 22}, {\"endHour\": 3, \"allday\": false, \"end\": \"1438992000000\", \"description\": \"Full band Blues / Funk / Rock\", \"title\": \"WANG DANG DO"
+   },
+   {
+    "url": "https://inffuse.eventscalendar.co/api/v0.1/analytics/track",
+    "type": "fetch",
+    "statut": 200,
+    "debut": "{\"result\": true}"
+   }
+  ]
+ },
+ "http://www.hurleysirishpub.com/": {
+  "statut": 200,
+  "simple_images": {
+   "og": "https://www.hurleysirishpub.com/wp-content/uploads/2024/12/Hulreys-logo-2.png",
+   "img": [
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/12/Hulreys-logo-2.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group-1.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group2.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/3.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/4.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/5.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/6.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-grou2p.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group-2.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Rectangle.png?x26492 | "
+   ],
+   "iframes": [
+    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2796.6574247076405!2d-73.5759238!3d45.4968429!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc91a69e33c2f6",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18926.878588292915!2d-73.646235778634!3d45.46636777045083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13."
+   ],
+   "calendriers": []
+  },
+  "simple": {
+   "taille": 2721,
+   "texte": "Hurley's Irish Pub | Live Music Downtown Montreal\nHurley’s Irish Pub\n“Hurley’s is easily my favourite pub in the world outside of home.” -Alan Doyle, Great Big Sea\nFood\nmore than pub fare\nDrinks\non tap or full bar\nBookings\ngreat group outings\nEntertainment\nlive music 7 days a week\nSports\nsports room upstairs\nBaptiste Gilistro \nThere’s a real warm atmosphere here. Something I haven’t felt since confinement. And the authenticity, from the decor to the Irish music, really shines through. I highly recommend. \nMatthew Brian\nProbably the best pub in Montreal PERIOD. If you’re looking for a pint of Guiness Hurley’s has the best because they sell the most Guiness in Montreal. This requires them to bring in fresh kegs every day. Now go have a pint and experience what heaven on earth feels like.\nRozanne DH\nWe came in without reservation, got a beautiful place to sit. The service was 10/10. The prices were reasonable. And the drinks and snacks were good as well. I recommend this place and will come back again for sure.\nFollow us on Instagram\nCountdown to St. Patrick’s Day\nDay(s)\n:\nHour(s)\n:\nMinute(s)\n:\nSecond(s)\nWhat’s on tap?\nWe have a long list of Irish beer, and many others from other parts of the world. See our drink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week. We like to keep it simple.\nDo you serve food?\nYes! Whether you want to try our pub classics like our beef stew, french onion soup, or fish and chips, grab a quick bite before a Habs game, or catch our biweekly specials before they run out, we’re here for you, from 11 am to 11 pm everyday.\nWhich nights do you have live music?\nWe have live music every night we are open, 7/7. See above about keeping it simple!\nHow big is Hurley's?\nWe have multiple floors and bars. In one room you’ll find a band (or sometimes two), in other rooms find lots of quiet corners to chat, or a big table to sit around with friends and enjoy a meal. And don’t forget the sports room – perfect for watching Habs games. And the courtyard, and….\nHow do I schedule a private event?\nPlease \nuse the form on this site <https://www.hurleysirishpub.com/?page_id=1218>\n or call us. If you call, note that we are not always able to answer the phone, especially during busy hours (lunches and evenings).\nAre minors ever allowed?\nBy law, children are not allowed in bars and pubs in Montreal. However, children with their parents or guardian are allowed on the front terrace until 8:00.\nWhere are you located?\nWe are located on 1225 Crescent St, Montreal, in the heart of the city. Easy to find, hard to leave!\nHow can you tell an Irishman is having a good time? \nBecause he’s Dublin over with laughter! Which you will be too if you hang out with us.",
+   "courriels": [],
+   "contact": [
+    "https://www.hurleysirishpub.com/contact/"
+   ],
+   "jsonld": [
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"name\":\"Hurley's Irish Pub | Live Music Downtown Montreal\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#website\"},\"about\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\"},\"datePublished\":\"2024-08-16T19:34:57+00:00\",\"dateModified\":\"2026-10-19T20:53:43+00:00\",\"description\":\"Find everything you need to know about Hurley’s Irish Pub in Montreal – live music, great drinks, events, and authentic Irish hospitality.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.hurleysirishpub.com\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#website\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"name\":\"Hurleys Irish Pub\",\"description\":\"Irish pub\",\"publisher\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.hurleysirishpub.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\",\"name\":\"Hurleys Irish Pub\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/wp-content\\/uploads\\/2024\\/12\\/Hulreys-logo-2.png\",\"contentUrl\":\"https:\\/\\/www.hurleysirishpub.com\\/wp-content\\/uploads\\/2024\\/12\\/Hulreys-logo-2.png\",\"width\":769,\"height\":760,\"caption\":\"Hurleys Irish Pub\"},\"image\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.instagram.com\\/shawn.swick\\/\"]}]}"
+   ],
+   "heures": [
+    " our drink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week",
+    "ink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week. We l",
+    "ekly specials before they run out, we’re here for you, from 11 am to 11 pm everyday.\n",
+    "ials before they run out, we’re here for you, from 11 am to 11 pm everyday.\nWhich nig",
+    " parents or guardian are allowed on the front terrace until 8:00.\nWhere are you loca"
+   ],
+   "liens": [
+    "https://www.hurleysirishpub.com/event-directory/",
+    "https://www.hurleysirishpub.com/events/?ical=1",
+    "https://www.hurleysirishpub.com/wp-json/tribe/events/v1/"
+   ],
+   "menu": [
+    "Events → https://www.hurleysirishpub.com/event-directory/",
+    "Book your event → https://www.hurleysirishpub.com/reservations/"
+   ]
+  },
+  "navigateur_images": {
+   "og": "https://www.hurleysirishpub.com/wp-content/uploads/2024/12/Hulreys-logo-2.png",
+   "img": [
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/12/Hulreys-logo-2.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/1080_x_3900_px_E-Newsletter_UX_Layout.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group-1.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group2.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/3.png?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/4.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/5.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/6.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-grou2p.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Mask-group-2.jpg?x26492 | ",
+    "https://www.hurleysirishpub.com/wp-content/uploads/2024/08/Rectangle.png?x26492 | ",
+    " | en",
+    " | fr",
+    "/wp-content/plugins/gtranslate/flags/svg/en-ca.svg | en",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2018%2018%22%3E%3Cpath%20fill%3D%22%23666%22%20d%3D%22M0%2 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2018%2018%22%3E%3Cpath%20fill%3D%22%23333%22%20d%3D%22M0%2 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2018%2018%22%3E%3Cpath%20fill%3D%22%23111%22%20d%3D%22M0%2 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | ",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%23 | "
+   ],
+   "iframes": [
+    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2796.6574247076405!2d-73.5759238!3d45.4968429!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc91a69e33c2f6",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18926.878588292915!2d-73.646235778634!3d45.46636777045083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "calendriers": []
+  },
+  "navigateur": {
+   "taille": 4185,
+   "texte": "Hurley's Irish Pub | Live Music Downtown Montreal\nHurley’s Irish Pub\n“Hurley’s is easily my favourite pub in the world outside of home.” -Alan Doyle, Great Big Sea\nFood\nmore than pub fare\nDrinks\non tap or full bar\nBookings\ngreat group outings\nEntertainment\nlive music 7 days a week\nSports\nsports room upstairs\nBaptiste Gilistro \nThere’s a real warm atmosphere here. Something I haven’t felt since confinement. And the authenticity, from the decor to the Irish music, really shines through. I highly recommend. \nMatthew Brian\nProbably the best pub in Montreal PERIOD. If you’re looking for a pint of Guiness Hurley’s has the best because they sell the most Guiness in Montreal. This requires them to bring in fresh kegs every day. Now go have a pint and experience what heaven on earth feels like.\nRozanne DH\nWe came in without reservation, got a beautiful place to sit. The service was 10/10. The prices were reasonable. And the drinks and snacks were good as well. I recommend this place and will come back again for sure.\nFollow us on Instagram\nCountdown to St. Patrick’s Day\n100\nDay(s)\n:\n20\nHour(s)\n:\n13\nMinute(s)\n:\n21\nSecond(s)\nWhat’s on tap?\nWe have a long list of Irish beer, and many others from other parts of the world. See our drink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week. We like to keep it simple.\nDo you serve food?\nYes! Whether you want to try our pub classics like our beef stew, french onion soup, or fish and chips, grab a quick bite before a Habs game, or catch our biweekly specials before they run out, we’re here for you, from 11 am to 11 pm everyday.\nWhich nights do you have live music?\nWe have live music every night we are open, 7/7. See above about keeping it simple!\nHow big is Hurley's?\nWe have multiple floors and bars. In one room you’ll find a band (or sometimes two), in other rooms find lots of quiet corners to chat, or a big table to sit around with friends and enjoy a meal. And don’t forget the sports room – perfect for watching Habs games. And the courtyard, and….\nHow do I schedule a private event?\nPlease \nuse the form on this site <https://www.hurleysirishpub.com/?page_id=1218>\n or call us. If you call, note that we are not always able to answer the phone, especially during busy hours (lunches and evenings).\nAre minors ever allowed?\nBy law, children are not allowed in bars and pubs in Montreal. However, children with their parents or guardian are allowed on the front terrace until 8:00.\nWhere are you located?\nWe are located on 1225 Crescent St, Montreal, in the heart of the city. Easy to find, hard to leave!\nHow can you tell an Irishman is having a good time? \nBecause he’s Dublin over with laughter! Which you will be too if you hang out with us.\nEnglish <http://www.hurleysirishpub.com/>\nFrench <http://www.hurleysirishpub.com/>\nen\nKeystroke\nAction\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n100 m \nClick to toggle between metric and imperial units\nTerms <https://www.google.com/intl/en_CA/help/terms_maps.html>\nReport a map error <https://www.google.com/maps/@45.4968805,-73.5747597,16z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3>\nBESbswy\nBESbswy\nKeystroke\nAction\n←\nMove left\n→\nMove right\n↑\nMove up\n↓\nMove down\n+\nZoom in\n-\nZoom out\nHome\nJump left by 75%\nEnd\nJump right by 75%\nPage Up\nJump up by 75%\nPage Down\nJump down by 75%\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nSorry, we have no imagery here.\nMap Data\nMap data ©2026 Google\nMap data ©2026 Google\n1 km \nClick to toggle between metric and imperial units\nTerms <https://www.google.com/intl/en_CA/help/terms_maps.html>\nReport a map error <https://www.google.com/maps/@45.4556115,-73.7542119,13z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3>\nBESbswy\nBESbswy",
+   "courriels": [],
+   "contact": [
+    "https://www.hurleysirishpub.com/contact/"
+   ],
+   "jsonld": [
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"name\":\"Hurley's Irish Pub | Live Music Downtown Montreal\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#website\"},\"about\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\"},\"datePublished\":\"2024-08-16T19:34:57+00:00\",\"dateModified\":\"2026-10-19T20:53:43+00:00\",\"description\":\"Find everything you need to know about Hurley’s Irish Pub in Montreal – live music, great drinks, events, and authentic Irish hospitality.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.hurleysirishpub.com\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#website\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"name\":\"Hurleys Irish Pub\",\"description\":\"Irish pub\",\"publisher\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.hurleysirishpub.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#organization\",\"name\":\"Hurleys Irish Pub\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.hurleysirishpub.com\\/wp-content\\/uploads\\/2024\\/12\\/Hulreys-logo-2.png\",\"contentUrl\":\"https:\\/\\/www.hurleysirishpub.com\\/wp-content\\/uploads\\/2024\\/12\\/Hulreys-logo-2.png\",\"width\":769,\"height\":760,\"caption\":\"Hurleys Irish Pub\"},\"image\":{\"@id\":\"https:\\/\\/www.hurleysirishpub.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.instagram.com\\/shawn.swick\\/\"]}]}"
+   ],
+   "heures": [
+    " our drink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week",
+    "ink list for details!\nWhen are you open?\nWe are open 11am – 3am 7 days a week. We l",
+    "ekly specials before they run out, we’re here for you, from 11 am to 11 pm everyday.\n",
+    "ials before they run out, we’re here for you, from 11 am to 11 pm everyday.\nWhich nig",
+    " parents or guardian are allowed on the front terrace until 8:00.\nWhere are you loca"
+   ],
+   "liens": [
+    "https://www.hurleysirishpub.com/event-directory/",
+    "https://www.hurleysirishpub.com/events/?ical=1",
+    "https://www.hurleysirishpub.com/wp-content/plugins/events-calendar-modules-for-divi/assets/css/ecmdicons.min.css?x26492",
+    "https://www.hurleysirishpub.com/wp-content/plugins/events-calendar-modules-for-divi/styles/style.min.css?x26492",
+    "https://www.hurleysirishpub.com/wp-json/tribe/events/v1/"
+   ],
+   "menu": [
+    "Events → https://www.hurleysirishpub.com/event-directory/",
+    "Events → https://www.hurleysirishpub.com/event-directory/",
+    "Book your event → https://www.hurleysirishpub.com/reservations/"
+   ]
+  }
+ },
+ "https://cafecampus.com/": {
+  "appels": [
+   {
+    "url": "https://cafecampus.com/",
+    "type": "document",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://code.jquery.com/jquery-1.11.3.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/player.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.plugin.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/mediaelement-and-player.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.countdown.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.parallax.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/owl.carousel.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/zenscroll.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/modernizr-2.7.1.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery-migrate.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.touchSwipe.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.themepunch.revolution.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/bootstrap.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/hoverIntent-r7.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/superfish-1.7.4.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/main.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/imagesloaded.pkgd.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.themepunch.tools.min.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://cafecampus.com/js/jquery.carouFredSel-6.2.1.js",
+    "type": "script",
+    "statut": 200,
+    "debut": ""
+   },
+   {
+    "url": "https://lepointdevente.com/plugins/cart/js?locale=fr_CA&color=FF0000&scheme=dark",
     "type": "script",
     "statut": 200,
     "debut": ""
    }
   ]
  },
- "https://quaidesbrumes.ca/wp-json/wp/v2/types": {
-  "statut": 200,
-  "extrait": "{\"post\":{\"description\":\"\",\"hierarchical\":false,\"has_archive\":false,\"name\":\"Articles\",\"slug\":\"post\",\"icon\":\"dashicons-admin-post\",\"taxonomies\":[\"category\",\"post_tag\"],\"rest_base\":\"posts\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/types\"}],\"wp:items\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/posts\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}},\"page\":{\"description\":\"\",\"hierarchical\":true,\"has_archive\":false,\"name\":\"Pages\",\"slug\":\"page\",\"icon\":\"dashicons-admin-page\",\"taxonomies\":[],\"rest_base\":\"pages\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/types\"}],\"wp:items\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/pages\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}},\"attachment\":{\"description\":\"\",\"hierarchical\":false,\"has_archive\":false,\"name\":\"Fichier m\\u00e9dia\",\"slug\":\"attachment\",\"icon\":\"dashicons-admin-media\",\"taxonomies\":[],\"rest_base\":\"media\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/types\"}],\"wp:items\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/media\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}},\"nav_menu_item\":{\"description\":\"\",\"hierarchical\":false,\"has_archive\":false,\"name\":\"\\u00c9l\\u00e9ments de menu de navigation\",\"slug\":\"nav_menu_item\",\"icon\":null,\"taxonomies\":[\"nav_menu\"],\"rest_base\":\"menu-items\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/types\"}],\"wp:items\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/menu-items\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}},\"wp_block\":{\"description\":\"\",\"hierarchical\":false,\"has_archive\":false,\"name\":\"Compositions\",\"slug\":\"wp_block\",\"icon\":null,\"taxonomies\":[\"wp_pattern_category\"],\"rest_base\":\"blocks\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/types\"}],\"wp:items\":[{\"href\":\"https:\\/\\/quaidesbrumes.ca\\/wp-json\\/wp\\/v2\\/blocks\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}},\"wp_template\":{\"description\":\"Mod\\u00e8les \\u00e0 "
- },
- "https://quaidesbrumes.ca/wp-json/tribe/events/v1/events?per_page=50": {
-  "statut": 404,
-  "extrait": "{\"code\":\"rest_no_route\",\"message\":\"Aucune route correspondante \\u00e0 l\\u2019URL et \\u00e0 la m\\u00e9thode de requ\\u00eate n\\u2019a \\u00e9t\\u00e9 trouv\\u00e9e.\",\"data\":{\"status\":404}}"
- },
- "https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/": {
+ "https://www.systememtl.com/": {
   "statut": 200,
   "simple_images": {
    "og": null,
    "img": [
-    "https://quaidesbrumes.ca/wp-content/uploads/2021/09/243392585_4928972577130405_7167261563968145259_n.jpeg | ",
-    "https://quaidesbrumes.ca/wp-content/uploads/2019/11/3Logos_commanditaires-1-1024x244.png | "
+    "images/logo-type-c.svg | ",
+    "images/sys-logo-c.svg | ",
+    " | ",
+    "images/te-logo-c.svg | ",
+    "images/me-logo-c.svg | ",
+    "images/modula-c.svg | "
    ],
    "iframes": [],
-   "calendriers": [
-    "ils\">\r\n            <ul>\r\n                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&amp;dates=20211112T160000Z/20211112T160000Z&amp;details=Coup+de+c%C5%93ur+francophone+pr%C3%A9sente+%3A%0D%0A%0D%0APAPILLON+DOUX+%2B+EMBO%2FPHL%C3%89BITE%0D%0AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Meat+Puppets+et+Keanu+Reeves+dans+le+radar+d%E2%80%99influences+assum%C3%A9es%2C+Papillon+Doux+affiche+bien+ses+couleurs.+Le+groupe+rock+montr%C3%A9alais+fabrique+des+chansons+qui+croisent+grunge%2C+folk+et+post-punk+avec+une+attitude+d%C3%A9sinvolte%2C+forte+en+ironie.+Parus+en+2019+sur+Bandcamp%2C+ses+premi%C3%A8res+d%C3%A9mos+laissent+entrevoir+une+approche+musicale+aussi+abrupte+qu%E2%80%99inconvenante.%0D%0A%0D%0ALes+d%C3%A9rapages+sont+contr%C3%B4l%C3%A9s+chez+Embo%2FPhl%C3%A9bite.+M%C3%AAlant+jangle+pop%2C+post+punk+et+indie+rock+%C3%A0+tendance+math%2C+le+groupe+originaire+d%E2%80%99un+sous-sol+de+Laval+faisait+para%C3%AEtre+l%E2%80%99an+dernier+Les+fausses+liaisons%2C+un+premier+album+aussi+bizarre+que+d%C3%A9gourdi+et+astucieux.+Enfin%2C+c%E2%80%99est+l%E2%80%99heure+de+faire+vivre+cet+objet+rocambolesque+sur+sc%C3%A8ne.%0D%0A%0D%0ABILLETS+EN+VENTE+MAINTENANT%0D%0A16%2C82%24+%28taxes+et+frais+inclus%29%0D%0A%0D%0A18+ans+et+%2B%0D%0A%0D%0A%2F%2FVeuillez+noter+qu%E2%80%99une+preuve+de+vaccination+avec+code+QR%2C+%C3%A0+pr%C3%A9senter+sur+votre+t%C3%A9l%C3%A9phone+ou+sur+papier%2C+ainsi+qu%E2%80%99une+pi%C3%A8ce+d%E2%80%99identit%C3%A9+valides+vous+seront+demand%C3%A9es+%C3%A0+la+porte+afin+de+pouvoir+assister+%C3%A0+l%E2%80%99%C3%A9v%C3%A9nement.\" target=\"_blank\">+ Ajouter à mon Agenda Google</a></li>                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://quaidesbrumes.ca/?method=ical&amp;id=972\">+ iCal / Outlook export</a>"
-   ]
+   "calendriers": []
   },
   "simple": {
-   "taille": 3441,
-   "texte": "Papillon doux + Embo/phlébite #CCF21\nAller au contenu <https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/#content>\nDate\n12 Nov 2021\nExpired!\nHeure\n9:00 pm\nTarif\n17,00CAD\nPapillon doux + Embo/phlébite #CCF21\nCoup de cœur francophone présente :\nPAPILLON DOUX + EMBO/PHLÉBITE\nVENDREDI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAvec Meat Puppets et Keanu Reeves dans le radar d’influences assumées, Papillon Doux affiche bien ses couleurs. Le groupe rock montréalais fabrique des chansons qui croisent grunge, folk et post-punk avec une attitude désinvolte, forte en ironie. Parus en 2019 sur Bandcamp, ses premières démos laissent entrevoir une approche musicale aussi abrupte qu’inconvenante.\nLes dérapages sont contrôlés chez Embo/Phlébite. Mêlant jangle pop, post punk et indie rock à tendance math, le groupe originaire d’un sous-sol de Laval faisait paraître l’an dernier Les fausses liaisons, un premier album aussi bizarre que dégourdi et astucieux. Enfin, c’est l’heure de faire vivre cet objet rocambolesque sur scène.\nBILLETS EN VENTE MAINTENANT\n16,82$ (taxes et frais inclus)\n18 ans et +\n//Veuillez noter qu’une preuve de vaccination avec code QR, à présenter sur votre téléphone ou sur papier, ainsi qu’une pièce d’identité valides vous seront demandées à la porte afin de pouvoir assister à l’événement.\nPartagez cet événement\n+ Ajouter à mon Agenda Google <https://calendar.google.com/calendar/render?action=TEMPLATE&text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&dates=20211112T160000Z/20211112T160000Z&details=Coup+de+c%C5%93ur+francophone+pr%C3%A9sente+%3A%0D%0A%0D%0APAPILLON+DOUX+%2B+EMBO%2FPHL%C3%89BITE%0D%0AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Meat+Puppets+et+Keanu+Reeves+dans+le+radar+d%E2%80%99influences+assum%C3%A9es%2C+Papillon+Doux+affiche+bien+ses+couleurs.+Le+groupe+rock+montr%C3%A9alais+fabrique+des+chansons+qui+croisent+grunge%2C+folk+et+post-punk+avec+une+attitude+d%C3%A9sinvolte%2C+forte+en+ironie.+Parus+en+2019+sur+Bandcamp%2C+ses+premi%C3%A8res+d%C3%A9mos+laissent+entrevoir+une+approche+musicale+aussi+abrupte+qu%E2%80%99inconvenante.%0D%0A%0D%0ALes+d%C3%A9rapages+sont+contr%C3%B4l%C3%A9s+chez+Embo%2FPhl%C3%A9bite.+M%C3%AAlant+jangle+pop%2C+post+punk+et+indie+rock+%C3%A0+tendance+math%2C+le+groupe+originaire+d%E2%80%99un+sous-sol+de+Laval+faisait+para%C3%AEtre+l%E2%80%99an+dernier+Les+fausses+liaisons%2C+un+premier+album+aussi+bizarre+que+d%C3%A9gourdi+et+astucieux.+Enfin%2C+c%E2%80%99est+l%E2%80%99heure+de+faire+vivre+cet+objet+rocambolesque+sur+sc%C3%A8ne.%0D%0A%0D%0ABILLETS+EN+VENTE+MAINTENANT%0D%0A16%2C82%24+%28taxes+et+frais+inclus%29%0D%0A%0D%0A18+ans+et+%2B%0D%0A%0D%0A%2F%2FVeuillez+noter+qu%E2%80%99une+preuve+de+vaccination+avec+code+QR%2C+%C3%A0+pr%C3%A9senter+sur+votre+t%C3%A9l%C3%A9phone+ou+sur+papier%2C+ainsi+qu%E2%80%99une+pi%C3%A8ce+d%E2%80%99identit%C3%A9+valides+vous+seront+demand%C3%A9es+%C3%A0+la+porte+afin+de+pouvoir+assister+%C3%A0+l%E2%80%99%C3%A9v%C3%A9nement.>\n+ iCal / Outlook export <https://quaidesbrumes.ca/?method=ical&id=972>\nFacebook-f <https://www.facebook.com/quaidesbrumesmtl/?ref=br_rs>\nInstagram <https://www.instagram.com/quai_des_brumes/>\nSpotify <https://open.spotify.com/user/pk7zuu9fbjse3ru1z6m3o0s43?si=4-kHaKrqSQKyHYbhDEeH8g>\nDesign et conception: \nYannick Duguay / Design web <https://yannickduguaydesignweb.com>\n2026 © Quai des brumes",
+   "taille": 135,
+   "texte": "Système MTL\n✎ BILLETS <https://ra.co/clubs/201918>\n HORAIRE \n{{hour.Day}}\n{{hour.Hours}}\n INFO \n7119 ST. HUBERT\nINFO @ SYSTEMEMTL . COM",
    "courriels": [],
-   "contact": [
-    "https://quaidesbrumes.ca/contact/"
-   ],
-   "jsonld": [
-    "\r\n            {\r\n                \"@context\": \"http://schema.org\",\r\n                \"@type\": \"Event\",\r\n                \"eventStatus\": \"https://schema.org/EventScheduled\",\r\n                \"startDate\": \"2021-11-12\",\r\n                \"endDate\": \"2021-11-12\",\r\n                \"eventAttendanceMode\": \"https://schema.org/OfflineEventAttendanceMode\",\r\n                \"location\":\r\n                {\r\n                    \"@type\": \"Place\",\r\n                                        \"name\": \"\",\r\n                    \"image\": \"\",\r\n                    \"address\": \"\"\r\n                                    },\r\n                \"organizer\":\r\n                {\r\n                    \"@type\": \"Person\",\r\n                    \"name\": \"\",\r\n                    \"url\": \"\"\r\n                },\r\n                \"offers\":\r\n                {\r\n                    \"url\": \"https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/\",\r\n                    \"price\": \"17,00CAD\",\r\n                    \"priceCurrency\": \"CAD\",\r\n                    \"availability\": \"https://schema.org/InStock\",\r\n                    \"validFrom\": \"2021-11-12T00:00\"\r\n                },\r\n                \"performer\": \"\",\r\n                \"description\": \"<div class=\"kvgmc6g5 cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Coup de cœur francophone présente :</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">PAPILLON DOUX + EMBO/PHLÉBITE<br /> VENDREDI 12 NOVEMBRE 2021<br /> QUAI DES BRUMES<br /> PORTES 20H // SPECTACLE 21H</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Avec Meat Puppets et Keanu Reeves dans le radar d’influences assumées, Papillon Doux affiche bien ses couleurs. Le groupe rock montréalais fabrique des chansons qui croisent grunge, folk et post-punk avec une attitude désinvolte, forte en ironie. Parus en 2019 sur Bandcamp, ses premières démos laissent entrevoir une approche musicale aussi abrupte qu’inconvenante.</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Les dérapages sont contrôlés chez Embo/Phlébite. Mêlant jangle pop, post punk et indie rock à tendance math, le groupe originaire d’un sous-sol de Laval faisait paraître l’an dernier Les fausses liaisons, un premier album aussi bizarre que dégourdi et astucieux. Enfin, c’est l’heure de faire vivre cet objet rocambolesque sur scène.</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">BILLETS EN VENTE MAINTENANT<br /> 16,82$ (taxes et frais inclus)</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">18 ans et +</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">//Veuillez noter qu’une preuve de vaccination avec code QR, à présenter sur votre téléphone ou sur papier, ainsi qu’une pièce d’identité valides vous seront demandées à la porte afin de pouvoir assister à l’événement.</div> \",\r\n                \"image\": \"https://quaidesbrumes.ca/wp-content/uploads/2021/09/243392585_4928972577130405_7167261563968145259_n.jpeg\",\r\n                \"name\": \"Papillon doux + Embo/phlébite #CCF21\",\r\n                \"url\": \"https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/\"\r\n            }\r\n            "
-   ],
-   "heures": [
-    "bo-phlebite-ccf21/#content>\nDate\n12 Nov 2021\nExpired!\nHeure\n9:00 pm\nTarif\n17,00CAD\nPapi",
-    "O/PHLÉBITE\nVENDREDI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAv",
-    "DI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAvec Meat Puppets et",
-    "AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21",
-    "+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Mea"
-   ],
-   "liens": [
-    "https://quaidesbrumes.ca/#prochainsevenements",
-    "https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F&#038;format=xml",
-    "https://quaidesbrumes.ca/wp-json/wp/v2/mec-events/972",
-    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F"
-   ],
+   "contact": [],
+   "jsonld": [],
+   "heures": [],
+   "liens": [],
    "menu": [
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    " → https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F",
-    "+ Ajouter à mon Agenda Google → https://calendar.google.com/calendar/render?action=TEMPLATE&text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&dates=20211112T160000Z/20211112T160000Z&details=Coup+de"
+    "✎ BILLETS → https://ra.co/clubs/201918"
    ]
   },
   "navigateur_images": {
    "og": null,
    "img": [
-    "https://quaidesbrumes.ca/wp-content/uploads/2021/09/243392585_4928972577130405_7167261563968145259_n.jpeg | ",
-    "https://quaidesbrumes.ca/wp-content/uploads/2019/11/3Logos_commanditaires-1-1024x244.png | "
+    "images/logo-type-c.svg | ",
+    "images/sys-logo-c.svg | ",
+    "https://i.ibb.co/gnz2QPX/Syteme-Nov-Calendar-8x10.jpg | ",
+    "images/te-logo-c.svg | ",
+    "images/me-logo-c.svg | ",
+    "images/modula-c.svg | "
    ],
    "iframes": [],
-   "calendriers": [
-    "tails\">\n            <ul>\n                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&amp;dates=20211112T160000Z/20211112T160000Z&amp;details=Coup+de+c%C5%93ur+francophone+pr%C3%A9sente+%3A%0D%0A%0D%0APAPILLON+DOUX+%2B+EMBO%2FPHL%C3%89BITE%0D%0AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Meat+Puppets+et+Keanu+Reeves+dans+le+radar+d%E2%80%99influences+assum%C3%A9es%2C+Papillon+Doux+affiche+bien+ses+couleurs.+Le+groupe+rock+montr%C3%A9alais+fabrique+des+chansons+qui+croisent+grunge%2C+folk+et+post-punk+avec+une+attitude+d%C3%A9sinvolte%2C+forte+en+ironie.+Parus+en+2019+sur+Bandcamp%2C+ses+premi%C3%A8res+d%C3%A9mos+laissent+entrevoir+une+approche+musicale+aussi+abrupte+qu%E2%80%99inconvenante.%0D%0A%0D%0ALes+d%C3%A9rapages+sont+contr%C3%B4l%C3%A9s+chez+Embo%2FPhl%C3%A9bite.+M%C3%AAlant+jangle+pop%2C+post+punk+et+indie+rock+%C3%A0+tendance+math%2C+le+groupe+originaire+d%E2%80%99un+sous-sol+de+Laval+faisait+para%C3%AEtre+l%E2%80%99an+dernier+Les+fausses+liaisons%2C+un+premier+album+aussi+bizarre+que+d%C3%A9gourdi+et+astucieux.+Enfin%2C+c%E2%80%99est+l%E2%80%99heure+de+faire+vivre+cet+objet+rocambolesque+sur+sc%C3%A8ne.%0D%0A%0D%0ABILLETS+EN+VENTE+MAINTENANT%0D%0A16%2C82%24+%28taxes+et+frais+inclus%29%0D%0A%0D%0A18+ans+et+%2B%0D%0A%0D%0A%2F%2FVeuillez+noter+qu%E2%80%99une+preuve+de+vaccination+avec+code+QR%2C+%C3%A0+pr%C3%A9senter+sur+votre+t%C3%A9l%C3%A9phone+ou+sur+papier%2C+ainsi+qu%E2%80%99une+pi%C3%A8ce+d%E2%80%99identit%C3%A9+valides+vous+seront+demand%C3%A9es+%C3%A0+la+porte+afin+de+pouvoir+assister+%C3%A0+l%E2%80%99%C3%A9v%C3%A9nement.\" target=\"_blank\">+ Ajouter à mon Agenda Google</a></li>                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://quaidesbrumes.ca/?method=ical&amp;id=972\">+ iCal / Outlook export</a>"
-   ]
+   "calendriers": []
   },
   "navigateur": {
-   "taille": 3441,
-   "texte": "Papillon doux + Embo/phlébite #CCF21\nAller au contenu <https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/#content>\nDate\n12 Nov 2021\nExpired!\nHeure\n9:00 pm\nTarif\n17,00CAD\nPapillon doux + Embo/phlébite #CCF21\nCoup de cœur francophone présente :\nPAPILLON DOUX + EMBO/PHLÉBITE\nVENDREDI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAvec Meat Puppets et Keanu Reeves dans le radar d’influences assumées, Papillon Doux affiche bien ses couleurs. Le groupe rock montréalais fabrique des chansons qui croisent grunge, folk et post-punk avec une attitude désinvolte, forte en ironie. Parus en 2019 sur Bandcamp, ses premières démos laissent entrevoir une approche musicale aussi abrupte qu’inconvenante.\nLes dérapages sont contrôlés chez Embo/Phlébite. Mêlant jangle pop, post punk et indie rock à tendance math, le groupe originaire d’un sous-sol de Laval faisait paraître l’an dernier Les fausses liaisons, un premier album aussi bizarre que dégourdi et astucieux. Enfin, c’est l’heure de faire vivre cet objet rocambolesque sur scène.\nBILLETS EN VENTE MAINTENANT\n16,82$ (taxes et frais inclus)\n18 ans et +\n//Veuillez noter qu’une preuve de vaccination avec code QR, à présenter sur votre téléphone ou sur papier, ainsi qu’une pièce d’identité valides vous seront demandées à la porte afin de pouvoir assister à l’événement.\nPartagez cet événement\n+ Ajouter à mon Agenda Google <https://calendar.google.com/calendar/render?action=TEMPLATE&text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&dates=20211112T160000Z/20211112T160000Z&details=Coup+de+c%C5%93ur+francophone+pr%C3%A9sente+%3A%0D%0A%0D%0APAPILLON+DOUX+%2B+EMBO%2FPHL%C3%89BITE%0D%0AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Meat+Puppets+et+Keanu+Reeves+dans+le+radar+d%E2%80%99influences+assum%C3%A9es%2C+Papillon+Doux+affiche+bien+ses+couleurs.+Le+groupe+rock+montr%C3%A9alais+fabrique+des+chansons+qui+croisent+grunge%2C+folk+et+post-punk+avec+une+attitude+d%C3%A9sinvolte%2C+forte+en+ironie.+Parus+en+2019+sur+Bandcamp%2C+ses+premi%C3%A8res+d%C3%A9mos+laissent+entrevoir+une+approche+musicale+aussi+abrupte+qu%E2%80%99inconvenante.%0D%0A%0D%0ALes+d%C3%A9rapages+sont+contr%C3%B4l%C3%A9s+chez+Embo%2FPhl%C3%A9bite.+M%C3%AAlant+jangle+pop%2C+post+punk+et+indie+rock+%C3%A0+tendance+math%2C+le+groupe+originaire+d%E2%80%99un+sous-sol+de+Laval+faisait+para%C3%AEtre+l%E2%80%99an+dernier+Les+fausses+liaisons%2C+un+premier+album+aussi+bizarre+que+d%C3%A9gourdi+et+astucieux.+Enfin%2C+c%E2%80%99est+l%E2%80%99heure+de+faire+vivre+cet+objet+rocambolesque+sur+sc%C3%A8ne.%0D%0A%0D%0ABILLETS+EN+VENTE+MAINTENANT%0D%0A16%2C82%24+%28taxes+et+frais+inclus%29%0D%0A%0D%0A18+ans+et+%2B%0D%0A%0D%0A%2F%2FVeuillez+noter+qu%E2%80%99une+preuve+de+vaccination+avec+code+QR%2C+%C3%A0+pr%C3%A9senter+sur+votre+t%C3%A9l%C3%A9phone+ou+sur+papier%2C+ainsi+qu%E2%80%99une+pi%C3%A8ce+d%E2%80%99identit%C3%A9+valides+vous+seront+demand%C3%A9es+%C3%A0+la+porte+afin+de+pouvoir+assister+%C3%A0+l%E2%80%99%C3%A9v%C3%A9nement.>\n+ iCal / Outlook export <https://quaidesbrumes.ca/?method=ical&id=972>\nFacebook-f <https://www.facebook.com/quaidesbrumesmtl/?ref=br_rs>\nInstagram <https://www.instagram.com/quai_des_brumes/>\nSpotify <https://open.spotify.com/user/pk7zuu9fbjse3ru1z6m3o0s43?si=4-kHaKrqSQKyHYbhDEeH8g>\nDesign et conception: \nYannick Duguay / Design web <https://yannickduguaydesignweb.com>\n2026 © Quai des brumes",
+   "taille": 221,
+   "texte": "Système MTL\n✎ BILLETS <https://ra.co/clubs/201918>\n HORAIRE \nLundi\nfermé\nMardi\nfermé\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDimanche\n18h00-1h00\n INFO \n7119 ST. HUBERT\nINFO @ SYSTEMEMTL . COM",
    "courriels": [],
-   "contact": [
-    "https://quaidesbrumes.ca/contact/"
-   ],
-   "jsonld": [
-    "\n            {\n                \"@context\": \"http://schema.org\",\n                \"@type\": \"Event\",\n                \"eventStatus\": \"https://schema.org/EventScheduled\",\n                \"startDate\": \"2021-11-12\",\n                \"endDate\": \"2021-11-12\",\n                \"eventAttendanceMode\": \"https://schema.org/OfflineEventAttendanceMode\",\n                \"location\":\n                {\n                    \"@type\": \"Place\",\n                                        \"name\": \"\",\n                    \"image\": \"\",\n                    \"address\": \"\"\n                                    },\n                \"organizer\":\n                {\n                    \"@type\": \"Person\",\n                    \"name\": \"\",\n                    \"url\": \"\"\n                },\n                \"offers\":\n                {\n                    \"url\": \"https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/\",\n                    \"price\": \"17,00CAD\",\n                    \"priceCurrency\": \"CAD\",\n                    \"availability\": \"https://schema.org/InStock\",\n                    \"validFrom\": \"2021-11-12T00:00\"\n                },\n                \"performer\": \"\",\n                \"description\": \"<div class=\"kvgmc6g5 cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Coup de cœur francophone présente :</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">PAPILLON DOUX + EMBO/PHLÉBITE<br /> VENDREDI 12 NOVEMBRE 2021<br /> QUAI DES BRUMES<br /> PORTES 20H // SPECTACLE 21H</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Avec Meat Puppets et Keanu Reeves dans le radar d’influences assumées, Papillon Doux affiche bien ses couleurs. Le groupe rock montréalais fabrique des chansons qui croisent grunge, folk et post-punk avec une attitude désinvolte, forte en ironie. Parus en 2019 sur Bandcamp, ses premières démos laissent entrevoir une approche musicale aussi abrupte qu’inconvenante.</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">Les dérapages sont contrôlés chez Embo/Phlébite. Mêlant jangle pop, post punk et indie rock à tendance math, le groupe originaire d’un sous-sol de Laval faisait paraître l’an dernier Les fausses liaisons, un premier album aussi bizarre que dégourdi et astucieux. Enfin, c’est l’heure de faire vivre cet objet rocambolesque sur scène.</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">BILLETS EN VENTE MAINTENANT<br /> 16,82$ (taxes et frais inclus)</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">18 ans et +</div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\"></div> <div class=\"o9v6fnle cxmmr5t8 oygrvhab hcukyx3x c1et5uql\">//Veuillez noter qu’une preuve de vaccination avec code QR, à présenter sur votre téléphone ou sur papier, ainsi qu’une pièce d’identité valides vous seront demandées à la porte afin de pouvoir assister à l’événement.</div> \",\n                \"image\": \"https://quaidesbrumes.ca/wp-content/uploads/2021/09/243392585_4928972577130405_7167261563968145259_n.jpeg\",\n                \"name\": \"Papillon doux + Embo/phlébite #CCF21\",\n                \"url\": \"https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/\"\n            }\n            "
-   ],
+   "contact": [],
+   "jsonld": [],
    "heures": [
-    "bo-phlebite-ccf21/#content>\nDate\n12 Nov 2021\nExpired!\nHeure\n9:00 pm\nTarif\n17,00CAD\nPapi",
-    "O/PHLÉBITE\nVENDREDI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAv",
-    "DI 12 NOVEMBRE 2021\nQUAI DES BRUMES\nPORTES 20H // SPECTACLE 21H\nAvec Meat Puppets et",
-    "AVENDREDI+12+NOVEMBRE+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21",
-    "+2021%0D%0AQUAI+DES+BRUMES%0D%0APORTES+20H+%2F%2F+SPECTACLE+21H%0D%0A%0D%0AAvec+Mea"
+    "918>\n HORAIRE \nLundi\nfermé\nMardi\nfermé\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00",
+    "HORAIRE \nLundi\nfermé\nMardi\nfermé\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\n",
+    "\nfermé\nMardi\nfermé\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3",
+    "\nMardi\nfermé\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDi",
+    "\nMercredi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDimanche\n18h00",
+    "edi\nfermé\nJeudi\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDimanche\n18h00-1h00\n",
+    "i\n10h00-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDimanche\n18h00-1h00\n INFO \n7119 ST",
+    "0-3h00\nVendredi\n10h00-3h00\nSamedi\n10h00-3h00\nDimanche\n18h00-1h00\n INFO \n7119 ST. HUB"
    ],
-   "liens": [
-    "https://quaidesbrumes.ca/#prochainsevenements",
-    "https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/frontend.min.css?ver=6.5.1",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/iconfonts.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/mec-general-calendar.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/featherlight/featherlight.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/lity/lity.min.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/select2/select2.min.css?ver=6.5.1",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltip.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltipster-sideTip-shadow.min.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F&amp;format=xml",
-    "https://quaidesbrumes.ca/wp-json/wp/v2/mec-events/972",
-    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F"
-   ],
+   "liens": [],
    "menu": [
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    " → https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fpapillon-doux-embo-phlebite-ccf21%2F",
-    "+ Ajouter à mon Agenda Google → https://calendar.google.com/calendar/render?action=TEMPLATE&text=Papillon+doux+%2B+Embo%2Fphl%C3%A9bite+%23CCF21&dates=20211112T160000Z/20211112T160000Z&details=Coup+de"
+    "✎ BILLETS → https://ra.co/clubs/201918"
    ]
   }
  },
- "https://quaidesbrumes.ca/evenements/kallisto/": {
-  "statut": 200,
-  "simple_images": {
-   "og": null,
-   "img": [
-    "https://quaidesbrumes.ca/wp-content/uploads/2023/07/356824898_723865443083325_8702090184006640250_n.jpeg | ",
-    "https://quaidesbrumes.ca/wp-content/uploads/2019/11/3Logos_commanditaires-1-1024x244.png | "
-   ],
-   "iframes": [],
-   "calendriers": [
-    "ils\">\r\n            <ul>\r\n                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Kallisto&amp;dates=20230715T160000Z/20230715T160000Z&amp;details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musique+Kallisto%3A+klezmer%2C+jazz+manouche%2C+compositions+originales+et+plus%21\" target=\"_blank\">+ Ajouter à mon Agenda Google</a></li>                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://quaidesbrumes.ca/?method=ical&amp;id=2332\">+ iCal / Outlook export</a"
-   ]
-  },
+ "https://www.sallemb.com/": {
   "simple": {
-   "taille": 961,
-   "texte": "Kallisto\nAller au contenu <https://quaidesbrumes.ca/evenements/kallisto/#content>\nDate\n15 Juil 2023\nExpired!\nHeure\n9:00 pm\nTarif\n15,00CAD\nKallisto\nVenez nombreux pour une fabuleuse nuit de musique Kallisto: klezmer, jazz manouche, compositions originales et plus!\nPartagez cet événement\n+ Ajouter à mon Agenda Google <https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kallisto&dates=20230715T160000Z/20230715T160000Z&details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musique+Kallisto%3A+klezmer%2C+jazz+manouche%2C+compositions+originales+et+plus%21>\n+ iCal / Outlook export <https://quaidesbrumes.ca/?method=ical&id=2332>\nFacebook-f <https://www.facebook.com/quaidesbrumesmtl/?ref=br_rs>\nInstagram <https://www.instagram.com/quai_des_brumes/>\nSpotify <https://open.spotify.com/user/pk7zuu9fbjse3ru1z6m3o0s43?si=4-kHaKrqSQKyHYbhDEeH8g>\nDesign et conception: \nYannick Duguay / Design web <https://yannickduguaydesignweb.com>\n2026 © Quai des brumes",
-   "courriels": [],
-   "contact": [
-    "https://quaidesbrumes.ca/contact/"
-   ],
-   "jsonld": [
-    "\r\n            {\r\n                \"@context\": \"http://schema.org\",\r\n                \"@type\": \"Event\",\r\n                \"eventStatus\": \"https://schema.org/EventScheduled\",\r\n                \"startDate\": \"2023-07-15\",\r\n                \"endDate\": \"2023-07-15\",\r\n                \"eventAttendanceMode\": \"https://schema.org/OfflineEventAttendanceMode\",\r\n                \"location\":\r\n                {\r\n                    \"@type\": \"Place\",\r\n                                        \"name\": \"\",\r\n                    \"image\": \"\",\r\n                    \"address\": \"\"\r\n                                    },\r\n                \"organizer\":\r\n                {\r\n                    \"@type\": \"Person\",\r\n                    \"name\": \"\",\r\n                    \"url\": \"\"\r\n                },\r\n                \"offers\":\r\n                {\r\n                    \"url\": \"https://quaidesbrumes.ca/evenements/kallisto/\",\r\n                    \"price\": \"15,00CAD\",\r\n                    \"priceCurrency\": \"CAD\",\r\n                    \"availability\": \"https://schema.org/InStock\",\r\n                    \"validFrom\": \"2023-07-15T00:00\"\r\n                },\r\n                \"performer\": \"\",\r\n                \"description\": \"<p>Venez nombreux pour une fabuleuse nuit de musique Kallisto: klezmer, jazz manouche, compositions originales et plus!</p> \",\r\n                \"image\": \"https://quaidesbrumes.ca/wp-content/uploads/2023/07/356824898_723865443083325_8702090184006640250_n.jpeg\",\r\n                \"name\": \"Kallisto\",\r\n                \"url\": \"https://quaidesbrumes.ca/evenements/kallisto/\"\r\n            }\r\n            "
-   ],
-   "heures": [
-    "nements/kallisto/#content>\nDate\n15 Juil 2023\nExpired!\nHeure\n9:00 pm\nTarif\n15,00CAD\nKall"
-   ],
-   "liens": [
-    "https://quaidesbrumes.ca/#prochainsevenements",
-    "https://quaidesbrumes.ca/evenements/kallisto/",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F&#038;format=xml",
-    "https://quaidesbrumes.ca/wp-json/wp/v2/mec-events/2332",
-    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F"
-   ],
-   "menu": [
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    " → https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F",
-    "+ Ajouter à mon Agenda Google → https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kallisto&dates=20230715T160000Z/20230715T160000Z&details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musi"
-   ]
-  },
-  "navigateur_images": {
-   "og": null,
-   "img": [
-    "https://quaidesbrumes.ca/wp-content/uploads/2023/07/356824898_723865443083325_8702090184006640250_n.jpeg | ",
-    "https://quaidesbrumes.ca/wp-content/uploads/2019/11/3Logos_commanditaires-1-1024x244.png | "
-   ],
-   "iframes": [],
-   "calendriers": [
-    "tails\">\n            <ul>\n                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Kallisto&amp;dates=20230715T160000Z/20230715T160000Z&amp;details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musique+Kallisto%3A+klezmer%2C+jazz+manouche%2C+compositions+originales+et+plus%21\" target=\"_blank\">+ Ajouter à mon Agenda Google</a></li>                <li><a class=\"mec-events-gcal mec-events-button mec-color mec-bg-color-hover mec-border-color\" href=\"https://quaidesbrumes.ca/?method=ical&amp;id=2332\">+ iCal / Outlook export</a"
-   ]
+   "erreur": "HTTPSConnectionPool(host='www.sallemb.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "navigateur": {
-   "taille": 961,
-   "texte": "Kallisto\nAller au contenu <https://quaidesbrumes.ca/evenements/kallisto/#content>\nDate\n15 Juil 2023\nExpired!\nHeure\n9:00 pm\nTarif\n15,00CAD\nKallisto\nVenez nombreux pour une fabuleuse nuit de musique Kallisto: klezmer, jazz manouche, compositions originales et plus!\nPartagez cet événement\n+ Ajouter à mon Agenda Google <https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kallisto&dates=20230715T160000Z/20230715T160000Z&details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musique+Kallisto%3A+klezmer%2C+jazz+manouche%2C+compositions+originales+et+plus%21>\n+ iCal / Outlook export <https://quaidesbrumes.ca/?method=ical&id=2332>\nFacebook-f <https://www.facebook.com/quaidesbrumesmtl/?ref=br_rs>\nInstagram <https://www.instagram.com/quai_des_brumes/>\nSpotify <https://open.spotify.com/user/pk7zuu9fbjse3ru1z6m3o0s43?si=4-kHaKrqSQKyHYbhDEeH8g>\nDesign et conception: \nYannick Duguay / Design web <https://yannickduguaydesignweb.com>\n2026 © Quai des brumes",
+   "erreur": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.sallemb.com/\nCall log:\nnavigating to \"https://www.sallemb.com/\", waiting until \"domcontentloaded\"\n"
+  }
+ },
+ "https://www.stjamestheatre.ca/": {
+  "statut": 200,
+  "simple_images": {
+   "og": "http://static1.squarespace.com/static/5942df83d482e9999dc7d62f/t/5b11a6df6d2a737bcbb87325/1527883510365/C%26R+I.jpg?format=1500w",
+   "img": [
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574978755252-0180G76RJNTAMWAO14PM/_1DX6408.jpg | _1DX6408.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/b2fccd0e-b46f-4bd4-861d-f4d60032b4e0/Julie-Rob-Wedding-540.jpg | Julie-Rob-Wedding-540.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/52e3f245-0add-4332-9b15-0dca790e8f1f/20221209_174138_byJohnKOO_JK17100.jpg | 20221209_174138_byJohnKOO_JK17100.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1610824136808-FEFTH7O7EI0B6SPSC22C/J%26R+XVI.jpg | J&R XVI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/4e445731-7957-452c-87a7-98410b6daa63/Julie-Rob-Wedding-432.jpg | Julie-Rob-Wedding-432.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1555688701393-F3S67OGNSRXXRLLSQVN8/55661531_2127907527245393_168381322083539353 | 55661531_2127907527245393_1683813220835393536_o.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1539290513336-B0FNPWKDVRUPLCMNEGH5/H%26J+XVI.jpg | H&J XVI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1540997943401-IBGAMFRAA3ISQ7EXXTST/0012_Joel+%26+Justyna-0121.jpg | 0012_Joel & Justyna-0121.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430399117-QVSXMS30Z70PKJ1DUFF5/St-James-2.jpg | St-James-2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720537017-RL15HM16QIAEBH04OXY4/2019-07-20_175146_by_John_KOO_JK90784+%28ws% | 2019-07-20_175146_by_John_KOO_JK90784 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720828491-983UE0FX0D9EKX66Q08X/RICK4573.jpg | RICK4573.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430432696-W4NFLLBTJKZPCXENBFXM/St-James-3.jpg | St-James-3.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430464452-3OYUAJKXEA5WADZQURO3/A%26A_2017-7090.jpg | A&A_2017-7090.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517512645403-U0FROHR2WJFRYHEBTV26/L%26D+V.jpg | L&D V.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720709626-1CY9EBFM0G0X2AN56J51/2019-07-20_180108_by_John_KOO_JK90804+%28ws% | 2019-07-20_180108_by_John_KOO_JK90804 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430445455-IFN7QE08KFUWC878X7GY/St-James-7.jpg | St-James-7.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720476056-BJ97S5J8XCM79QL6DZGN/2019-07-20_164858_by_John_KOO_JK90679+%28ws% | 2019-07-20_164858_by_John_KOO_JK90679 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1506032542343-UFV02VETHMYOFKU81EEB/21615971_1956712541021951_137817892977281180 | 21615971_1956712541021951_1378178929772811808_n.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1506032621856-8NAVYL0C4Z0ZVBP3C612/TP1_7563.jpg | TP1_7563.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517512909078-P28KG8AME0J5DQO3U44Y/L%26D+VI.jpg | L&D VI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517513065591-9LI6HDA9NZW2P0EQ4L2G/9432331_sta.jpg | 9432331_sta.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525717679169-IMETHZS9RDTU46UHY9K9/20170920_M%26C_007.JPG | 20170920_M&C_007.JPG",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525718409397-CMCNP1IIKQTF48YSZH2O/1P0A1156.jpg | 1P0A1156.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525718426880-JWTZF2HLU6OO7Q1NMNTW/COS2666_1012.jpg | COS2666_1012.jpg",
+    "https://static1.squarespace.com/static/5942df83d482e9999dc7d62f/t/5af097f7758d46b85c10e587/1525716992751/STJ+FR.png | STJ FR.png"
+   ],
+   "iframes": [],
+   "calendriers": []
+  },
+  "simple": {
+   "taille": 184,
+   "texte": "St-James Theatre\nTHÉÂTRE ST-JAMES | ST-JAMES THEATRE\nESPACE ÉVÉNEMENTIEL | EVENT VENUE\nFRANÇAIS <https://www.stjamestheatre.ca/francais>\nENGLISH <https://www.stjamestheatre.ca/english>",
    "courriels": [],
-   "contact": [
-    "https://quaidesbrumes.ca/contact/"
-   ],
+   "contact": [],
    "jsonld": [
-    "\n            {\n                \"@context\": \"http://schema.org\",\n                \"@type\": \"Event\",\n                \"eventStatus\": \"https://schema.org/EventScheduled\",\n                \"startDate\": \"2023-07-15\",\n                \"endDate\": \"2023-07-15\",\n                \"eventAttendanceMode\": \"https://schema.org/OfflineEventAttendanceMode\",\n                \"location\":\n                {\n                    \"@type\": \"Place\",\n                                        \"name\": \"\",\n                    \"image\": \"\",\n                    \"address\": \"\"\n                                    },\n                \"organizer\":\n                {\n                    \"@type\": \"Person\",\n                    \"name\": \"\",\n                    \"url\": \"\"\n                },\n                \"offers\":\n                {\n                    \"url\": \"https://quaidesbrumes.ca/evenements/kallisto/\",\n                    \"price\": \"15,00CAD\",\n                    \"priceCurrency\": \"CAD\",\n                    \"availability\": \"https://schema.org/InStock\",\n                    \"validFrom\": \"2023-07-15T00:00\"\n                },\n                \"performer\": \"\",\n                \"description\": \"<p>Venez nombreux pour une fabuleuse nuit de musique Kallisto: klezmer, jazz manouche, compositions originales et plus!</p> \",\n                \"image\": \"https://quaidesbrumes.ca/wp-content/uploads/2023/07/356824898_723865443083325_8702090184006640250_n.jpeg\",\n                \"name\": \"Kallisto\",\n                \"url\": \"https://quaidesbrumes.ca/evenements/kallisto/\"\n            }\n            "
+    "{\"url\":\"https://www.stjamestheatre.ca\",\"name\":\"Th\\u00E9\\u00E2tre St-James\",\"description\":\"\\u003cp>Formerly the Canadian Imperial Bank of Commerce (CIBC), the St-James Theatre has since been transformed into one of Montreal's most prestigious multi-purpose event venues. Located in the heart of Old Montreal, the St-James Theatre is dedicated to hosting various private and corporate events, namely weddings, corporate events, product launches, cocktails, private events, graduation balls, holiday parties, galas, fundraisers, movie productions, photoshoots and more.\\u003c/p>\",\"image\":\"//images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1527875468424-U2R24I6CBTH2LCZJXM7C/Logo_St-James_noir.png\",\"@context\":\"http://schema.org\",\"@type\":\"WebSite\"}",
+    "{\"legalName\":\"St-James Theatre\",\"address\":\"265 Rue Saint-Jacques\\nMontr\\u00E9al, QC, H2Y 1M6\\nCanada\",\"email\":\"ecarosielli@gmail.com\",\"telephone\":\"(514)268-7069\",\"sameAs\":[\"https://www.facebook.com/TheatreStJames/\",\"mailto:info@theatrestjames.ca\",\"https://www.instagram.com/theatrestjames/\",\"https://www.pinterest.ca/stjamestheatre/\"],\"@context\":\"http://schema.org\",\"@type\":\"Organization\"}"
    ],
-   "heures": [
-    "nements/kallisto/#content>\nDate\n15 Juil 2023\nExpired!\nHeure\n9:00 pm\nTarif\n15,00CAD\nKall"
+   "heures": [],
+   "liens": [],
+   "menu": []
+  },
+  "navigateur_images": {
+   "og": "http://static1.squarespace.com/static/5942df83d482e9999dc7d62f/t/5b11a6df6d2a737bcbb87325/1527883510365/C%26R+I.jpg?format=1500w",
+   "img": [
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574978755252-0180G76RJNTAMWAO14PM/_1DX6408.jpg?format=2500w | _1DX6408.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/b2fccd0e-b46f-4bd4-861d-f4d60032b4e0/Julie-Rob-Wedding-540.jpg?format=2500w | Julie-Rob-Wedding-540.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/52e3f245-0add-4332-9b15-0dca790e8f1f/20221209_174138_byJohnKOO_JK17100.jpg?form | 20221209_174138_byJohnKOO_JK17100.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1610824136808-FEFTH7O7EI0B6SPSC22C/J%26R+XVI.jpg?format=2500w | J&R XVI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/4e445731-7957-452c-87a7-98410b6daa63/Julie-Rob-Wedding-432.jpg?format=2500w | Julie-Rob-Wedding-432.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1555688701393-F3S67OGNSRXXRLLSQVN8/55661531_2127907527245393_168381322083539353 | 55661531_2127907527245393_1683813220835393536_o.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1539290513336-B0FNPWKDVRUPLCMNEGH5/H%26J+XVI.jpg?format=2500w | H&J XVI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1540997943401-IBGAMFRAA3ISQ7EXXTST/0012_Joel+%26+Justyna-0121.jpg?format=2500w | 0012_Joel & Justyna-0121.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430399117-QVSXMS30Z70PKJ1DUFF5/St-James-2.jpg?format=2500w | St-James-2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720537017-RL15HM16QIAEBH04OXY4/2019-07-20_175146_by_John_KOO_JK90784+%28ws% | 2019-07-20_175146_by_John_KOO_JK90784 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720828491-983UE0FX0D9EKX66Q08X/RICK4573.jpg?format=2500w | RICK4573.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430432696-W4NFLLBTJKZPCXENBFXM/St-James-3.jpg?format=2500w | St-James-3.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430464452-3OYUAJKXEA5WADZQURO3/A%26A_2017-7090.jpg?format=2500w | A&A_2017-7090.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517512645403-U0FROHR2WJFRYHEBTV26/L%26D+V.jpg?format=2500w | L&D V.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720709626-1CY9EBFM0G0X2AN56J51/2019-07-20_180108_by_John_KOO_JK90804+%28ws% | 2019-07-20_180108_by_John_KOO_JK90804 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1503430445455-IFN7QE08KFUWC878X7GY/St-James-7.jpg?format=2500w | St-James-7.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1574720476056-BJ97S5J8XCM79QL6DZGN/2019-07-20_164858_by_John_KOO_JK90679+%28ws% | 2019-07-20_164858_by_John_KOO_JK90679 (ws).jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1506032542343-UFV02VETHMYOFKU81EEB/21615971_1956712541021951_137817892977281180 | 21615971_1956712541021951_1378178929772811808_n.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1506032621856-8NAVYL0C4Z0ZVBP3C612/TP1_7563.jpg?format=2500w | TP1_7563.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517512909078-P28KG8AME0J5DQO3U44Y/L%26D+VI.jpg?format=2500w | L&D VI.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1517513065591-9LI6HDA9NZW2P0EQ4L2G/9432331_sta.jpg?format=2500w | 9432331_sta.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525717679169-IMETHZS9RDTU46UHY9K9/20170920_M%26C_007.JPG?format=2500w | 20170920_M&C_007.JPG",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525718409397-CMCNP1IIKQTF48YSZH2O/1P0A1156.jpg?format=2500w | 1P0A1156.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1525718426880-JWTZF2HLU6OO7Q1NMNTW/COS2666_1012.jpg?format=2500w | COS2666_1012.jpg",
+    "https://static1.squarespace.com/static/5942df83d482e9999dc7d62f/t/5af097f7758d46b85c10e587/1525716992751/STJ+FR.png?format=1000w | STJ FR.png"
    ],
-   "liens": [
-    "https://quaidesbrumes.ca/#prochainsevenements",
-    "https://quaidesbrumes.ca/evenements/kallisto/",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/frontend.min.css?ver=6.5.1",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/iconfonts.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/css/mec-general-calendar.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/featherlight/featherlight.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/lity/lity.min.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/select2/select2.min.css?ver=6.5.1",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltip.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-content/plugins/modern-events-calendar-lite/assets/packages/tooltip/tooltipster-sideTip-shadow.min.css?ver=7.1.5",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F",
-    "https://quaidesbrumes.ca/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F&amp;format=xml",
-    "https://quaidesbrumes.ca/wp-json/wp/v2/mec-events/2332",
-    "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F"
+   "iframes": [],
+   "calendriers": []
+  },
+  "navigateur": {
+   "taille": 184,
+   "texte": "St-James Theatre\nTHÉÂTRE ST-JAMES | ST-JAMES THEATRE\nESPACE ÉVÉNEMENTIEL | EVENT VENUE\nFRANÇAIS <https://www.stjamestheatre.ca/francais>\nENGLISH <https://www.stjamestheatre.ca/english>",
+   "courriels": [],
+   "contact": [],
+   "jsonld": [
+    "{\"url\":\"https://www.stjamestheatre.ca\",\"name\":\"Th\\u00E9\\u00E2tre St-James\",\"description\":\"\\u003cp>Formerly the Canadian Imperial Bank of Commerce (CIBC), the St-James Theatre has since been transformed into one of Montreal's most prestigious multi-purpose event venues. Located in the heart of Old Montreal, the St-James Theatre is dedicated to hosting various private and corporate events, namely weddings, corporate events, product launches, cocktails, private events, graduation balls, holiday parties, galas, fundraisers, movie productions, photoshoots and more.\\u003c/p>\",\"image\":\"//images.squarespace-cdn.com/content/v1/5942df83d482e9999dc7d62f/1527875468424-U2R24I6CBTH2LCZJXM7C/Logo_St-James_noir.png\",\"@context\":\"http://schema.org\",\"@type\":\"WebSite\"}",
+    "{\"legalName\":\"St-James Theatre\",\"address\":\"265 Rue Saint-Jacques\\nMontr\\u00E9al, QC, H2Y 1M6\\nCanada\",\"email\":\"ecarosielli@gmail.com\",\"telephone\":\"(514)268-7069\",\"sameAs\":[\"https://www.facebook.com/TheatreStJames/\",\"mailto:info@theatrestjames.ca\",\"https://www.instagram.com/theatrestjames/\",\"https://www.pinterest.ca/stjamestheatre/\"],\"@context\":\"http://schema.org\",\"@type\":\"Organization\"}"
    ],
-   "menu": [
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    "PROCHAINS ÉVÈNEMENTS → https://quaidesbrumes.ca/#prochainsevenements",
-    "CALENDRIER COMPLET → https://quaidesbrumes.ca/calendrier/",
-    " → https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fquaidesbrumes.ca%2Fevenements%2Fkallisto%2F",
-    "+ Ajouter à mon Agenda Google → https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kallisto&dates=20230715T160000Z/20230715T160000Z&details=Venez+nombreux+pour+une+fabuleuse+nuit+de+musi"
-   ]
+   "heures": [],
+   "liens": [],
+   "menu": []
   }
  }
 }
