@@ -78,6 +78,8 @@ REGLES = [
                     "symposium", "forum", "lecon publique", "grande conference", "conference publique", "cours public",
                     "universite populaire", "upop", "lecture publique d idees", "webinaire", "keynote", "lecture series"]),
     ("cirque", ["cirque", "acrobat", "trapeze", "jonglerie", "circassien", "magie", "magicien", "magicienne", "illusionniste"]),
+    # (6 déc. 2026, Alexandre) la LIMM : des musiciens qui improvisent (principe des matchs d'impro), donc de la musique
+    ("musique", ["improvisation musicale", "impro musicale", "limm", "musical improv"]),
     ("humour", ["humour", "humoriste", "stand up", "standup", "comedy", "comedie club", "impro", "improvisation"]),
     ("humour", ["drag", "drag queen", "burlesque", "cabaret drag", "mado", "cabaret", "variete"]),
     ("danse", ["danse", "dance", "ballet", "choregraph", "flamenco", "tangente"]),
@@ -175,6 +177,9 @@ def ajuster_discipline(disc: str, titre: str, resume: str = "", lieu: str = "") 
     """Règles de l'équipe (18 nov. 2026) : « Fête » seulement pour une fête du calendrier ou un congé (une soirée DJ de
     Noël y va) ; une soirée dansante ou un DJ sans fête va en « Musique », pas en « Danse » ni en « Fête »."""
     t = f" {plat(titre)} {plat((resume or '')[:300])} {plat(lieu or '')} "
+    # (6 déc. 2026, Alexandre) LIMM : des musiciens qui improvisent ; la billetterie la classe en humour
+    if re.search(r" (limm|improvisation musicale|impro musicale|musical improv) ", t):
+        return "musique"
     if disc == "fete" and not FERIES.search(t):
         return "musique" if SOIREE_MUSIQUE.search(t) else "social"
     if disc == "danse" and SOIREE_MUSIQUE.search(t) and not SPECTACLE_DANSE.search(t):
