@@ -6,7 +6,7 @@
   "activité de plusieurs mois classée hors exposition": 1,
   "page de la sortie disparue": 16,
   "date absente de la page officielle": 39,
-  "heures différentes selon les sources": 39,
+  "heures différentes selon les sources": 41,
   "heure par défaut d'un agrégateur": 1
  },
  "journal": [
@@ -633,6 +633,15 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (sorstu.ca), 15:00 écartée (sorstu.ca)",
+   "titre": "Les noëls du Roi-Soleil",
+   "date": "2026-12-13",
+   "lieu": "Musée des beaux-arts de Montréal",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/artiste/studio-de-musique-ancienne-de-montreal/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (sorstu.ca), 19:30 écartée (songkick.com)",
    "titre": "Porcelain",
    "date": "2026-12-10",
@@ -711,6 +720,15 @@
    "lieu": "Duceppe",
    "source": "theatre",
    "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (placedesarts.com), 20:00 écartée (sorstu.ca)",
+   "titre": "Dumas | Piano voix diapos",
+   "date": "2026-12-12",
+   "lieu": "Place des Arts",
+   "source": "salles",
+   "url": "https://www.placedesarts.com/en/event/dumas"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -966,10 +984,11 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 138,
+  "date confirmée": 133,
   "lien mort remplacé": 16,
   "date absente de la page": 39,
-  "page illisible": 37
+  "page illisible": 37,
+  "non relues (limite)": 1
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1066,7 +1085,7 @@
   {
    "source": "theatrefairmount.com",
    "erreurs": 44,
-   "sorties": 341,
+   "sorties": 340,
    "taux": 12.9
   },
   {
@@ -1102,13 +1121,13 @@
   {
    "source": "casinos.lotoquebec.com",
    "erreurs": 25,
-   "sorties": 323,
+   "sorties": 324,
    "taux": 7.7
   },
   {
    "source": "sorstu.ca",
-   "erreurs": 155,
-   "sorties": 2162,
+   "erreurs": 156,
+   "sorties": 2168,
    "taux": 7.2
   },
   {
@@ -1137,7 +1156,7 @@
   }
  ],
  "recoupees": {
-  "total": 2247,
-  "deux_sources_ou_plus": 186
+  "total": 2178,
+  "deux_sources_ou_plus": 190
  }
 }

@@ -2,15 +2,19 @@
  "date": "2026-12-06",
  "regles": {
   "pas une sortie culturelle": 211,
-  "hors de l'île": 147,
+  "hors de l'île": 202,
   "série mise de côté : trop peu d'information (salle inconnue)": 102,
+  "page anglaise de la Place des Arts (la page française est lue)": 43,
   "série : hors de l'île": 40,
+  "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 36,
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 19,
   "série remplacée par ses dates précises": 13,
-  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 11,
+  "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 8,
+  "Sors-tu sans salle (peut-être hors de Montréal)": 7,
   "fiche isolée remplacée par la série du spectacle": 6,
-  "Sors-tu sans salle (peut-être hors de Montréal)": 3,
+  "retirée à la main (corrections.json)": 5,
+  "série déjà au calendrier par ses représentations": 4,
   "copie décalée à l'heure de Greenwich (même spectacle, 4 ou 5 h plus tôt)": 3,
-  "retirée à la main (corrections.json)": 3,
   "série : pas culturelle ou sans titre": 2,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 1,
   "série de festival (les séances datées suffisent)": 1
@@ -60,14 +64,22 @@
   "hors de l'île": {
    "Scène Desjardins d'Argenteuil · Lachute": 20,
    "Le Club Square Dix30 · 9200 Boulevard Leduc Brossard · Brossard": 8,
+   "Salle Albert-Rousseau · Québec": 6,
    "Hanifl Performing Arts Center": 6,
-   "Salle Albert-Rousseau · Québec": 4,
+   "Théâtre Manuvie · Montréal": 4,
+   "Théâtre Petit Champlain · Québec": 4,
+   "Grand Chapiteau Vancouver · Vancouver": 4,
    "Theatre Manuvie · Montréal · Montréal": 4,
    "Café 440 · Café 440 Sherbrooke · Sherbrooke": 4,
+   "Salle Octave-Crémazie · Montréal": 3,
    "Maurice O'Bready · Montréal": 3,
    "Théâtre Hector-Charland · Montréal": 3,
    "Salle Odyssée · Montréal": 3,
+   "Théâtre Capitole · Québec": 3,
    "Salle Louis-Fréchette · Québec": 3,
+   "Salle Odyssée": 3,
+   "Under the Big Top! Langley Riders Society · Langley": 3,
+   "Salle Louis-Fréchette": 3,
    "Cabaret BMO Sainte-Thérèse · 57-59, rue Turgeon Sainte-Thérèse · Sainte-Thérèse": 3,
    "Théâtre de la Ville · 180, rue de Gentilly Est Longueuil · Longueuil": 3,
    "Théâtre Manuvie · 6000 bd. de Rome Brossard · Brossard": 3,
@@ -75,10 +87,17 @@
    "Le Minotaure · Montréal": 2,
    "Théâtre Télébec · Montréal": 2,
    "Théâtre du Rift · Montréal": 2,
+   "Salle Octave-Crémazie": 2,
    "Le Zénith Promutuel Assurances · Montréal": 2,
-   "Théâtre Capitole · Québec": 2,
-   "Théâtre Manuvie · Montréal": 2,
+   "The Avalon Theatre At Niagara Fallsview Casino Resort · Niagara Falls": 2,
+   "Salle André-Mathieu · Laval": 2,
    "Théâtre Le Patriote · Montréal": 2,
+   "Théâtre Capitole": 2,
+   "The Axis Club · Montréal": 2,
+   "The Danforth Music Hall · Toronto": 2,
+   "Southern Alberta Jubilee Auditorium": 2,
+   "Elgin and Winter Garden Theatre Centre · Toronto": 2,
+   "Salle Albert-Rousseau": 2,
    "Théâtre Belcourt · 23, rue de l'Église Baie-du-Febvre · Baie-du-Febvre": 2,
    "Théâtre des Muses · None Laval · Laval": 2,
    "Salle Théatre La Scène · 300 avenue de la Concorde nord St Hyacinthe · St Hyacinthe": 2,
@@ -89,38 +108,32 @@
    "Salle Vincent-Spain — Complexe culturel Félix-Leclerc · 725 Boulevard Ducharme La Tuque · La Tuque": 2,
    "Casino New Brunswick · Moncton": 2,
    "Danse Laurentides · Sainte-Adèle": 2,
-   "Salle Octave-Crémazie · Montréal": 1,
    "Théâtre Gilles-Vigneault · Montréal": 1,
-   "Salle Octave-Crémazie": 1,
    "Théâtre du cuivre · Montréal": 1,
    "Salle André-Mathieu · Montréal": 1,
    "Le Club Square Dix30 · Montréal": 1,
    "Théâtre Gilles-Vigneault · Québec": 1,
-   "The Avalon Theatre At Niagara Fallsview Casino Resort · Niagara Falls": 1,
    "Théâtre Hector-Charland · L'Assomption": 1,
    "Salle Octave-Crémazie · Québec": 1,
    "History · Montréal": 1,
    "Le Zaricot · Montréal": 1,
    "L'Espace Mandeville · Montréal": 1,
-   "Salle André-Mathieu · Laval": 1,
    "Centre des arts Juliette-Lassonde · Saint-Jean-sur-Richelieu": 1,
    "Le Club Square Dix30 · Brossard": 1,
    "Place Bell · Laval": 1,
-   "Théâtre Petit Champlain · Québec": 1,
-   "Grizzly Fuzz": 1,
-   "Théâtre Capitole": 1,
-   "Théâtre de la Bordée": 1,
-   "The Axis Club · Montréal": 1,
-   "Pôle culturel · None Chambly · Chambly": 1,
-   "Théâtre des Deux Rives · 30 Boulevard du Séminaire Nord Saint-Jean-sur-richelieu · Saint-Jean-sur-richelieu": 1,
-   "Au Vieux - Brasserie Festive · None Beauharnois · Beauharnois": 1,
-   "Theatre Du Vieux-Terrebonne · Montréal · Montréal": 1,
-   "Théâtre du Cegep de Trois-Rivières · Trois-Rivières": 1,
-   "Cabaret André-H.-Gagnon · Saint-Hyacinthe": 1,
-   "L'Opale · Saint-Lin": 1
+   "Grizzly Fuzz": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
    "https://ma.to/events/montreal/anytime/community": 1
+  },
+  "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
+   "Danse": 5,
+   "9 DÉCEMBRE 2026 — Théâtre Fairmount": 1,
+   "Spectacle de danse (titre non indiqué)": 1,
+   "11 DÉCEMBRE 2026 — Bar le Ritz PDB": 1
+  },
+  "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": {
+   "Studio 303": 36
   },
   "série mise de côté : trop peu d'information (salle inconnue)": {
    "https://www.placedesarts.com/evenement/devenir-mousse": 17,
@@ -220,12 +233,60 @@
    "mot « marche des fetes » dans le titre": 1,
    "mot « marche de noel » dans le titre": 1
   },
+  "page anglaise de la Place des Arts (la page française est lue)": {
+   "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio": 2,
+   "https://www.placedesarts.com/en/event/tadam-les-lutins-magnifiques": 2,
+   "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery": 2,
+   "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy": 2,
+   "https://www.placedesarts.com/en/event/architectures-de-la-joie": 2,
+   "https://www.placedesarts.com/en/event/tu-devrais-consulter-live": 2,
+   "https://www.placedesarts.com/en/event/michel-faubert": 2,
+   "https://www.placedesarts.com/en/event/verdi-traviata-concert": 2,
+   "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert": 2,
+   "https://www.placedesarts.com/en/event/grand-bal-de-noel": 1,
+   "https://www.placedesarts.com/en/event/a-holly-jolly-jill-barber-christmas": 1,
+   "https://www.placedesarts.com/en/event/ma-premiere-place-des-arts-demi-finale": 1,
+   "https://www.placedesarts.com/en/event/la-tournee-western-denuy": 1,
+   "https://www.placedesarts.com/en/event/dumas": 1,
+   "https://www.placedesarts.com/en/event/requiem-de-brahms-orchestre-philharmonique-choeur-melomanes": 1,
+   "https://www.placedesarts.com/en/event/jubilate-deo-omnis-terra": 1,
+   "https://www.placedesarts.com/en/event/gaelle-bien-aime-les-meetings-de-madame-appolon": 1,
+   "https://www.placedesarts.com/en/event/avatar-last-airbender-en-concert": 1,
+   "https://www.placedesarts.com/en/event/mehdi-bousaidan": 1,
+   "https://www.placedesarts.com/en/event/broue": 1,
+   "https://www.placedesarts.com/en/event/metropolis-in-cine-concert": 1,
+   "https://www.placedesarts.com/en/event/feng-hua-xue-yue": 1,
+   "https://www.placedesarts.com/en/event/george-harris": 1,
+   "https://www.placedesarts.com/en/event/guillaume-pineault-nouveau-spectacle": 1,
+   "https://www.placedesarts.com/en/event/le-duplex": 1,
+   "https://www.placedesarts.com/en/event/les-ptites-polisses": 1,
+   "https://www.placedesarts.com/en/event/nutcracker-grands-ballets": 1,
+   "https://www.placedesarts.com/en/event/lord-rings-return-king-concert": 1,
+   "https://www.placedesarts.com/en/event/5-7-musicaux-vision-diversite": 1,
+   "https://www.placedesarts.com/en/event/morin-leroux-arts-vivants": 1,
+   "https://www.placedesarts.com/en/event/riverdance": 1,
+   "https://www.placedesarts.com/en/event/luminotherapie": 1,
+   "https://www.placedesarts.com/en/event/place-a-nous": 1,
+   "https://www.placedesarts.com/en/event/orb": 1
+  },
+  "série déjà au calendrier par ses représentations": {
+   "https://theatrelalicorne.com/pieces/suzanne/": 1,
+   "https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/heredis-les-7-doigts": 1,
+   "https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/": 1,
+   "https://www.maisontheatre.com/spectacle/baobab/": 1
+  },
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": {
    "Kampnagel": 3,
+   "Chapelle du Rang 1": 3,
    "Halles de Schaerbeek": 3,
    "Vieux bureau de poste": 1,
    "Auditorium - MC Mercier": 1,
-   "Chapelle du Rang 1": 1,
+   "Salle de spectacle Jacques-Maurice": 1,
+   "Rogers Place": 1,
+   "Vieux couvent de Saint-Prime": 1,
+   "Rucher Boltonnois": 1,
+   "Station Mont Tremblant": 1,
+   "UBC - Doug Mitchell Thunderbird Sports Centre": 1,
    "The Studio": 1,
    "Lieu non indiqué": 1
   }
@@ -896,6 +957,34 @@
     "lieu": "",
     "url": "https://sorstu.ca/artiste/yama-laurent/",
     "source": "sorstu"
+   },
+   {
+    "titre": "Cirque Du Soleil - 'twas The Night Before...",
+    "date": "2026-12-12",
+    "lieu": "",
+    "url": "https://sorstu.ca/artiste/cirque-du-soleil-twas-the-night-before/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Disney in Concert - The Muppet Christmas Carol",
+    "date": "2026-12-12",
+    "lieu": "",
+    "url": "https://sorstu.ca/artiste/disney-in-concert/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Bruce Guthro's Songwriters' Circle",
+    "date": "2026-12-12",
+    "lieu": "",
+    "url": "https://sorstu.ca/artiste/bruce-guthros-songwriters-circle/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Laurence Jalbert",
+    "date": "2026-12-12",
+    "lieu": "",
+    "url": "https://sorstu.ca/artiste/laurence-jalbert/",
+    "source": "sorstu"
    }
   ],
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
@@ -929,6 +1018,362 @@
     "lieu": "Le Red Room",
     "url": "https://lineup-event.com/fr/event/v-i-iv-le-vent-ii",
     "source": "salles"
+   }
+  ],
+  "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": [
+   {
+    "titre": "Danse",
+    "date": "2026-12-06",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Danse"
+   },
+   {
+    "titre": "9 DÉCEMBRE 2026 — Théâtre Fairmount",
+    "date": "2026-12-09",
+    "lieu": "Théâtre Fairmount",
+    "url": "https://theatrefairmount.com/vnements/king-buffalo-theatre-fairmount/20261209-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht",
+    "source": "salles",
+    "detail": "9 DÉCEMBRE 2026 — Théâtre Fairmount"
+   },
+   {
+    "titre": "Danse",
+    "date": "2026-12-10",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Danse"
+   },
+   {
+    "titre": "Spectacle de danse (titre non indiqué)",
+    "date": "2026-12-11",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Spectacle de danse (titre non indiqué)"
+   },
+   {
+    "titre": "11 DÉCEMBRE 2026 — Bar le Ritz PDB",
+    "date": "2026-12-11",
+    "lieu": "Bar Le Ritz PDB",
+    "url": "http://www.barleritzpdb.com/vnements/palomine-bar-le-ritz-pdb/20261211-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-jsalhl",
+    "source": "salles",
+    "detail": "11 DÉCEMBRE 2026 — Bar le Ritz PDB"
+   },
+   {
+    "titre": "Danse",
+    "date": "2026-12-12",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Danse"
+   },
+   {
+    "titre": "Danse",
+    "date": "2026-12-12",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Danse"
+   },
+   {
+    "titre": "Danse",
+    "date": "2026-12-18",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://sorstu.ca/categorie/danse",
+    "source": "sorstu",
+    "detail": "Danse"
+   }
+  ],
+  "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": [
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-14",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-14",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-15",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-15",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-16",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-16",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-17",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-17",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-18",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-18",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-19",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-19",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-20",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-20",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-21",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-21",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-22",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-22",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-23",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-23",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-24",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-24",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-25",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-25",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-26",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-26",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-27",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-27",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-28",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-28",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-29",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-29",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles",
+    "detail": "Studio 303"
    }
   ],
   "série mise de côté : trop peu d'information (salle inconnue)": [
@@ -1755,11 +2200,381 @@
     "source": "songkick"
    },
    {
+    "titre": "Olivier Martineau",
+    "date": "2026-12-08",
+    "lieu": "Vieux bureau de poste",
+    "url": "https://sorstu.ca/calendrier-spectacles/decembre-2026/8/?contexte=tous",
+    "source": "sorstu"
+   },
+   {
     "titre": "Damien Robitaille",
     "date": "2026-12-09",
     "lieu": "Centre des Arts Shenkman",
     "url": "https://sorstu.ca/artiste/damien-robitaille/",
     "source": "sorstu"
+   },
+   {
+    "titre": "Émilie Perreault",
+    "date": "2026-12-10",
+    "lieu": "Maison de la culture Francis-Brisson",
+    "url": "https://sorstu.ca/artiste/emilie-perreault/",
+    "source": "sorstu"
+   }
+  ],
+  "page anglaise de la Place des Arts (la page française est lue)": [
+   {
+    "titre": "Le Grand Bal de Noël",
+    "date": "2026-12-06",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/grand-bal-de-noel",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/grand-bal-de-noel"
+   },
+   {
+    "titre": "Nagano Conducts Bach's Christmas Oratorio",
+    "date": "2026-12-08",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio"
+   },
+   {
+    "titre": "Nagano Conducts Bach's Christmas Oratorio",
+    "date": "2026-12-09",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio"
+   },
+   {
+    "titre": "A Holly Jolly Jill Barber Christmas",
+    "date": "2026-12-09",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/a-holly-jolly-jill-barber-christmas",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/a-holly-jolly-jill-barber-christmas"
+   },
+   {
+    "titre": "Ma première Place des Arts | Demi-finale",
+    "date": "2026-12-10",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/ma-premiere-place-des-arts-demi-finale",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/ma-premiere-place-des-arts-demi-finale"
+   },
+   {
+    "titre": "Claude Meunier et La Famille Denuy | C'est Noël",
+    "date": "2026-12-11",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/la-tournee-western-denuy",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/la-tournee-western-denuy"
+   },
+   {
+    "titre": "Dumas | Piano voix diapos",
+    "date": "2026-12-12",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/dumas",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/dumas"
+   },
+   {
+    "titre": "Requiem de Brahms",
+    "date": "2026-12-12",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/requiem-de-brahms-orchestre-philharmonique-choeur-melomanes",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/requiem-de-brahms-orchestre-philharmonique-choeur-melomanes"
+   },
+   {
+    "titre": "Jubilate Deo omnis terra!",
+    "date": "2026-12-13",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/jubilate-deo-omnis-terra",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/jubilate-deo-omnis-terra"
+   },
+   {
+    "titre": "Tadam et les lutins magnifiques",
+    "date": "2026-12-19",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tadam-les-lutins-magnifiques",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/tadam-les-lutins-magnifiques"
+   },
+   {
+    "titre": "Tadam et les lutins magnifiques",
+    "date": "2026-12-20",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tadam-les-lutins-magnifiques",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/tadam-les-lutins-magnifiques"
+   },
+   {
+    "titre": "Gaëlle Bien-Aimé | Les meetings de Madame Appolon",
+    "date": "2026-12-26",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/gaelle-bien-aime-les-meetings-de-madame-appolon",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/gaelle-bien-aime-les-meetings-de-madame-appolon"
+   },
+   {
+    "titre": "Le Petit Prince d'Antoine de Saint-Exupéry",
+    "date": "2026-12-27",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery"
+   },
+   {
+    "titre": "Le Petit Prince d'Antoine de Saint-Exupéry",
+    "date": "2026-12-28",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery"
+   },
+   {
+    "titre": "O Christmas Tea: A British Comedy",
+    "date": "2026-12-29",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy"
+   },
+   {
+    "titre": "O Christmas Tea: A British Comedy",
+    "date": "2026-12-30",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy"
+   },
+   {
+    "titre": "Avatar: The Last Airbender in Concert",
+    "date": "2027-01-07",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/avatar-last-airbender-en-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/avatar-last-airbender-en-concert"
+   },
+   {
+    "titre": "Mehdi Bousaidan | Le garçon et la fenêtre",
+    "date": "2027-01-08",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.placedesarts.com/en/event/mehdi-bousaidan",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/mehdi-bousaidan"
+   },
+   {
+    "titre": "Architectures de la joie",
+    "date": "2027-01-09",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/architectures-de-la-joie",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/architectures-de-la-joie"
+   },
+   {
+    "titre": "Architectures de la joie",
+    "date": "2027-01-10",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/architectures-de-la-joie",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/architectures-de-la-joie"
+   },
+   {
+    "titre": "Broue",
+    "date": "2027-01-16",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/broue",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/broue"
+   },
+   {
+    "titre": "Metropolis in Cine-Concert",
+    "date": "2027-01-19",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/metropolis-in-cine-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/metropolis-in-cine-concert"
+   },
+   {
+    "titre": "Feng Hua Xue Yue",
+    "date": "2027-01-23",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.placedesarts.com/en/event/feng-hua-xue-yue",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/feng-hua-xue-yue"
+   },
+   {
+    "titre": "George Harris | El Pueblo De Uno",
+    "date": "2027-01-23",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/george-harris",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/george-harris"
+   },
+   {
+    "titre": "Tu devrais consulter « live »",
+    "date": "2027-01-26",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live"
+   },
+   {
+    "titre": "Guillaume Pineault | Pleurer dans mon char",
+    "date": "2027-01-26",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/guillaume-pineault-nouveau-spectacle",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/guillaume-pineault-nouveau-spectacle"
+   },
+   {
+    "titre": "Tu devrais consulter « live »",
+    "date": "2027-01-27",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live"
+   },
+   {
+    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
+    "date": "2027-01-28",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/michel-faubert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/michel-faubert"
+   },
+   {
+    "titre": "Verdi: La Traviata in Concert",
+    "date": "2027-01-29",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/verdi-traviata-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/verdi-traviata-concert"
+   },
+   {
+    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
+    "date": "2027-01-29",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/michel-faubert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/michel-faubert"
+   },
+   {
+    "titre": "How to Train Your Dragon 2 in Concert",
+    "date": "2027-01-29",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert"
+   },
+   {
+    "titre": "How to Train Your Dragon 2 in Concert",
+    "date": "2027-01-30",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert"
+   },
+   {
+    "titre": "Verdi: La Traviata in Concert",
+    "date": "2027-01-30",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/verdi-traviata-concert",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/verdi-traviata-concert"
+   },
+   {
+    "titre": "Le Duplex",
+    "date": "2027-01-30",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/le-duplex",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/le-duplex"
+   },
+   {
+    "titre": "Les p'tites polisses",
+    "date": "2027-01-31",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/les-ptites-polisses",
+    "source": "salles",
+    "detail": "https://www.placedesarts.com/en/event/les-ptites-polisses"
+   },
+   {
+    "titre": "The Nutcracker",
+    "date": "2026-12-05 → 2026-12-30",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/nutcracker-grands-ballets",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/nutcracker-grands-ballets"
+   },
+   {
+    "titre": "The Lord of the Rings: The Return of the King – In Concert",
+    "date": "2027-01-08 → 2027-01-10",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/lord-rings-return-king-concert",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/lord-rings-return-king-concert"
+   },
+   {
+    "titre": "5 à 7 musicaux avec Vision Diversité",
+    "date": "2027-01-28 → 2027-01-30",
+    "lieu": "Salon urbain",
+    "url": "https://www.placedesarts.com/en/event/5-7-musicaux-vision-diversite",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/5-7-musicaux-vision-diversite"
+   },
+   {
+    "titre": "Danse Morin/Leroux · Arts vivants | Euphoric Thresholds",
+    "date": "2027-02-02 → 2027-02-06",
+    "lieu": "Espace Orange Danse",
+    "url": "https://www.placedesarts.com/en/event/morin-leroux-arts-vivants",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/morin-leroux-arts-vivants"
+   },
+   {
+    "titre": "Riverdance",
+    "date": "2027-02-04 → 2027-02-07",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/riverdance",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/riverdance"
+   }
+  ],
+  "série déjà au calendrier par ses représentations": [
+   {
+    "titre": "Suzanne",
+    "date": "2026-11-17 → 2026-12-18",
+    "lieu": "La Licorne",
+    "url": "https://theatrelalicorne.com/pieces/suzanne/",
+    "source": "",
+    "detail": "https://theatrelalicorne.com/pieces/suzanne/"
+   },
+   {
+    "titre": "Heredis – Échos du passé (Les 7 Doigts)",
+    "date": "2026-12-03 → 2026-12-20",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/heredis-les-7-doigts",
+    "source": "",
+    "detail": "https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/heredis-les-7-doigts"
+   },
+   {
+    "titre": "Grease, La Comédie Musicale",
+    "date": "2026-12-11 → 2027-01-03",
+    "lieu": "Théâtre St-Denis",
+    "url": "https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/",
+    "source": "",
+    "detail": "https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/"
+   },
+   {
+    "titre": "Baobab (3-8 ans)",
+    "date": "2026-12-02 → 2027-01-03",
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
+    "source": "",
+    "detail": "https://www.maisontheatre.com/spectacle/baobab/"
    }
   ],
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": [
@@ -1812,6 +2627,70 @@
     "detail": "Kampnagel"
    },
    {
+    "titre": "Etienne Coppée - Un petit spectacle de Noël",
+    "date": "2026-12-12",
+    "lieu": "Chapelle du Rang 1",
+    "url": "https://sorstu.ca/artiste/etienne-coppee/",
+    "source": "sorstu",
+    "detail": "Chapelle du Rang 1"
+   },
+   {
+    "titre": "Le Petite Prince",
+    "date": "2026-12-12",
+    "lieu": "Salle de spectacle Jacques-Maurice",
+    "url": "https://sorstu.ca/artiste/le-petite-prince/",
+    "source": "sorstu",
+    "detail": "Salle de spectacle Jacques-Maurice"
+   },
+   {
+    "titre": "Rush - Fifty Something",
+    "date": "2026-12-12",
+    "lieu": "Rogers Place",
+    "url": "https://sorstu.ca/artiste/rush/",
+    "source": "sorstu",
+    "detail": "Rogers Place"
+   },
+   {
+    "titre": "Ariane Roy",
+    "date": "2026-12-12",
+    "lieu": "Vieux couvent de Saint-Prime",
+    "url": "https://sorstu.ca/artiste/ariane-roy/",
+    "source": "sorstu",
+    "detail": "Vieux couvent de Saint-Prime"
+   },
+   {
+    "titre": "Etienne Coppée",
+    "date": "2026-12-12",
+    "lieu": "Chapelle du Rang 1",
+    "url": "https://sorstu.ca/artiste/etienne-coppee/",
+    "source": "sorstu",
+    "detail": "Chapelle du Rang 1"
+   },
+   {
+    "titre": "Pierre Flynn",
+    "date": "2026-12-12",
+    "lieu": "Rucher Boltonnois",
+    "url": "https://sorstu.ca/artiste/pierre-flynn/",
+    "source": "sorstu",
+    "detail": "Rucher Boltonnois"
+   },
+   {
+    "titre": "Qualité Motel",
+    "date": "2026-12-12",
+    "lieu": "Station Mont Tremblant",
+    "url": "https://www.tremblant.ca/",
+    "source": "sorstu",
+    "detail": "Station Mont Tremblant"
+   },
+   {
+    "titre": "Victoria Monét",
+    "date": "2026-12-12",
+    "lieu": "UBC - Doug Mitchell Thunderbird Sports Centre",
+    "url": "https://sorstu.ca/artiste/victoria-monet/",
+    "source": "sorstu",
+    "detail": "UBC - Doug Mitchell Thunderbird Sports Centre"
+   },
+   {
     "titre": "Maria Bamford",
     "date": "2026-12-17",
     "lieu": "The Studio",
@@ -1854,14 +2733,14 @@
   ]
  },
  "disparues": {
-  "total": 44,
+  "total": 117,
   "liste": [
    {
     "titre": "Danse",
     "date": "2026-12-06",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
     "titre": "Intrigants insectes (6 à 12 ans)",
@@ -1899,11 +2778,32 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Michel Rivard reçoit... Aleksi Campagne & Lysandre",
+    "titre": "Nagano Conducts Bach's Christmas Oratorio",
     "date": "2026-12-08",
-    "lieu": "Chez Bozo",
-    "url": "https://sorstu.ca/calendrier-spectacles/decembre-2026/8/?contexte=tous",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Nagano Conducts Bach's Christmas Oratorio",
+    "date": "2026-12-09",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/nagano-conducts-bach-christmas-oratorio",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "9 DÉCEMBRE 2026 — Théâtre Fairmount",
+    "date": "2026-12-09",
+    "lieu": "Théâtre Fairmount",
+    "url": "https://theatrefairmount.com/vnements/king-buffalo-theatre-fairmount/20261209-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht",
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
+   },
+   {
+    "titre": "A Holly Jolly Jill Barber Christmas",
+    "date": "2026-12-09",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/a-holly-jolly-jill-barber-christmas",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
     "titre": "Jey Fournier",
@@ -1913,10 +2813,38 @@
     "raison": "hors de l'île"
    },
    {
+    "titre": "Ma première Place des Arts | Demi-finale",
+    "date": "2026-12-10",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/ma-premiere-place-des-arts-demi-finale",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
     "titre": "Danse",
     "date": "2026-12-10",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
+   },
+   {
+    "titre": "The Best of Bach with Latry",
+    "date": "2026-12-10",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/the-best-of-bach-with-latry",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Le Vent du Nord @ Quai 5160",
+    "date": "2026-12-10",
+    "lieu": "Quai 5160 – Maison de la culture de Verdun",
+    "url": "https://www.songkick.com/concerts/43320329-le-vent-du-nord-at-quai-5160?utm_medium=organic&utm_source=microformat",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Handel's Messiah",
+    "date": "2026-12-11",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/handels-messiah",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -1924,41 +2852,27 @@
     "date": "2026-12-11",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
-    "titre": "Baobab",
-    "date": "2026-12-12",
-    "lieu": "Maison Théâtre",
-    "url": "https://www.maisontheatre.com/spectacle/baobab/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "11 DÉCEMBRE 2026 — Bar le Ritz PDB",
+    "date": "2026-12-11",
+    "lieu": "Bar Le Ritz PDB",
+    "url": "http://www.barleritzpdb.com/vnements/palomine-bar-le-ritz-pdb/20261211-25bhh-ngtlb-c2xwh-egb2b-hwn-dtxbz-cnt3l-jsalhl",
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
-    "titre": "Danse",
-    "date": "2026-12-12",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "Claude Meunier et La Famille Denuy | C'est Noël",
+    "date": "2026-12-11",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/la-tournee-western-denuy",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
-    "titre": "De cape et d'épée",
-    "date": "2026-12-12",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "DOGMA - People Watching",
-    "date": "2026-12-12",
-    "lieu": "Usine C",
-    "url": "https://usine-c.com/spectacle/dogma",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Suzanne va sortir",
-    "date": "2026-12-12",
-    "lieu": "La Licorne",
-    "url": "https://theatrelalicorne.com/pieces/suzanne/",
+    "titre": "The Last Waltzon @ Bar le Ritz PDB",
+    "date": "2026-12-11",
+    "lieu": "Bar Le Ritz PDB",
+    "url": "https://www.barleritzpdb.com/vnements/last-waltzon-pons-the-wesleys-bar-le-ritz-pdb/160824",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -1966,62 +2880,34 @@
     "date": "2026-12-12",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
-    "titre": "Damien Robitaille",
+    "titre": "Danse",
     "date": "2026-12-12",
-    "lieu": "Chasse-Galerie",
-    "url": "https://sorstu.ca/artiste/damien-robitaille/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/",
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
-    "titre": "De cape et d'épée",
+    "titre": "Dumas | Piano voix diapos",
     "date": "2026-12-12",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/dumas",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
-    "titre": "Dounia Batma",
+    "titre": "Requiem de Brahms",
     "date": "2026-12-12",
-    "lieu": "L'Olympia",
-    "url": "https://sorstu.ca/artiste/dounia-batma/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/requiem-de-brahms-orchestre-philharmonique-choeur-melomanes",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
     "titre": "Feel the B.O.O.M. Tour",
     "date": "2026-12-12",
     "lieu": "MTELUS",
     "url": "https://mtelus.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Fondness, Etc Tour",
-    "date": "2026-12-12",
-    "lieu": "Théâtre Beanfield",
-    "url": "https://sorstu.ca/artiste/shakey-graves/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Louis-Jean Cormier",
-    "date": "2026-12-12",
-    "lieu": "Chez Bozo",
-    "url": "https://sorstu.ca/artiste/louis-jean-cormier/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "PONTEIX",
-    "date": "2026-12-12",
-    "lieu": "Le Verre Bouteille",
-    "url": "https://sorstu.ca/artiste/ponteix/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "L'EMPIRE MUSICAL",
-    "date": "2026-12-12",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2039,11 +2925,11 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "De cape et d'épée (en anglais)",
+    "titre": "Jubilate Deo omnis terra!",
     "date": "2026-12-13",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/jubilate-deo-omnis-terra",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
     "titre": "Le Noël de Guirlande",
@@ -2060,10 +2946,10 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "De cape et d'épée (en anglais)",
+    "titre": "Le Grand Yes And : Dragons",
     "date": "2026-12-13",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/",
+    "lieu": "Théâtre La Comédie de Montréal",
+    "url": "https://www.lacomedie.ca/spectacle/le-grand-jeu/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2074,11 +2960,32 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Ikoum : Concert de lancement",
-    "date": "2026-12-13",
-    "lieu": "Le Ministère",
-    "url": "https://leministere.ca/evenements/concert-de-lancement-ikoum",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-14",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-14",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-15",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-15",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
    },
    {
     "titre": "Michel Rivard",
@@ -2095,6 +3002,41 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-16",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-16",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Muses (Cie Saltimbanque)",
+    "date": "2026-12-16",
+    "lieu": "Théâtre La Comédie de Montréal",
+    "url": "http://www.lacomedie.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-17",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-17",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
     "titre": "Chants de Noël ambulants dans Outremont",
     "date": "2026-12-17",
     "lieu": "Théâtre Outremont",
@@ -2102,32 +3044,25 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Michael Smoak",
-    "date": "2026-12-17",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/evenement/michael-tilson-thomas-monumental",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-18",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
    },
    {
-    "titre": "JF Pauzé - Les amours de seconde main",
-    "date": "2026-12-17",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Good Lovelies",
-    "date": "2026-12-17",
-    "lieu": "La Chapelle Scènes contemporaines",
-    "url": "https://www.lachapelle.org/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-18",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
    },
    {
     "titre": "Danse",
     "date": "2026-12-18",
     "lieu": "Salle Wilfrid-Pelletier",
     "url": "https://www.placedesarts.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "raison": "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)"
    },
    {
     "titre": "Le sapin a des boules - Projection participative",
@@ -2135,6 +3070,286 @@
     "lieu": "Club Soda",
     "url": "https://clubsoda.ca/fr/evenements/le-sapin-a-des-boules-2026-20décembre",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-19",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-19",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-20",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-20",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-21",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-21",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-22",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-22",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-23",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-23",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-24",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-24",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-25",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-25",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-26",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-26",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Gaëlle Bien-Aimé | Les meetings de Madame Appolon",
+    "date": "2026-12-26",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/gaelle-bien-aime-les-meetings-de-madame-appolon",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-27",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Le Petit Prince d'Antoine de Saint-Exupéry",
+    "date": "2026-12-27",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/le-petit-prince-antoine-de-saint-exupery",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-27",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-28",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-28",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-29",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-29",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "O Christmas Tea: A British Comedy",
+    "date": "2026-12-29",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "O Christmas Tea: A British Comedy",
+    "date": "2026-12-30",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/en/event/o-christmas-tea-a-british-comedy",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Le Vent du Nord @ Club Soda",
+    "date": "2026-12-30",
+    "lieu": "Club Soda",
+    "url": "https://clubsoda.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "raison": "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)"
+   },
+   {
+    "titre": "Avatar: The Last Airbender in Concert",
+    "date": "2027-01-07",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/avatar-last-airbender-en-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Mehdi Bousaidan | Le garçon et la fenêtre",
+    "date": "2027-01-08",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.placedesarts.com/en/event/mehdi-bousaidan",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Architectures de la joie",
+    "date": "2027-01-09",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/architectures-de-la-joie",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Spring Festival Gala",
+    "date": "2027-01-09",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.placedesarts.com/en/event/spring-festival-gala",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Architectures de la joie",
+    "date": "2027-01-10",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/architectures-de-la-joie",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Broue",
+    "date": "2027-01-16",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/broue",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Metropolis in Cine-Concert",
+    "date": "2027-01-19",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/metropolis-in-cine-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Feng Hua Xue Yue",
+    "date": "2027-01-23",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.placedesarts.com/en/event/feng-hua-xue-yue",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "George Harris | El Pueblo De Uno",
+    "date": "2027-01-23",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/george-harris",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    },
    {
     "titre": "Club de lecture féministe",
@@ -2151,10 +3366,108 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Tu devrais consulter « live »",
+    "date": "2027-01-26",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Guillaume Pineault | Pleurer dans mon char",
+    "date": "2027-01-26",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/guillaume-pineault-nouveau-spectacle",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Tu devrais consulter « live »",
+    "date": "2027-01-27",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/tu-devrais-consulter-live",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Der Rosenkavalier",
+    "date": "2027-01-28",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/der-rosenkavalier",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Le feu dans place - Bruno Rodéo",
     "date": "2027-01-28",
     "lieu": "Maison de la culture Maisonneuve",
     "url": "https://montreal.ca/evenements/le-feu-dans-place-bruno-rodeo-122429",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
+    "date": "2027-01-28",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/michel-faubert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Verdi: La Traviata in Concert",
+    "date": "2027-01-29",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/verdi-traviata-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
+    "date": "2027-01-29",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/michel-faubert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "How to Train Your Dragon 2 in Concert",
+    "date": "2027-01-29",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "How to Train Your Dragon 2 in Concert",
+    "date": "2027-01-30",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/how-train-your-dragon-2-in-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Verdi: La Traviata in Concert",
+    "date": "2027-01-30",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/verdi-traviata-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Le Duplex",
+    "date": "2027-01-30",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/le-duplex",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Der Rosenkavalier",
+    "date": "2027-01-31",
+    "lieu": "Maison symphonique",
+    "url": "https://www.placedesarts.com/en/event/der-rosenkavalier",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Les p'tites polisses",
+    "date": "2027-01-31",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/les-ptites-polisses",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Canadian Chinese New Year Gala",
+    "date": "2027-01-31",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/chinese-new-year-canada-gala-phoenix",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2163,6 +3476,83 @@
     "lieu": "Bibliothèque Frontenac",
     "url": "https://montreal.ca/evenements/kairos-film-123576",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Suzanne",
+    "date": "2026-11-17 → 2026-12-18",
+    "lieu": "La Licorne",
+    "url": "https://theatrelalicorne.com/pieces/suzanne/",
+    "raison": "série déjà au calendrier par ses représentations"
+   },
+   {
+    "titre": "Heredis – Échos du passé (Les 7 Doigts)",
+    "date": "2026-12-03 → 2026-12-20",
+    "lieu": "Théâtre Maisonneuve",
+    "url": "https://www.mtl.org/fr/quoi-faire/festivals-et-evenements/heredis-les-7-doigts",
+    "raison": "série déjà au calendrier par ses représentations"
+   },
+   {
+    "titre": "The Nutcracker",
+    "date": "2026-12-05 → 2026-12-30",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/nutcracker-grands-ballets",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Grease, La Comédie Musicale",
+    "date": "2026-12-11 → 2027-01-03",
+    "lieu": "Théâtre St-Denis",
+    "url": "https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/",
+    "raison": "série déjà au calendrier par ses représentations"
+   },
+   {
+    "titre": "Baobab (3-8 ans)",
+    "date": "2026-12-02 → 2027-01-03",
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
+    "raison": "série déjà au calendrier par ses représentations"
+   },
+   {
+    "titre": "The Lord of the Rings: The Return of the King – In Concert",
+    "date": "2027-01-08 → 2027-01-10",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/en/event/lord-rings-return-king-concert",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "5 à 7 musicaux avec Vision Diversité",
+    "date": "2027-01-28 → 2027-01-30",
+    "lieu": "Salon urbain",
+    "url": "https://www.placedesarts.com/en/event/5-7-musicaux-vision-diversite",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Danse Morin/Leroux · Arts vivants | Euphoric Thresholds",
+    "date": "2027-02-02 → 2027-02-06",
+    "lieu": "Espace Orange Danse",
+    "url": "https://www.placedesarts.com/en/event/morin-leroux-arts-vivants",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Lumino",
+    "date": "2027-01-21 → 2027-03-07",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/luminotherapie",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "Place à nous",
+    "date": "2026-08-20 → 2028-04-30",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/place-a-nous",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
+   },
+   {
+    "titre": "ORB",
+    "date": "2024-10-01 → 2029-10-01",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/orb",
+    "raison": "page anglaise de la Place des Arts (la page française est lue)"
    }
   ]
  }
