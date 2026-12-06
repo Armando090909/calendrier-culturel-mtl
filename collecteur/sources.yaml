@@ -119,7 +119,7 @@ sources:
   - {nom: "Place des Arts – destination des Fêtes", cle: salles, type: page_ia, url: "https://www.placedesarts.com/destination-du-temps-des-fetes", jours_semaine: [0, 3]}
   - {nom: "Orchestre Métropolitain", cle: salles, type: page_ia, url: "https://orchestremetropolitain.com/fr/programmation/", discipline: musique, jours_semaine: [0, 3]}
   - {nom: "Orchestre Métropolitain – Des airs de fêtes", cle: salles, type: page_ia, url: "https://orchestremetropolitain.com/fr/concerts/des-airs-de-fetes-2026/", discipline: musique, jours_semaine: [0, 3]}
-  - {nom: Danse Danse, cle: salles, type: page_ia, url: "https://www.dansedanse.ca/fr/spectacles", discipline: danse, jours_semaine: [0, 3]}
+  - {nom: Danse Danse, cle: salles, type: page_ia, url: "https://www.dansedanse.ca/fr/spectacles", discipline: danse, jours_semaine: [0, 3], details: true, max_details: 12}  # 5 déc. 2026 : la liste ne donne pas les dates (Marie Chouinard 16-19 déc. manquait) ; elles sont sur la page de chaque spectacle
   - {nom: Agora de la danse, cle: salles, type: page_ia, url: "https://agoradanse.com/programmation/", lieu: Agora de la danse, discipline: danse, jours_semaine: [0, 3]}
   - {nom: Tangente, cle: salles, type: page_ia, url: "https://tangentedanse.ca/en/event/", lieu: Tangente, discipline: danse, jours_semaine: [0, 3]}
   - {nom: La Chapelle, cle: salles, type: page_ia, url: "https://www.lachapelle.org/en/programming/season-2026-2027", lieu: La Chapelle Scènes contemporaines, jours_semaine: [0, 3]}
