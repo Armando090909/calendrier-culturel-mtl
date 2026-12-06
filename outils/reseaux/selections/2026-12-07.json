@@ -55,32 +55,28 @@
    "mode": "connu"
   },
   {
-   "k": "lettres",
+   "k": "musique2",
    "e": {
     "date": "2026-12-09",
-    "heure": "19:00",
-    "discipline": "lettres",
-    "titre": "Club de lecture queer",
-    "lieu": "Bibliothèque de Parc-Extension",
-    "url": "https://montreal.ca/evenements/club-de-lecture-queer-113971",
+    "heure": "20:00",
+    "discipline": "musique",
+    "titre": "LIMM 26-27 : match 3",
+    "lieu": "Café Campus",
+    "url": "https://www.cafecampus.com/",
     "complet": false,
     "jeunePublic": false,
-    "source": "ville",
-    "resume": "Vous aimez la lecture et faire de nouvelles découvertes littéraires?",
-    "prix": "Gratuit",
-    "affiche": {
-     "url": "https://res.cloudinary.com/villemontreal/image/upload/w_1000,ar_16:9,c_lfill/f_auto,dpr_auto,q_auto/v1/portail/zrjv2opwdubrpgcraj9x.jpg",
-     "petit": "https://res.cloudinary.com/villemontreal/image/upload/w_240,ar_16:9,c_lfill/f_auto,dpr_auto,q_auto/v1/portail/zrjv2opwdubrpgcraj9x.jpg",
-     "credit": "Ville de Montréal",
-     "lien": "https://montreal.ca/evenements/club-de-lecture-queer-113971"
-    },
+    "source": "salles",
+    "aussi": [
+     "theatre"
+    ],
     "confirmations": 1,
-    "resume_en": "Do you enjoy reading and making new literary discoveries?",
-    "ics": "2026-12-09-club-de-lecture-queer-133b08"
+    "billets": "https://lepointdevente.com/tickets/cafecampusshows",
+    "ics": "2026-12-09-limm-26-27-match-3-e109d2",
+    "image": "https://ccmtl.ca/affiches/limm.jpg"
    },
-   "accroche": "Tu aimes lire et dénicher de nouvelles découvertes littéraires? Viens en discuter.",
-   "accroche_en": "Do you love reading and discovering new literary gems? Come and talk about them.",
-   "mode": "connu"
+   "accroche": "Des musiciens s'affrontent en improvisation, sur le principe des matchs d'impro.",
+   "accroche_en": "Musicians face off in improvised matches, like an improv league for music.",
+   "mode": "découverte"
   },
   {
    "k": "humour",
@@ -471,7 +467,6 @@
     "lea.moisan.perrier"
    ]
   },
-  "lettres": {},
   "humour": {
    "artiste": {
     "compte": "oussaoui",
@@ -525,6 +520,14 @@
     "source": "https://edcm.ca/en/school/about-us",
     "qui": "École de danse contemporaine de Montréal"
    }
+  },
+  "musique2": {
+   "salle": {
+    "compte": "limmontreal",
+    "sur": true,
+    "source": "Instagram (trouvé par Alexandre)",
+    "qui": "LIMM"
+   }
   }
  },
  "createurs": {
@@ -554,7 +557,6 @@
    ],
    "source": "https://orchestremetropolitain.com/en/concerts/choral-christmas-at-the-basilica/"
   },
-  "lettres": {},
   "humour": {
    "liste": [
     {
@@ -618,6 +620,15 @@
     }
    ],
    "source": "https://tangentedanse.ca/en/event/alexandre-morin-jessica-muszynski/"
+  },
+  "musique2": {
+   "liste": [
+    {
+     "nom": "LIMM – Ligue d'improvisation musicale de Montréal",
+     "role": "organisateur"
+    }
+   ],
+   "source": "https://www.instagram.com/limmontreal/"
   }
  },
  "_statut": "ok",
