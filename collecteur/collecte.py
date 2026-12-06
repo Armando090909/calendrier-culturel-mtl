@@ -1180,12 +1180,14 @@ def main() -> int:
                 if a.get("aussi"):
                     e["aussi"] = list(dict.fromkeys([*(e.get("aussi") or []), *[d for d in a["aussi"] if d != e["discipline"]]]))[:2]
 
-    # Improvisation (LNI, LIM, LIMM, ligues de bar) : Humour et cabaret, et aussi Théâtre ; la LIMM aussi Musique
+    # Improvisation (LNI, LIM, ligues de bar) : Humour et cabaret, et aussi Théâtre.
+    # (6 déc. 2026, Alexandre) la LIMM : des musiciens qui improvisent ; Musique et Théâtre, jamais Humour
     for e in events:
+        if re.search(r"(?i)\bLIMM\b|impro\w* musical", e["titre"]):
+            e["discipline"], e["aussi"] = "musique", ["theatre"]
+            continue
         if e["discipline"] in ("theatre", "humour", "autre") and RE_IMPRO.search(e["titre"]):
             aussi = [d for d in (e.get("aussi") or []) if d not in ("humour", "theatre")]
-            if re.search(r"(?i)\bLIMM\b|impro\w* musical", e["titre"]):
-                aussi = ["musique"] + aussi
             e["discipline"], e["aussi"] = "humour", (["theatre"] + aussi)[:2]
 
     # Ciné-concert, ciné-piano, projection avec musique en direct : Musique ET Cinéma

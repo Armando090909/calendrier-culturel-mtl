@@ -31,13 +31,15 @@ PRINCIPALES = ["musique", "theatre", "humour", "danse", "cinema"]
 TOURNANTES = ["poesie", "lettres", "cirque", "conference", "jeune"]
 NOMS = {"theatre": "Théâtre", "musique": "Musique", "danse": "Danse", "cirque": "Cirque", "humour": "Humour",
         "cinema": "Cinéma", "poesie": "Poésie et slam", "lettres": "Littérature", "conference": "Conférence",
-        "jeune": "Jeune public", "atelier": "Atelier", "fete": "Fête", "quiz": "Quiz", "social": "Rencontre", "expo": "Vernissage"}
+        "jeune": "Jeune public", "atelier": "Atelier", "fete": "Fête", "quiz": "Quiz", "social": "Rencontre", "expo": "Vernissage",
+        "musique2": "Musique"}  # (6 déc. 2026) 2e sortie de musique de la semaine (LIMM + PONTEIX)
 EMOJI = {"theatre": "🎭", "musique": "🎶", "danse": "💃", "cirque": "🎪", "humour": "😂", "cinema": "🎬", "poesie": "✒️",
          "lettres": "📚", "conference": "🎙️", "jeune": "🧸", "expo": "🖼️", "atelier": "🛠️", "fete": "🎉", "quiz": "❓",
-         "social": "🤝"}
+         "social": "🤝", "musique2": "🎶"}
 NOMS_EN = {"theatre": "Theatre", "musique": "Music", "danse": "Dance", "cirque": "Circus", "humour": "Comedy",
            "cinema": "Film", "poesie": "Poetry & slam", "lettres": "Literature", "conference": "Talk",
-           "jeune": "Kids & family", "atelier": "Workshop", "fete": "Party", "quiz": "Quiz", "social": "Social", "expo": "Opening"}
+           "jeune": "Kids & family", "atelier": "Workshop", "fete": "Party", "quiz": "Quiz", "social": "Social", "expo": "Opening",
+           "musique2": "Music"}
 JOURS_EN = ["Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat.", "Sun."]
 MOIS_EN = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 LANGUE = "fr"  # « fr » ou « en » : langue des visuels et des textes (les titres, salles et noms restent tels quels)
@@ -385,7 +387,7 @@ def choisir(data, debut, etat):
 import base64 as _b64
 
 COUL2 = {"theatre": "#E22028", "musique": "#3A75F0", "danse": "#9DCCD1", "humour": "#E04E25", "cinema": "#2DAA55",
-         "jeune": "#FBBA16", "poesie": "#B8A5E3", "lettres": "#E2B2B4", "quiz": "#8FA3B5", "social": "#C49A6C",
+         "jeune": "#FBBA16", "poesie": "#B8A5E3", "lettres": "#E2B2B4", "quiz": "#8FA3B5", "social": "#C49A6C", "musique2": "#3A75F0",
          "fete": "#E04F9C", "conference": "#1FA3A3", "atelier": "#B8B23A", "expo": "#F6E08A", "cirque": "#F2A65A"}
 AUTRE = "#CFC8BA"
 _ANCIENNES = {c.lower(): COUL2.get(k, AUTRE) for k, _, c in v.DISC}  # sélections enregistrées avec l'ancienne palette
