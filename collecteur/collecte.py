@@ -1277,6 +1277,42 @@ def main() -> int:
     # 22 nov. 2026 : 2e dédoublonnage, après les passages qui ajoutent des heures (une fiche sans heure et la même avec
     # son heure n'étaient pas reconnues ; ex. « Class of 91… » au Turbo Haüs, du site de la salle et de la billetterie)
     events = _doublons_meme_salle(events)
+    # (5 déc. 2026) titres qui ne disent pas ce qui est présenté : « 5 DÉCEMBRE 2026 — Théâtre Fairmount » (une
+    # date et la salle), « Danse », « Spectacle de danse (titre non indiqué) » (Sorstu). Le vrai spectacle de la
+    # soirée est presque toujours annoncé à côté, sous son titre.
+    MOIS_RE = r"janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre"
+    vides = [e for e in events
+             if re.match(rf"(?i)^\s*\d{{1,2}}\s+({MOIS_RE})\s+20\d\d\s*[—–-]", e.get("titre", ""))
+             or re.search(r"(?i)titre non indiqu", e.get("titre", ""))
+             or plat(e.get("titre", "")) in {"danse", "musique", "theatre", "humour", "cirque", "concert", "spectacle"}]
+    for e in vides:
+        rejeter("titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)", e, e.get("titre", ""))
+    if vides:
+        ids_v = {id(e) for e in vides}
+        events = [e for e in events if id(e) not in ids_v]
+    print(f"Titres vides écartés : {len(vides)}")
+    # (5 déc. 2026) le même titre à la même heure, tous les jours pendant 14 jours d'affilée (Noël compris) : une
+    # résidence d'artiste ou un cours (Studio 303 : « Buzur » chaque jour à 9 h), pas un spectacle
+    from datetime import date as _d
+    suites: dict = {}
+    for e in events:
+        suites.setdefault((plat(e.get("titre", "")), e.get("lieu"), e.get("heure")), set()).add(e["date"])
+    quotidiens = set()
+    for cle_q, jours in suites.items():
+        js = sorted(_d.fromisoformat(j) for j in jours)
+        serie = meilleure = 1
+        for a_, b_ in zip(js, js[1:]):
+            serie = serie + 1 if (b_ - a_).days == 1 else 1
+            meilleure = max(meilleure, serie)
+        if meilleure >= 14:
+            quotidiens.add(cle_q)
+    q_ev = [e for e in events if (plat(e.get("titre", "")), e.get("lieu"), e.get("heure")) in quotidiens]
+    for e in q_ev:
+        rejeter("même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)", e, e.get("lieu", ""))
+    if q_ev:
+        ids_q = {id(e) for e in q_ev}
+        events = [e for e in events if id(e) not in ids_q]
+    print(f"Activités quotidiennes écartées : {len(q_ev)} ({len(quotidiens)} titres)")
     events, redites = doublons_du_jour(events)
     notes["redites_retirees"] = redites[:200]
     print(f"Redites du même jour retirées : {len(redites)}")
@@ -1701,6 +1737,44 @@ def main() -> int:
         # annonce de saison ou communiqué (« Espace Libre dévoile la série Mythologie ») : chaque spectacle a sa fiche
         or (re.search(r"(?i)d[ée]voil|communiqu|/actualit|/news/|/blogu?e?/|/presse/", x.get("url", "")) and not x.get("horaire")))]
     print(f"Séries retirées (sans salle, saison déjà détaillée ou annonce de saison) : {avant_n - len(expos)}")
+
+    # (5 déc. 2026, Alexandre : doublons anglais-français) la Place des Arts publie chaque spectacle en français et en
+    # anglais (« The Nutcracker » = « Casse-Noisette », « Handel's Messiah ») : la page française suffit
+    def _anglais_pda(x):
+        u = urlparse(x.get("url") or "")
+        return u.netloc.endswith("placedesarts.com") and u.path.startswith("/en/")
+    n_en = sum(1 for x in events + expos if _anglais_pda(x))
+    for x in [x for x in events + expos if _anglais_pda(x)]:
+        rejeter("page anglaise de la Place des Arts (la page française est lue)", x, x.get("url", ""))
+    events = [e for e in events if not _anglais_pda(e)]
+    expos = [x for x in expos if not _anglais_pda(x)]
+    # Une série « à l'affiche » d'un spectacle dont les représentations sont déjà au calendrier, même salle, mot du
+    # titre en commun (« Heredis – Échos du passé (Les 7 Doigts) » de mtl.org = « HEREDIS, un spectacle Assassin's
+    # Creed ») : la série est une redite
+    def _mots_titre(t):
+        return {m for m in plat(t).split() if len(m) >= 5} - {"spectacle", "theatre", "montreal", "presente", "concert",
+                                                                 "danse", "musique", "cirque", "festival", "edition"}
+    par_salle = {}
+    for e in events:
+        par_salle.setdefault(e.get("lieu"), []).append(e)
+    redites_s = []
+    for x in expos:
+        if x.get("discipline") in ("expo", None) or not x.get("lieu"):
+            continue
+        if re.search(r"(?i)festival", x["titre"]):
+            continue
+        mx = _mots_titre(x["titre"])
+        jours = {e["date"] for e in par_salle.get(x["lieu"], [])
+                 if mx and mx & _mots_titre(e["titre"]) and x.get("debut", "") <= e["date"] <= x.get("fin", "9999")}
+        prevus = set(((x.get("horaire") or {}).get("dates") or {}).keys())
+        # les représentations couvrent l'essentiel de la série (pas une seule soirée-bénéfice d'un spectacle en salle)
+        if len(jours) >= 2 and len(jours) >= 0.5 * (len(prevus) or 4):
+            redites_s.append(x)
+    for x in redites_s:
+        rejeter("série déjà au calendrier par ses représentations", x, x.get("url", ""))
+    ids_s = {id(x) for x in redites_s}
+    expos = [x for x in expos if id(x) not in ids_s]
+    print(f"Pages anglaises de la Place des Arts : {n_en} ; séries redites de représentations : {len(redites_s)}")
 
     # (5 déc. 2026) salle sans adresse connue : une date de tournée à l'étranger (« Surveillée et punie en tournée »
     # à Kampnagel, Hambourg, choisie pour les publications) ou une salle hors du Québec lue par un agrégateur

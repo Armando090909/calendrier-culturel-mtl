@@ -822,6 +822,9 @@ def meme_spectacle(a: dict, b: dict, strict: bool = False) -> bool:
     return bool(communs)
 
 
+SALLES_MULTIPLES = {"place des arts", "complexe desjardins", "tohu", "centre phi", "maison de la culture"}
+
+
 def doublons_du_jour(events: list[dict]) -> tuple[list[dict], list[str]]:
     """Retire les redites d'une même journée que le dédoublonnage par salle n'a pas vues (salle différente d'une
     source à l'autre, ou inconnue). Renvoie (événements gardés, description des retraits pour le rapport)."""
@@ -840,7 +843,22 @@ def doublons_du_jour(events: list[dict]) -> tuple[list[dict], list[str]]:
                     continue
                 connues = not inconnu(a) and not inconnu(b)
                 meme_salle = connues and lieux_proches(a["lieu"], b["lieu"])
-                if not meme_spectacle(a, b, strict=connues and not meme_salle):
+                # (5 déc. 2026) Songkick titre « Artiste @ Salle » : même salle, même jour, même heure qu'une fiche d'une
+                # autre source = le même concert, même sous un autre titre (« Voisinages – Le Vent du Nord »,
+                # « 29e édition de La Veillée de l'avant-Veille »)
+                # Sorstu aussi (« Feel the B.O.O.M. Tour » = TALK au MTELUS, « Danse » = Casse-Noisette), sauf dans un
+                # complexe à plusieurs salles où deux spectacles peuvent commencer à la même heure
+                agr = ("songkick", "sorstu")
+                sk = (a.get("source") in agr) != (b.get("source") in agr)
+                meme_lieu = connues and plat(a["lieu"]) == plat(b["lieu"])  # la même salle exactement, pas le complexe
+                meme_soir_sk = (sk and meme_lieu and a.get("heure") and a.get("heure") == b.get("heure")
+                                and plat(a["lieu"]) not in SALLES_MULTIPLES)
+                # la même page en anglais et en français (placedesarts.com/en/… et /evenement/…) : « Handel's Messiah »
+                # = « Le Messie de Haendel »
+                ua, ub = urlparse(a.get("url") or ""), urlparse(b.get("url") or "")
+                langues = (meme_lieu and a.get("heure") and a.get("heure") == b.get("heure") and ua.netloc and ua.netloc == ub.netloc
+                           and (ua.path.startswith("/en/") != ub.path.startswith("/en/")))
+                if not meme_soir_sk and not langues and not meme_spectacle(a, b, strict=connues and not meme_salle):
                     continue
                 if connues and not meme_salle and a.get("heure") and b.get("heure"):
                     ha, hb = (int(x[:2]) * 60 + int(x[3:5]) for x in (a["heure"], b["heure"]))
@@ -851,7 +869,8 @@ def doublons_du_jour(events: list[dict]) -> tuple[list[dict], list[str]]:
                 if a.get("source") == "ville" and b.get("source") == "ville" and a.get("url") != b.get("url"):
                     continue  # deux fiches distinctes de la Ville (ex. le même atelier dans deux bibliothèques)
                 # On garde la meilleure fiche : salle connue, heure connue, source la plus fiable
-                rang = lambda e: (inconnu(e), not e.get("heure"), PRIORITE.get(e.get("source", ""), 9))  # noqa: E731
+                rang = lambda e: (inconnu(e), not e.get("heure"), PRIORITE.get(e.get("source", ""), 9),  # noqa: E731
+                                  urlparse(e.get("url") or "").path.startswith("/en/"))
                 garde, enleve = (a, b) if rang(a) <= rang(b) else (b, a)
                 for k in ("festival", "heure", "prix", "billets", "resume", "image", "_image_src", "aussi", "affiche", "liens"):
                     if not garde.get(k) and enleve.get(k):

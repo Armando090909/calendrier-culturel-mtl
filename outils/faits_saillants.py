@@ -67,6 +67,22 @@ def nom_de_base(titre: str) -> str:
     return _p(titre)[:40]
 
 
+# Salles présentées ensemble comme salle de la semaine (aucune : Alexandre préfère une seule salle d'un complexe,
+# 5 déc. 2026 ; les noms groupés comme « Casa + Sala + Sott » sont écartés)
+GROUPES_SALLES: dict[str, str] = {}
+
+
+def _soirees(es: list, lieu: str) -> list:
+    """Les soirées montrées pour la salle de la semaine (7 au plus) ; pour un complexe, une par jour (la plus tôt)."""
+    es = sorted(es, key=lambda e: (e["date"], e.get("heure") or "99"))
+    if lieu in GROUPES_SALLES.values():
+        par_jour = {}
+        for e in es:
+            par_jour.setdefault(e["date"], e)
+        es = list(par_jour.values())
+    return es[:7]
+
+
 def deja_proposes(debut) -> dict:
     """Noms de base (artiste ou spectacle) des sorties des 4 semaines précédentes → semaine où elles ont été proposées."""
     vus = {}
@@ -337,25 +353,28 @@ def choisir(data, debut, etat):
     deja = set(etat.get("salles_vedette", [])[-10:])
     par_lieu = defaultdict(list)
     for e in evs:
-        par_lieu[e["lieu"]].append(e)
+        par_lieu[GROUPES_SALLES.get(e["lieu"], e["lieu"])].append(e)
     salle = None
     # Salle demandée par l'équipe (préférences « salle » : nom ou partie du nom), même avec une seule soirée (20 nov. 2026)
     if prefs.get("salle"):
         voulue = _plat(prefs["salle"])
         for lieu, es in par_lieu.items():
             if voulue in _plat(lieu):
-                salle = {"lieu": lieu, "events": sorted(es, key=lambda e: (e["date"], e.get("heure") or "99"))[:7],
+                salle = {"lieu": lieu, "events": _soirees(es, lieu),
                          "quartier": ((data.get("lieux") or {}).get(lieu) or {}).get("quartier", "")}
                 break
         if not salle:
             print(f"  salle demandée « {prefs['salle']} » : aucune sortie cette semaine, choix habituel")
     for lieu, es in ([] if salle else sorted(par_lieu.items(), key=lambda x: (x[0] in deja, -sum(score(e) for e in x[1]) / len(x[1]), x[0]))):
         dis = Counter(e["discipline"] for e in es)
-        if lieu == "Lieu à confirmer" or not 3 <= len(es) <= 12:
+        # (5 déc. 2026) un complexe de plusieurs salles (Casa + Sala + Sott) compte jusqu'à 30 soirées ; un autre nom
+        # groupé (« Infinithéâtre + Casa d'Italia ») n'est pas une salle
+        groupe = lieu in GROUPES_SALLES.values()
+        if lieu == "Lieu à confirmer" or (" + " in lieu and not groupe) or not 3 <= len(es) <= (30 if groupe else 12):
             continue
         if sum(n for d, n in dis.items() if d in SALLES_BARS) < 0.7 * len(es) or len({e["date"] for e in es}) < 3:
             continue
-        salle = {"lieu": lieu, "events": sorted(es, key=lambda e: (e["date"], e.get("heure") or "99"))[:7],
+        salle = {"lieu": lieu, "events": _soirees(es, lieu),
                  "quartier": ((data.get("lieux") or {}).get(lieu) or {}).get("quartier", "")}
         break
     c, expos, total, _ = v.compter(data, debut)
