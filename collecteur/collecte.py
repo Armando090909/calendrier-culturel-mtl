@@ -1277,6 +1277,20 @@ def main() -> int:
     # 22 nov. 2026 : 2e dédoublonnage, après les passages qui ajoutent des heures (une fiche sans heure et la même avec
     # son heure n'étaient pas reconnues ; ex. « Class of 91… » au Turbo Haüs, du site de la salle et de la billetterie)
     events = _doublons_meme_salle(events)
+    # (5 déc. 2026) titres qui ne disent pas ce qui est présenté : « 5 DÉCEMBRE 2026 — Théâtre Fairmount » (une
+    # date et la salle), « Danse », « Spectacle de danse (titre non indiqué) » (Sorstu). Le vrai spectacle de la
+    # soirée est presque toujours annoncé à côté, sous son titre.
+    MOIS_RE = r"janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre"
+    vides = [e for e in events
+             if re.match(rf"(?i)^\s*\d{{1,2}}\s+({MOIS_RE})\s+20\d\d\s*[—–-]", e.get("titre", ""))
+             or re.search(r"(?i)titre non indiqu", e.get("titre", ""))
+             or plat(e.get("titre", "")) in {"danse", "musique", "theatre", "humour", "cirque", "concert", "spectacle"}]
+    for e in vides:
+        rejeter("titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)", e, e.get("titre", ""))
+    if vides:
+        ids_v = {id(e) for e in vides}
+        events = [e for e in events if id(e) not in ids_v]
+    print(f"Titres vides écartés : {len(vides)}")
     events, redites = doublons_du_jour(events)
     notes["redites_retirees"] = redites[:200]
     print(f"Redites du même jour retirées : {len(redites)}")
