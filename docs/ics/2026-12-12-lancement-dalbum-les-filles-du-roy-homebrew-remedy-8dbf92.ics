@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-12-lancement-dalbum-les-filles-du-roy-homebrew-remedy-8dbf92@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Lancement d’album – Les Filles du Roy + HomeBrew Remedy
+LOCATION:Quai des Brumes\, Montréal
+URL:https://quaidesbrumes.ca/evenements/lancement-dalbum-les-filles-du-roy-
+ homebrew-remedy/
+DESCRIPTION:Heure à confirmer. En ces temps de festivités\, Les Filles du
+  Roy vous convient pour célébrer le lancement de leur album en compagnie
+  de HomeBrew Remedy ! Venez braver la froidure hivernale et festoyer au ry
+ thme des…\nDétails : https://quaidesbrumes.ca/evenements/lancement-dalb
+ um-les-filles-du-roy-homebrew-remedy/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-04-feu-toute-et-veronique-bilodeau-c6acc7@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270204T193000
+DTEND;TZID=America/Toronto:20270204T213000
+SUMMARY:FEU TOUTE ! et Véronique Bilodeau
+LOCATION:Maison de la culture Maisonneuve\, Montréal
+URL:https://montreal.ca/evenements/feu-toute-et-veronique-bilodeau-122469
+DESCRIPTION:Le 4 février à 19 h 30\, venez chanter et danser avec FEU TOU
+ TE ! et Véronique Bilodeau pour une soirée pop-rock festive et rassemble
+ use.\nPrix : Gratuit\nDétails : https://lepointdevente.com/billets/a1n270
+ 204001\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

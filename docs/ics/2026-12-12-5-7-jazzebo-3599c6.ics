@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-12-5-7-jazzebo-3599c6@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261212T170000
+DTEND;TZID=America/Toronto:20261212T190000
+SUMMARY:5@7 Jazzebo
+LOCATION:Quai des Brumes\, Montréal
+URL:https://quaidesbrumes.ca/evenements/57-jazzebo-5/
+DESCRIPTION:Soirée jazz avec la chanteuse invitée Olivia Norrmén-Smith\,
+  accompagnée d'un quartet composé de saxophone\, guitare\, basse et batt
+ erie.\nDétails : https://quaidesbrumes.ca/evenements/57-jazzebo-5/\n(ccmt
+ l.ca)
+END:VEVENT
+END:VCALENDAR

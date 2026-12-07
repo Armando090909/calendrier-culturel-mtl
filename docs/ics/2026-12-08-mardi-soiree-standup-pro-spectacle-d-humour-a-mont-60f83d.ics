@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-08-mardi-soiree-standup-pro-spectacle-d-humour-a-mont-60f83d@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261208T200000
+DTEND;TZID=America/Toronto:20261208T220000
+SUMMARY:MARDI Soirée Standup Pro | Spectacle d'Humour à Montréal (FRANÇ
+ AIS)
+LOCATION:Bootlegger Cocktail Bar & Cuisine Montréal\, Montréal
+URL:https://lepointdevente.com/billets/61z261208002
+DESCRIPTION:Soirée de standup professionnelle avec six humoristes montréa
+ lais\, dans un bar speakeasy de Saint-Laurent\, cocktails servis pendant l
+ e spectacle.\nPrix : 10 $\nDétails : https://lepointdevente.com/billets/6
+ 1z261208002\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
