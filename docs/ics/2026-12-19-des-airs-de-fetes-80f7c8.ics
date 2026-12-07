@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-31-der-rosenkavalier-i-richard-strauss-5026a6@ccmtl.ca
+UID:2026-12-19-des-airs-de-fetes-80f7c8@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Der Rosenkavalier I Richard Strauss
+DTSTART;TZID=America/Toronto:20261219T110000
+DTEND;TZID=America/Toronto:20261219T130000
+SUMMARY:Des airs de fêtes
 LOCATION:Maison symphonique\, Montréal
-URL:https://www.placedesarts.com/en/event/der-rosenkavalier
-DESCRIPTION:Heure à confirmer. Opéra de Richard Strauss interprété par 
- l'Opéra de Montréal et l'Orchestre Métropolitain.\nPrix : 265 $\nDétai
- ls : https://am.ticketmaster.com/pda/en/buy/virtual-venue/TzdNMDEyOA==\n(c
- cmtl.ca)
+URL:https://www.placedesarts.com/evenement/des-airs-de-fetes
+DESCRIPTION:Concert festif de l'Orchestre Métropolitain autour de airs de 
+ la saison des fêtes.\nPrix : 110\,56 $\nDétails : https://am.ticketmaste
+ r.com/pda/fr-ca/buy/virtual-venue/TTZTMTIxOQ==\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-04-apres-on-va-ou-michel-rivard-6a0855@ccmtl.ca
+UID:2027-02-03-apres-on-va-ou-michel-rivard-93f7c4@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+DTSTART;TZID=America/Toronto:20270203T193000
+DTEND;TZID=America/Toronto:20270203T213000
 SUMMARY:Après\, on va où? Michel Rivard
 LOCATION:Théâtre Outremont\, Montréal
 URL:http://www.theatreoutremont.ca/
-DESCRIPTION:Heure à confirmer. Spectacle chanté et joué de Michel Rivard
- \, présenté à Outremont.\nPrix : Rabais membre 4 $\nDétails : https://
- theatreoutremont.tuxedobillet.com/web/michel-rivard\n(ccmtl.ca)
+DESCRIPTION:Spectacle chanté et joué de Michel Rivard\, présenté à Out
+ remont.\nPrix : Rabais membre 4 $\nDétails : https://theatreoutremont.tux
+ edobillet.com/web/michel-rivard\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

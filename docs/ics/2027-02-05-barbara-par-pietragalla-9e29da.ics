@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-03-apres-on-va-ou-michel-rivard-f83d66@ccmtl.ca
+UID:2027-02-05-barbara-par-pietragalla-9e29da@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Après\, on va où? Michel Rivard
-LOCATION:Théâtre Outremont\, Montréal
-URL:http://www.theatreoutremont.ca/
-DESCRIPTION:Heure à confirmer. Spectacle chanté et joué de Michel Rivard
- \, présenté à Outremont.\nPrix : Rabais membre 4 $\nDétails : https://
- theatreoutremont.tuxedobillet.com/web/michel-rivard\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270205T200000
+DTEND;TZID=America/Toronto:20270205T220000
+SUMMARY:Barbara par Pietragalla
+LOCATION:Théâtre Maisonneuve\, Montréal
+URL:https://www.placedesarts.com/en/event/pietragalla-barbara
+DESCRIPTION:Pièce de danse de Pietragalla inspirée de l'univers de Barbar
+ a.\nPrix : 89 $\nDétails : https://am.ticketmaster.com/pda/en/buy/virtual
+ -venue/UDdNMDIwNQ==\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

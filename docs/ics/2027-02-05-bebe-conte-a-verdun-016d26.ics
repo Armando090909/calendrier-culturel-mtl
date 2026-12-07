@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-05-flore-laurentienne-d84545@ccmtl.ca
+UID:2027-02-05-bebe-conte-a-verdun-016d26@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-SUMMARY:Flore Laurentienne
-LOCATION:Théâtre Outremont\, Montréal
-URL:http://www.theatreoutremont.ca/
-DESCRIPTION:Heure à confirmer. Concert du groupe Flore Laurentienne\, pré
- senté en production invitée.\nDétails : https://theatreoutremont.tuxedo
- billet.com/web/flore-laurentienne\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270205T103000
+DTEND;TZID=America/Toronto:20270205T123000
+SUMMARY:Bébé conte à Verdun
+LOCATION:Bibliothèque Jacqueline-De Repentigny\, Montréal
+URL:https://montreal.ca/evenements/bebe-conte-verdun-120961
+DESCRIPTION:Histoires\, chants\, jeux moteurs et sensoriels pour éveiller 
+ les tout-petits au monde qui les entoure.\nPrix : Gratuit\nDétails : http
+ s://forms.cloud.microsoft/r/UZzRTWViEm?origin=lprLink\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

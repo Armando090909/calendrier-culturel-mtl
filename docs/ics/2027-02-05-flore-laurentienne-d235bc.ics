@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-home-for-the-ha-lidays-9e77a3@ccmtl.ca
+UID:2027-02-05-flore-laurentienne-d235bc@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Home for the Ha-Lidays
-LOCATION:The Comedy Nest\, Montréal
-URL:https://comedynest.com/shows/home-for-the-halidays/
-DESCRIPTION:Heure à confirmer. Soirée de neuf humoristes vus à la télé
- vision\, pour une ambiance festive avant les Fêtes.\nDétails : https://c
- omedynest.com/shows/home-for-the-halidays/\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270205T200000
+DTEND;TZID=America/Toronto:20270205T220000
+SUMMARY:Flore Laurentienne
+LOCATION:Théâtre Outremont\, Montréal
+URL:http://www.theatreoutremont.ca/
+DESCRIPTION:Concert du groupe Flore Laurentienne\, présenté en production
+  invitée.\nDétails : https://theatreoutremont.tuxedobillet.com/web/flore
+ -laurentienne\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

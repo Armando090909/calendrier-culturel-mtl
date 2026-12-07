@@ -1,30 +1,18 @@
 {
  "date": "2026-12-07",
  "statut": "publié",
- "evenements": 2235,
+ "evenements": 2233,
  "expositions": 181,
- "nouvelles_salles": [
-  "6524 Rue Saint-Hubert",
-  "Centre nautique Baie-de-Valois",
-  "Hôtel Ritz-Carlton",
-  "La Centrale galerie Powerhouse",
-  "Le 4ᶱ Mur",
-  "Le 9e",
-  "Le Mouton Noir",
-  "MARCUS Night Bar, Hôtel Four Seasons Montréal",
-  "Marché Atwater",
-  "Mon Nan",
-  "Quai 30",
-  "Resto Mon nan",
-  "Taverne Lady Davidson",
-  "The True North",
-  "Église Saint-Denis"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
-   "erreurs": 0,
-   "exemples_erreurs": [],
+   "lues": 6,
+   "erreurs": 6,
+   "exemples_erreurs": [
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/bebe-conte-verdun-120961",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/dessine-moi-une-bouche-sacre-tympan-109922",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/kairos-jennifer-alleyn-123576"
+   ],
    "completees_par_mac": 504,
    "heures_trouvees": 499,
    "salles_trouvees": 508
@@ -36,8 +24,8 @@
    "2026-12-10 : « The Best of Bach with Latry » (Maison symphonique) = « Le meilleur de Bach par Latry » (Maison symphonique)",
    "2026-12-10 : « Le Vent du Nord @ Quai 5160 » (Quai 5160 – Maison de la culture de Verdun) = « Voisinages – Le Vent du Nord » (Quai 5160 – Maison de la culture de Verdun)",
    "2026-12-10 : « Porcelain » (Foufounes Électriques) = « PORCELAIN » (Cabaret Fouf)",
-   "2026-12-10 : « Thursday Night Comedy (Professional-Amateur) » (Resto Mon nan) = « Thursday Night Comedy (Professional-Amateur) » (Deli Planet)",
-   "2026-12-10 : « Thursday Night Comedy (Chinatown) » (Comedyville) = « Thursday Night Comedy (Professional-Amateur) » (Deli Planet)",
+   "2026-12-10 : « Thursday Night Comedy (Professional-Amateur) » (Deli Planet) = « Thursday Night Comedy (Chinatown) » (Comedyville)",
+   "2026-12-10 : « Thursday Night Comedy (Professional-Amateur) » (Resto Mon nan) = « Thursday Night Comedy (Chinatown) » (Comedyville)",
    "2026-12-11 : « Handel's Messiah » (Maison symphonique) = « Le Messie de Haendel » (Maison symphonique)",
    "2026-12-11 : « The Last Waltzon @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « Palomine Album Release » (Bar Le Ritz PDB)",
    "2026-12-11 : « Musique du monde - Noël dans le parc » (Parc La Fontaine) = « Mana’O » (Parc La Fontaine)",
@@ -53,7 +41,8 @@
    "2026-12-13 : « Senses Fail - Presents Still Searching » (Théâtre Beanfield) = « Senses Fail » (Le Studio TD)",
    "2026-12-13 : « Noël dans le parc » (Parc La Fontaine) = « Banitsa : musique du monde » (Parc La Fontaine)",
    "2026-12-16 : « Muses (Cie Saltimbanque) » (Théâtre La Comédie de Montréal) = « Soirées Improvisation » (Théâtre La Comédie de Montréal)",
-   "2026-12-17 : « Le Vent du Nord @ Place Des Arts Maison Symphoniqu » (Maison symphonique) = « OSM : Tradition des fêtes avec Le Vent du Nord » (Maison symphonique)",
+   "2026-12-17 : « Holiday Traditions: Le Vent du Nord » (Maison symphonique) = « Tradition des Fêtes avec Le Vent du Nord » (Maison symphonique)",
+   "2026-12-17 : « Le Vent du Nord @ Place Des Arts Maison Symphoniqu » (Maison symphonique) = « Tradition des Fêtes avec Le Vent du Nord » (Maison symphonique)",
    "2026-12-17 : « Thursday Night Pro/Am Comedy » (Comedyville) = « Thursday Night Comedy (Professional-Amateur) » (Deli Planet)",
    "2026-12-18 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
    "2026-12-19 : « Noël dans le parc » (Parc La Fontaine) = « Après-midi avec Olivier Perrault » (Parc La Fontaine)",
@@ -69,28 +58,179 @@
    "2027-01-09 : « Mariana Mazza - Foie Gras » (Centre Pierre-Peladeau) = « Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)",
    "2027-01-28 : « Der Rosenkavalier I Richard Strauss » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
-   "2027-01-31 : « Chinese New Year Canada Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
-   "2027-02-05 : « Barbara par Pietragalla » (Théâtre Maisonneuve) = « Pietragalla | Barbara » (Théâtre Maisonneuve)"
+   "2027-01-31 : « Der Rosenkavalier I Richard Strauss » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
+   "2027-01-31 : « Chinese New Year Canada Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
+  ],
+  "catalogues": [
+   {
+    "nom": "Nicolas Stackhouse",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Forêt noire"
+   },
+   {
+    "nom": "Les Filles du Roy",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : folk",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : folk",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Ultrasons"
+   },
+   {
+    "nom": "L'Atelier de gamelan"
+   },
+   {
+    "nom": "Giri Kedaton",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "L'ensemble d'oscillateurs"
+   },
+   {
+    "nom": "Chorale de l'UdeM"
+   },
+   {
+    "nom": "Coral Egan",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre jazz ≠ pop"
+     ]
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "maison de disques : justin time"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "maison de disques : justin time"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Suzi Silva",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album fad azz)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album a ultima cancao)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Uptown Avenue"
+   },
+   {
+    "nom": "Lasso Sanou",
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Yordan Martinez",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
   ],
   "qualite": {
-   "regles": 76,
+   "regles": 129,
    "contreverif": {
-    "non relues (limite)": 247
+    "date confirmée": 145,
+    "page illisible": 49,
+    "lien mort remplacé": 14,
+    "date absente de la page": 39
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 131,
-   "evenements": 2235,
-   "sans_heure": 68,
+   "archives_ajouts": 0,
+   "evenements": 2233,
+   "sans_heure": 46,
    "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1274,
    "liens_salle": {
-    "agregateur": 364,
-    "salle introuvable : agrégateur gardé": 169,
-    "accueil du site de la salle": 128,
-    "page du spectacle chez la salle": 67,
-    "pages lues": 0
+    "agregateur": 362,
+    "salle introuvable : agrégateur gardé": 167,
+    "accueil du site de la salle": 107,
+    "page du spectacle chez la salle": 88,
+    "pages lues": 180
    }
   }
  },
@@ -799,7 +939,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
+    "aucun événement trouvé dans 1500 caractères de texte : https://www.librairieleuguelionne.com/",
+    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
   {
@@ -876,7 +1017,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -885,7 +1026,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -894,7 +1036,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -942,7 +1085,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
+    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1124,7 +1269,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
+    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
+    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
    ]
   },
   {
@@ -1133,7 +1279,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
+    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
+    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
    ]
   },
   {
@@ -1333,7 +1480,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
+    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
+    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
    ]
   },
   {
@@ -1593,7 +1741,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
    ]
   },
   {
@@ -1702,7 +1851,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (403 Client Error: Forbidden for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
+    "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
   },
   {
@@ -2919,7 +3068,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3273,7 +3422,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
+    "lue dans le navigateur (automatique) : https://image-nation.org",
+    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3345,8 +3495,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
+    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
+    "aucun événement trouvé dans 4692 caractères de texte : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 2 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3410,7 +3561,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (0 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
+    "lue dans le navigateur (automatique) : https://metropolisbleu.org",
+    "page presque vide (79 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
     "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
    ]
   },
@@ -3549,8 +3701,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
    ]
   },
   {
@@ -3664,8 +3816,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "pages de programmation lues aussi : https://osheaga.com/fr/programmation, https://osheaga.com/fr/programmation/horaire, https://osheaga.com/fr/programmation/horaire?date=2026-07-31",
-    "aucun événement trouvé dans 1758 caractères de texte : https://osheaga.com",
+    "lue dans le navigateur (automatique) : https://osheaga.com",
+    "aucun événement trouvé dans 3772 caractères de texte : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3730,7 +3882,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
+    "lue dans le navigateur (automatique) : https://quartiersdanses.com",
+    "page presque vide (80 caractères ; site en JavaScript ?) : https://quartiersdanses.com",
+    "annonces à venir dans la page : 0 (https://quartiersdanses.com)"
    ]
   },
   {

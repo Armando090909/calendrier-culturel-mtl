@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-03-kairos-jennifer-alleyn-a8cbf7@ccmtl.ca
+UID:2027-02-04-apres-on-va-ou-michel-rivard-c76203@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Kaïros - Jennifer Alleyn
-LOCATION:Bibliothèque Frontenac\, Montréal
-URL:https://montreal.ca/evenements/kairos-jennifer-alleyn-123576
-DESCRIPTION:Heure à confirmer. Venez voir la projection du film Kaïros gr
- atuitement à la Maison de la Culture Janine-Sutto.\nPrix : Gratuit\nDéta
- ils : https://montreal.ca/evenements/kairos-jennifer-alleyn-123576\n(ccmtl
- .ca)
+DTSTART;TZID=America/Toronto:20270204T200000
+DTEND;TZID=America/Toronto:20270204T220000
+SUMMARY:Après\, on va où? Michel Rivard
+LOCATION:Théâtre Outremont\, Montréal
+URL:http://www.theatreoutremont.ca/
+DESCRIPTION:Spectacle chanté et joué de Michel Rivard\, présenté à Out
+ remont.\nPrix : Rabais membre 4 $\nDétails : https://theatreoutremont.tux
+ edobillet.com/web/michel-rivard\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

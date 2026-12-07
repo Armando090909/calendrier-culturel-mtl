@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13-les-lutins-aventuriers-8eebb2@ccmtl.ca
+UID:2026-12-13-les-lutins-aventuriers-242bcd@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;TZID=America/Toronto:20261213T140000
+DTEND;TZID=America/Toronto:20261213T160000
 SUMMARY:Les lutins aventuriers
 LOCATION:Centre récréatif Édouard-Rivet\, Montréal
 URL:https://www.beaconsfield.ca/fr/evenements/temps-des-fetes/les-lutins-av
  enturiers-1
-DESCRIPTION:Heure à confirmer. Activité des fêtes de fin d'année pour l
- es enfants au Centre récréatif.\nDétails : https://www.beaconsfield.ca/
- fr/evenements/temps-des-fetes/les-lutins-aventuriers-1\n(ccmtl.ca)
+DESCRIPTION:Activité des fêtes de fin d'année pour les enfants au Centre
+  récréatif.\nPrix : Gratuit\nDétails : https://www.beaconsfield.ca/fr/e
+ venements/temps-des-fetes/les-lutins-aventuriers-1\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
