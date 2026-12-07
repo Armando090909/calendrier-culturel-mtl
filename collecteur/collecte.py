@@ -301,11 +301,12 @@ def traduire_resumes(elements: list[dict]) -> None:
                     faits += 1
     utiles = set()
     for e in elements:
-        t = None if e.get("resume_en") else memo.get(e.get("resume") or "")
-        if t:
-            utiles.add(e["resume"])
-            if t != e["resume"]:
-                e["resume_en"] = t
+        r = e.get("resume") or ""
+        if r in memo:  # (7 déc. 2026) aussi quand l'élément a déjà son anglais : sinon le cache perdait la moitié de ses
+            utiles.add(r)  # traductions à chaque collecte (1388 → 708) et l'IA les refaisait à l'enrichissement
+        t = None if e.get("resume_en") else memo.get(r)
+        if t and t != r:
+            e["resume_en"] = t
     # le cache ne garde que les résumés encore au calendrier (plus les traductions du jour)
     f_tr.write_text(json.dumps({k: v for k, v in memo.items() if k in utiles}, ensure_ascii=False), encoding="utf-8")
     print(f"Traductions : {faits} nouveaux résumés traduits, {len(a_faire) - faits} restants ; "
