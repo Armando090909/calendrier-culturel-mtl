@@ -1,13 +1,22 @@
 {
  "date": "2026-12-07",
  "regles": {
-  "titre mal encodé": 14,
+  "titre mal encodé": 16,
   "activité de plusieurs mois classée hors exposition": 1,
   "page de la sortie disparue": 14,
   "date absente de la page officielle": 39,
   "heures différentes selon les sources": 61
  },
  "journal": [
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Lancement québécois de Magasin Général « Speak white » – En compagnie de l’auteur Jean-Lou",
+   "date": "2026-12-09",
+   "lieu": "Librairie Un livre à soi",
+   "source": "festival",
+   "url": "https://www.fbdm-mcaf.ca/event/lancement-quebecois-de-magasin-general-speak-white-en-compagnie-de-lauteur-jean-louis-tripp/"
+  },
   {
    "regle": "titre mal encodé",
    "action": "corrigé",
@@ -79,6 +88,15 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/pauline-julien-femme-pays-2026-12-15-1630"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Dédicaces des Fêtes! Jean-Sébastien Bérubé x Arizona O’Neill",
+   "date": "2026-12-15",
+   "lieu": "Planète BD",
+   "source": "festival",
+   "url": "https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-jean-sebastien-berube-x-arizona-oneill/"
   },
   {
    "regle": "titre mal encodé",
@@ -1174,7 +1192,8 @@
   "date confirmée": 145,
   "page illisible": 49,
   "lien mort remplacé": 14,
-  "date absente de la page": 39
+  "date absente de la page": 39,
+  "non relues (limite)": 4
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1216,9 +1235,9 @@
   },
   {
    "source": "fbdm-mcaf.ca",
-   "erreurs": 29,
-   "sorties": 128,
-   "taux": 22.7
+   "erreurs": 31,
+   "sorties": 133,
+   "taux": 23.3
   },
   {
    "source": "centredesmusiciensdumonde.com",
@@ -1342,7 +1361,7 @@
   }
  ],
  "recoupees": {
-  "total": 2233,
+  "total": 2258,
   "deux_sources_ou_plus": 240
  }
 }

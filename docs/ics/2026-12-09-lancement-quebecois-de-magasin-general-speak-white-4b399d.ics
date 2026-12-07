@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-09-lancement-quebecois-de-magasin-general-speak-white-4b399d@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261209T180000
+DTEND;TZID=America/Toronto:20261209T200000
+SUMMARY:Lancement québécois de Magasin Général « Speak white » – En
+  compagnie de l’auteur Jean-Louis Tripp
+LOCATION:Librairie Un livre à soi\, Montréal
+URL:https://www.fbdm-mcaf.ca/event/lancement-quebecois-de-magasin-general-s
+ peak-white-en-compagnie-de-lauteur-jean-louis-tripp/
+DESCRIPTION:Venez rencontrer Jean-Louis Tripp à l’occasion de la sortie 
+ de "Speak White"\, le nouvel opus du Magasin Général. L'histoire :12 ans
+  ont passé\, le village s’est peu à peu ouvert à…\nDétails : https
+ ://www.fbdm-mcaf.ca/event/lancement-quebecois-de-magasin-general-speak-whi
+ te-en-compagnie-de-lauteur-jean-louis-tripp/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

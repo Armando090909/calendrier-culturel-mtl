@@ -1,18 +1,16 @@
 {
  "date": "2026-12-07",
  "statut": "publié",
- "evenements": 2233,
- "expositions": 181,
- "nouvelles_salles": [],
+ "evenements": 2258,
+ "expositions": 182,
+ "nouvelles_salles": [
+  "Librairie Un livre à soi"
+ ],
  "notes": {
   "fiches_ville": {
-   "lues": 6,
-   "erreurs": 6,
-   "exemples_erreurs": [
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/bebe-conte-verdun-120961",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/dessine-moi-une-bouche-sacre-tympan-109922",
-    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/kairos-jennifer-alleyn-123576"
-   ],
+   "lues": 0,
+   "erreurs": 0,
+   "exemples_erreurs": [],
    "completees_par_mac": 504,
    "heures_trouvees": 499,
    "salles_trouvees": 508
@@ -61,176 +59,29 @@
    "2027-01-31 : « Der Rosenkavalier I Richard Strauss » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Chinese New Year Canada Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
-  "catalogues": [
-   {
-    "nom": "Nicolas Stackhouse",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Forêt noire"
-   },
-   {
-    "nom": "Les Filles du Roy",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : folk",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : folk",
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "album sorti autour du lancement"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Ultrasons"
-   },
-   {
-    "nom": "L'Atelier de gamelan"
-   },
-   {
-    "nom": "Giri Kedaton",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "L'ensemble d'oscillateurs"
-   },
-   {
-    "nom": "Chorale de l'UdeM"
-   },
-   {
-    "nom": "Coral Egan",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre jazz ≠ pop"
-     ]
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "maison de disques : justin time"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "maison de disques : justin time"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Suzi Silva",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur apple (album fad azz)"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur apple (album a ultima cancao)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Uptown Avenue"
-   },
-   {
-    "nom": "Lasso Sanou",
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Yordan Martinez",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
-   "regles": 129,
+   "regles": 131,
    "contreverif": {
     "date confirmée": 145,
     "page illisible": 49,
     "lien mort remplacé": 14,
-    "date absente de la page": 39
+    "date absente de la page": 39,
+    "non relues (limite)": 4
    },
    "controle": null
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2233,
-   "sans_heure": 46,
+   "evenements": 2258,
+   "sans_heure": 50,
    "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1274,
    "liens_salle": {
     "agregateur": 362,
     "salle introuvable : agrégateur gardé": 167,
-    "accueil du site de la salle": 107,
-    "page du spectacle chez la salle": 88,
-    "pages lues": 180
+    "accueil du site de la salle": 108,
+    "page du spectacle chez la salle": 87,
+    "pages lues": 0
    }
   }
  },
@@ -868,6 +719,24 @@
    "note": "repris du 2026-12-07"
   },
   {
+   "source": "Montreal Art Center – Film Club",
+   "evenements": 6,
+   "series": 0,
+   "erreur": null,
+   "note": "repris du 2026-12-07"
+  },
+  {
+   "source": "Le Cinéclub de Montréal / The Film Society",
+   "evenements": 0,
+   "series": 0,
+   "erreur": null,
+   "diagnostic": [
+    "pages de programmation lues aussi : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
+    "aucun événement trouvé dans 851 caractères de texte : https://www.cineclubfilmsociety.com/",
+    "annonces à venir dans la page : 6 (https://www.cineclubfilmsociety.com/)"
+   ]
+  },
+  {
    "source": "L'Illusion, Théâtre de marionnettes",
    "evenements": 0,
    "series": 6,
@@ -939,8 +808,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1500 caractères de texte : https://www.librairieleuguelionne.com/",
-    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
    ]
   },
   {
@@ -970,14 +838,13 @@
   },
   {
    "source": "La Cabine Comédie Club",
-   "evenements": 9,
+   "evenements": 26,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-03",
+   "note": "repris du 2026-12-07",
    "diagnostic": [
-    "aucun événement trouvé dans 2948 caractères de texte : https://lacabinecomedie.ca/",
-    "annonces à venir dans la page : 0 (https://lacabinecomedie.ca/)",
-    "chute brutale (0 au lieu de 9) : sorties de la lecture du 2026-11-26 conservées"
+    "trouvé dans le navigateur (automatique) : https://lacabinecomedie.ca/",
+    "annonces à venir dans la page : 12 (https://lacabinecomedie.ca/)"
    ]
   },
   {
@@ -1017,7 +884,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -1026,8 +893,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
-    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -1036,8 +902,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
-    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
    ]
   },
   {
@@ -1085,9 +950,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
-    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
-    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
    ]
   },
   {
@@ -1269,8 +1132,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
-    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
    ]
   },
   {
@@ -1279,8 +1141,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
-    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
    ]
   },
   {
@@ -1317,7 +1178,7 @@
    "evenements": 3,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-06"
+   "note": "repris du 2026-12-07"
   },
   {
    "source": "Montréal centre-ville – événements",
@@ -1480,8 +1341,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
-    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
    ]
   },
   {
@@ -1741,8 +1601,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
-    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
    ]
   },
   {
@@ -3060,7 +2919,7 @@
    "evenements": 3,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-06"
+   "note": "repris du 2026-12-07"
   },
   {
    "source": "Festival · ELEKTRA",
@@ -3068,7 +2927,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3128,14 +2987,13 @@
   },
   {
    "source": "Festival · Festival Bach",
-   "evenements": 17,
+   "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-02",
+   "note": "repris du 2026-12-07",
    "diagnostic": [
-    "aucun événement trouvé dans 11670 caractères de texte : https://festivalbachmontreal.com/programmation/",
-    "annonces à venir dans la page : 47 (https://festivalbachmontreal.com/programmation/)",
-    "chute brutale (0 au lieu de 17) : sorties de la lecture du 2026-11-30 conservées"
+    "annonces à venir dans la page : 2 (https://festivalbachmontreal.com/programmation/)",
+    "annonces à venir dans la page : 1 (https://festivalbachmontreal.com/concerts/oratorio-de-noel-osm/)"
    ]
   },
   {
@@ -3422,8 +3280,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://image-nation.org",
-    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
+    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3495,9 +3352,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
-    "aucun événement trouvé dans 4692 caractères de texte : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 2 (https://www.montrealenlumiere.com)"
+    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3561,8 +3417,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://metropolisbleu.org",
-    "page presque vide (79 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
+    "page presque vide (0 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
     "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
    ]
   },
@@ -3624,7 +3479,7 @@
    "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-07",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.fbdm-mcaf.ca/univers-bd/calendrier-bd/",
     "aucun événement trouvé dans 1123 caractères de texte : https://fbdm-mcaf.ca",
@@ -3701,8 +3556,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
    ]
   },
   {
@@ -3718,21 +3573,13 @@
   },
   {
    "source": "Festival · Festival de Jazz",
-   "evenements": 5,
-   "series": 0,
+   "evenements": 1,
+   "series": 1,
    "erreur": null,
-   "note": "repris du 2026-11-30",
+   "note": "repris du 2026-12-07",
    "diagnostic": [
-    "pages de programmation lues aussi : https://www.montrealjazzfest.com/fr/programmation, https://www.montrealjazzfest.com/fr/programmation/artistes, https://www.montrealjazzfest.com/fr/evenements-a-l-annee",
-    "aucun événement trouvé dans 1700 caractères de texte : https://www.montrealjazzfest.com",
-    "annonces à venir dans la page : 1 (https://www.montrealjazzfest.com)",
-    "lue dans le navigateur (automatique) : https://www.montrealjazzfest.com/fr/programmation",
-    "aucun événement trouvé dans 5895 caractères de texte : https://www.montrealjazzfest.com/fr/programmation",
-    "annonces à venir dans la page : 16 (https://www.montrealjazzfest.com/fr/programmation)",
-    "aucun événement trouvé dans 1673 caractères de texte : https://www.montrealjazzfest.com/fr/programmation/artistes",
-    "annonces à venir dans la page : 16 (https://www.montrealjazzfest.com/fr/programmation/artistes)",
-    "lue dans le navigateur (automatique) : https://www.montrealjazzfest.com/fr/evenements-a-l-annee",
-    "annonces à venir dans la page : 5 (https://www.montrealjazzfest.com/fr/evenements-a-l-annee)"
+    "lue dans le navigateur (automatique) : https://www.montrealjazzfest.com",
+    "annonces à venir dans la page : 18 (https://www.montrealjazzfest.com)"
    ]
   },
   {
@@ -3816,8 +3663,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://osheaga.com",
-    "aucun événement trouvé dans 3772 caractères de texte : https://osheaga.com",
+    "page presque vide (40 caractères ; site en JavaScript ?) : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3882,9 +3728,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://quartiersdanses.com",
-    "page presque vide (80 caractères ; site en JavaScript ?) : https://quartiersdanses.com",
-    "annonces à venir dans la page : 0 (https://quartiersdanses.com)"
+    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
    ]
   },
   {
@@ -3893,7 +3737,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "aucun événement trouvé dans 3004 caractères de texte : https://festival-fil.qc.ca",
+    "pages de programmation lues aussi : https://festival-fil.qc.ca/calendrier-2026/, https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/, https://festival-fil.qc.ca/2026-cinema/",
+    "aucun événement trouvé dans 5180 caractères de texte : https://festival-fil.qc.ca",
     "annonces à venir dans la page : 0 (https://festival-fil.qc.ca)"
    ]
   },

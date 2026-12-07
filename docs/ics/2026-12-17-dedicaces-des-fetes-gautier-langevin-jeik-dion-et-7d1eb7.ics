@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-17-dedicaces-des-fetes-gautier-langevin-jeik-dion-et-7d1eb7@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Dédicaces des Fêtes! Gautier Langevin\, Jeik Dion et Cab
+LOCATION:Planète BD\, Montréal
+URL:https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-gautier-langevin-jei
+ k-dion-et-cab/
+DESCRIPTION:Heure à confirmer. C’est le temps des Fêtes à la librairie
+  durant tout le mois de décembre! Venez rencontrer Gautier Langevin\, Jei
+ k Dion et Cab (Pupilles) le jeudi 17 décembre. De belles dédicaces à of
+ frir (ou…\nDétails : https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes
+ -gautier-langevin-jeik-dion-et-cab/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
