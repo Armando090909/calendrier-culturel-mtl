@@ -21,14 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-21-closed-happy-holidays-9b2cc0@ccmtl.ca
+UID:2026-12-19-datcha-nonstop-piano-bisengo-san-farafina-pierre-k-e2c4c1@cc
+ mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closed - Happy Holidays!
-LOCATION:Upstairs Jazz Bar & Grill\, Montréal
-URL:https://www.upstairsjazz.com/events/closed-happy-holidays/
-DESCRIPTION:Heure à confirmer. 'Closed - Happy Holidays!'\nDétails : http
- s://widgets.libroreserve.com/WEB/QC016994658341/book\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261219T220000
+DTEND;TZID=America/Toronto:20261220T000000
+SUMMARY:Datcha NONSTOP Piano Bisengo: San Farafina & Pierre Kwenders\, Dez
+LOCATION:DATCHA\, Montréal
+URL:https://bardatcha.ca/
+DESCRIPTION:Soirée nonstop au Datcha en partenariat avec Piano Bisengo\, a
+ vec des artistes de musique africaine et électronique.\nDétails : https:
+ //ra.co/events/2591884\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

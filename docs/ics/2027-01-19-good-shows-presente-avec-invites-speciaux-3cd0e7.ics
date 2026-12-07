@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-19-good-shows-presente-avec-invites-speciaux-51ba91@ccmtl.ca
+UID:2027-01-19-good-shows-presente-avec-invites-speciaux-3cd0e7@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
+DTSTART;TZID=America/Toronto:20270119T190000
+DTEND;TZID=America/Toronto:20270119T210000
 SUMMARY:Good Shows présente avec invités spéciaux
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:La Sala Rossa\, Montréal
 URL:https://casadelpopolo.com/fr/events/2027-01-19-good-shows-presents-avec
  -invitees-speciaux
-DESCRIPTION:Heure à confirmer. Soirée musicale présentée par Good Shows
- \, avec des invités spéciaux.\nPrix : 29\,99 $\nDétails : https://www.v
- enuepilot.co/fr/events/186045/orders/new\n(ccmtl.ca)
+DESCRIPTION:Soirée de spectacle musical avec invités spéciaux\, dont les
+  détails complets ne figurent pas dans le texte.\nPrix : 29\,99 $\nDétai
+ ls : https://www.venuepilot.co/fr/events/186045/orders/new\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
