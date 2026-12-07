@@ -1,24 +1,10 @@
 User-agent: *
-Allow: /
-Disallow: *?lightbox=
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_transient_files/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Disallow: /*?add-to-cart=
+Disallow: /*?*add-to-cart=
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
 
-# Optimization for Google Ads Bot
-User-agent: AdsBot-Google-Mobile
-User-agent: AdsBot-Google
-Disallow: /_partials*
-Disallow: /pro-gallery-webapp/v1/galleries/*
-
-# Block PetalBot
-User-agent: PetalBot
-Disallow: /
-
-# Crawl delay for overly enthusiastic bots
-User-agent: dotbot
-Crawl-delay: 10
-User-agent: AhrefsBot
-Crawl-delay: 10
-
-Sitemap: https://www.montrealartcenter.com/sitemap.xml
-Sitemap: https://www.montrealartcenter.com/fr_fr-sitemap.xml
-
-# Auto generated, go to SEO Tools > Robots.txt Editor to change this
+Sitemap: https://cineclubfilmsociety.com/wp-sitemap.xml
