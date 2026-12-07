@@ -372,6 +372,35 @@ def evenements_gancio(data: list, base: str, cfg: dict) -> list:
     return out
 
 
+# ---------------------------------------------------------------- Wix Events (ex. Film Club du Montreal Art Center)
+def wix_evenements(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
+    """(7 déc. 2026) Les sites Wix glissent leurs événements en JSON dans la page : titre, début exact (UTC), image,
+    adresse de la page. Lecture directe, sans IA. Option « retirer » : motif ôté du début des titres (« Projection: »)."""
+    base = re.match(r"https?://[^/]+", cfg["url"]).group(0)
+    html = telecharger(cfg["url"], "text/html").text
+    out, vus = [], set()
+    for m in re.finditer(r'"scheduling":\{"config":\{[^{}]*?"startDate":"([^"]+)"', html):
+        bloc = html[m.end():m.end() + 6000]
+        t, sl = re.search(r'"title":"((?:[^"\\]|\\.)*)"', bloc), re.search(r'"slug":"([^"]+)"', bloc)
+        dt = _iso(m.group(1))
+        if not (t and sl and isinstance(dt, datetime)) or sl.group(1) in vus:
+            continue
+        vus.add(sl.group(1))
+        if not (debut <= dt.date() <= fin):
+            continue
+        titre = json.loads(f'"{t.group(1)}"')
+        if cfg.get("retirer"):
+            titre = re.sub(cfg["retirer"], "", titre, flags=re.I).strip()
+        im = re.search(r'"mainImage":\{[^{}]*?"url":"([^"]+)"', bloc)
+        de = re.search(r'"description":"((?:[^"\\]|\\.)*)"', bloc)
+        out.append(brut(titre=titre, date=dt.date().isoformat(), heure=f"{dt.hour:02d}:{dt.minute:02d}",
+                        lieu=cfg.get("lieu", ""), adresse=cfg.get("adresse", ""), url=f"{base}/event-details/{sl.group(1)}",
+                        discipline=cfg.get("discipline", ""), source=cfg.get("cle_source", cfg.get("cle", "salles")),
+                        image=json.loads(f'"{im.group(1)}"') if im else "",
+                        description=json.loads(f'"{de.group(1)}"') if de else ""))
+    return out, []
+
+
 # ---------------------------------------------------------------- Pages ordinaires (lecture par l'IA)
 def texte_json(brut: str) -> str:
     """Réponse JSON d'une API publique (ex. WordPress /wp-json/…) mise en texte lisible pour l'IA : une fiche par objet,
@@ -1243,6 +1272,7 @@ def recurrents(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
 
 
 CONNECTEURS = {"recurrents": recurrents, "ville_csv": ville_csv, "ics": ics, "jsonld": jsonld, "gancio": gancio, "page_ia": page_ia,
+               "wix_evenements": wix_evenements,
                "auto": auto, "propositions": propositions}
 
 
