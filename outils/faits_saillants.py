@@ -126,10 +126,12 @@ PAS_VEDETTE = re.compile(r"(?i)grands explorateurs|aventuriers voyageurs|documen
 
 
 def quand(e):
-    if e.get("_jusqu"):  # série présentée toute la semaine (choix fait à la main)
-        f = date.fromisoformat(e["_jusqu"])
-        return f"until {MOIS_EN[f.month - 1]} {f.day}" if LANGUE == "en" else f"jusqu'au {f.day} {MOIS[f.month - 1]}"
     d = date.fromisoformat(e["date"])
+    if e.get("_jusqu"):  # série : le jour choisi, puis « jusqu'au … » (6 déc. 2026, Alexandre)
+        f = date.fromisoformat(e["_jusqu"])
+        if LANGUE == "en":
+            return f"{JOURS_EN[d.weekday()]} {MOIS_EN[d.month - 1]} {d.day} · until {MOIS_EN[f.month - 1]} {f.day}"
+        return f"{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]} · jusqu'au {f.day} {MOIS[f.month - 1]}"
     if LANGUE == "en":
         h = ""
         if e.get("heure"):
@@ -451,12 +453,15 @@ def _heure(e):
 
 
 def _jour_long(e):
-    if e.get("_jusqu"):
-        return quand(e)[0].upper() + quand(e)[1:]
     d = date.fromisoformat(e["date"])
     if LANGUE == "en":
-        return f"{['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'][d.weekday()]}, {MOIS_EN[d.month - 1]} {d.day}"
-    return f"{['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'][d.weekday()]} {d.day} {MOIS[d.month - 1]}"
+        j = f"{['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'][d.weekday()]}, {MOIS_EN[d.month - 1]} {d.day}"
+    else:
+        j = f"{['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'][d.weekday()]} {d.day} {MOIS[d.month - 1]}"
+    if e.get("_jusqu"):  # le jour choisi, et la fin de la série à côté
+        f = date.fromisoformat(e["_jusqu"])
+        j += f" · until {MOIS_EN[f.month - 1]} {f.day}" if LANGUE == "en" else f" · jusqu'au {f.day} {MOIS[f.month - 1]}"
+    return j
 
 
 def _court(d):
