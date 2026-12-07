@@ -145,6 +145,7 @@ sources:
   - {nom: "The Comedy Nest", cle: salles, type: page_ia, url: "https://www.comedynest.com/", lieu: "The Comedy Nest", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "Comedyville", cle: salles, type: page_ia, url: "https://www.comedyville.ca/", lieu: "Comedyville", discipline: humour, jours_semaine: [0, 3], navigateur: true}
   - {nom: "Cinéma Public", cle: salles, type: page_ia, url: "https://cinemapublic.ca/", lieu: "Cinéma Public", discipline: cinema, jours_semaine: [0, 2, 4]}
+  - {nom: "Montreal Art Center – Film Club", cle: salles, type: wix_evenements, url: "https://www.montrealartcenter.com/film-club", lieu: "Montreal Art Center", adresse: "1844, rue William", discipline: cinema, retirer: "^projection\\s*:\\s*"}  # (7 déc. 2026, Alexandre) ciné-club de Griffintown, site Wix
   - {nom: "L'Illusion, Théâtre de marionnettes", cle: salles, type: page_ia, url: "https://www.illusiontheatre.com/", lieu: "L'Illusion, Théâtre de marionnettes", discipline: jeune, jours_semaine: [1, 4]}
   - {nom: "Studio 303", cle: salles, type: page_ia, url: "https://www.studio303.ca/", lieu: "Studio 303", discipline: danse, jours_semaine: [1, 4]}
   - {nom: "Théâtre de la LNI", cle: salles, type: page_ia, url: "https://www.lni.ca/evenements/", discipline: humour, jours_semaine: [1, 4], navigateur: true}
