@@ -1,26 +1,17 @@
 {
- "https://www.montrealartcenter.com/film-club FICHIER": {
-  "simple": {
-   "erreur": "404 Client Error: Not Found for url: https://www.montrealartcenter.com/film-club-FICHIER"
-  },
-  "navigateur": {
-   "erreur": "RuntimeError: 404  (navigateur)"
-  }
+ "https://www.montrealartcenter.com/film-club": {
+  "statut": 200,
+  "octets": 2163463,
+  "fichier": "film-club"
  },
- "https://www.montrealartcenter.com/robots.txt FICHIER": {
-  "simple": {
-   "erreur": "404 Client Error: Not Found for url: https://www.montrealartcenter.com/robots.txt-FICHIER"
-  },
-  "navigateur": {
-   "erreur": "RuntimeError: 404  (navigateur)"
-  }
+ "https://www.montrealartcenter.com/robots.txt": {
+  "statut": 200,
+  "octets": 560,
+  "fichier": "robots.txt"
  },
- "https://www.montrealartcenter.com/ FICHIER": {
-  "simple": {
-   "erreur": "404 Client Error: Not Found for url: https://www.montrealartcenter.com/-FICHIER"
-  },
-  "navigateur": {
-   "erreur": "RuntimeError: 404  (navigateur)"
-  }
+ "https://www.montrealartcenter.com/sitemap.xml": {
+  "statut": 200,
+  "octets": 1368,
+  "fichier": "sitemap.xml"
  }
 }
