@@ -881,7 +881,8 @@ def textes(s):
     def _titre(p_):
         t = p_["e"]["titre"]
         n = nom_disc(p_["k"], p_["e"])
-        return t[len(n):].lstrip(" :–-") if t.lower().startswith(n.lower()) and len(t) > len(n) + 3 else t
+        # (6 déc. 2026) mot entier seulement : « Danses d'hiver » devenait « s d'hiver »
+        return t[len(n):].lstrip(" :–-") if re.match(re.escape(n) + r"(?![\w'’])", t, re.I) and len(t) > len(n) + 3 else t
     lignes = [f"{EMOJI.get(p['k'], '•')} {nom_disc(p['k'], p['e'])} : {_titre(p)} ({p['e']['lieu']}, {quand(p['e'])}){ment.get(p['k'], '')}"
               if LANGUE == "fr" else f"{EMOJI.get(p['k'], '•')} {nom_disc(p['k'], p['e'])}: {_titre(p)} ({p['e']['lieu']}, {quand(p['e'])}){ment.get(p['k'], '')}"
               for p in s["picks"]]
