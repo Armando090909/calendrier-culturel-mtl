@@ -4,7 +4,7 @@
   "titre mal encodé": 16,
   "activité de plusieurs mois classée hors exposition": 1,
   "page de la sortie disparue": 14,
-  "date absente de la page officielle": 39,
+  "date absente de la page officielle": 42,
   "heures différentes selon les sources": 61
  },
  "journal": [
@@ -376,6 +376,33 @@
    "lieu": "Upstairs Jazz Bar & Grill",
    "source": "salles",
    "url": "https://www.upstairsjazz.com/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-08",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-09",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic Tête d'affiche à La Cabine",
+   "date": "2026-12-10",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1189,11 +1216,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 145,
+  "date confirmée": 146,
   "page illisible": 49,
   "lien mort remplacé": 14,
-  "date absente de la page": 39,
-  "non relues (limite)": 4
+  "date absente de la page": 42
  },
  "controle": null,
  "sources_a_surveiller": [

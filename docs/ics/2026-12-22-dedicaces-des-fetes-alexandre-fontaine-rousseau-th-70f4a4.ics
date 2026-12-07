@@ -21,21 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-22-dedicaces-des-fetes-alexandre-fontaine-rousseau-th-cebc11@cc
+UID:2026-12-22-dedicaces-des-fetes-alexandre-fontaine-rousseau-th-70f4a4@cc
  mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;TZID=America/Toronto:20261222T000000
+DTEND;TZID=America/Toronto:20261222T020000
 SUMMARY:Dédicaces des Fêtes! Alexandre Fontaine Rousseau\, Thom\, Éloïs
  e Marseille et Frédérique Marseille
 LOCATION:Planète BD\, Montréal
 URL:https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-alexandre-fontaine-r
  ousseau-thom-eloise-marseille-et-frederique-marseille/
-DESCRIPTION:Heure à confirmer. C’est le temps des Fêtes à la librairie
-  durant tout le mois de décembre! Venez rencontrer Alexandre Fontaine Rou
- sseau et Thom (La grande cueillette) ainsi qu'Éloïse et Frédérique Mar
- seille…\nDétails : https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-a
- lexandre-fontaine-rousseau-thom-eloise-marseille-et-frederique-marseille/\
- n(ccmtl.ca)
+DESCRIPTION:C’est le temps des Fêtes à la librairie durant tout le mois
+  de décembre! Venez rencontrer Alexandre Fontaine Rousseau et Thom (La gr
+ ande cueillette) ainsi qu'Éloïse et Frédérique Marseille…\nDétails 
+ : https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-alexandre-fontaine-ro
+ usseau-thom-eloise-marseille-et-frederique-marseille/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
