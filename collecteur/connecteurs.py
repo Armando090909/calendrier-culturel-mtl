@@ -398,6 +398,13 @@ def wix_evenements(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
                         discipline=cfg.get("discipline", ""), source=cfg.get("cle_source", cfg.get("cle", "salles")),
                         image=json.loads(f'"{im.group(1)}"') if im else "",
                         description=json.loads(f'"{de.group(1)}"') if de else ""))
+    # texte répété sur chaque fiche (« Le film sera présenté en version originale… ») : pas un résumé
+    n = {}
+    for e in out:
+        n[e["description"]] = n.get(e["description"], 0) + 1
+    for e in out:
+        if n[e["description"]] >= 3:
+            e["description"] = ""
     return out, []
 
 
