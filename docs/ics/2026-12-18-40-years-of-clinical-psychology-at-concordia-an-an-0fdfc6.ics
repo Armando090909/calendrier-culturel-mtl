@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-40-years-of-clinical-psychology-at-concordia-an-an-0fdfc6@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261218T100000
+DTEND;TZID=America/Toronto:20261218T120000
+SUMMARY:40 Years of Clinical Psychology at Concordia: An Anniversary Celebr
+ ation of the Clinical Psychology Program
+LOCATION:Loyola Jesuit Hall and Conference Centre\, Montréal
+URL:https://www.concordia.ca/events.html
+DESCRIPTION:Journée complète soulignant les 40 ans du programme de psycho
+ logie clinique de Concordia\, avec retour sur son évolution.\nDétails : 
+ https://www.concordia.ca/hospitality/event-planning/space-reservation.html
+ \n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

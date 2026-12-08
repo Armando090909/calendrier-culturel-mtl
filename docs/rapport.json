@@ -1,20 +1,22 @@
 {
  "date": "2026-12-08",
  "statut": "publié",
- "evenements": 2308,
+ "evenements": 2309,
  "expositions": 189,
  "nouvelles_salles": [
-  "Centre hospitalier universitaire général juif – Carrefour Lea Polansky",
-  "Librairie L'Eugelionne",
-  "Loyola Jesuit Hall and Conference Centre",
-  "Pub West Shefford",
-  "UQAM - Pavillon de l'Entrepreneuriat et de l'innovation"
+  "Agora Morris-et-Rosalind-Goodman du pavillon Jean-Coutu",
+  "Bronfman Building, Room 301",
+  "Pavillon de l'Entrepreneuriat et de l'innovation"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
-   "erreurs": 0,
-   "exemples_erreurs": [],
+   "lues": 15,
+   "erreurs": 15,
+   "exemples_erreurs": [
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/ateliers-culinaires-apres-lecole-123482",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/cercle-de-lecture-poesie-et-tisanes-123767",
+    "403 Client Error: Forbidden for url: https://montreal.ca/evenements/club-de-lecture-de-rdp-115927"
+   ],
    "completees_par_mac": 510,
    "heures_trouvees": 504,
    "salles_trouvees": 516
@@ -62,25 +64,124 @@
    "2027-01-31 : « Der Rosenkavalier I Richard Strauss » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Chinese New Year Canada Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Camille Rosset-Balcer",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Exiled to Life",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Ensemble Eclectic"
+   },
+   {
+    "nom": "Street Panther",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Michelle Sweeney",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Hugo Blouin",
+    "deezer": {
+     "ok": false,
+     "pour": [
+      "album nommé sur la page : le buffet",
+      "maison de disques : ambiances magnetiques"
+     ],
+     "contre": [
+      "genre jazz ≠ pop"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [
+      "album nommé sur la page : le buffet",
+      "maison de disques : dame"
+     ],
+     "contre": [
+      "genre jazz ≠ pop"
+     ]
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : le buffet"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Tigouli"
+   }
+  ],
   "qualite": {
-   "regles": 77,
+   "regles": 143,
    "contreverif": {
-    "non relues (limite)": 312
+    "date confirmée": 196,
+    "page illisible": 30,
+    "lien mort remplacé": 12,
+    "date absente de la page": 53,
+    "non relues (limite)": 22
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 69,
-   "evenements": 2308,
-   "sans_heure": 87,
-   "lieu_a_confirmer": 54,
+   "archives_ajouts": 0,
+   "evenements": 2309,
+   "sans_heure": 63,
+   "lieu_a_confirmer": 33,
    "fiches_ville_pi": 1280,
    "liens_salle": {
     "agregateur": 377,
     "salle introuvable : agrégateur gardé": 176,
-    "accueil du site de la salle": 110,
-    "page du spectacle chez la salle": 91,
-    "pages lues": 0
+    "accueil du site de la salle": 108,
+    "page du spectacle chez la salle": 93,
+    "pages lues": 103
    }
   }
  },
@@ -802,7 +903,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
+    "aucun événement trouvé dans 1502 caractères de texte : https://www.librairieleuguelionne.com/",
+    "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
   {
@@ -878,7 +980,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://ra.co/clubs/201918"
    ]
   },
   {
@@ -887,7 +989,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -896,7 +999,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -944,7 +1048,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
+    "page longue lue en 2 morceaux : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 15768 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1127,7 +1233,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
+    "page presque vide (184 caractères ; site en JavaScript ?) : https://www.stjamestheatre.ca/",
+    "annonces à venir dans la page : 0 (https://www.stjamestheatre.ca/)"
    ]
   },
   {
@@ -1136,7 +1243,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
+    "page presque vide (188 caractères ; site en JavaScript ?) : https://theatrecartier.ca/",
+    "annonces à venir dans la page : 0 (https://theatrecartier.ca/)"
    ]
   },
   {
@@ -1335,7 +1443,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
+    "page presque vide (221 caractères ; site en JavaScript ?) : https://lamechecourte.tuxedobillet.com/",
+    "annonces à venir dans la page : 0 (https://lamechecourte.tuxedobillet.com/)"
    ]
   },
   {
@@ -1595,7 +1704,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 0 (https://cafecampus.com/)"
    ]
   },
   {
@@ -2916,7 +3026,7 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
+    "page illisible (RuntimeError: 403  (navigateur)) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
   },
   {
@@ -3269,7 +3379,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
+    "lue dans le navigateur (automatique) : https://image-nation.org",
+    "aucun événement trouvé dans 4127 caractères de texte : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
    ]
   },
@@ -3341,8 +3452,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
-    "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
+    "lue dans le navigateur (automatique) : https://www.montrealenlumiere.com",
+    "aucun événement trouvé dans 5043 caractères de texte : https://www.montrealenlumiere.com",
+    "annonces à venir dans la page : 3 (https://www.montrealenlumiere.com)"
    ]
   },
   {
@@ -3406,7 +3518,9 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://metropolisbleu.org"
+    "lue dans le navigateur (automatique) : https://metropolisbleu.org",
+    "page presque vide (79 caractères ; site en JavaScript ?) : https://metropolisbleu.org",
+    "annonces à venir dans la page : 0 (https://metropolisbleu.org)"
    ]
   },
   {
@@ -3544,8 +3658,8 @@
    "erreur": null,
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
-    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "lue dans le navigateur (automatique) : https://montrealfringe.ca",
+    "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca"
    ]
   },
   {
@@ -3651,7 +3765,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page presque vide (40 caractères ; site en JavaScript ?) : https://osheaga.com",
+    "lue dans le navigateur (automatique) : https://osheaga.com",
+    "aucun événement trouvé dans 4123 caractères de texte : https://osheaga.com",
     "annonces à venir dans la page : 1 (https://osheaga.com)"
    ]
   },
@@ -3716,7 +3831,8 @@
    "series": 0,
    "erreur": null,
    "diagnostic": [
-    "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://quartiersdanses.com"
+    "lue dans le navigateur (automatique) : https://quartiersdanses.com",
+    "page presque vide (0 caractères ; site en JavaScript ?) : https://quartiersdanses.com"
    ]
   },
   {
