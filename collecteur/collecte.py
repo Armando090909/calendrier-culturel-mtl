@@ -655,7 +655,7 @@ def main() -> int:
                     # (6 déc. 2026) Sors-tu? : 2 pages-jours sur 14 illisibles par l'IA, 36 sorties disparues sans
                     # alerte (perte < 50 %). Une page en échec suffit maintenant pour garder la lecture précédente.
                     page_ko = any(d.startswith("IA en échec") for d in connecteurs.DIAG)
-                    if n_av >= 6 and (n_nv < 0.5 * n_av or page_ko) \
+                    if n_av >= 4 and (n_nv < 0.5 * n_av or page_ko) \
                             and garde_du >= (aujourd - timedelta(days=7)).isoformat():
                         cles = {(plat(x.get("titre", ""))[:40], x.get("date") or x.get("debut")) for x in e + sr}
                         e = e + [x for x in av_e if (plat(x.get("titre", ""))[:40], x.get("date")) not in cles]
