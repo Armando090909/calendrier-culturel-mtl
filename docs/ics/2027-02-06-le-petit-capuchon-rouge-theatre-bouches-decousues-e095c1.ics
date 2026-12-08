@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-06-le-petit-capuchon-rouge-theatre-bouches-decousues-e095c1@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Le petit Capuchon rouge - Théâtre Bouches décousues
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/le-petit-capuchon-rouge-theatre-bouches-
+ decousues-122137
+DESCRIPTION:Heure à confirmer. Découvrez une toute nouvelle adaptation du
+  conte du Petit Chaperon rouge\, où le Chaperon devient un poisson... À 
+ partir de 3 ans.\nPrix : Gratuit\nDétails : https://montreal.ca/evenement
+ s/le-petit-capuchon-rouge-theatre-bouches-decousues-122137\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-07-visite-du-quartier-des-spectacles-929981@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270107T130000
+DTEND;TZID=America/Toronto:20270107T150000
+SUMMARY:Visite du Quartier des spectacles
+LOCATION:Pavillon Président-Kennedy\, Montréal
+URL:https://evenements.uqam.ca/evenements/visite-du-quartier-des-spectacles
+ /34209?date=2027-01-07_13-00-00
+DESCRIPTION:Parcours guidé à travers le Quartier des spectacles\, pôle c
+ ulturel du centre-ville de Montréal.\nDétails : https://evenements.uqam.
+ ca/evenements/visite-du-quartier-des-spectacles/34209?date=2027-01-07_13-0
+ 0-00\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

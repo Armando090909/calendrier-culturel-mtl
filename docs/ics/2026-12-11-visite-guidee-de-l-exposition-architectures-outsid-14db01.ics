@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-visite-guidee-de-l-exposition-architectures-outsid-14db01@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261211T143000
+DTEND;TZID=America/Toronto:20261211T163000
+SUMMARY:Visite guidée de l'exposition «Architectures outsider»
+LOCATION:Centre de design de l'UQAM\, Montréal
+URL:https://evenements.uqam.ca/evenements/visite-guidee-de-l-exposition-arc
+ hitectures-outsider/34862?date=2026-12-11_14-30-00
+DESCRIPTION:Parcours commenté de l'exposition sur des architectures issues
+  de créateurs hors des circuits professionnels.\nDétails : https://evene
+ ments.uqam.ca/evenements/visite-guidee-de-l-exposition-architectures-outsi
+ der/34862?date=2026-12-11_14-30-00\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
