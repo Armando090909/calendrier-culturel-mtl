@@ -3,8 +3,8 @@
  "regles": {
   "titre mal encodé": 16,
   "activité de plusieurs mois classée hors exposition": 1,
-  "page de la sortie disparue": 12,
-  "date absente de la page officielle": 53,
+  "page de la sortie disparue": 13,
+  "date absente de la page officielle": 58,
   "heures différentes selon les sources": 61
  },
  "journal": [
@@ -747,6 +747,60 @@
    "url": "https://www.lacomedie.ca/spectacle/foutue-fin-de-semaine/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Seelonce + Radio Patente",
+   "date": "2026-12-11",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/11/seelonce--radio-patente"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Soirée de danse",
+   "date": "2026-12-11",
+   "lieu": "Tango Libre",
+   "source": "salles",
+   "url": "https://tangolibre.ca/activites/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "A Question of Silence — séance",
+   "date": "2026-12-11",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/a-question-of-silence-2026-12-11-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Exiled to Life, Hazy Feathers, Yellerjack",
+   "date": "2026-12-11",
+   "lieu": "Piranha Bar",
+   "source": "askapunk",
+   "url": "https://piranhabar.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Friday Night Comedy",
+   "date": "2026-12-11",
+   "lieu": "Deli Planet",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Vendredis X-Larges du Café Campus",
+   "date": "2026-12-11",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/vendredis-x-large"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "10:30 gardée (montreal.ca), 09:30 écartée (montreal.ca)",
    "titre": "Heure du conte 0-2 ans",
@@ -1297,11 +1351,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 196,
-  "page illisible": 30,
-  "lien mort remplacé": 12,
-  "date absente de la page": 53,
-  "non relues (limite)": 22
+  "date confirmée": 210,
+  "page illisible": 32,
+  "lien mort remplacé": 13,
+  "date absente de la page": 58
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1319,9 +1372,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 556,
+   "erreurs": 557,
    "sorties": 1153,
-   "taux": 48.2
+   "taux": 48.3
   },
   {
    "source": "dansedanse.ca",
