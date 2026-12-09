@@ -3,7 +3,8 @@
  "regles": {
   "titre mal encodé": 16,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 61,
+  "date absente de la page officielle": 73,
+  "page de la sortie disparue": 5,
   "heures différentes selon les sources": 72
  },
  "journal": [
@@ -710,6 +711,159 @@
    "url": "https://montreal-west.ca/en/events/en/calendar/?mois=12&annee=2026&evenement=1797033600"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Baobab",
+   "date": "2026-12-12",
+   "lieu": "Maison Théâtre",
+   "source": "sorstu",
+   "url": "https://www.maisontheatre.com/spectacle/baobab/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La meilleure façon, c’est par accident — séance",
+   "date": "2026-12-12",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-12-1230"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Jeux de société",
+   "date": "2026-12-12",
+   "lieu": "Bibliothèque Micheline-Gagnon",
+   "source": "salles",
+   "url": "https://ville.montreal-est.qc.ca/evenement/jeux-de-societe/2026-12-12/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Ikiru — séance",
+   "date": "2026-12-12",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/ikiru-2026-12-12-1500"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Emmène-moi — séance",
+   "date": "2026-12-12",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/emmene-moi-2026-12-12-1800"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Hammer Drop, Criminal Mind, Skullgate, Reality Denied",
+   "date": "2026-12-12",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/12/hammer-drop--criminal-mind--skullgate--reality-denied"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Jamin se dévoile !",
+   "date": "2026-12-12",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/tout-est-drole-sauf-le-titre/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Lancement du nouvel EP de Zéphyr Bielinski",
+   "date": "2026-12-12",
+   "lieu": "L'Espace La Risée",
+   "source": "salles",
+   "url": "https://www.espacelarisee.com/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Saturday After Dusk Comedy",
+   "date": "2026-12-12",
+   "lieu": "Estrella",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/montreal-comedy-show-8-pm-comedy-after-dusk-at-comedyville-st-laurent-tickets-1105535920699?aff=oddtdtcreator"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La bola negra — séance",
+   "date": "2026-12-12",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-12-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Geysers – étape de travail DOUZE DOUZE",
+   "date": "2026-12-12",
+   "lieu": "Tonitex inc.",
+   "source": "salles",
+   "url": "https://laserre.ca/initiative/douze-douze/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Montreal Comedy Club Presents: Late-Night Stand-Up Comedy at Deli Planet",
+   "date": "2026-12-12",
+   "lieu": "Estrella",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/the-late-show-at-10pm-montreals-best-late-night-comedy-mtlcomedyclub-tickets-1207555193089"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Saturday Late Night Comedy",
+   "date": "2026-12-12",
+   "lieu": "Estrella",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/saturday-night-comedy-after-dark-montreal-1015-pm-comedyville-tickets-184944833977?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Broadway Café: Holiday Miscast",
+   "date": "2026-12-12",
+   "lieu": "Centre Segal",
+   "source": "theatre",
+   "url": "https://purchase.segalcentre.org/EventAvailability?EventId=25001&ref=bookNow&scroll=timeAndDates"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Joe Claussell, Jojoflores",
+   "date": "2026-12-12",
+   "lieu": "Salon Daomé",
+   "source": "salles",
+   "url": "https://fr.ra.co/events/2584043"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "NWHR x Humidex Records",
+   "date": "2026-12-12",
+   "lieu": "NWHR",
+   "source": "salles",
+   "url": "https://fr.ra.co/events/2599954"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Syncopath Collective Proudly presents: The Party En 3D",
+   "date": "2026-12-12",
+   "lieu": "La Récré",
+   "source": "salles",
+   "url": "https://fr.ra.co/events/2584249"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "11:00 gardée (montreal.ca), 10:00 écartée (montreal.ca)",
    "titre": "Zeph, ode aux vents - Tigouli",
@@ -1359,10 +1513,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 191,
-  "page illisible": 57,
-  "date absente de la page": 61,
-  "non relues (limite)": 76
+  "date confirmée": 247,
+  "page illisible": 60,
+  "date absente de la page": 73,
+  "lien mort remplacé": 5
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1386,9 +1540,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 543,
+   "erreurs": 547,
    "sorties": 1142,
-   "taux": 47.5
+   "taux": 47.9
   },
   {
    "source": "tortueberlue.com",

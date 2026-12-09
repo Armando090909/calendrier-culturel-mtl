@@ -21,14 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-25-closed-happy-holidays-afc6b4@ccmtl.ca
+UID:2026-12-25-closed-happy-holidays-8da4e2@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+DTSTART;TZID=America/Toronto:20261225T190000
+DTEND;TZID=America/Toronto:20261225T210000
 SUMMARY:Closed - Happy Holidays!
 LOCATION:Upstairs Jazz Bar & Grill\, Montréal
 URL:https://www.upstairsjazz.com/events/closed-happy-holidays/var/ri-4.l-L1
-DESCRIPTION:Heure à confirmer. 'Closed - Happy Holidays!'\nDétails : http
- s://widgets.libroreserve.com/WEB/QC016994658341/book\n(ccmtl.ca)
+DESCRIPTION:'Closed - Happy Holidays!'\nDétails : https://www.upstairsjazz
+ .com/calendar-2/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
