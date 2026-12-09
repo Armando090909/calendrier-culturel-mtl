@@ -1762,6 +1762,31 @@ def main() -> int:
         rejeter("page anglaise de la Place des Arts (la page française est lue)", x, x.get("url", ""))
     events = [e for e in events if not _anglais_pda(e)]
     expos = [x for x in expos if not _anglais_pda(x)]
+    # (9 déc. 2026, Alexandre) « Janette repas-spectacle sur la scène » 30 min avant « Janette », même salle, même jour :
+    # une formule de billet (repas, VIP, forfait), pas un autre spectacle. Gardée seulement si la version simple manque.
+    RE_FORMULE = re.compile(r"\b(repas|souper|diner|brunch)[- ]spectacle\b|\bforfait\b|\bvip\b|\bavec (repas|souper)\b")
+
+    def _minutes(h):
+        return int(h[:2]) * 60 + int(h[3:5]) if h and re.match(r"\d\d:\d\d", h) else None
+
+    simples = {}
+    for e in events:
+        if not RE_FORMULE.search(plat(e["titre"])):
+            simples.setdefault((e["date"], e["lieu"]), []).append(e)
+
+    def _formule(e):
+        t = plat(e["titre"])
+        if not RE_FORMULE.search(t):
+            return False
+        m = _minutes(e.get("heure"))
+        for s in simples.get((e["date"], e["lieu"]), []):
+            base, ms = plat(s["titre"]), _minutes(s.get("heure"))
+            if len(base) >= 3 and t.startswith(base) and (m is None or ms is None or abs(m - ms) <= 90):
+                return True
+        return False
+    for e in [e for e in events if _formule(e)]:
+        rejeter("formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)", e, e.get("url", ""))
+    events = [e for e in events if not _formule(e)]
     # Une série « à l'affiche » d'un spectacle dont les représentations sont déjà au calendrier, même salle, mot du
     # titre en commun (« Heredis – Échos du passé (Les 7 Doigts) » de mtl.org = « HEREDIS, un spectacle Assassin's
     # Creed ») : la série est une redite
