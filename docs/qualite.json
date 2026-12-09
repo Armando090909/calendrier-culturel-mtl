@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 16,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 66,
+  "date absente de la page officielle": 61,
   "heures différentes selon les sources": 72
  },
  "journal": [
@@ -190,96 +190,6 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-09",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-09",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-10",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-10",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-11",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-11",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-12",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-12",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette repas-spectacle sur la scène",
-   "date": "2026-12-12",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Janette",
-   "date": "2026-12-12",
-   "lieu": "Duceppe",
-   "source": "theatre",
-   "url": "https://duceppe.com/50ans/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "Open Mic à La Cabine",
    "date": "2026-12-09",
    "lieu": "La Cabine Comédie Club",
@@ -366,6 +276,51 @@
    "lieu": "La Licorne",
    "source": "sorstu",
    "url": "https://theatrelalicorne.com/pieces/suzanne/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette",
+   "date": "2026-12-09",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/50ans/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette",
+   "date": "2026-12-10",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/50ans/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette",
+   "date": "2026-12-11",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/50ans/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette",
+   "date": "2026-12-12",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/50ans/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette",
+   "date": "2026-12-12",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/50ans/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1406,7 +1361,7 @@
  "contreverif": {
   "date confirmée": 191,
   "page illisible": 57,
-  "date absente de la page": 66,
+  "date absente de la page": 61,
   "non relues (limite)": 76
  },
  "controle": null,
@@ -1528,8 +1483,8 @@
   {
    "source": "duceppe.com",
    "erreurs": 115,
-   "sorties": 1103,
-   "taux": 10.4
+   "sorties": 1094,
+   "taux": 10.5
   },
   {
    "source": "sorstu.ca",
@@ -1581,7 +1536,7 @@
   }
  ],
  "recoupees": {
-  "total": 2317,
+  "total": 2308,
   "deux_sources_ou_plus": 283
  }
 }

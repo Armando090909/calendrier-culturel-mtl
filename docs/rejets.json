@@ -8,6 +8,7 @@
   "série : hors de l'île": 35,
   "série remplacée par ses dates précises": 18,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 17,
+  "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)": 9,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 8,
   "Sors-tu sans salle (peut-être hors de Montréal)": 7,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 6,
@@ -231,6 +232,9 @@
    "mot « marche des fetes » dans le titre": 2,
    "mot « marche de noel » dans le titre": 2,
    "mot « marche aux puces » dans le titre": 1
+  },
+  "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)": {
+   "https://duceppe.com/50ans/": 9
   },
   "série déjà au calendrier par ses représentations": {
    "https://theatrelalicorne.com/pieces/suzanne/": 1,
@@ -2235,6 +2239,80 @@
     "source": "salles"
    }
   ],
+  "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)": [
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-09",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-10",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-11",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-12",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-12",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-13",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-15",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-16",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-17",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "source": "theatre",
+    "detail": "https://duceppe.com/50ans/"
+   }
+  ],
   "série déjà au calendrier par ses représentations": [
    {
     "titre": "Suzanne",
@@ -2409,7 +2487,7 @@
   ]
  },
  "disparues": {
-  "total": 60,
+  "total": 69,
   "liste": [
    {
     "titre": "Club de lecture du mercredi",
@@ -2419,6 +2497,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-09",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
+   },
+   {
     "titre": "Upstairs Jam Session avec Jim Doxas et Kenny Bibace",
     "date": "2026-12-09",
     "lieu": "Upstairs Jazz Bar & Grill",
@@ -2426,11 +2511,25 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-10",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
+   },
+   {
     "titre": "Rock the Haus: Joshua Isaac an the Dying Wishes + Fuzion + Los Lesbanos",
     "date": "2026-12-10",
     "lieu": "Turbo Haüs",
     "url": "https://turbohaus.ca/calendrier/2026/12/10/rock-the-haus--joshua-isaac-an-the-dying-wishes--fuzion--los-lesbanos",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-11",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
    },
    {
     "titre": "Bébés bougeotte",
@@ -2466,6 +2565,13 @@
     "lieu": "Parc La Fontaine",
     "url": "https://noeldansleparc.com/parc-lafontaine/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-12",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
    },
    {
     "titre": "Samedi 14h30 / Duo Trad père et fils",
@@ -2515,6 +2621,13 @@
     "lieu": "Cabaret Fouf",
     "url": "https://foufouneselectriques.com/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-12",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
    },
    {
     "titre": "Samedi 19h30 / Super Plage",
@@ -2573,6 +2686,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-13",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
+   },
+   {
     "titre": "Murmurosi – Noël dans le parc",
     "date": "2026-12-13",
     "lieu": "Parc La Fontaine",
@@ -2629,6 +2749,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-15",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
+   },
+   {
     "titre": "Once Upon a Time in Harlem (VOA)",
     "date": "2026-12-15",
     "lieu": "Cinéma Moderne",
@@ -2636,11 +2763,25 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-16",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
+   },
+   {
     "titre": "Marie Madeleine (VOSTA)",
     "date": "2026-12-17",
     "lieu": "Cinéma Moderne",
     "url": "https://www.cinemamoderne.com/films/details/cinema-montreal-marie-madeleine/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Janette repas-spectacle sur la scène",
+    "date": "2026-12-17",
+    "lieu": "Duceppe",
+    "url": "https://duceppe.com/50ans/",
+    "raison": "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)"
    },
    {
     "titre": "Noël dans le parc",
