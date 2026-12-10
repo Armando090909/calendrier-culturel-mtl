@@ -3,8 +3,8 @@
  "regles": {
   "titre mal encodé": 15,
   "activité de plusieurs mois classée hors exposition": 1,
-  "date absente de la page officielle": 91,
-  "page de la sortie disparue": 15,
+  "date absente de la page officielle": 98,
+  "page de la sortie disparue": 20,
   "heures différentes selon les sources": 82
  },
  "journal": [
@@ -1107,6 +1107,114 @@
    "url": "https://laserre.ca/initiative/douze-douze/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Samedis X-Larges du Café Campus",
+   "date": "2026-12-12",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Saturday Late Night Comedy (Edgy)",
+   "date": "2026-12-12",
+   "lieu": "Estrella",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/saturday-night-comedy-after-dark-montreal-1015-pm-comedyville-tickets-184944833977?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Broadway Café: Holiday Miscast",
+   "date": "2026-12-12",
+   "lieu": "Centre Segal",
+   "source": "theatre",
+   "url": "https://purchase.segalcentre.org/EventAvailability?EventId=25001&ref=bookNow&scroll=timeAndDates"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La guerre des tuques – Petits Modernes (VF)",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Moderne",
+   "source": "salles",
+   "url": "https://www.cinemamoderne.com/films/details/la-guerre-des-tuques-2/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Le Noël d’Ernest et Célestine — séance",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-13-1030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Wuthering Heights (2011), projection commentée",
+   "date": "2026-12-13",
+   "lieu": "Cinéma du Musée",
+   "source": "festival",
+   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "3 princesses pour Roland — séance",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/3-princesses-pour-roland-2026-12-13-1300"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Amnesty International Punk Write-a-thon feat. You Enemy, Dirty Milk, Sara Elbourne",
+   "date": "2026-12-13",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/13/amnesty-international-punk-write-a-thon-feat-you-enemy-dirty-milk-sara-elbourne"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "F for Fake — séance",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/f-for-fake-2026-12-13-1515"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Dépouillement de l'arbre de Noël",
+   "date": "2026-12-13",
+   "lieu": "CRÉR",
+   "source": "salles",
+   "url": "https://ville.montreal-est.qc.ca/evenements/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Nuisance Bear — séance",
+   "date": "2026-12-13",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/nuisance-bear-2026-12-13-1715"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Andrea Bocelli : Romanza – 30th Anniversary World Tour",
+   "date": "2026-12-13",
+   "lieu": "Centre Bell",
+   "source": "salles",
+   "url": "https://www.centrebell.ca/"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "11:00 gardée (montreal.ca), 10:00 écartée (montreal.ca)",
    "titre": "Zeph, ode aux vents - Tigouli",
@@ -1699,122 +1807,13 @@
    "lieu": "Parc La Fontaine",
    "source": "festival",
    "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "13:45 gardée (noeldansleparc.com), 14:00 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "15:15 gardée (noeldansleparc.com), 15:30 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "16:45 gardée (noeldansleparc.com), 18:00 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:30 gardée (noeldansleparc.com), 21:00 écartée (sorstu.ca)",
-   "titre": "Banitsa",
-   "date": "2026-12-13",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:15 gardée (noeldansleparc.com), 19:00 écartée (sorstu.ca)",
-   "titre": "Bon Débarras",
-   "date": "2026-12-18",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "13:35 gardée (noeldansleparc.com), 15:00 écartée (sorstu.ca)",
-   "titre": "Jérôme Charlebois et Annie Roy",
-   "date": "2026-12-21",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "15:00 gardée (noeldansleparc.com), 13:35 écartée (sorstu.ca)",
-   "titre": "Une princesse, une guitare et beaucoup d'espoir : Jérôme Charlebois et Annie Roy",
-   "date": "2026-12-21",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "13:00 gardée (noeldansleparc.com), 14:30 écartée (sorstu.ca)",
-   "titre": "Gabriel Girouard",
-   "date": "2026-12-22",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:30 gardée (noeldansleparc.com), 16:00 écartée (sorstu.ca)",
-   "titre": "Gabriel Girouard",
-   "date": "2026-12-22",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "GUYNARD AND THE NEW FORMULE",
-   "date": "2027-01-03",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270103001"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "SALAMATE GNAWA",
-   "date": "2027-01-01",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270101001"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "BLAISE LABAMBA",
-   "date": "2026-12-25",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna261225001"
   }
  ],
  "contreverif": {
-  "date absente de la page": 91,
-  "date confirmée": 195,
-  "lien mort remplacé": 15,
-  "page illisible": 29,
-  "non relues (limite)": 76
+  "date absente de la page": 98,
+  "date confirmée": 248,
+  "lien mort remplacé": 20,
+  "page illisible": 40
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1838,9 +1837,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 547,
+   "erreurs": 551,
    "sorties": 1132,
-   "taux": 48.3
+   "taux": 48.7
   },
   {
    "source": "tortueberlue.com",
@@ -1983,6 +1982,6 @@
  ],
  "recoupees": {
   "total": 2325,
-  "deux_sources_ou_plus": 289
+  "deux_sources_ou_plus": 290
  }
 }
