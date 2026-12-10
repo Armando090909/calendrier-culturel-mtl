@@ -41,6 +41,8 @@ Règles :
 - Sur un site d'université ou d'institution : garde les conférences, tables rondes, colloques, lancements et rencontres
   OUVERTS AU PUBLIC ; ignore les soutenances de thèse, réunions, séances d'information pour étudiants, journées carrière,
   dates administratives et activités réservées aux membres.
+- "titre" : quand la page donne l'artiste (ou la compagnie) ET le titre du spectacle, mets les deux, l'artiste d'abord :
+  « Louis-José Houde – Et jusqu'à la fin la beauté », « Michel Rivard – Après, on va où? ». Un titre seul ne dit rien au public.
 - "resume" : écris-le dans tes propres mots, sans recopier les phrases de la page (droit d'auteur).
 - Un vernissage, finissage ou visite commentée est un événement de discipline "expo" ; une exposition en cours est une série "expo".
 - "fete" = seulement ce qui se rattache à une fête du calendrier ou à un congé, religieux ou non : Halloween, Noël et
