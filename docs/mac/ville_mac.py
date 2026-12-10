@@ -21,7 +21,7 @@ import time
 from datetime import date
 from urllib.robotparser import RobotFileParser
 
-UA = "Mozilla/5.0 (compatible; CalendrierCulturelMTL/1.0; +https://ccmtl.ca; projet bénévole sans but lucratif)"
+UA = "Mozilla/5.0 (compatible; CalendrierCulturelMTL/1.0; +https://ccmtl.ca; projet benevole sans but lucratif)"  # ASCII seulement : le pare-feu du MAC rejetait le « é » (10 déc. 2026)
 LISTE = "https://ccmtl.ca/ville_a_lire.json"
 DEPOT = "Armando090909/calendrier-culturel-mtl"
 CHEMIN = "collecteur/cache/ville_mac.json"

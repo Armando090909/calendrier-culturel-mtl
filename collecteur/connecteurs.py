@@ -30,7 +30,7 @@ from normalisation import PAS_DES_SALLES, plat
 
 MTL = ZoneInfo("America/Toronto")
 # Format habituel des robots (« Mozilla/5.0 (compatible; Nom/version; +site) ») : certains sites refusent les autres.
-UA = "Mozilla/5.0 (compatible; CalendrierCulturelMTL/1.0; +https://ccmtl.ca; projet bénévole sans but lucratif)"
+UA = "Mozilla/5.0 (compatible; CalendrierCulturelMTL/1.0; +https://ccmtl.ca; projet benevole sans but lucratif)"  # ASCII seulement : le pare-feu du MAC rejetait le « é » (10 déc. 2026)
 MOIS_FR = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre",
            "novembre", "decembre"]
 MOIS_EN = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
