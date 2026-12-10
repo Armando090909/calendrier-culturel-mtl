@@ -1577,11 +1577,6 @@ def main() -> int:
                     ajout = [dict(l, source="manuel") for l in regle["liens"]]
                     e["liens"] = (ajout + [l for l in e.get("liens", []) if l["url"] not in {a["url"] for a in ajout}])[:8]
     # Lien vers la salle (28 nov. 2026) : un clic mène au site de la salle ; l'agrégateur seulement si la salle est introuvable
-    try:
-        import heure_fiche
-        print(f"Heures lues sur les pages : {heure_fiche.completer(events, aujourd, lectures=0 if RAPIDE else 60)}")
-    except Exception as exc:
-        print(f"Heures lues sur les pages : erreur {exc}")
     st_liens = None
     try:
         import lien_officiel
