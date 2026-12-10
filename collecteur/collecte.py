@@ -1852,6 +1852,40 @@ def main() -> int:
 
     affiches_bloquees(events + expos)
     print(f"[{datetime.now():%H:%M:%S}] résumés…", flush=True)
+    # (10 déc. 2026, Alexandre : KiT! sans description alors que sa page la donne) : les sorties des 14 prochains jours
+    # sans résumé ont un résumé écrit par l'IA à partir de leur page ; mémoire par page, au plus 60 pages par nuit
+    f_rp = CACHE / "resumes_pages.json"
+    try:
+        memo_rp = json.loads(f_rp.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        memo_rp = {}
+    if not RAPIDE and ia.disponible():
+        horizon = (aujourd + timedelta(days=14)).isoformat()
+        faits_rp = 0
+        for e in sorted(events + expos, key=lambda x: x.get("date") or x.get("debut") or ""):
+            u = e.get("url") or ""
+            d0 = e.get("date") or e.get("debut") or ""
+            if len((e.get("resume") or "").strip()) >= 25 or not u.startswith("http") or d0 > horizon \
+                    or len(urlparse(u).path.strip("/")) < 3 or u in memo_rp \
+                    or any(x in u for x in ("://montreal.ca", "songkick.com", "facebook.com", "instagram.com", "ra.co/")):
+                continue
+            if faits_rp >= int(reglages.get("max_resumes_pages", 60)):
+                break
+            faits_rp += 1
+            try:
+                memo_rp[u] = {"resume": ia.resume_depuis_page(e["titre"], e.get("lieu", ""),
+                                                              resume_page(telecharger(u, "text/html").text)),
+                              "le": aujourd.isoformat()}
+            except Exception:
+                memo_rp[u] = {"resume": "", "le": aujourd.isoformat()}
+        limite_rp = (aujourd - timedelta(days=60)).isoformat()
+        memo_rp = {k: v for k, v in memo_rp.items() if v.get("le", "") >= limite_rp}
+        f_rp.write_text(json.dumps(memo_rp, ensure_ascii=False), encoding="utf-8")
+        print(f"Résumés écrits depuis la page : {faits_rp} pages lues")
+    for e in events + expos:
+        r = (memo_rp.get(e.get("url") or "") or {}).get("resume")
+        if r and len((e.get("resume") or "").strip()) < 25:
+            e["resume"] = r
     nettoyer_resumes(events + expos)
     print(f"[{datetime.now():%H:%M:%S}] exactitude…", flush=True)
 
