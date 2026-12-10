@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "regles": {
   "titre mal encodé": 15,
-  "date absente de la page officielle": 98,
+  "date absente de la page officielle": 94,
   "page de la sortie disparue": 20,
   "heures différentes selon les sources": 82
  },
@@ -809,24 +809,6 @@
    "url": "http://www.theatreoutremont.ca/"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Soirée de danse",
-   "date": "2026-12-11",
-   "lieu": "Tango Libre",
-   "source": "salles",
-   "url": "https://tangolibre.ca/activites/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Practica",
-   "date": "2026-12-13",
-   "lieu": "Tango Libre",
-   "source": "salles",
-   "url": "https://tangolibre.ca/activites/"
-  },
-  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "A Question of Silence — séance",
@@ -951,15 +933,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-12-1230"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jeux de société",
-   "date": "2026-12-12",
-   "lieu": "Bibliothèque Micheline-Gagnon",
-   "source": "salles",
-   "url": "https://ville.montreal-est.qc.ca/evenement/jeux-de-societe/2026-12-12/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1176,15 +1149,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/f-for-fake-2026-12-13-1515"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Dépouillement de l'arbre de Noël",
-   "date": "2026-12-13",
-   "lieu": "CRÉR",
-   "source": "salles",
-   "url": "https://ville.montreal-est.qc.ca/evenements/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -1806,13 +1770,50 @@
    "lieu": "Parc La Fontaine",
    "source": "festival",
    "url": "https://noeldansleparc.com/parc-lafontaine/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "15:15 gardée (noeldansleparc.com), 15:30 écartée (sorstu.ca)",
+   "titre": "Joe Robicho",
+   "date": "2026-12-12",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com/parc-lafontaine/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "16:45 gardée (noeldansleparc.com), 18:00 écartée (sorstu.ca)",
+   "titre": "Joe Robicho",
+   "date": "2026-12-12",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com/parc-lafontaine/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:30 gardée (noeldansleparc.com), 21:00 écartée (sorstu.ca)",
+   "titre": "Banitsa",
+   "date": "2026-12-13",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com/parc-lafontaine/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:15 gardée (noeldansleparc.com), 19:00 écartée (sorstu.ca)",
+   "titre": "Bon Débarras",
+   "date": "2026-12-18",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com/parc-lafontaine/"
   }
  ],
  "contreverif": {
-  "date absente de la page": 98,
+  "date absente de la page": 94,
   "date confirmée": 247,
   "lien mort remplacé": 20,
-  "page illisible": 40
+  "page illisible": 40,
+  "non relues (limite)": 1
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1831,8 +1832,8 @@
   {
    "source": "dansedanse.ca",
    "erreurs": 65,
-   "sorties": 129,
-   "taux": 50.4
+   "sorties": 130,
+   "taux": 50.0
   },
   {
    "source": "cinemapublic.ca",
@@ -1980,7 +1981,7 @@
   }
  ],
  "recoupees": {
-  "total": 2321,
-  "deux_sources_ou_plus": 291
+  "total": 2318,
+  "deux_sources_ou_plus": 287
  }
 }

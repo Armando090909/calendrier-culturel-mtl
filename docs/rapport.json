@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "statut": "publié",
- "evenements": 2321,
+ "evenements": 2318,
  "expositions": 189,
  "nouvelles_salles": [],
  "notes": {
@@ -57,52 +57,21 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
-  "catalogues": [
-   {
-    "nom": "Trio Java"
-   },
-   {
-    "nom": "Giri Kedaton",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "L'Atelier de gamelan"
-   }
-  ],
   "qualite": {
-   "regles": 215,
+   "regles": 211,
    "contreverif": {
-    "date absente de la page": 98,
+    "date absente de la page": 94,
     "date confirmée": 247,
     "lien mort remplacé": 20,
-    "page illisible": 40
+    "page illisible": 40,
+    "non relues (limite)": 1
    },
    "controle": null
   },
-  "reparations": [
-   "réparée : Danse Danse → https://www.dansedanse.ca/fr/education/spectacles-scolaires (4)",
-   "non réparée : École nationale de cirque (8 pages essayées)",
-   "non réparée : Le Système (RA) (8 pages essayées)",
-   "non réparée : Cat's Corner (danse swing) (8 pages essayées)"
-  ],
-  "robots_refus": {
-   "www.facebook.com/events/3706398689501572": 1,
-   "www.facebook.com/events/1054228183857943": 1,
-   "www.facebook.com/events/1660032845065977": 1
-  },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2321,
-   "sans_heure": 82,
+   "evenements": 2318,
+   "sans_heure": 83,
    "lieu_a_confirmer": 24,
    "fiches_ville_pi": 1341,
    "liens_salle": {
@@ -110,7 +79,7 @@
     "salle introuvable : agrégateur gardé": 209,
     "page du spectacle chez la salle": 108,
     "accueil du site de la salle": 97,
-    "pages lues": 55
+    "pages lues": 0
    }
   }
  },
@@ -521,10 +490,13 @@
   },
   {
    "source": "Danse Danse",
-   "evenements": 0,
+   "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-10"
+   "note": "repris du 2026-12-10",
+   "diagnostic": [
+    "annonces à venir dans la page : 7 (https://www.dansedanse.ca/fr/spectacles)"
+   ]
   },
   {
    "source": "Agora de la danse",
@@ -571,16 +543,20 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-23",
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://ecolenationaledecirque.ca/en/annual-shows/, https://ecolenationaledecirque.ca/en/annual-shows/diptyque/, https://ecolenationaledecirque.ca/en/annual-shows/graduating-students-show/",
-    "annonces à venir dans la page : 2 (https://www.ecolenationaledecirque.ca/en)",
+    "aucun événement trouvé dans 5244 caractères de texte : https://www.ecolenationaledecirque.ca/en",
+    "annonces à venir dans la page : 1 (https://www.ecolenationaledecirque.ca/en)",
     "aucun événement trouvé dans 2162 caractères de texte : https://ecolenationaledecirque.ca/en/annual-shows/",
     "annonces à venir dans la page : 0 (https://ecolenationaledecirque.ca/en/annual-shows/)",
     "aucun événement trouvé dans 4616 caractères de texte : https://ecolenationaledecirque.ca/en/annual-shows/diptyque/",
     "annonces à venir dans la page : 1 (https://ecolenationaledecirque.ca/en/annual-shows/diptyque/)",
     "aucun événement trouvé dans 2591 caractères de texte : https://ecolenationaledecirque.ca/en/annual-shows/graduating-students-show/",
-    "annonces à venir dans la page : 4 (https://ecolenationaledecirque.ca/en/annual-shows/graduating-students-show/)"
+    "annonces à venir dans la page : 1 (https://ecolenationaledecirque.ca/en/annual-shows/graduating-students-show/)",
+    "récolte mince (0) : recherche élargie à https://ecolenationaledecirque.ca/en/annual-shows/preamble/, https://ecolenationaledecirque.ca/formation-en-arts-du-cirque/, https://ecolenationaledecirque.ca/formation-en-arts-du-cirque/programmes-preparatoires/, https://ecolenationaledecirque.ca/portes-ouvertes-seances-dinformation-virtuelles-et-journees-de-la-culture/",
+    "aucun événement trouvé dans 6100 caractères de texte : https://ecolenationaledecirque.ca/en/annual-shows/preamble/",
+    "annonces à venir dans la page : 4 (https://ecolenationaledecirque.ca/en/annual-shows/preamble/)"
    ]
   },
   {
@@ -2330,10 +2306,10 @@
   },
   {
    "source": "Tango Libre",
-   "evenements": 12,
+   "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-03",
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page presque vide (598 caractères ; site en JavaScript ?) : https://tangolibre.ca/horaires/",
     "annonces à venir dans la page : 0 (https://tangolibre.ca/horaires/)",
@@ -2341,8 +2317,7 @@
     "aucun événement trouvé dans 1951 caractères de texte : https://tangolibre.ca/activites/",
     "annonces à venir dans la page : 2 (https://tangolibre.ca/activites/)",
     "aucun événement trouvé dans 1335 caractères de texte : https://tangolibre.ca/accueil/sinscrire/",
-    "annonces à venir dans la page : 0 (https://tangolibre.ca/accueil/sinscrire/)",
-    "chute brutale (0 au lieu de 12) : sorties de la lecture du 2026-11-26 conservées"
+    "annonces à venir dans la page : 0 (https://tangolibre.ca/accueil/sinscrire/)"
    ]
   },
   {
@@ -2542,13 +2517,13 @@
   },
   {
    "source": "Montréal-Est – calendrier",
-   "evenements": 5,
+   "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-07",
+   "note": "repris du 2026-12-10",
    "diagnostic": [
-    "annonces à venir dans la page : 23 (https://ville.montreal-est.qc.ca/evenements/)",
-    "chute brutale (1 au lieu de 6) : sorties de la lecture du 2026-11-30 conservées"
+    "aucun événement trouvé dans 9951 caractères de texte : https://ville.montreal-est.qc.ca/evenements/",
+    "annonces à venir dans la page : 15 (https://ville.montreal-est.qc.ca/evenements/)"
    ]
   },
   {
@@ -2873,7 +2848,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-11"
+   "note": "repris du 2026-12-10"
   },
   {
    "source": "Musique live hebdomadaire (Modavie)",
@@ -2905,10 +2880,10 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-11-23",
+   "note": "repris du 2026-12-10",
    "diagnostic": [
-    "page illisible (403 Client Error: Forbidden for url: https://ma.to/events/washington) : https://ma.to/events/washington",
-    "page illisible : données du 2026-11-20 conservées"
+    "aucun événement trouvé dans 2963 caractères de texte : https://ma.to/events/washington",
+    "annonces à venir dans la page : 16 (https://ma.to/events/washington)"
    ]
   },
   {
@@ -2931,6 +2906,13 @@
    "diagnostic": [
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/"
    ]
+  },
+  {
+   "source": "Montreal Palladium (soirées latines)",
+   "evenements": 18,
+   "series": 0,
+   "erreur": null,
+   "note": "repris du 2026-12-10"
   },
   {
    "source": "Formulaire : événements proposés",
