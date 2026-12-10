@@ -247,6 +247,10 @@ def nettoyer_resumes(elements: list[dict]) -> None:
         r = re.sub(r"<[^>]*>", " ", r)
         r = re.sub(r"https?://\S+|\S*[?&]lang=\w+\S*", " ", r)
         r = re.sub(r"\s+", " ", r).strip(" -–|")
+        # (10 déc. 2026) « Soirée … sans précision dans la page » : l'IA meublait au lieu de laisser vide
+        if re.search(r"sans précision|la page ne (détaille|précise|donne|dit)|non précisée?s?\b|aucune (information|précision)|"
+                     r"sans (autre )?(détail|information)", r, re.I):
+            r = ""
         if re.match(r".+ at .+ at \d{4}-\d{2}-\d{2}", r) or len(r) < 8:
             e.pop("resume", None)
         else:
@@ -1308,11 +1312,18 @@ def main() -> int:
     # (5 déc. 2026) titres qui ne disent pas ce qui est présenté : « 5 DÉCEMBRE 2026 — Théâtre Fairmount » (une
     # date et la salle), « Danse », « Spectacle de danse (titre non indiqué) » (Sorstu). Le vrai spectacle de la
     # soirée est presque toujours annoncé à côté, sous son titre.
+    for e in events:  # « De cape et d'épée, Représentation en français » : la langue n'est pas le titre
+        t2 = re.sub(r"(?i)\s*[,:–-]\s*repr[ée]sentation en (fran[çc]ais|anglais)\s*$", "", e.get("titre", ""))
+        if t2 and t2 != e["titre"]:
+            e["titre"] = t2
     MOIS_RE = r"janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre"
     vides = [e for e in events
              if re.match(rf"(?i)^\s*\d{{1,2}}\s+({MOIS_RE})\s+20\d\d\s*[—–-]", e.get("titre", ""))
              or re.search(r"(?i)titre non indiqu", e.get("titre", ""))
-             or plat(e.get("titre", "")) in {"danse", "musique", "theatre", "humour", "cirque", "concert", "spectacle"}]
+             or plat(e.get("titre", "")) in {"danse", "musique", "theatre", "humour", "cirque", "concert", "spectacle"}
+             # (10 déc. 2026) Centaur via Sorstu : « Représentation en français » sans le titre de la pièce
+             or re.fullmatch(r"(representation|performance|seance|projection)s? (en )?(francais|anglais|english|french)"
+                             r"( \w+)?", plat(e.get("titre", "")))]
     for e in vides:
         rejeter("titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)", e, e.get("titre", ""))
     if vides:
