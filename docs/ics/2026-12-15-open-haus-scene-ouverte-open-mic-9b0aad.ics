@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-la-lim-ligue-d-improvisation-montrealaise-5d1d3d@ccmtl.ca
+UID:2026-12-15-open-haus-scene-ouverte-open-mic-9b0aad@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:La LIM – Ligue d'improvisation montréalaise
-LOCATION:Cabaret Lion d'Or\, Montréal
-URL:https://cabaretliondor.com/
-DESCRIPTION:Heure à confirmer. Des matchs d'improvisation où tout se joue
-  sur le moment\, chaque dimanche.\nDétails : https://cabaretliondor.com/\
- n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261215T190000
+DTEND;TZID=America/Toronto:20261215T210000
+SUMMARY:Open Haus – scène ouverte (open mic)
+LOCATION:Turbo Haüs\, Montréal
+URL:https://turbohaus.ca/calendrier/2026/12/15/soire-open-has
+DESCRIPTION:Détails : https://thepointofsale.com?locality=11&q=turbo%20hau
+ s&radius=100\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

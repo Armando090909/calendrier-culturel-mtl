@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-marie-davidson-rose-kourts-alan-harman-quan-nae-ho-04665b@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261231T220000
+DTEND;TZID=America/Toronto:20270101T000000
+SUMMARY:Marie Davidson\, Rose Kourts\, Alan Harman\, Quan\, Naë – Homegr
+ own Harvest presents: NYE 2027 with MUTEK
+LOCATION:Entrepôts Dominion\, Montréal
+URL:https://montreal.mutek.org/en/all-year-round/homegrown-harvest-presents
+ -nye-2027-with-mutek-marie-davidson-rose-kourts-alan-harman-quan-nae
+DESCRIPTION:Soirée du Nouvel An dansante avec DJ et musiciens en direct\, 
+ aux Entrepôts Dominion\, réunie avec MUTEK pour clore l'année.\nPrix : 
+ 28\,75 $ et plus\nDétails : https://www.zeffy.com/en-CA/ticketing/homegro
+ wn-harvest-nye-w-marie-davidson-rose-kourts-alan-harman-nae-and-quan\n(ccm
+ tl.ca)
+END:VEVENT
+END:VCALENDAR

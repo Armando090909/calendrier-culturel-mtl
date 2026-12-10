@@ -2,7 +2,6 @@
  "date": "2026-12-10",
  "regles": {
   "titre mal encodé": 15,
-  "activité de plusieurs mois classée hors exposition": 1,
   "date absente de la page officielle": 98,
   "page de la sortie disparue": 20,
   "heures différentes selon les sources": 82
@@ -142,15 +141,6 @@
    "lieu": "Maison de la culture Notre-Dame-de-Grâce – Botrel",
    "source": "",
    "url": "https://montreal.ca/evenements/scene-trippers-dream-clippers-what-do-you-feel-what-do-you-make-real-nicole-crozier-114873"
-  },
-  {
-   "regle": "activité de plusieurs mois classée hors exposition",
-   "action": "reclassée en exposition",
-   "titre": "Tiohtià:ke : cartographie de récits autochtones",
-   "date": "2026-06-01",
-   "lieu": "Parc du Mont-Royal",
-   "source": "",
-   "url": "https://150montroyal.ca/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1807,11 +1797,20 @@
    "lieu": "Parc La Fontaine",
    "source": "festival",
    "url": "https://noeldansleparc.com/parc-lafontaine/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "13:45 gardée (noeldansleparc.com), 14:00 écartée (sorstu.ca)",
+   "titre": "Joe Robicho",
+   "date": "2026-12-12",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com/parc-lafontaine/"
   }
  ],
  "contreverif": {
   "date absente de la page": 98,
-  "date confirmée": 248,
+  "date confirmée": 247,
   "lien mort remplacé": 20,
   "page illisible": 40
  },
@@ -1981,7 +1980,7 @@
   }
  ],
  "recoupees": {
-  "total": 2325,
-  "deux_sources_ou_plus": 290
+  "total": 2321,
+  "deux_sources_ou_plus": 287
  }
 }
