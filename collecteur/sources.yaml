@@ -227,8 +227,8 @@ sources:
   # L'ancienne page « automne-hiver » n'existe plus : retirée.
   - {nom: Tourisme Montréal – expositions des musées, cle: salles, type: page_ia, url: "https://www.mtl.org/fr/experience/expositions-musees-montreal", jours_semaine: [0, 3], navigateur: true}
   # Musées absents du site au 12 nov. 2026 (comparaison avec la page de Tourisme Montréal)
-  - {nom: "MAC – Musée d'art contemporain (programme)", cle: salles, type: page_ia, url: "https://macm.org/quoi-faire-au-mac/", lieu: "Musée d'art contemporain de Montréal", jours_semaine: [0, 3], par_le_pi: true}  # refuse GitHub (403)
-  - {nom: "MAC – Musée d'art contemporain (expositions)", cle: salles, type: page_ia, url: "https://macm.org/expositions/", lieu: "Musée d'art contemporain de Montréal", discipline: expo, jours_semaine: [0], par_le_pi: true}
+  - {nom: "MAC – Musée d'art contemporain (programme)", cle: salles, type: page_ia, url: "https://macm.org/quoi-faire-au-mac/", lieu: "Musée d'art contemporain de Montréal", jours_semaine: [0, 3]}  # (10 déc. 2026) le MAC a ouvert son pare-feu à notre robot : lu directement
+  - {nom: "MAC – Musée d'art contemporain (expositions)", cle: salles, type: page_ia, url: "https://macm.org/expositions/", lieu: "Musée d'art contemporain de Montréal", discipline: expo, jours_semaine: [0]}
   - {nom: "Écomusée du fier monde", cle: salles, type: page_ia, url: "https://ecomusee.qc.ca/programmation/", lieu: "Écomusée du fier monde", jours_semaine: [0, 3], navigateur: true}
   - {nom: "Musée des Hospitalières", cle: salles, type: page_ia, url: "https://museedeshospitalieres.qc.ca/activites/", lieu: "Musée des Hospitalières de l'Hôtel-Dieu de Montréal", jours_semaine: [0]}
   - {nom: "Arsenal art contemporain (expositions)", cle: salles, type: page_ia, url: "https://www.arsenalcontemporary.com/montreal/expositions/", lieu: "Arsenal art contemporain", discipline: expo, jours_semaine: [0]}
