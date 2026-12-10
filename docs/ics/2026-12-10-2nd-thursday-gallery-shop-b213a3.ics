@@ -21,14 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-residences-sat-2025-26-cb0511@ccmtl.ca
+UID:2026-12-10-2nd-thursday-gallery-shop-b213a3@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Résidences SAT 2025-26
-LOCATION:SAT\, Montréal
-URL:https://sat.qc.ca/fr/programmation/
-DESCRIPTION:Heure à confirmer. Détails : https://sat.qc.ca/fr/programmati
- on/\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261210T170000
+DTEND;TZID=America/Toronto:20261210T190000
+SUMMARY:2nd Thursday: Gallery & Shop
+LOCATION:reCreate Gallery\, Montréal
+URL:https://ma.to/events/philadelphia
+DESCRIPTION:Soirée en fin de journée avec visite de galerie et magasinage
+  au centre de réutilisation The Resource Exchange.\nPrix : Gratuit\nDéta
+ ils : https://ma.to/event/2nd-thursday-gallery-shop-10-dec-2026\n(ccmtl.ca
+ )
 END:VEVENT
 END:VCALENDAR

@@ -8,6 +8,7 @@
   "série : hors de l'île": 27,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 26,
   "série remplacée par ses dates précises": 19,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 8,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 8,
   "Sors-tu sans salle (peut-être hors de Montréal)": 7,
   "fiche isolée remplacée par la série du spectacle": 7,
@@ -16,7 +17,6 @@
   "retirée à la main (corrections.json)": 5,
   "série déjà au calendrier par ses représentations": 3,
   "titre absent": 2,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "série de festival (les séances datées suffisent)": 1
  },
  "par_motif": {
@@ -119,6 +119,7 @@
    "Casino Nova Scotia - The Bruce Guthro Theatre · Halifax": 2
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
+   "https://ma.to/events/philadelphia": 6,
    "https://ma.to/events/montreal/anytime/live-music": 2
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
@@ -975,6 +976,14 @@
   ],
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
    {
+    "titre": "Christmas Village in Philadelphia",
+    "date": "2026-12-10",
+    "lieu": "City Hall",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
+   },
+   {
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-10",
     "lieu": "Parc La Fontaine",
@@ -983,12 +992,52 @@
     "detail": "https://ma.to/events/montreal/anytime/live-music"
    },
    {
+    "titre": "Holiday Garden Railway at Night",
+    "date": "2026-12-10",
+    "lieu": "Morris Arboretum & Gardens",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
+   },
+   {
     "titre": "Händel's Messiah at the Oratory",
     "date": "2026-12-10",
     "lieu": "Oratoire Saint-Joseph",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
+   },
+   {
+    "titre": "Juntos Happy Hour Fundraiser",
+    "date": "2026-12-10",
+    "lieu": "Tattooed Mom",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
+   },
+   {
+    "titre": "Karyn Olivier – Sit With It!",
+    "date": "2026-12-10",
+    "lieu": "Parkway Central Library",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
+   },
+   {
+    "titre": "Manayunk Get Lit Weekend",
+    "date": "2026-12-10",
+    "lieu": "Main Street, Manayunk",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
+   },
+   {
+    "titre": "Sufmas Day at Repo Records",
+    "date": "2026-12-10",
+    "lieu": "Repo Records",
+    "url": "https://ma.to/events/philadelphia",
+    "source": "salles",
+    "detail": "https://ma.to/events/philadelphia"
    }
   ],
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": [

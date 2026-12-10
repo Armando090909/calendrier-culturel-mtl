@@ -21,14 +21,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-la-sat-30-ans-de-memoire-vive-8c78f5@ccmtl.ca
+UID:2027-01-13-5-a-sat-satellite-presente-la-caverne-a5e691@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:La SAT: 30 ans de mémoire vive
+DTSTART;TZID=America/Toronto:20270113T220000
+DTEND;TZID=America/Toronto:20270114T000000
+SUMMARY:5 à SAT - Satellite présente la Caverne
 LOCATION:SAT\, Montréal
 URL:https://sat.qc.ca/fr/programmation/
-DESCRIPTION:Heure à confirmer. Détails : https://sat.qc.ca/fr/programmati
- on/\n(ccmtl.ca)
+DESCRIPTION:Détails : https://sat.qc.ca/fr/billetterie/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

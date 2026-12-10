@@ -21,14 +21,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-30-klangkarussell-live-americas-2027-tour-8ec288@ccmtl.ca
+UID:2026-12-31-residences-sat-2025-26-5cc7f1@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Klangkarussell Live: Americas 2027 Tour
+DTSTART;TZID=America/Toronto:20261231T220000
+DTEND;TZID=America/Toronto:20270101T000000
+SUMMARY:Résidences SAT 2025-26
 LOCATION:SAT\, Montréal
 URL:https://sat.qc.ca/fr/programmation/
-DESCRIPTION:Heure à confirmer. Détails : https://sat.qc.ca/fr/programmati
- on/\n(ccmtl.ca)
+DESCRIPTION:Détails : https://sat.qc.ca/fr/billetterie/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

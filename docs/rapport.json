@@ -1,9 +1,26 @@
 {
  "date": "2026-12-10",
  "statut": "publié",
- "evenements": 2339,
+ "evenements": 2351,
  "expositions": 191,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Bar Palmina",
+  "Cass & Clare Hair Studio",
+  "Chestnut Walk and Jefferson Plaza at East Market",
+  "Dwight Evans Library of West Oak Lane",
+  "Main Street, Manayunk",
+  "Morris Arboretum & Gardens",
+  "Needle Creek Farm Brewery",
+  "Northeast Regional Library",
+  "Parkway Central Library",
+  "Ray Philly",
+  "Repo Records",
+  "Tattooed Mom",
+  "The Clay Studio",
+  "The Little Gay Pub Philly",
+  "Wissahickon Brewing Company – Olde Kensington",
+  "reCreate Gallery"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -57,29 +74,79 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Gorgée",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "The Hallways",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Similar Senses"
+   },
+   {
+    "nom": "Paix de Printemps"
+   },
+   {
+    "nom": "ArtChoral"
+   }
+  ],
   "qualite": {
-   "regles": 223,
+   "regles": 225,
    "contreverif": {
     "date absente de la page": 94,
-    "date confirmée": 245,
-    "lien mort remplacé": 20,
-    "page illisible": 40,
-    "non relues (limite)": 3
+    "date confirmée": 258,
+    "lien mort remplacé": 22,
+    "page illisible": 40
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : 150 ans du parc du Mont-Royal (8 pages essayées)",
+   "réparée : Wiggle Room (ma.to) → https://ma.to/events/philadelphia (18)"
+  ],
+  "robots_refus": {
+   "www.facebook.com/events/3706398689501572": 1,
+   "www.facebook.com/events/1054228183857943": 1,
+   "www.facebook.com/events/1660032845065977": 1
+  },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2339,
-   "sans_heure": 88,
+   "evenements": 2351,
+   "sans_heure": 82,
    "lieu_a_confirmer": 24,
    "fiches_ville_pi": 1341,
    "liens_salle": {
-    "agregateur": 435,
-    "salle introuvable : agrégateur gardé": 225,
-    "page du spectacle chez la salle": 105,
-    "accueil du site de la salle": 105,
-    "pages lues": 0
+    "agregateur": 448,
+    "salle introuvable : agrégateur gardé": 236,
+    "page du spectacle chez la salle": 114,
+    "accueil du site de la salle": 98,
+    "pages lues": 91
    }
   }
  },

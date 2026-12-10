@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 15,
   "date absente de la page officielle": 94,
-  "page de la sortie disparue": 20,
+  "page de la sortie disparue": 22,
   "heures différentes selon les sources": 94
  },
  "journal": [
@@ -1025,6 +1025,24 @@
    "url": "https://www.eventbrite.com/e/montreal-comedy-show-8-pm-comedy-after-dusk-at-comedyville-st-laurent-tickets-1105535920699?aff=oddtdtcreator"
   },
   {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "World Wide Zoo – Hommage à U2",
+   "date": "2026-12-12",
+   "lieu": "Amphithéâtre Cogeco",
+   "source": "salles",
+   "url": "https://panm360.com/en/agenda-360/page/{page}/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Le Vivier – Treffpunkt",
+   "date": "2026-12-13",
+   "lieu": "Atrium des Grands Ballets (Édifice Wilder)",
+   "source": "salles",
+   "url": "https://panm360.com/en/agenda-360/page/{page}/"
+  },
+  {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
    "titre": "À COEUR OUVERT",
@@ -1788,32 +1806,13 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://www.balattou.com/event-details/reggae-uprising-band-25"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "REGGAE UPRISING BAND",
-   "date": "2026-12-12",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/event-details/reggae-uprising-band-25"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "REGGAE UPRISING BAND",
-   "date": "2026-12-12",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/event-details/reggae-uprising-band-25"
   }
  ],
  "contreverif": {
   "date absente de la page": 94,
-  "date confirmée": 245,
-  "lien mort remplacé": 20,
-  "page illisible": 40,
-  "non relues (limite)": 3
+  "date confirmée": 258,
+  "lien mort remplacé": 22,
+  "page illisible": 40
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1945,9 +1944,9 @@
   },
   {
    "source": "panm360.com",
-   "erreurs": 35,
+   "erreurs": 37,
    "sorties": 453,
-   "taux": 7.7
+   "taux": 8.2
   },
   {
    "source": "casadelpopolo.com",
@@ -1981,7 +1980,7 @@
   }
  ],
  "recoupees": {
-  "total": 2339,
+  "total": 2351,
   "deux_sources_ou_plus": 293
  }
 }
