@@ -3,9 +3,7 @@
  "statut": "publié",
  "evenements": 2321,
  "expositions": 189,
- "nouvelles_salles": [
-  "Entrepôts Dominion"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -59,6 +57,27 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Trio Java"
+   },
+   {
+    "nom": "Giri Kedaton",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "L'Atelier de gamelan"
+   }
+  ],
   "qualite": {
    "regles": 215,
    "contreverif": {
@@ -69,10 +88,21 @@
    },
    "controle": null
   },
+  "reparations": [
+   "réparée : Danse Danse → https://www.dansedanse.ca/fr/education/spectacles-scolaires (4)",
+   "non réparée : École nationale de cirque (8 pages essayées)",
+   "non réparée : Le Système (RA) (8 pages essayées)",
+   "non réparée : Cat's Corner (danse swing) (8 pages essayées)"
+  ],
+  "robots_refus": {
+   "www.facebook.com/events/3706398689501572": 1,
+   "www.facebook.com/events/1054228183857943": 1,
+   "www.facebook.com/events/1660032845065977": 1
+  },
   "etapes": {
    "archives_ajouts": 0,
    "evenements": 2321,
-   "sans_heure": 84,
+   "sans_heure": 82,
    "lieu_a_confirmer": 24,
    "fiches_ville_pi": 1341,
    "liens_salle": {
@@ -80,7 +110,7 @@
     "salle introuvable : agrégateur gardé": 209,
     "page du spectacle chez la salle": 108,
     "accueil du site de la salle": 97,
-    "pages lues": 0
+    "pages lues": 55
    }
   }
  },
@@ -455,10 +485,19 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://orchestremetropolitain.com/fr/programmation/",
     "aucun événement trouvé dans 17257 caractères de texte : https://orchestremetropolitain.com/fr/programmation/",
-    "récolte mince (0) : recherche élargie à https://orchestremetropolitain.com/fr/saisons/2026-2027/, https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid, https://orchestremetropolitain.com/en/programmation/, https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/"
+    "récolte mince (0) : recherche élargie à https://orchestremetropolitain.com/fr/saisons/2026-2027/, https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid, https://orchestremetropolitain.com/en/programmation/, https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/",
+    "page longue lue en 3 morceaux : https://orchestremetropolitain.com/fr/saisons/2026-2027/",
+    "aucun événement trouvé dans 20296 caractères de texte : https://orchestremetropolitain.com/fr/saisons/2026-2027/",
+    "page longue lue en 2 morceaux : https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid",
+    "aucun événement trouvé dans 17313 caractères de texte : https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid",
+    "page longue lue en 2 morceaux : https://orchestremetropolitain.com/en/programmation/",
+    "aucun événement trouvé dans 16726 caractères de texte : https://orchestremetropolitain.com/en/programmation/",
+    "aucun événement trouvé dans 11108 caractères de texte : https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/",
+    "annonces à venir dans la page : 0 (https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/)"
    ]
   },
   {
@@ -721,10 +760,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
     "aucun événement trouvé dans 851 caractères de texte : https://www.cineclubfilmsociety.com/",
-    "annonces à venir dans la page : 6 (https://www.cineclubfilmsociety.com/)"
+    "annonces à venir dans la page : 6 (https://www.cineclubfilmsociety.com/)",
+    "page longue lue en 4 morceaux : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
+    "aucun événement trouvé dans 26990 caractères de texte : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/"
    ]
   },
   {
@@ -773,6 +815,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 1430 caractères de texte : https://www.bistroajojo.com/livemusic",
     "annonces à venir dans la page : 0 (https://www.bistroajojo.com/livemusic)"
@@ -793,6 +836,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.librairieleuguelionne.com/"
    ]
@@ -867,6 +911,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://ra.co/clubs/201918"
    ]
@@ -876,6 +921,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://bainmathieu.ca/programmation/"
    ]
@@ -885,6 +931,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lechateaumontreal.com/evenements"
    ]
@@ -932,6 +979,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.quenditraton.com/spectacles/"
    ]
@@ -1061,6 +1109,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='www.sallemb.com', port=443): Max retries exceeded with) : https://www.sallemb.com/"
    ]
@@ -1116,6 +1165,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.stjamestheatre.ca/"
    ]
@@ -1125,6 +1175,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://theatrecartier.ca/"
    ]
@@ -1323,6 +1374,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://lamechecourte.tuxedobillet.com/"
    ]
@@ -1422,6 +1474,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 11308 caractères de texte : https://www.arsenalcontemporary.com/montreal/expositions/",
     "annonces à venir dans la page : 2 (https://www.arsenalcontemporary.com/montreal/expositions/)"
@@ -1577,6 +1630,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://cafecampus.com/"
    ]
@@ -1679,6 +1733,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (404 Client Error: Not Found for url: https://www.galeriecoa.com/fr) : https://www.galeriecoa.com/fr"
    ]
@@ -1705,10 +1760,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://galerielacerte.com/acceuil",
     "aucun événement trouvé dans 2151 caractères de texte : https://www.galerielacerte.com",
-    "annonces à venir dans la page : 0 (https://www.galerielacerte.com)"
+    "annonces à venir dans la page : 0 (https://www.galerielacerte.com)",
+    "aucun événement trouvé dans 2225 caractères de texte : https://galerielacerte.com/acceuil",
+    "annonces à venir dans la page : 0 (https://galerielacerte.com/acceuil)"
    ]
   },
   {
@@ -1716,10 +1774,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.galerienicolasrobert.com/expositions",
     "aucun événement trouvé dans 1116 caractères de texte : https://www.galerienicolasrobert.com",
-    "annonces à venir dans la page : 0 (https://www.galerienicolasrobert.com)"
+    "annonces à venir dans la page : 0 (https://www.galerienicolasrobert.com)",
+    "aucun événement trouvé dans 1189 caractères de texte : https://www.galerienicolasrobert.com/expositions",
+    "annonces à venir dans la page : 0 (https://www.galerienicolasrobert.com/expositions)"
    ]
   },
   {
@@ -1727,6 +1788,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 6483 caractères de texte : https://galerierobertpoulin.com",
     "annonces à venir dans la page : 0 (https://galerierobertpoulin.com)"
@@ -1812,6 +1874,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='www.patrickmikhail.com', port=443): Max retries exceed) : https://www.patrickmikhail.com/"
    ]
@@ -1853,10 +1916,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://yveslaroche.com/exhibition/",
     "aucun événement trouvé dans 2037 caractères de texte : https://www.yveslaroche.com",
-    "annonces à venir dans la page : 0 (https://www.yveslaroche.com)"
+    "annonces à venir dans la page : 0 (https://www.yveslaroche.com)",
+    "page presque vide (514 caractères ; site en JavaScript ?) : https://yveslaroche.com/exhibition/",
+    "annonces à venir dans la page : 0 (https://yveslaroche.com/exhibition/)"
    ]
   },
   {
@@ -1908,10 +1974,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.hurleysirishpub.com/event-directory/",
     "aucun événement trouvé dans 2721 caractères de texte : http://www.hurleysirishpub.com/",
-    "annonces à venir dans la page : 0 (http://www.hurleysirishpub.com/)"
+    "annonces à venir dans la page : 0 (http://www.hurleysirishpub.com/)",
+    "page presque vide (325 caractères ; site en JavaScript ?) : https://www.hurleysirishpub.com/event-directory/",
+    "annonces à venir dans la page : 0 (https://www.hurleysirishpub.com/event-directory/)"
    ]
   },
   {
@@ -2014,6 +2083,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page presque vide (135 caractères ; site en JavaScript ?) : https://www.systememtl.com/",
     "annonces à venir dans la page : 0 (https://www.systememtl.com/)"
@@ -2034,6 +2104,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page presque vide (9 caractères ; site en JavaScript ?) : http://latulipe.ca/?p=4",
     "annonces à venir dans la page : 0 (http://latulipe.ca/?p=4)"
@@ -2251,6 +2322,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 4299 caractères de texte : https://theatredelesquisse.qc.ca/accueil/a-laffiche/",
     "annonces à venir dans la page : 4 (https://theatredelesquisse.qc.ca/accueil/a-laffiche/)"
@@ -2304,6 +2376,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 4167 caractères de texte : https://laserre.ca/",
     "annonces à venir dans la page : 0 (https://laserre.ca/)"
@@ -2324,10 +2397,15 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://offta.com/programme/, https://offta.com/calendrier/",
     "aucun événement trouvé dans 4001 caractères de texte : https://offta.com/",
-    "annonces à venir dans la page : 0 (https://offta.com/)"
+    "annonces à venir dans la page : 0 (https://offta.com/)",
+    "aucun événement trouvé dans 5985 caractères de texte : https://offta.com/programme/",
+    "annonces à venir dans la page : 23 (https://offta.com/programme/)",
+    "aucun événement trouvé dans 6906 caractères de texte : https://offta.com/calendrier/",
+    "annonces à venir dans la page : 23 (https://offta.com/calendrier/)"
    ]
   },
   {
@@ -2395,6 +2473,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 6023 caractères de texte : https://www.incendiesdeparoles.com/slamontreal",
     "annonces à venir dans la page : 2 (https://www.incendiesdeparoles.com/slamontreal)"
@@ -2594,10 +2673,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.easternbloc.ca/post/exhibition-on-air",
     "aucun événement trouvé dans 1298 caractères de texte : https://easternbloc.ca/",
-    "annonces à venir dans la page : 9 (https://easternbloc.ca/)"
+    "annonces à venir dans la page : 9 (https://easternbloc.ca/)",
+    "aucun événement trouvé dans 2085 caractères de texte : https://www.easternbloc.ca/post/exhibition-on-air",
+    "annonces à venir dans la page : 0 (https://www.easternbloc.ca/post/exhibition-on-air)"
    ]
   },
   {
@@ -2869,6 +2951,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (Error: It looks like you are using Playwright Sync API inside the asyncio loop.\n) : https://www.zeffy.com/fr-CA/organizations/elektra-montreal"
    ]
@@ -2878,6 +2961,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 6254 caractères de texte : https://compagnietheatrecreole.ca/festitheatrecreole/",
     "annonces à venir dans la page : 0 (https://compagnietheatrecreole.ca/festitheatrecreole/)"
@@ -2923,6 +3007,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 1728 caractères de texte : https://www.lamechecourte.ca/programmation",
     "annonces à venir dans la page : 12 (https://www.lamechecourte.ca/programmation)"
@@ -2992,6 +3077,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/festivals/873) : https://www.songkick.com/festivals/873454-m-for-montreal"
    ]
@@ -3222,6 +3308,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page presque vide (28 caractères ; site en JavaScript ?) : https://image-nation.org",
     "annonces à venir dans la page : 0 (https://image-nation.org)"
@@ -3292,6 +3379,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page presque vide (43 caractères ; site en JavaScript ?) : https://www.montrealenlumiere.com",
     "annonces à venir dans la page : 0 (https://www.montrealenlumiere.com)"
@@ -3328,10 +3416,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://vuesdafrique.org/programmation/, https://vuesdafrique.org/activites/, https://vuesdafrique.org/matinees-cine-jeunesse-et-seances-familiales/",
     "aucun événement trouvé dans 3057 caractères de texte : https://vuesdafrique.org",
-    "annonces à venir dans la page : 0 (https://vuesdafrique.org)"
+    "annonces à venir dans la page : 0 (https://vuesdafrique.org)",
+    "aucun événement trouvé dans 2353 caractères de texte : https://vuesdafrique.org/programmation/",
+    "annonces à venir dans la page : 16 (https://vuesdafrique.org/programmation/)",
+    "aucun événement trouvé dans 11099 caractères de texte : https://vuesdafrique.org/activites/",
+    "annonces à venir dans la page : 6 (https://vuesdafrique.org/activites/)",
+    "aucun événement trouvé dans 2048 caractères de texte : https://vuesdafrique.org/matinees-cine-jeunesse-et-seances-familiales/",
+    "annonces à venir dans la page : 2 (https://vuesdafrique.org/matinees-cine-jeunesse-et-seances-familiales/)"
    ]
   },
   {
@@ -3339,6 +3434,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='festivaldesclowns.com', port=443): Max retries exceede) : https://festivaldesclowns.com"
    ]
@@ -3348,6 +3444,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='rvqc.ca', port=443): Max retries exceeded with url: / ) : https://rvqc.ca"
    ]
@@ -3357,6 +3454,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://metropolisbleu.org"
    ]
@@ -3377,10 +3475,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://petitsbonheurs.ca/spectacles",
     "aucun événement trouvé dans 3130 caractères de texte : https://petitsbonheurs.ca",
-    "annonces à venir dans la page : 0 (https://petitsbonheurs.ca)"
+    "annonces à venir dans la page : 0 (https://petitsbonheurs.ca)",
+    "aucun événement trouvé dans 1501 caractères de texte : https://petitsbonheurs.ca/spectacles",
+    "annonces à venir dans la page : 1 (https://petitsbonheurs.ca/spectacles)"
    ]
   },
   {
@@ -3388,10 +3489,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://accesasie.com/programmation/?_annee=2026",
     "aucun événement trouvé dans 2983 caractères de texte : https://accesasie.com",
-    "annonces à venir dans la page : 0 (https://accesasie.com)"
+    "annonces à venir dans la page : 0 (https://accesasie.com)",
+    "aucun événement trouvé dans 5178 caractères de texte : https://accesasie.com/programmation/?_annee=2026",
+    "annonces à venir dans la page : 23 (https://accesasie.com/programmation/?_annee=2026)"
    ]
   },
   {
@@ -3399,6 +3503,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='saffm.ca', port=443): Max retries exceeded with url: /) : https://saffm.ca"
    ]
@@ -3431,10 +3536,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://piknicelectronik.com/fr/billets-programmation, https://piknicelectronik.com/fr/programmation, https://piknicelectronik.com/fr/programmation-off-piknic",
     "aucun événement trouvé dans 2427 caractères de texte : https://piknicelectronik.com",
-    "annonces à venir dans la page : 10 (https://piknicelectronik.com)"
+    "annonces à venir dans la page : 10 (https://piknicelectronik.com)",
+    "aucun événement trouvé dans 3149 caractères de texte : https://piknicelectronik.com/fr/billets-programmation",
+    "annonces à venir dans la page : 5 (https://piknicelectronik.com/fr/billets-programmation)",
+    "aucun événement trouvé dans 3543 caractères de texte : https://piknicelectronik.com/fr/programmation",
+    "annonces à venir dans la page : 5 (https://piknicelectronik.com/fr/programmation)",
+    "aucun événement trouvé dans 1380 caractères de texte : https://piknicelectronik.com/fr/programmation-off-piknic",
+    "annonces à venir dans la page : 2 (https://piknicelectronik.com/fr/programmation-off-piknic)"
    ]
   },
   {
@@ -3442,6 +3554,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (HTTPSConnectionPool(host='festivalpoesiemontreal.com', port=443): Max retries ex) : https://festivalpoesiemontreal.com"
    ]
@@ -3451,10 +3564,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://fta.ca/fr/programmation, https://fta.ca/fr/programmation/u-un-canto, https://fta.ca/fr/programmation/the-brotherhood",
     "aucun événement trouvé dans 1671 caractères de texte : https://fta.ca",
-    "annonces à venir dans la page : 2 (https://fta.ca)"
+    "annonces à venir dans la page : 2 (https://fta.ca)",
+    "aucun événement trouvé dans 1345 caractères de texte : https://fta.ca/fr/programmation",
+    "annonces à venir dans la page : 2 (https://fta.ca/fr/programmation)",
+    "aucun événement trouvé dans 1654 caractères de texte : https://fta.ca/fr/programmation/u-un-canto",
+    "annonces à venir dans la page : 1 (https://fta.ca/fr/programmation/u-un-canto)",
+    "aucun événement trouvé dans 2270 caractères de texte : https://fta.ca/fr/programmation/the-brotherhood",
+    "annonces à venir dans la page : 1 (https://fta.ca/fr/programmation/the-brotherhood)"
    ]
   },
   {
@@ -3462,10 +3582,15 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://offta.com/programme/, https://offta.com/calendrier/",
     "aucun événement trouvé dans 3993 caractères de texte : https://offta.com",
-    "annonces à venir dans la page : 0 (https://offta.com)"
+    "annonces à venir dans la page : 0 (https://offta.com)",
+    "aucun événement trouvé dans 5985 caractères de texte : https://offta.com/programme/",
+    "annonces à venir dans la page : 23 (https://offta.com/programme/)",
+    "aucun événement trouvé dans 6906 caractères de texte : https://offta.com/calendrier/",
+    "annonces à venir dans la page : 23 (https://offta.com/calendrier/)"
    ]
   },
   {
@@ -3473,6 +3598,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 1495 caractères de texte : https://muralfestival.com",
     "annonces à venir dans la page : 0 (https://muralfestival.com)"
@@ -3483,10 +3609,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://festivalmontreal.org/programmation-2027/, https://festivalmontreal.org/programmation/beethoven-pour-toujours/, https://festivalmontreal.org/programmation/beethoven-rencontre-chostakovitch/",
     "aucun événement trouvé dans 5529 caractères de texte : https://festivalmontreal.org",
-    "annonces à venir dans la page : 17 (https://festivalmontreal.org)"
+    "annonces à venir dans la page : 17 (https://festivalmontreal.org)",
+    "aucun événement trouvé dans 4538 caractères de texte : https://festivalmontreal.org/programmation-2027/",
+    "annonces à venir dans la page : 15 (https://festivalmontreal.org/programmation-2027/)",
+    "aucun événement trouvé dans 2636 caractères de texte : https://festivalmontreal.org/programmation/beethoven-pour-toujours/",
+    "annonces à venir dans la page : 1 (https://festivalmontreal.org/programmation/beethoven-pour-toujours/)",
+    "aucun événement trouvé dans 1694 caractères de texte : https://festivalmontreal.org/programmation/beethoven-rencontre-chostakovitch/",
+    "annonces à venir dans la page : 1 (https://festivalmontreal.org/programmation/beethoven-rencontre-chostakovitch/)"
    ]
   },
   {
@@ -3494,10 +3627,15 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealfringe.ca/programmation-2027-2027-programming, https://montrealfringe.ca/programmation-programming",
     "page presque vide (242 caractères ; site en JavaScript ?) : https://montrealfringe.ca",
-    "annonces à venir dans la page : 0 (https://montrealfringe.ca)"
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca)",
+    "aucun événement trouvé dans 7329 caractères de texte : https://montrealfringe.ca/programmation-2027-2027-programming",
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca/programmation-2027-2027-programming)",
+    "page presque vide (473 caractères ; site en JavaScript ?) : https://montrealfringe.ca/programmation-programming",
+    "annonces à venir dans la page : 0 (https://montrealfringe.ca/programmation-programming)"
    ]
   },
   {
@@ -3527,10 +3665,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://montrealcompletementcirque.com/fr/spectacles",
     "aucun événement trouvé dans 1072 caractères de texte : https://montrealcompletementcirque.com",
-    "annonces à venir dans la page : 0 (https://montrealcompletementcirque.com)"
+    "annonces à venir dans la page : 0 (https://montrealcompletementcirque.com)",
+    "aucun événement trouvé dans 941 caractères de texte : https://montrealcompletementcirque.com/fr/spectacles",
+    "annonces à venir dans la page : 0 (https://montrealcompletementcirque.com/fr/spectacles)"
    ]
   },
   {
@@ -3559,10 +3700,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.hahaha.com/fr/public/spectacles-247/, https://www.hahaha.com/fr/public/spectacles-247?lang=fr, https://www.hahaha.com/fr/public/detail/shows/galas-juste-pour-rire-gatineau-%E2%80%93-avantpremiere--929/",
     "aucun événement trouvé dans 5666 caractères de texte : https://hahaha.com",
-    "annonces à venir dans la page : 0 (https://hahaha.com)"
+    "annonces à venir dans la page : 0 (https://hahaha.com)",
+    "aucun événement trouvé dans 4887 caractères de texte : https://www.hahaha.com/fr/public/spectacles-247/",
+    "annonces à venir dans la page : 0 (https://www.hahaha.com/fr/public/spectacles-247/)",
+    "aucun événement trouvé dans 4887 caractères de texte : https://www.hahaha.com/fr/public/spectacles-247?lang=fr",
+    "annonces à venir dans la page : 0 (https://www.hahaha.com/fr/public/spectacles-247?lang=fr)",
+    "page longue lue en 3 morceaux : https://www.hahaha.com/fr/public/detail/shows/galas-juste-pour-rire-gatineau-%E2%80%93-avantpremiere--929/",
+    "aucun événement trouvé dans 25449 caractères de texte : https://www.hahaha.com/fr/public/detail/shows/galas-juste-pour-rire-gatineau-%E2%80%93-avantpremiere--929/"
    ]
   },
   {
@@ -3570,6 +3718,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 1916 caractères de texte : https://zoofest.com",
     "annonces à venir dans la page : 0 (https://zoofest.com)"
@@ -3580,10 +3729,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://fantasiafestival.com/fr/agenda, https://fantasiafestival.com/fr/festival-2026/programmation, https://fantasiafestival.com/fr/festival-2026/programmes-de-courts",
     "aucun événement trouvé dans 3785 caractères de texte : https://fantasiafestival.com",
-    "annonces à venir dans la page : 1 (https://fantasiafestival.com)"
+    "annonces à venir dans la page : 1 (https://fantasiafestival.com)",
+    "page presque vide (293 caractères ; site en JavaScript ?) : https://fantasiafestival.com/fr/agenda",
+    "annonces à venir dans la page : 0 (https://fantasiafestival.com/fr/agenda)",
+    "aucun événement trouvé dans 11812 caractères de texte : https://fantasiafestival.com/fr/festival-2026/programmation",
+    "annonces à venir dans la page : 34 (https://fantasiafestival.com/fr/festival-2026/programmation)",
+    "aucun événement trouvé dans 5235 caractères de texte : https://fantasiafestival.com/fr/festival-2026/programmes-de-courts",
+    "annonces à venir dans la page : 17 (https://fantasiafestival.com/fr/festival-2026/programmes-de-courts)"
    ]
   },
   {
@@ -3591,10 +3747,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://fiertemontreal.com/fr/festival/evenements, https://fiertemontreal.com/fr/actualites/communique-lancement-de-programmation-2026, https://fiertemontreal.com/fr/communautaire/programmes",
     "aucun événement trouvé dans 7504 caractères de texte : https://fiertemontreal.com",
-    "annonces à venir dans la page : 0 (https://fiertemontreal.com)"
+    "annonces à venir dans la page : 0 (https://fiertemontreal.com)",
+    "aucun événement trouvé dans 1193 caractères de texte : https://fiertemontreal.com/fr/festival/evenements",
+    "annonces à venir dans la page : 0 (https://fiertemontreal.com/fr/festival/evenements)",
+    "page longue lue en 2 morceaux : https://fiertemontreal.com/fr/actualites/communique-lancement-de-programmation-2026",
+    "aucun événement trouvé dans 17604 caractères de texte : https://fiertemontreal.com/fr/actualites/communique-lancement-de-programmation-2026",
+    "aucun événement trouvé dans 2384 caractères de texte : https://fiertemontreal.com/fr/communautaire/programmes",
+    "annonces à venir dans la page : 2 (https://fiertemontreal.com/fr/communautaire/programmes)"
    ]
   },
   {
@@ -3617,10 +3780,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.presenceautochtone.ca/festival/programmation-fipa-2026/, https://www.presenceautochtone.ca/inscription-film-et-reglements/, https://www.presenceautochtone.ca/terres-en-vues/activites-culturelles/",
     "aucun événement trouvé dans 3128 caractères de texte : https://presenceautochtone.ca",
-    "annonces à venir dans la page : 4 (https://presenceautochtone.ca)"
+    "annonces à venir dans la page : 4 (https://presenceautochtone.ca)",
+    "aucun événement trouvé dans 2208 caractères de texte : https://www.presenceautochtone.ca/festival/programmation-fipa-2026/",
+    "annonces à venir dans la page : 2 (https://www.presenceautochtone.ca/festival/programmation-fipa-2026/)",
+    "aucun événement trouvé dans 2069 caractères de texte : https://www.presenceautochtone.ca/inscription-film-et-reglements/",
+    "annonces à venir dans la page : 1 (https://www.presenceautochtone.ca/inscription-film-et-reglements/)",
+    "aucun événement trouvé dans 2064 caractères de texte : https://www.presenceautochtone.ca/terres-en-vues/activites-culturelles/",
+    "annonces à venir dans la page : 3 (https://www.presenceautochtone.ca/terres-en-vues/activites-culturelles/)"
    ]
   },
   {
@@ -3650,10 +3820,14 @@
    "evenements": 1,
    "series": 1,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://montreal.mutek.org/en/schedule/all-year-round",
     "aucun événement trouvé dans 3690 caractères de texte : https://montreal.mutek.org",
-    "annonces à venir dans la page : 1 (https://montreal.mutek.org)"
+    "annonces à venir dans la page : 1 (https://montreal.mutek.org)",
+    "annonces à venir dans la page : 2 (https://montreal.mutek.org/en/schedule/all-year-round)",
+    "annonces à venir dans la page : 0 (https://montreal.mutek.org/en/all-year-round/homegrown-harvest-presents-nye-2027-with-mutek-marie-davidson-rose-kourts-alan-harman-quan-nae)",
+    "annonces à venir dans la page : 2 (https://montreal.mutek.org/en/all-year-round/lydia-yakonowsky-precarious-balance-theory)"
    ]
   },
   {
@@ -3661,10 +3835,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://festivaltradmontreal.ca/l-agenda-du-ftm/",
     "aucun événement trouvé dans 785 caractères de texte : https://festivaltradmontreal.ca",
-    "annonces à venir dans la page : 1 (https://festivaltradmontreal.ca)"
+    "annonces à venir dans la page : 1 (https://festivaltradmontreal.ca)",
+    "aucun événement trouvé dans 6784 caractères de texte : https://festivaltradmontreal.ca/l-agenda-du-ftm/",
+    "annonces à venir dans la page : 4 (https://festivaltradmontreal.ca/l-agenda-du-ftm/)"
    ]
   },
   {
@@ -3672,6 +3849,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page illisible (('Connection aborted.', RemoteDisconnected('Remote end closed connection without) : https://quartiersdanses.com"
    ]
@@ -3681,10 +3859,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://festival-fil.qc.ca/calendrier-2026/, https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/, https://festival-fil.qc.ca/2026-cinema/",
     "aucun événement trouvé dans 5398 caractères de texte : https://festival-fil.qc.ca",
-    "annonces à venir dans la page : 0 (https://festival-fil.qc.ca)"
+    "annonces à venir dans la page : 0 (https://festival-fil.qc.ca)",
+    "aucun événement trouvé dans 5583 caractères de texte : https://festival-fil.qc.ca/calendrier-2026/",
+    "annonces à venir dans la page : 0 (https://festival-fil.qc.ca/calendrier-2026/)",
+    "aucun événement trouvé dans 7158 caractères de texte : https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/",
+    "annonces à venir dans la page : 10 (https://festival-fil.qc.ca/spectacles-concerts-et-cabarets/)",
+    "aucun événement trouvé dans 6047 caractères de texte : https://festival-fil.qc.ca/2026-cinema/",
+    "annonces à venir dans la page : 3 (https://festival-fil.qc.ca/2026-cinema/)"
    ]
   },
   {
@@ -3692,6 +3877,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page longue lue en 4 morceaux : https://festapp.io/fr/festivals/pop-montreal/2026",
     "aucun événement trouvé dans 34636 caractères de texte : https://festapp.io/fr/festivals/pop-montreal/2026"
@@ -3709,6 +3895,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 1228 caractères de texte : https://festivalphenomena.com",
     "annonces à venir dans la page : 1 (https://festivalphenomena.com)"
@@ -3719,6 +3906,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://nouveaucinema.ca",
     "page presque vide (26 caractères ; site en JavaScript ?) : https://nouveaucinema.ca"
@@ -3785,10 +3973,13 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://underpressure.ca/events2020/",
     "page longue lue en 2 morceaux : https://underpressure.ca",
-    "aucun événement trouvé dans 13069 caractères de texte : https://underpressure.ca"
+    "aucun événement trouvé dans 13069 caractères de texte : https://underpressure.ca",
+    "page presque vide (83 caractères ; site en JavaScript ?) : https://underpressure.ca/events2020/",
+    "annonces à venir dans la page : 0 (https://underpressure.ca/events2020/)"
    ]
   },
   {
@@ -3796,10 +3987,17 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "pages de programmation lues aussi : https://suoniperilpopolo.org/fr/horaire/suoni-per-il-popolo-burning-cosmos-residency-presents-farida-amadou-jah-sun-jairus-sharif-skin-tone-mustafa-rafiq, https://suoniperilpopolo.org/fr/horaire/ratchet-orchestra-bellbird-invite-e-s, https://suoniperilpopolo.org/fr/horaire/lost-children-label-tape-launch",
     "aucun événement trouvé dans 2386 caractères de texte : https://suoniperilpopolo.org",
-    "annonces à venir dans la page : 0 (https://suoniperilpopolo.org)"
+    "annonces à venir dans la page : 0 (https://suoniperilpopolo.org)",
+    "aucun événement trouvé dans 4012 caractères de texte : https://suoniperilpopolo.org/fr/horaire/suoni-per-il-popolo-burning-cosmos-residency-presents-farida-amadou-jah-sun-jairus-sharif-skin-tone-mustafa-rafiq",
+    "annonces à venir dans la page : 2 (https://suoniperilpopolo.org/fr/horaire/suoni-per-il-popolo-burning-cosmos-residency-presents-farida-amadou-jah-sun-jairus-sharif-skin-tone-mustafa-rafiq)",
+    "aucun événement trouvé dans 3104 caractères de texte : https://suoniperilpopolo.org/fr/horaire/ratchet-orchestra-bellbird-invite-e-s",
+    "annonces à venir dans la page : 0 (https://suoniperilpopolo.org/fr/horaire/ratchet-orchestra-bellbird-invite-e-s)",
+    "aucun événement trouvé dans 9758 caractères de texte : https://suoniperilpopolo.org/fr/horaire/lost-children-label-tape-launch",
+    "annonces à venir dans la page : 1 (https://suoniperilpopolo.org/fr/horaire/lost-children-label-tape-launch)"
    ]
   },
   {
@@ -3807,6 +4005,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://escalesimprobables.com",
     "aucun événement trouvé dans 26805 caractères de texte : https://escalesimprobables.com"
@@ -3817,6 +4016,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://sortirauquebec.com/en/listing/festival/ru-reappropriation-urbaine/",
     "aucun événement trouvé dans 8652 caractères de texte : https://sortirauquebec.com/en/listing/festival/ru-reappropriation-urbaine/",
@@ -3849,6 +4049,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://sortirauquebec.com/en/listing/concerts-and-live-shows/shows-de-ruelle/",
     "aucun événement trouvé dans 10780 caractères de texte : https://sortirauquebec.com/en/listing/concerts-and-live-shows/shows-de-ruelle/",
@@ -3860,6 +4061,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 4695 caractères de texte : https://westislandbluesfestival.com",
     "annonces à venir dans la page : 4 (https://westislandbluesfestival.com)"
@@ -3870,6 +4072,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "page longue lue en 6 morceaux : https://cinemasouslesetoiles.org/programmation/grille-horaire/",
     "aucun événement trouvé dans 45055 caractères de texte : https://cinemasouslesetoiles.org/programmation/grille-horaire/"
@@ -3880,6 +4083,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
+   "note": "repris du 2026-12-10",
    "diagnostic": [
     "aucun événement trouvé dans 9492 caractères de texte : https://orchestremetropolitain.com/fr/lom-au-pied-du-mont-royal/",
     "annonces à venir dans la page : 0 (https://orchestremetropolitain.com/fr/lom-au-pied-du-mont-royal/)"
