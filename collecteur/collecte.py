@@ -616,6 +616,8 @@ def main() -> int:
                 pass
         if (etape == "assemblage" or deja_lue or jours and aujourd.weekday() not in jours and not force_s) and fichier_cache.exists():
             c = json.loads(fichier_cache.read_text(encoding="utf-8"))
+            if c.get("date", "") < (aujourd - timedelta(days=14)).isoformat():  # lecture trop vieille : écartée
+                c["evenements"], c["series"] = [], []
             bruts += c["evenements"]
             series += c["series"]
             rapport.append({"source": s["nom"], "evenements": len(c["evenements"]), "series": len(c["series"]),
@@ -666,6 +668,20 @@ def main() -> int:
                         s["_garde_du"] = garde_du
                 except (ValueError, KeyError):
                     pass
+            # (10 déc. 2026) l'IA donne parfois la même adresse à plusieurs sorties différentes (ma.to : Lopez,
+            # L'Euguélionne et Martine Delvaux renvoyaient au « salon du zine ») : l'adresse ne reste qu'à celle
+            # dont le titre ressemble à l'adresse ; les autres renvoient à la page de la source.
+            par_url = {}
+            for x in e:
+                if x.get("url") and x["url"] != s.get("url"):
+                    par_url.setdefault(x["url"], set()).add(plat(x.get("titre", "")))
+            for x in e:
+                u = x.get("url")
+                if u and len(par_url.get(u, ())) > 1:
+                    slug = plat(urlparse(u).path.replace("-", " ").replace("/", " "))
+                    mots = [m for m in plat(x.get("titre", "")).split() if len(m) >= 4]
+                    if not mots or sum(m in slug for m in mots) < max(1, len(mots) // 2):
+                        x["url"] = s.get("url") or u
             if s.get("festival"):
                 # seulement ce qui tombe pendant le festival : le site d'un festival est parfois celui de la salle qui
                 # l'organise (ex. les Sommets du cinéma d'animation sur cinematheque.qc.ca), qui annonce aussi le reste
@@ -680,7 +696,9 @@ def main() -> int:
             rapport.append({"source": s["nom"], "evenements": len(e), "series": len(sr), "erreur": None,
                             **({"diagnostic": connecteurs.DIAG[:3]} if connecteurs.DIAG else {})})
             print(f"  {len(e)} événements, {len(sr)} séries")
-            if e or sr:
+            # (10 déc. 2026) une lecture vide est aussi enregistrée : sinon l'assemblage reprenait indéfiniment une
+            # vieille lecture (LIM du 11 nov., Danse Danse du 10 nov.) comme si elle était fraîche
+            if True:
                 fichier_cache.write_text(json.dumps({"date": aujourd.isoformat(), "evenements": e, "series": sr,
                                                      "diagnostic": connecteurs.DIAG[:12],
                                                      **({"garde_du": s["_garde_du"]} if s.get("_garde_du") else {})},
@@ -688,11 +706,14 @@ def main() -> int:
         except Exception as exc:
             traceback.print_exc(limit=1)
             note = None
-            if fichier_cache.exists():  # source en panne : on garde sa dernière lecture réussie
+            if fichier_cache.exists():  # source en panne : on garde sa dernière lecture réussie, au plus 14 jours
                 c = json.loads(fichier_cache.read_text(encoding="utf-8"))
-                bruts += c["evenements"]
-                series += c["series"]
-                note = f"en panne, données du {c['date']} conservées"
+                if c.get("date", "") >= (aujourd - timedelta(days=14)).isoformat():
+                    bruts += c["evenements"]
+                    series += c["series"]
+                    note = f"en panne, données du {c['date']} conservées"
+                else:  # (10 déc. 2026) la LIM « sans heure » venait d'une lecture du 11 nov. reprise chaque jour
+                    note = f"en panne depuis le {c['date']} : données trop vieilles, écartées"
             rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": str(exc)[:300], "note": note})
 
     if etape == "lecture":
@@ -1556,6 +1577,11 @@ def main() -> int:
                     ajout = [dict(l, source="manuel") for l in regle["liens"]]
                     e["liens"] = (ajout + [l for l in e.get("liens", []) if l["url"] not in {a["url"] for a in ajout}])[:8]
     # Lien vers la salle (28 nov. 2026) : un clic mène au site de la salle ; l'agrégateur seulement si la salle est introuvable
+    try:
+        import heure_fiche
+        print(f"Heures lues sur les pages : {heure_fiche.completer(events, aujourd, lectures=0 if RAPIDE else 60)}")
+    except Exception as exc:
+        print(f"Heures lues sur les pages : erreur {exc}")
     st_liens = None
     try:
         import lien_officiel
