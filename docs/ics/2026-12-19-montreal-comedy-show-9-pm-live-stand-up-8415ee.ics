@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-19-montreal-comedy-show-9-pm-live-stand-up-8415ee@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Montreal Comedy Show 9 PM Live Stand-Up
+LOCATION:Estrella\, Montréal
+URL:https://www.eventbrite.com/e/montreal-comedy-show-9-pm-live-stand-up-at
+ -comedyville-central-station-tickets-122823952749
+DESCRIPTION:Heure à confirmer. Soirée de stand-up en anglais proposée pa
+ r Comedyville\, avec plusieurs humoristes sur scène.\nPrix : 15 à 25 $\n
+ Détails : https://www.eventbrite.com/e/montreal-comedy-show-9-pm-live-sta
+ nd-up-at-comedyville-central-station-tickets-122823952749\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

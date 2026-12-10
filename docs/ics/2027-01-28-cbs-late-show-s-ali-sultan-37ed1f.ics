@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-28-cbs-late-show-s-ali-sultan-37ed1f@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:CBS Late Show's Ali Sultan
+LOCATION:The Comedy Nest\, Montréal
+URL:https://comedynest.com/shows/ali-sultan/
+DESCRIPTION:Heure à confirmer. Humoriste yéménite-éthiopienne vue au La
+ te Show et sur Comedy Central\, qui raconte son parcours d'immigrante aux 
+ États-Unis.\nDétails : https://comedynest.com/shows/ali-sultan/\n(ccmtl.
+ ca)
+END:VEVENT
+END:VCALENDAR
