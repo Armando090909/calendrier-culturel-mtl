@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "regles": {
-  "hors de l'île": 267,
+  "hors de l'île": 281,
   "pas une sortie culturelle": 195,
   "série mise de côté : trop peu d'information (salle inconnue)": 106,
   "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 36,
@@ -58,6 +58,7 @@
   },
   "hors de l'île": {
    "Place Bell · Laval": 9,
+   "Salle Louis-Fréchette": 8,
    "Le Club Square Dix30 · 9200 Boulevard Leduc Brossard · Brossard": 8,
    "Theatre Manuvie · Montréal · Montréal": 8,
    "Meridian Hall · Toronto": 7,
@@ -66,9 +67,9 @@
    "The Avalon Theatre At Niagara Fallsview Casino Resort · Niagara Falls": 5,
    "Under the Big Top! Langley Riders Society · Langley": 5,
    "Salle Albert-Rousseau": 5,
-   "Salle Louis-Fréchette": 5,
    "Théâtre de la Bordée · Québec": 5,
-   "Théâtre Capitole · Québec": 4,
+   "Amphithéâtre Cogeco · Trois-Rivières": 5,
+   "Salle Louis-Fréchette · Québec": 4,
    "Théâtre Hector-Charland · Montréal": 4,
    "Le Zénith Promutuel Assurances · Québec": 4,
    "Le Zénith Promutuel Assurances": 4,
@@ -77,6 +78,8 @@
    "Station Mont Tremblant · Mont-Tremblant": 4,
    "Maurice O'Bready · Montréal": 4,
    "Le Club Dix30 · Montréal · Montréal": 4,
+   "Salle Raoul-Jobin du Palais Montcalm · Québec": 4,
+   "Théâtre Capitole · Québec": 3,
    "Salle Albert-Rousseau · Québec": 3,
    "Grand Chapiteau Vancouver · Vancouver": 3,
    "Elgin and Winter Garden Theatre Centre · Toronto": 3,
@@ -89,7 +92,7 @@
    "Cabaret BMO Sainte-Thérèse · 57-59, rue Turgeon Sainte-Thérèse · Sainte-Thérèse": 3,
    "Théâtre de la Ville · 180, rue de Gentilly Est Longueuil · Longueuil": 3,
    "Théâtre Manuvie · 6000 bd. de Rome Brossard · Brossard": 3,
-   "Salle Raoul-Jobin du Palais Montcalm · Québec": 3,
+   "Salle Octave-Crémazie · Québec": 3,
    "Salle André-Mathieu · Laval": 2,
    "Theatre du Casino du Lac-Leamy · Gatineau": 2,
    "Théâtre du cuivre": 2,
@@ -113,10 +116,7 @@
    "Le Zénith de St-Eustache · 305, avenue Mathers Saint-Eustache · Saint-Eustache": 2,
    "Le Zénith Promutuel Assurance · 305, ave Mathers, Saint-Eustache St-Eustache · St-Eustache": 2,
    "Théâtre Hector-Charland · 225 boul de l'Ange-Gardien L'Assomption · L'Assomption": 2,
-   "Casino Nova Scotia - The Bruce Guthro Theatre · Halifax": 2,
-   "Salle Vincent-Spain — Complexe culturel Félix-Leclerc · 725 Boulevard Ducharme La Tuque · La Tuque": 2,
-   "Vallée Ruiter, monts Sutton · Sutton": 2,
-   "salle Albert-Rousseau · Québec": 2
+   "Casino Nova Scotia - The Bruce Guthro Theatre · Halifax": 2
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
    "https://ma.to/events/montreal/anytime/live-music": 2
@@ -2457,7 +2457,7 @@
   ]
  },
  "disparues": {
-  "total": 135,
+  "total": 142,
   "liste": [
    {
     "titre": "Nourrir le cachalot : ateliers d’écriture créative",
@@ -2478,6 +2478,13 @@
     "date": "2026-12-10",
     "lieu": "Maison de la culture du Plateau-Mont-Royal",
     "url": "https://montreal.ca/evenements/fils-manques-la-tourbiere-111193",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Rock the Haus : Joshua Isaac & The Dying Wishes, Fuzion, Los Lesbanos, Zokalo",
+    "date": "2026-12-10",
+    "lieu": "Turbo Haüs",
+    "url": "https://turbohaus.ca/calendrier/2026/12/10/rock-the-haus--joshua-isaac-an-the-dying-wishes--fuzion--los-lesbanos--zokalo",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -3111,10 +3118,24 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "SAT NYE 2026 (ALL NIGHT)",
+    "date": "2026-12-31",
+    "lieu": "SAT",
+    "url": "https://sat.qc.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Soirée de danse",
     "date": "2027-01-01",
     "lieu": "Tango Libre",
     "url": "https://tangolibre.ca/activites/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "SAT NYE 2026 (ALL NIGHT)",
+    "date": "2027-01-01",
+    "lieu": "SAT",
+    "url": "https://sat.qc.ca/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -3237,10 +3258,24 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Patrick Watson + Yoann Bourgeois",
+    "date": "2027-01-20",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.montrealjazzfest.com/fr/evenements-a-l-annee",
+    "raison": "série remplacée par ses dates précises"
+   },
+   {
     "titre": "Ariane Arsenault — Compositions maritimes",
     "date": "2027-01-21",
     "lieu": "La Brassée",
     "url": "https://labrassee.cafe/scene",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Patrick Watson + Yoann Bourgeois",
+    "date": "2027-01-21",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.montrealjazzfest.com/fr/evenements-a-l-annee",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -3290,6 +3325,13 @@
     "date": "2027-01-30",
     "lieu": "Bibliothèque de Cartierville",
     "url": "https://montreal.ca/evenements/flute-passion-de-schubert-piazzolla-nadia-labrie-et-hugo-larenas-123217",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Sources - Orchestre national de jazz et Marianne Trudel",
+    "date": "2027-01-30",
+    "lieu": "Salle Émile-Legault",
+    "url": "https://montreal.ca/evenements/sources-orchestre-national-de-jazz-et-marianne-trudel-110362",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -3374,6 +3416,13 @@
     "date": "2027-01-15 → 2027-03-20",
     "lieu": "Cabaret du Casino de Montréal",
     "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/francois-bellefeuille-sauvage",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Dômesicle Hiver 2027",
+    "date": "2027-01-09 → 2027-03-20",
+    "lieu": "SAT",
+    "url": "https://sat.qc.ca/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
