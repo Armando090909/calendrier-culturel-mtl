@@ -305,7 +305,7 @@ sources:
   # ---------- Électro, raves, nuits ----------
   - {nom: "Resident Advisor – Montréal (électro, raves)", cle: salles, type: page_ia, url: "https://ra.co/events/ca/montreal", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Bar Datcha", cle: salles, type: page_ia, url: "https://bardatcha.ca/", lieu: "Bar Datcha", discipline: musique, jours_semaine: [0, 2, 4]}
-  - {nom: "SAT – Société des arts technologiques", cle: salles, type: page_ia, url: "https://sat.qc.ca/", lieu: "Société des arts technologiques (SAT)", jours_semaine: [0, 3]}
+  - {nom: "SAT – Société des arts technologiques", cle: salles, type: page_ia, url: "https://sat.qc.ca/fr/programmation/", lieu: "Société des arts technologiques (SAT)", jours_semaine: [0, 3], navigateur: true}  # 10 déc. 2026 : l'accueil ne liste pas les spectacles (3 sorties lues)
   # ---------- Humour amateur, cabaret, drag ----------
   - {nom: "Laugh It Off MTL (humour, scènes ouvertes)", cle: salles, type: page_ia, url: "https://www.laughitoffmtl.ca/fr", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "Cabaret Mado (drag)", cle: salles, type: page_ia, url: "http://www.mado.qc.ca/", lieu: "Cabaret Mado", discipline: humour, jours_semaine: [0]}
@@ -384,4 +384,5 @@ sources:
   # ---- Salles qui refusent le robot (403) : leurs pages sur des billetteries et agendas publics (28 oct. 2026)
   - {nom: "Wiggle Room (ma.to)", cle: salles, type: page_ia, url: "https://ma.to/venue/wiggleroommtl", lieu: "Wiggle Room", discipline: humour, jours_semaine: [0, 3], par_le_pi: true}
   - {nom: "Le Balcon (ma.to)", cle: salles, type: page_ia, url: "https://ma.to/venue/lebalconcabaret", lieu: "Le Balcon", jours_semaine: [0, 3], par_le_pi: true}
-  - {nom: "PAN M 360 – agenda musique", cle: salles, type: page_ia, url: "https://panm360.com/en/agenda-360/", discipline: musique, jours_semaine: [0, 3]}
+  - {nom: "PAN M 360 – agenda musique", cle: salles, type: page_ia, url: "https://panm360.com/en/agenda-360/page/{page}/", repeter: mois, mois: 1, pages: 6, discipline: musique, jours_semaine: [0, 3]}  # 10 déc. 2026 : 6 pages au lieu de 1 (tous les styles : afro, hip-hop, monde, électro)
+  - {nom: "Montreal Palladium (soirées latines)", cle: salles, type: jsonld, url: "https://montrealpalladium.com/our-events/", lieu: "Montreal Palladium", discipline: danse, jours_semaine: [0, 3]}  # 10 déc. 2026 : salsa et bachata avec atelier, chaque vendredi
