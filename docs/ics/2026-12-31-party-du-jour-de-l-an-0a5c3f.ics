@@ -21,17 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-party-du-jour-de-l-an-50cb33@ccmtl.ca
+UID:2026-12-31-party-du-jour-de-l-an-0a5c3f@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;TZID=America/Toronto:20261231T150000
+DTEND;TZID=America/Toronto:20261231T170000
 SUMMARY:Party du Jour de l'An
 LOCATION:Casino de Montréal\, Montréal
 URL:https://casinos.lotoquebec.com/fr/montreal/evenements/party-jour-de-l-a
  n
-DESCRIPTION:Heure à confirmer. Soirée de fin d'année au Casino de Montr
- éal pour célébrer le passage à la nouvelle année.\nDétails : https:/
- /casinos.lotoquebec.com/fr/montreal/evenements/party-jour-de-l-an\n(ccmtl.
- ca)
+DESCRIPTION:Soirée de fin d'année au Casino de Montréal pour célébrer 
+ le passage à la nouvelle année.\nPrix : 6 à 389 $\nDétails : https://c
+ asinos.lotoquebec.com/fr/montreal/evenements/party-jour-de-l-an\n(ccmtl.ca
+ )
 END:VEVENT
 END:VCALENDAR

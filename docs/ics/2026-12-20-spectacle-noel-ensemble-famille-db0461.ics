@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-spectacle-noel-ensemble-famille-3409e2@ccmtl.ca
+UID:2026-12-20-spectacle-noel-ensemble-famille-db0461@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=America/Toronto:20261220T130000
+DTEND;TZID=America/Toronto:20261220T150000
 SUMMARY:Spectacle : Noël Ensemble (Famille)
 LOCATION:Bibliothèque de Côte-des-Neiges\, Montréal
 URL:https://montreal.ca/evenements/spectacle-noel-ensemble-famille-117058
-DESCRIPTION:Heure à confirmer. Ne manquez pas le spectacle de Noël à la 
- bibliothèque de Côte-des-Neiges\, à Montréal.\nPrix : Gratuit\nDétail
- s : https://montreal.ca/evenements/spectacle-noel-ensemble-famille-117058\
- n(ccmtl.ca)
+DESCRIPTION:Ne manquez pas le spectacle de Noël à la bibliothèque de Cô
+ te-des-Neiges\, à Montréal.\nPrix : Gratuit\nDétails : https://montreal
+ .ca/evenements/spectacle-noel-ensemble-famille-117058\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

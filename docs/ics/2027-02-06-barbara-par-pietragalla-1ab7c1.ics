@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-30-cbs-late-show-s-ali-sultan-820169@ccmtl.ca
+UID:2027-02-06-barbara-par-pietragalla-1ab7c1@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:CBS Late Show's Ali Sultan
-LOCATION:The Comedy Nest\, Montréal
-URL:https://comedynest.com/shows/ali-sultan/
-DESCRIPTION:Heure à confirmer. Humoriste yéménite-éthiopienne vue au La
- te Show et sur Comedy Central\, qui raconte son parcours d'immigrante aux 
- États-Unis.\nDétails : https://comedynest.com/shows/ali-sultan/\n(ccmtl.
- ca)
+DTSTART;TZID=America/Toronto:20270206T200000
+DTEND;TZID=America/Toronto:20270206T220000
+SUMMARY:Barbara par Pietragalla
+LOCATION:Théâtre Maisonneuve\, Montréal
+URL:https://www.placedesarts.com/en/event/pietragalla-barbara
+DESCRIPTION:Pièce de danse de Julien Pietragalla consacrée à la figure d
+ e Barbara.\nPrix : 89 $\nDétails : https://www.placedesarts.com/evenement
+ /pietragalla-barbara\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

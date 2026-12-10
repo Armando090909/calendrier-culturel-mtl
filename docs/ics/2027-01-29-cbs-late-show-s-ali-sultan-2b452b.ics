@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-06-flore-laurentienne-136ebe@ccmtl.ca
+UID:2027-01-29-cbs-late-show-s-ali-sultan-2b452b@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Flore Laurentienne
-LOCATION:Théâtre Outremont\, Montréal
-URL:http://www.theatreoutremont.ca/
-DESCRIPTION:Heure à confirmer. Concert de Flore Laurentienne\, présenté 
- par un producteur invité.\nDétails : https://theatreoutremont.tuxedobill
- et.com/web/flore-laurentienne\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270129T223000
+DTEND;TZID=America/Toronto:20270130T003000
+SUMMARY:CBS Late Show's Ali Sultan
+LOCATION:The Comedy Nest\, Montréal
+URL:https://comedynest.com/shows/ali-sultan/
+DESCRIPTION:Humoriste yéménite-éthiopienne vue au Late Show et sur Comed
+ y Central\, qui raconte son parcours d'immigrante aux États-Unis.\nPrix :
+  15 $\nDétails : https://comedynest.com/shows/ali-sultan/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
