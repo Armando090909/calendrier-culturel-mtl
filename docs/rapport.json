@@ -1,30 +1,17 @@
 {
  "date": "2026-12-11",
  "statut": "publié",
- "evenements": 2352,
+ "evenements": 2351,
  "expositions": 181,
- "nouvelles_salles": [
-  "Boston Common",
-  "Boston Public Market",
-  "Fonderie 1901",
-  "Lexington Arts & Crafts Society",
-  "Pavillon de Musique",
-  "SGW campus",
-  "Schulich School of Music",
-  "The Koji Club",
-  "Tonino",
-  "Under the Big Top Killeen Civic Center",
-  "haley.henry",
-  "nathálie"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 10,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 519,
-   "heures_trouvees": 509,
-   "salles_trouvees": 519
+   "heures_trouvees": 519,
+   "salles_trouvees": 529
   },
   "redites_retirees": [
    "2026-12-11 : « Garçons à marier – Noël dans le parc » (Parc La Fontaine) = « Garçons à marier – Power-trio trad festif » (Parc La Fontaine)",
@@ -46,9 +33,7 @@
    "2026-12-13 : « Grosse Isle – Noël dans le parc » (Parc La Fontaine) = « Grosse Isle – Homérique » (Parc La Fontaine)",
    "2026-12-13 : « Le Grand Yes And – Dragons » (Théâtre La Comédie de Montréal) = « Yes And…Dragons » (Théâtre La Comédie de Montréal)",
    "2026-12-13 : « Senses Fail – Presents Still Searching » (Théâtre Beanfield) = « Senses Fail » (Le Studio TD)",
-   "2026-12-14 : « Récital de piano (Doctorat I) - John Lenon Miranda » (Lieu à confirmer) = « Récital de piano (Fin Maîtrise) - Houze Li » (Lieu à confirmer)",
    "2026-12-15 : « Tuesday Night Comedy (Open Mic) » (McKibbin's) = « TUESDAY Night Pro Stand-Up Comedy | The Main Comed » (Bootlegger Cocktail Bar & Cuisine Montréal)",
-   "2026-12-16 : « Ultrasons » (Lieu à confirmer) = « Faculté de musique de l'UdeM – Ultrasons » (Salle Claude-Champagne)",
    "2026-12-16 : « Muses (Cie Saltimbanque) » (Théâtre La Comédie de Montréal) = « Soirées Improvisation » (Théâtre La Comédie de Montréal)",
    "2026-12-16 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-17 : « Le Vent du nord – Avec l'OSM » (Maison symphonique) = « Holiday Traditions: Le Vent du Nord » (Maison symphonique)",
@@ -73,30 +58,201 @@
    "2026-12-31 : « New Year's Eve Late Comedy » (Estrella) = « Late New Year's Eve 2026 Comedy Show in Montreal – » (Comedyville)",
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
    "2027-01-09 : « Mariana Mazza - Foie Gras » (Centre Pierre-Peladeau) = « Foie Gras » (Salle Pierre-Mercure)",
-   "2027-01-23 : « Là-Bas - L'Aubergine » (Lieu à confirmer) = « Là-Bas - Théâtre de l'Aubergine » (Maison culturelle et communautaire de Montréal-Nord)",
    "2027-01-28 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Salomé Perli",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : jazz"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album bleu profond)"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album bleu profond)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "After Rosa"
+   },
+   {
+    "nom": "Houze Li"
+   },
+   {
+    "nom": "Salomé Karam"
+   },
+   {
+    "nom": "John Lenon Miranda"
+   },
+   {
+    "nom": "Tibao Leborgne",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Mason Jeffery-Off"
+   },
+   {
+    "nom": "Ana Macario Bello"
+   },
+   {
+    "nom": "Tire le coyote et ses amis"
+   },
+   {
+    "nom": "Frank Lozano",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre electro ≠ jazz"
+     ]
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "maison de disques : effendi"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dumb Chamber",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Stephen Barry",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Meredith Marks",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Freddie James Project"
+   },
+   {
+    "nom": "Hockitay",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Maybe Babs",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 92,
+   "regles": 196,
    "contreverif": {
-    "non relues (limite)": 384
+    "date confirmée": 200,
+    "date absente de la page": 80,
+    "lien mort remplacé": 23,
+    "page illisible": 14,
+    "non relues (limite)": 68
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Galerie Robert Poulin (8 pages essayées)",
+   "non réparée : Galerie Patrick Mikhail (8 pages essayées)",
+   "non réparée : Yves Laroche Galerie d'art (8 pages essayées)",
+   "non réparée : Hurley's Irish Pub (trad, folk) (8 pages essayées)"
+  ],
+  "robots_refus": {
+   "www.facebook.com/events/3706398689501572": 1,
+   "www.facebook.com/events/1054228183857943": 1,
+   "www.facebook.com/events/1660032845065977": 1,
+   "www.facebook.com/events/2117384358906565/": 1,
+   "www.facebook.com/events/1196525216267482": 1
+  },
   "etapes": {
-   "archives_ajouts": 118,
-   "evenements": 2352,
-   "sans_heure": 67,
-   "lieu_a_confirmer": 35,
+   "archives_ajouts": 0,
+   "evenements": 2351,
+   "sans_heure": 52,
+   "lieu_a_confirmer": 7,
    "fiches_ville_pi": 1371,
    "liens_salle": {
-    "agregateur": 437,
-    "salle introuvable : agrégateur gardé": 228,
-    "page du spectacle chez la salle": 105,
-    "accueil du site de la salle": 104,
-    "pages lues": 0
+    "agregateur": 435,
+    "salle introuvable : agrégateur gardé": 227,
+    "page du spectacle chez la salle": 123,
+    "accueil du site de la salle": 85,
+    "pages lues": 170
    }
   }
  },
