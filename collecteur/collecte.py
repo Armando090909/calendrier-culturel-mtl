@@ -538,6 +538,15 @@ def liste_pi(bloquees, prioritaires) -> list:
     return sorted(tout & set(prioritaires)) + sorted(tout - set(prioritaires))
 
 
+def cumuler(nouveaux: list, anciens: list, auj: str) -> tuple:
+    """Ajoute aux séances lues les séances à venir de la lecture précédente qui manquent (même film + même jour =
+    déjà relu, la nouvelle lecture l'emporte). Testé : test_cumul.py."""
+    cles = {(plat(x.get("titre", ""))[:40], x.get("date")) for x in nouveaux}
+    gardees = [x for x in anciens if str(x.get("date") or "") >= auj
+               and (plat(x.get("titre", ""))[:40], x.get("date")) not in cles]
+    return nouveaux + gardees, len(gardees)
+
+
 def pages_du_pi(sources: list) -> set:
     """Pages que le Pi doit lire chaque nuit : toutes celles des sources « par_le_pi » (testé : test_pi.py)."""
     return {s["url"] for s in sources if s.get("par_le_pi") and "{" not in s.get("url", "")}
@@ -693,6 +702,20 @@ def main() -> int:
                                                 f"{garde_du} conservées")
                         print(f"  CHUTE BRUTALE : {n_nv} sorties à venir au lieu de {n_av} ; lecture du {garde_du} conservée")
                         s["_garde_du"] = garde_du
+                except (ValueError, KeyError):
+                    pass
+            # (11 déc. 2026) sources « cumuler » (cinémas lus par l'IA) : chaque lecture remplaçait la précédente, et
+            # une séance à venir que l'IA ne relevait pas la 2e fois disparaissait (Cinémathèque, 3 déc. : 7 séances des
+            # 4-5 déc. perdues). Les séances à venir de la lecture précédente restent, sauf si le même film est relu
+            # le même jour (changement d'heure : la nouvelle lecture l'emporte).
+            if s.get("cumuler") and fichier_cache.exists() and etape != "assemblage" and (e or sr):
+                try:
+                    c = json.loads(fichier_cache.read_text(encoding="utf-8"))
+                    if c.get("date", "") >= (aujourd - timedelta(days=21)).isoformat():
+                        e, n_gardees = cumuler(e, c.get("evenements", []), aujourd.isoformat())
+                        if n_gardees:
+                            connecteurs.DIAG.append(f"cumul : {n_gardees} séances à venir de la lecture du {c['date']} gardées")
+                            print(f"  cumul : {n_gardees} séances de la lecture du {c['date']} gardées")
                 except (ValueError, KeyError):
                     pass
             # (10 déc. 2026) l'IA donne parfois la même adresse à plusieurs sorties différentes (ma.to : Lopez,
