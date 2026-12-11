@@ -1873,6 +1873,9 @@ def main() -> int:
     if not RAPIDE and ia.disponible():
         horizon = (aujourd + timedelta(days=14)).isoformat()
         faits_rp = 0
+        st_rp = {"écrits": 0, "vides": 0, "illisibles": 0, "erreurs IA": 0}
+        # (11 déc.) première version : 212 pages lues, 4 résumés (réponse IA coupée) : on refait les vides
+        memo_rp = {k: v for k, v in memo_rp.items() if v.get("resume") or v.get("v") == 2}
         for e in sorted(events + expos, key=lambda x: x.get("date") or x.get("debut") or ""):
             u = e.get("url") or ""
             d0 = e.get("date") or e.get("debut") or ""
@@ -1884,15 +1887,25 @@ def main() -> int:
                 break
             faits_rp += 1
             try:
-                memo_rp[u] = {"resume": ia.resume_depuis_page(e["titre"], e.get("lieu", ""),
-                                                              resume_page(telecharger(u, "text/html").text)),
-                              "le": aujourd.isoformat()}
-            except Exception:
-                memo_rp[u] = {"resume": "", "le": aujourd.isoformat()}
+                html_rp = telecharger(u, "text/html").text
+            except Exception as exc:  # page illisible : réessayée un autre jour (pas mémorisée)
+                st_rp["illisibles"] += 1
+                if st_rp["illisibles"] <= 3:
+                    print(f"  résumé : page illisible {u} : {exc}")
+                continue
+            try:
+                r_rp = ia.resume_depuis_page(e["titre"], e.get("lieu", ""), texte_page(html_rp, u)[:8000])
+            except Exception as exc:
+                st_rp["erreurs IA"] += 1
+                if st_rp["erreurs IA"] <= 3:
+                    print(f"  résumé : erreur IA {u} : {exc}")
+                continue
+            st_rp["écrits" if r_rp else "vides"] += 1
+            memo_rp[u] = {"resume": r_rp, "le": aujourd.isoformat(), "v": 2}
         limite_rp = (aujourd - timedelta(days=60)).isoformat()
         memo_rp = {k: v for k, v in memo_rp.items() if v.get("le", "") >= limite_rp}
         f_rp.write_text(json.dumps(memo_rp, ensure_ascii=False), encoding="utf-8")
-        print(f"Résumés écrits depuis la page : {faits_rp} pages lues")
+        print(f"Résumés écrits depuis la page : {faits_rp} pages lues, {st_rp}")
     for e in events + expos:
         r = (memo_rp.get(e.get("url") or "") or {}).get("resume")
         if r and len((e.get("resume") or "").strip()) < 25:
