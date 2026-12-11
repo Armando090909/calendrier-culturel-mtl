@@ -3,11 +3,11 @@
  "regles": {
   "hors de l'île": 285,
   "pas une sortie culturelle": 200,
-  "série mise de côté : trop peu d'information (salle inconnue)": 103,
+  "série mise de côté : trop peu d'information (salle inconnue)": 85,
   "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 36,
   "série : hors de l'île": 28,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 26,
-  "série remplacée par ses dates précises": 19,
+  "série remplacée par ses dates précises": 24,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 7,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 7,
   "Sors-tu sans salle (peut-être hors de Montréal)": 6,
@@ -18,7 +18,8 @@
   "série déjà au calendrier par ses représentations": 3,
   "titre absent": 2,
   "retirée à la main (corrections.json)": 2,
-  "série de festival (les séances datées suffisent)": 1
+  "série de festival (les séances datées suffisent)": 1,
+  "page anglaise de la Place des Arts (la page française est lue)": 1
  },
  "par_motif": {
   "pas une sortie culturelle": {
@@ -132,7 +133,6 @@
    "Studio 303": 36
   },
   "série mise de côté : trop peu d'information (salle inconnue)": {
-   "https://www.placedesarts.com/evenement/devenir-mousse": 17,
    "https://www.placedesarts.com/evenement/adib-alkhalidey": 15,
    "https://www.placedesarts.com/evenement/louis-jose-houde-jusqua-fin-labeaute": 14,
    "https://montreal.ca/evenements/dans-loeil-du-lievre-christine-sioui-wawanoloath-87905": 1,
@@ -189,7 +189,6 @@
    "https://montreal.ca/evenements/dans-labsolu-la-exposition-retrospectice-de-1990-aujourdhui-francesca-alepin-kneider-124169": 1,
    "https://www.placedesarts.com/en/event/adib-alkhalidey": 1,
    "https://www.placedesarts.com/en/event/louis-jose-houde-jusqua-fin-labeaute": 1,
-   "https://www.placedesarts.com/en/event/mossbed": 1,
    "https://reseauartactuel.org/evenement/tout-gueri/": 1,
    "https://montrealsecret.co/en/nutcracker-mtl-2026/": 1
   },
@@ -225,6 +224,9 @@
    "mot « marche des fetes » dans le titre": 2,
    "mot « marche de noel » dans le titre": 2,
    "mot « marche aux puces » dans le titre": 1
+  },
+  "page anglaise de la Place des Arts (la page française est lue)": {
+   "https://www.placedesarts.com/en/event/mossbed": 1
   },
   "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)": {
    "https://duceppe.com/50ans/": 4,
@@ -2106,6 +2108,41 @@
     "source": ""
    },
    {
+    "titre": "Autofiction",
+    "date": "2026-12-11 → 2026-12-16",
+    "lieu": "Cinémathèque québécoise",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/autofiction/",
+    "source": ""
+   },
+   {
+    "titre": "Minotaure",
+    "date": "2026-12-11 → 2026-12-16",
+    "lieu": "Cinémathèque québécoise",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/minotaure/",
+    "source": ""
+   },
+   {
+    "titre": "Nuisance Bear",
+    "date": "2026-12-11 → 2026-12-17",
+    "lieu": "Cinémathèque québécoise",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/nuisance-bear/",
+    "source": ""
+   },
+   {
+    "titre": "Escondites (Cachettes)",
+    "date": "2026-12-11 → 2026-12-15",
+    "lieu": "Cinémathèque québécoise",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/escondites-cachettes/",
+    "source": ""
+   },
+   {
+    "titre": "Ray Gunn",
+    "date": "2026-12-12 → 2026-12-16",
+    "lieu": "Cinémathèque québécoise",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/ray-gunn/",
+    "source": ""
+   },
+   {
     "titre": "Patrick Watson + Yoann Bourgeois",
     "date": "2027-01-20 → 2027-01-23",
     "lieu": "Salle Wilfrid-Pelletier",
@@ -2187,6 +2224,16 @@
     "lieu": "Cabaret Guy-Aubert",
     "url": "https://evenko.ca/fr/evenements/cabaret-guy-aubert/daniel-lemire-et-denis-bouchard?code=e009089",
     "source": "salles"
+   }
+  ],
+  "page anglaise de la Place des Arts (la page française est lue)": [
+   {
+    "titre": "Mossbed",
+    "date": "2026-10-16 → 2027-02-21",
+    "lieu": "Place des Arts",
+    "url": "https://www.placedesarts.com/en/event/mossbed",
+    "source": "",
+    "detail": "https://www.placedesarts.com/en/event/mossbed"
    }
   ],
   "formule repas/VIP d'un spectacle déjà au calendrier (même salle, même soir)": [
@@ -2477,7 +2524,7 @@
   ]
  },
  "disparues": {
-  "total": 174,
+  "total": 177,
   "liste": [
    {
     "titre": "Ce qui demeure avec la communauté de Learning Loop",
@@ -2627,6 +2674,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "arkan x Système",
+    "date": "2026-12-11",
+    "lieu": "Système",
+    "url": "https://www.systememtl.com/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Bébés contes",
     "date": "2026-12-12",
     "lieu": "Bibliothèque de Rivière-des-Prairies",
@@ -2718,10 +2772,24 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Joe Claussell, Jojoflores",
+    "date": "2026-12-12",
+    "lieu": "Salon Daomé",
+    "url": "https://fr.ra.co/events/2584043",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "NWHR x Humidex Records",
     "date": "2026-12-12",
     "lieu": "NWHR",
     "url": "https://fr.ra.co/events/2599954",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Rave It Like the '90s",
+    "date": "2026-12-12",
+    "lieu": "Système",
+    "url": "https://www.systememtl.com/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {

@@ -21,14 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-rave-it-like-the-90s-086290@ccmtl.ca
+UID:2026-12-15-bienvenue-a-marwen-33320c@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Rave It Like the '90s
-LOCATION:Système\, Montréal
-URL:https://www.systememtl.com/
-DESCRIPTION:Heure à confirmer. Détails : https://www.systememtl.com/\n(cc
- mtl.ca)
+DTSTART;TZID=America/Toronto:20261215T200000
+DTEND;TZID=America/Toronto:20261215T220000
+SUMMARY:Bienvenue à Marwen
+LOCATION:Cinémathèque québécoise\, Montréal
+URL:https://www.cinematheque.qc.ca/fr/programmation/
+DESCRIPTION:Détails : https://omniwebticketing.com/cinematheque/?schdate=2
+ 026-12-15&perfix=14539\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,14 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-joe-claussell-jojoflores-81b81a@ccmtl.ca
+UID:2026-12-16-the-emperor-s-nightingale-4a467a@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Joe Claussell\, Jojoflores
-LOCATION:Salon Daomé\, Montréal
-URL:https://fr.ra.co/events/2584043
-DESCRIPTION:Heure à confirmer. Détails : https://fr.ra.co/events/2584043\
- n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261216T180000
+DTEND;TZID=America/Toronto:20261216T200000
+SUMMARY:The Emperor's Nightingale
+LOCATION:Cinémathèque québécoise\, Montréal
+URL:https://www.cinematheque.qc.ca/fr/programmation/
+DESCRIPTION:Détails : https://omniwebticketing.com/cinematheque/?schdate=2
+ 026-12-16&perfix=14540\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
