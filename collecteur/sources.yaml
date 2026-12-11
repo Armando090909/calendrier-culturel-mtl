@@ -144,9 +144,9 @@ sources:
   # ---- Audit des salles du 5 nov. 2026 (Google Maps + liste d'Alexandre) : sites vérifiés lisibles par notre robot
   - {nom: "The Comedy Nest", cle: salles, type: page_ia, url: "https://www.comedynest.com/", lieu: "The Comedy Nest", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "Comedyville", cle: salles, type: page_ia, url: "https://www.comedyville.ca/", lieu: "Comedyville", discipline: humour, jours_semaine: [0, 3], navigateur: true}
-  - {nom: "Cinéma Public", cle: salles, type: page_ia, url: "https://cinemapublic.ca/horaire/", lieu: "Cinéma Public", discipline: cinema, jours_semaine: [0, 2, 4], details: true, max_details: 25, mise_en_page: "grille de la semaine : chaque séance (jour, heure, film) est une sortie. Les pages de films donnent aussi les séances des semaines suivantes : prends-les toutes."}  # 11 déc. 2026 : l'accueil ne montre que 3 films (Marie Madeleine : 1 séance sur plusieurs)
+  - {nom: "Cinéma Public", cle: salles, type: page_ia, url: "https://cinemapublic.ca/horaire/", lieu: "Cinéma Public", discipline: cinema, cumuler: true, jours_semaine: [0, 2, 4], details: true, max_details: 25, mise_en_page: "grille de la semaine : chaque séance (jour, heure, film) est une sortie. Les pages de films donnent aussi les séances des semaines suivantes : prends-les toutes."}  # 11 déc. 2026 : l'accueil ne montre que 3 films (Marie Madeleine : 1 séance sur plusieurs)
   - {nom: "Montreal Art Center – Film Club", cle: salles, type: wix_evenements, url: "https://www.montrealartcenter.com/film-club", lieu: "Montreal Art Center", adresse: "1844, rue William", discipline: cinema, retirer: "^projection\\s*:\\s*"}  # (7 déc. 2026, Alexandre) ciné-club de Griffintown, site Wix
-  - {nom: "Le Cinéclub de Montréal / The Film Society", cle: salles, type: page_ia, url: "https://www.cineclubfilmsociety.com/", discipline: cinema, jours_semaine: [0, 3], mise_en_page: "ciné-club : chaque séance donne le jour, l'heure, la salle et le film (titre, année, pays, réalisateur·rice) ; la même séance est décrite en français puis en anglais : ne la donne qu'une fois, avec le titre français. Lieu : « Cinéma J.A. de Sève (Concordia) » pour le Cinéma de Sève, « Cinéma VA-114 (Concordia) » pour le VA-114. Entrée 11 $, 8 $ étudiant·e·s et 65 ans et plus."}  # (7 déc. 2026, Alexandre)
+  - {nom: "Le Cinéclub de Montréal / The Film Society", cle: salles, type: page_ia, url: "https://www.cineclubfilmsociety.com/", discipline: cinema, cumuler: true, jours_semaine: [0, 3], mise_en_page: "ciné-club : chaque séance donne le jour, l'heure, la salle et le film (titre, année, pays, réalisateur·rice) ; la même séance est décrite en français puis en anglais : ne la donne qu'une fois, avec le titre français. Lieu : « Cinéma J.A. de Sève (Concordia) » pour le Cinéma de Sève, « Cinéma VA-114 (Concordia) » pour le VA-114. Entrée 11 $, 8 $ étudiant·e·s et 65 ans et plus."}  # (7 déc. 2026, Alexandre)
   - {nom: "L'Illusion, Théâtre de marionnettes", cle: salles, type: page_ia, url: "https://www.illusiontheatre.com/", lieu: "L'Illusion, Théâtre de marionnettes", discipline: jeune, jours_semaine: [1, 4]}
   - {nom: "Studio 303", cle: salles, type: page_ia, url: "https://www.studio303.ca/", lieu: "Studio 303", discipline: danse, jours_semaine: [1, 4]}
   - {nom: "Théâtre de la LNI", cle: salles, type: page_ia, url: "https://www.lni.ca/evenements/", discipline: humour, jours_semaine: [1, 4], navigateur: true}
@@ -159,7 +159,6 @@ sources:
   - {nom: "La Cabine Comédie Club", cle: salles, type: page_ia, url: "https://lacabinecomedie.ca/", lieu: "La Cabine Comédie Club", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "Montreal Comedy Club", cle: salles, type: page_ia, url: "https://mtlcomedyclub.com/", lieu: "Montreal Comedy Club", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "La Cenne", cle: salles, type: page_ia, url: "https://www.lacenne.com/programmation", lieu: "La Cenne", discipline: musique, jours_semaine: [1, 4], navigateur: true}
-  - {nom: "Le Système (RA)", cle: salles, type: page_ia, url: "https://ra.co/clubs/201918", lieu: "Le Système", discipline: fete, jours_semaine: [1, 4], navigateur: true}
   - {nom: "Bain Mathieu", cle: salles, type: page_ia, url: "https://bainmathieu.ca/programmation/", lieu: "Bain Mathieu", discipline: autre, jours_semaine: [2], navigateur: true}
   - {nom: "Le Château (Ciné-Théâtre)", cle: salles, type: page_ia, url: "https://lechateaumontreal.com/evenements", lieu: "Ciné-Théâtre Le Château", discipline: musique, jours_semaine: [1, 4], navigateur: true}
   - {nom: "Théâtre Bouches Décousues", cle: salles, type: page_ia, url: "https://theatrebouchesdecousues.com/calendrier", discipline: jeune, jours_semaine: [2], navigateur: true}
@@ -195,7 +194,7 @@ sources:
   - {nom: "Montréal centre-ville – événements", cle: calendrier, type: ics, url: "https://montrealcentreville.ca/evenements/?ical=1"}
   # Cinémathèque québécoise (17 nov. 2026) : accord de l'organisme obtenu par l'équipe. Leur site refuse les serveurs de
   # GitHub (403) : lu par l'ordinateur à Montréal. Billetterie (omniwebticketing.com/cinematheque) : voir PERMISSIONS.
-  - {nom: "Cinémathèque québécoise – programmation", cle: salles, type: page_ia, url: "https://www.cinematheque.qc.ca/fr/programmation/", lieu: "Cinémathèque québécoise", discipline: cinema, par_le_pi: true}  # 11 déc. 2026 : lue chaque jour (copie du Pi fraîche chaque nuit)
+  - {nom: "Cinémathèque québécoise – programmation", cle: salles, type: page_ia, url: "https://www.cinematheque.qc.ca/fr/programmation/", lieu: "Cinémathèque québécoise", discipline: cinema, cumuler: true, par_le_pi: true}  # 11 déc. 2026 : lue chaque jour (copie du Pi fraîche chaque nuit)
   - {nom: "Planétarium (soirées spéciales)", cle: salles, type: page_ia, url: "https://espacepourlavie.ca/planetarium", lieu: "Planétarium Rio Tinto Alcan", discipline: conference, jours_semaine: [1, 4], navigateur: true, garder: "soir[ée]e|sp[ée]cial|conf[ée]rence|concert|nuit|festival|lancement|5 ?[àa] ?7|causerie|rencontre|observation"}  # pas les projections quotidiennes
   # ---------- Conférences, idées, savoirs (ouverts au public) ----------
   # Pages de programmation lues par l'IA ; les activités internes (soutenances, réunions) sont écartées par la consigne.
@@ -298,12 +297,11 @@ sources:
   - {nom: "Le Studio TD", cle: salles, type: page_ia, url: "https://lestudiotd.com/fr", lieu: "Le Studio TD", jours_semaine: [0, 3]}
   - {nom: "MTELUS", cle: salles, type: page_ia, url: "https://mtelus.com/fr/evenements?vue=grille", lieu: "MTELUS", jours_semaine: [0, 3]}
   - {nom: "Cabaret du Casino de Montréal", cle: salles, type: page_ia, url: "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino", lieu: "Cabaret du Casino de Montréal", jours_semaine: [0, 3]}
-  - {nom: "Cinéma Moderne", cle: salles, type: page_ia, url: "https://www.cinemamoderne.com/horaire/", lieu: "Cinéma Moderne", discipline: cinema, jours_semaine: [0, 2, 4]}
+  - {nom: "Cinéma Moderne", cle: salles, type: page_ia, url: "https://www.cinemamoderne.com/horaire/", lieu: "Cinéma Moderne", discipline: cinema, cumuler: true, jours_semaine: [0, 2, 4]}
   - {nom: "Casa del Popolo – La Toscadura", cle: salles, type: page_ia, url: "https://casadelpopolo.com/fr/events/la-toscadura", lieu: "La Toscadura", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Casa del Popolo – P'tit Ours", cle: salles, type: page_ia, url: "https://casadelpopolo.com/fr/events/ptit-ours", lieu: "P'tit Ours", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Casa del Popolo – La Sotterenea", cle: salles, type: page_ia, url: "https://casadelpopolo.com/fr/events/la-sotterenea", lieu: "La Sotterenea", discipline: musique, jours_semaine: [0, 2, 4]}
   # ---------- Électro, raves, nuits ----------
-  - {nom: "Resident Advisor – Montréal (électro, raves)", cle: salles, type: page_ia, url: "https://ra.co/events/ca/montreal", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Bar Datcha", cle: salles, type: page_ia, url: "https://bardatcha.ca/", lieu: "Bar Datcha", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "SAT – Société des arts technologiques", cle: salles, type: page_ia, url: "https://sat.qc.ca/fr/programmation/", lieu: "Société des arts technologiques (SAT)", jours_semaine: [0, 3], navigateur: true}  # 10 déc. 2026 : l'accueil ne liste pas les spectacles (3 sorties lues)
   # ---------- Humour amateur, cabaret, drag ----------

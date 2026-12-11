@@ -526,7 +526,7 @@ def archiver_publication_precedente(sortie: Path, aujourd) -> int | None:
 
 
 PAGES_PI: set = set()  # rempli dans main : pages des sources « par_le_pi », toujours en tête de liste
-HOTES_INTERDITS = ("ra.co", "zeffy.com", "facebook.com", "instagram.com")  # jamais lus, même par le Pi (consigne)
+HOTES_INTERDITS = connecteurs.HOTES_INTERDITS  # jamais lus, même par le Pi (consigne)
 
 
 def liste_pi(bloquees, prioritaires) -> list:
@@ -536,6 +536,15 @@ def liste_pi(bloquees, prioritaires) -> list:
         return not any(h == d or h.endswith("." + d) for d in HOTES_INTERDITS)
     tout = {u for u in set(bloquees) | set(prioritaires) if ok(u)}
     return sorted(tout & set(prioritaires)) + sorted(tout - set(prioritaires))
+
+
+def cumuler(nouveaux: list, anciens: list, auj: str) -> tuple:
+    """Ajoute aux séances lues les séances à venir de la lecture précédente qui manquent (même film + même jour =
+    déjà relu, la nouvelle lecture l'emporte). Testé : test_cumul.py."""
+    cles = {(plat(x.get("titre", ""))[:40], x.get("date")) for x in nouveaux}
+    gardees = [x for x in anciens if str(x.get("date") or "") >= auj
+               and (plat(x.get("titre", ""))[:40], x.get("date")) not in cles]
+    return nouveaux + gardees, len(gardees)
 
 
 def pages_du_pi(sources: list) -> set:
@@ -641,6 +650,13 @@ def main() -> int:
                 deja_lue = json.loads(fichier_cache.read_text(encoding="utf-8")).get("date") == aujourd.isoformat()
             except ValueError:
                 pass
+        # (11 déc. 2026) l'assemblage ne lit jamais une source : sans lecture en cache, elle est passée. Avant, elle était
+        # lue ici, le navigateur plantait (« Playwright Sync API inside the asyncio loop ») et ce plantage écrasait la
+        # lecture (Bain Mathieu, Qu'en dit Raton?, La Mèche courte, Café Campus, Théâtre St-James… à 0)
+        if etape == "assemblage" and not fichier_cache.exists():
+            rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": None, "note": "pas encore lue"})
+            print("  pas de lecture en cache : passée (l'assemblage ne lit pas les sources)")
+            continue
         if (etape == "assemblage" or deja_lue or jours and aujourd.weekday() not in jours and not force_s) and fichier_cache.exists():
             c = json.loads(fichier_cache.read_text(encoding="utf-8"))
             if c.get("date", "") < (aujourd - timedelta(days=14)).isoformat():  # lecture trop vieille : écartée
@@ -693,6 +709,20 @@ def main() -> int:
                                                 f"{garde_du} conservées")
                         print(f"  CHUTE BRUTALE : {n_nv} sorties à venir au lieu de {n_av} ; lecture du {garde_du} conservée")
                         s["_garde_du"] = garde_du
+                except (ValueError, KeyError):
+                    pass
+            # (11 déc. 2026) sources « cumuler » (cinémas lus par l'IA) : chaque lecture remplaçait la précédente, et
+            # une séance à venir que l'IA ne relevait pas la 2e fois disparaissait (Cinémathèque, 3 déc. : 7 séances des
+            # 4-5 déc. perdues). Les séances à venir de la lecture précédente restent, sauf si le même film est relu
+            # le même jour (changement d'heure : la nouvelle lecture l'emporte).
+            if s.get("cumuler") and fichier_cache.exists() and etape != "assemblage" and (e or sr):
+                try:
+                    c = json.loads(fichier_cache.read_text(encoding="utf-8"))
+                    if c.get("date", "") >= (aujourd - timedelta(days=21)).isoformat():
+                        e, n_gardees = cumuler(e, c.get("evenements", []), aujourd.isoformat())
+                        if n_gardees:
+                            connecteurs.DIAG.append(f"cumul : {n_gardees} séances à venir de la lecture du {c['date']} gardées")
+                            print(f"  cumul : {n_gardees} séances de la lecture du {c['date']} gardées")
                 except (ValueError, KeyError):
                     pass
             # (10 déc. 2026) l'IA donne parfois la même adresse à plusieurs sorties différentes (ma.to : Lopez,
@@ -947,7 +977,10 @@ def main() -> int:
     _a_lire_v = [e["url"] for e in a_lire if (e["lieu"] == "Lieu à confirmer" or not e["heure"])
                  and e["url"] not in mac and "montreal.ca/evenements/" in e["url"]]
     _a_lire_v += [x["url"] for x in series
-                  if (not (x.get("lieu") or "").strip() or plat(x.get("lieu") or "") == "lieu a confirmer")
+                  # (11 déc. 2026) aussi les salles données seulement par leurs coordonnées (« @45.5,-73.6 ») : ces
+                  # expositions n'étaient jamais envoyées au Pi et ~40 étaient mises de côté chaque jour (salle inconnue)
+                  if (not (x.get("lieu") or "").strip() or plat(x.get("lieu") or "") == "lieu a confirmer"
+                      or (x.get("lieu") or "").strip().startswith("@"))
                   and "montreal.ca/evenements/" in (x.get("url") or "") and x["url"] not in mac]
     (SORTIE.parent / "ville_a_lire.json").write_text(json.dumps(list(dict.fromkeys(_a_lire_v)), ensure_ascii=False),
                                                      encoding="utf-8")
@@ -1407,6 +1440,10 @@ def main() -> int:
             if lieu is None:
                 rejeter("série : hors de l'île", s, s.get("url", ""))
                 continue
+        # (11 déc. 2026) Place des Arts : « Salle d'exposition » (ex. Devenir mousse, oct. à fév.) n'est pas une salle
+        # connue ; l'exposition était mise de côté. C'est l'Espace culturel de la Place des Arts.
+        if (not lieu or lieu == "Lieu à confirmer") and "placedesarts.com" in (s.get("url") or "") and re.search(r"(?i)exposition", s.get("lieu") or ""):
+            lieu = "Place des Arts"
         # (24 nov. 2026, demande de l'équipe) trop peu d'information pour être publié : pas de salle, ou titre vide
         # (« festival triste 2026 @ festival triste 2026 ») : mis de côté jusqu'à ce qu'une source le complète
         if not lieu or lieu == "Lieu à confirmer" or re.fullmatch(r"(?i)\s*(.+?)\s*@\s*\1\s*", s["titre"]):

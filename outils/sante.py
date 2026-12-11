@@ -80,6 +80,16 @@ def garde_fous(rapport, etat, jour) -> dict:
         out["garde:caches"] = ("Une mémoire de la collecte a perdu beaucoup d'entrées",
                                "Mémoires réduites de plus de 30 % depuis la collecte précédente :\n" + "\n".join(f"- {p}" for p in perdus),
                                "Vérifier qui a écrit le fichier (git log) ; le rétablir depuis l'historique si c'est une erreur.")
+    # (11 déc. 2026) erreurs de PROGRAMME dans les lectures (pas un site en panne : un bogue chez nous). Le plantage du
+    # navigateur (« Sync API inside the asyncio loop ») a vidé 10 sources pendant des jours sans alerte.
+    BOGUE = re.compile(r"Sync API|Traceback|NameError|TypeError|KeyError|AttributeError|IndexError|UnboundLocal|ImportError")
+    touchees = [s.get("source", "?") for s in rapport.get("sources") or []
+                if any(BOGUE.search(str(d)) for d in (s.get("diagnostic") or [])) or BOGUE.search(str(s.get("erreur") or ""))]
+    if touchees:
+        out["garde:bogue"] = ("Erreur de programme dans des lectures",
+                              f"{len(touchees)} source(s) en échec à cause d'un bogue du collecteur (pas du site) :\n"
+                              + "\n".join(f"- {t}" for t in touchees[:20]),
+                              "Lire le diagnostic de ces sources dans docs/rapport.json et corriger le code.")
     # (11 déc. 2026) pages lues par le Pi (sites qui refusent GitHub, ex. Cinémathèque) : copie absente ou de plus de
     # 2 jours = la source est figée sans erreur visible. Alerte tout de suite.
     try:
