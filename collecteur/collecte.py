@@ -970,7 +970,10 @@ def main() -> int:
     _a_lire_v = [e["url"] for e in a_lire if (e["lieu"] == "Lieu à confirmer" or not e["heure"])
                  and e["url"] not in mac and "montreal.ca/evenements/" in e["url"]]
     _a_lire_v += [x["url"] for x in series
-                  if (not (x.get("lieu") or "").strip() or plat(x.get("lieu") or "") == "lieu a confirmer")
+                  # (11 déc. 2026) aussi les salles données seulement par leurs coordonnées (« @45.5,-73.6 ») : ces
+                  # expositions n'étaient jamais envoyées au Pi et ~40 étaient mises de côté chaque jour (salle inconnue)
+                  if (not (x.get("lieu") or "").strip() or plat(x.get("lieu") or "") == "lieu a confirmer"
+                      or (x.get("lieu") or "").strip().startswith("@"))
                   and "montreal.ca/evenements/" in (x.get("url") or "") and x["url"] not in mac]
     (SORTIE.parent / "ville_a_lire.json").write_text(json.dumps(list(dict.fromkeys(_a_lire_v)), ensure_ascii=False),
                                                      encoding="utf-8")
@@ -1430,6 +1433,10 @@ def main() -> int:
             if lieu is None:
                 rejeter("série : hors de l'île", s, s.get("url", ""))
                 continue
+        # (11 déc. 2026) Place des Arts : « Salle d'exposition » (ex. Devenir mousse, oct. à fév.) n'est pas une salle
+        # connue ; l'exposition était mise de côté. C'est l'Espace culturel de la Place des Arts.
+        if (not lieu or lieu == "Lieu à confirmer") and "placedesarts.com" in (s.get("url") or "") and re.search(r"(?i)exposition", s.get("lieu") or ""):
+            lieu = "Place des Arts"
         # (24 nov. 2026, demande de l'équipe) trop peu d'information pour être publié : pas de salle, ou titre vide
         # (« festival triste 2026 @ festival triste 2026 ») : mis de côté jusqu'à ce qu'une source le complète
         if not lieu or lieu == "Lieu à confirmer" or re.fullmatch(r"(?i)\s*(.+?)\s*@\s*\1\s*", s["titre"]):
