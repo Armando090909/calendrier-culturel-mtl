@@ -22,7 +22,7 @@ import json
 import re
 import subprocess
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -80,6 +80,25 @@ def garde_fous(rapport, etat, jour) -> dict:
         out["garde:caches"] = ("Une mémoire de la collecte a perdu beaucoup d'entrées",
                                "Mémoires réduites de plus de 30 % depuis la collecte précédente :\n" + "\n".join(f"- {p}" for p in perdus),
                                "Vérifier qui a écrit le fichier (git log) ; le rétablir depuis l'historique si c'est une erreur.")
+    # (11 déc. 2026) pages lues par le Pi (sites qui refusent GitHub, ex. Cinémathèque) : copie absente ou de plus de
+    # 2 jours = la source est figée sans erreur visible. Alerte tout de suite.
+    try:
+        import yaml
+        racine = Path(__file__).resolve().parent.parent
+        srcs = yaml.safe_load((racine / "collecteur" / "sources.yaml").read_text(encoding="utf-8"))["sources"]
+        f_mac = racine / "collecteur" / "cache" / "pages_mac.json"
+        mac = json.loads(f_mac.read_text(encoding="utf-8")) if f_mac.exists() else {}
+        limite = (date.fromisoformat(jour) - timedelta(days=2)).isoformat()
+        vieilles = [f"{s['nom']} : {(mac.get(s['url']) or {}).get('le', 'jamais lue')}" for s in srcs
+                    if s.get("par_le_pi") and "{" not in s.get("url", "") and (mac.get(s["url"]) or {}).get("le", "") < limite]
+        if vieilles:
+            out["garde:pi"] = ("Pages lues par le Pi : copie absente ou périmée",
+                               "Ces sources dépendent du Pi (leur site refuse GitHub) et n'ont pas de copie de moins de "
+                               "2 jours :\n" + "\n".join(f"- {v}" for v in vieilles),
+                               "Vérifier que docs/pages_a_lire.json les contient et que le Pi tourne (commit « Pages de "
+                               "salles lues depuis Montréal » chaque nuit) ; lire son journal des pages refusées.")
+    except Exception as exc:
+        print(f"garde:pi : vérification impossible ({exc})")
     etat["etapes"] = et or hier
     etat["caches"] = maintenant
     return out

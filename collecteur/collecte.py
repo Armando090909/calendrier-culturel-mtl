@@ -525,6 +525,11 @@ def archiver_publication_precedente(sortie: Path, aujourd) -> int | None:
         return None
 
 
+def pages_du_pi(sources: list) -> set:
+    """Pages que le Pi doit lire chaque nuit : toutes celles des sources « par_le_pi » (testé : test_pi.py)."""
+    return {s["url"] for s in sources if s.get("par_le_pi") and "{" not in s.get("url", "")}
+
+
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     reglages = conf.get("reglages", {})
@@ -606,9 +611,7 @@ def main() -> int:
     # (11 déc. 2026) les pages « par_le_pi » sont sur la liste du Pi à CHAQUE collecte, pas seulement les jours où
     # leur source est lue : sinon une collecte de relecture écrasait la liste et la Cinémathèque n'était plus lue
     # (1 film au calendrier, copie du Pi périmée)
-    for s_pi in sources:
-        if s_pi.get("par_le_pi") and "{" not in s_pi.get("url", ""):
-            connecteurs.BLOQUEES.add(s_pi["url"])
+    connecteurs.BLOQUEES.update(pages_du_pi(sources))
     if os.environ.get("ESSAI_SOURCES"):  # collecte d'essai : quelques sources seulement (expression sur le nom)
         sources = [s for s in sources if re.search(os.environ["ESSAI_SOURCES"], s["nom"])]
     for i_src, s in enumerate(sources):
