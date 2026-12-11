@@ -82,8 +82,19 @@ def _autre_ville(demande: str, final: str) -> bool:
     return any(v in a for v in ("montreal", "mtl")) and b and not any(v in b for v in ("montreal", "mtl"))
 
 
+# (11 déc. 2026, consigne d'Alexandre) sites jamais lus, par aucun chemin (sources, festivals, fiches, navigateur, Pi)
+HOTES_INTERDITS = ("ra.co", "zeffy.com", "facebook.com", "instagram.com")
+
+
+def interdit(url: str) -> bool:
+    h = urlparse(url or "").netloc.lower().split(":")[0]
+    return any(h == d or h.endswith("." + d) for d in HOTES_INTERDITS)
+
+
 def telecharger(url: str, accept: str = "*/*") -> requests.Response:
     import os
+    if interdit(url):
+        raise PermissionError(f"site exclu par consigne : jamais lu ({url})")
     if not robots_permet(url):
         cle = urlparse(url).netloc + urlparse(url).path[:40]
         ROBOTS_REFUS[cle] = ROBOTS_REFUS.get(cle, 0) + 1
@@ -556,6 +567,8 @@ def _arreter_travailleur() -> None:
 
 def page_rendue(url: str, attente_ms: int = 2500) -> str:
     """HTML d'une page après exécution de son JavaScript (voir _page_rendue_locale), avec une limite de temps sûre."""
+    if interdit(url):
+        raise PermissionError(f"site exclu par consigne : jamais lu ({url})")
     import multiprocessing
     if "p" not in _TRAVAILLEUR or not _TRAVAILLEUR["p"].is_alive():
         _arreter_travailleur()

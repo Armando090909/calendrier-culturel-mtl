@@ -159,7 +159,6 @@ sources:
   - {nom: "La Cabine Comédie Club", cle: salles, type: page_ia, url: "https://lacabinecomedie.ca/", lieu: "La Cabine Comédie Club", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "Montreal Comedy Club", cle: salles, type: page_ia, url: "https://mtlcomedyclub.com/", lieu: "Montreal Comedy Club", discipline: humour, jours_semaine: [0, 3]}
   - {nom: "La Cenne", cle: salles, type: page_ia, url: "https://www.lacenne.com/programmation", lieu: "La Cenne", discipline: musique, jours_semaine: [1, 4], navigateur: true}
-  - {nom: "Le Système (RA)", cle: salles, type: page_ia, url: "https://ra.co/clubs/201918", lieu: "Le Système", discipline: fete, jours_semaine: [1, 4], navigateur: true}
   - {nom: "Bain Mathieu", cle: salles, type: page_ia, url: "https://bainmathieu.ca/programmation/", lieu: "Bain Mathieu", discipline: autre, jours_semaine: [2], navigateur: true}
   - {nom: "Le Château (Ciné-Théâtre)", cle: salles, type: page_ia, url: "https://lechateaumontreal.com/evenements", lieu: "Ciné-Théâtre Le Château", discipline: musique, jours_semaine: [1, 4], navigateur: true}
   - {nom: "Théâtre Bouches Décousues", cle: salles, type: page_ia, url: "https://theatrebouchesdecousues.com/calendrier", discipline: jeune, jours_semaine: [2], navigateur: true}
@@ -303,7 +302,6 @@ sources:
   - {nom: "Casa del Popolo – P'tit Ours", cle: salles, type: page_ia, url: "https://casadelpopolo.com/fr/events/ptit-ours", lieu: "P'tit Ours", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Casa del Popolo – La Sotterenea", cle: salles, type: page_ia, url: "https://casadelpopolo.com/fr/events/la-sotterenea", lieu: "La Sotterenea", discipline: musique, jours_semaine: [0, 2, 4]}
   # ---------- Électro, raves, nuits ----------
-  - {nom: "Resident Advisor – Montréal (électro, raves)", cle: salles, type: page_ia, url: "https://ra.co/events/ca/montreal", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "Bar Datcha", cle: salles, type: page_ia, url: "https://bardatcha.ca/", lieu: "Bar Datcha", discipline: musique, jours_semaine: [0, 2, 4]}
   - {nom: "SAT – Société des arts technologiques", cle: salles, type: page_ia, url: "https://sat.qc.ca/fr/programmation/", lieu: "Société des arts technologiques (SAT)", jours_semaine: [0, 3], navigateur: true}  # 10 déc. 2026 : l'accueil ne liste pas les spectacles (3 sorties lues)
   # ---------- Humour amateur, cabaret, drag ----------

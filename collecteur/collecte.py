@@ -526,7 +526,7 @@ def archiver_publication_precedente(sortie: Path, aujourd) -> int | None:
 
 
 PAGES_PI: set = set()  # rempli dans main : pages des sources « par_le_pi », toujours en tête de liste
-HOTES_INTERDITS = ("ra.co", "zeffy.com", "facebook.com", "instagram.com")  # jamais lus, même par le Pi (consigne)
+HOTES_INTERDITS = connecteurs.HOTES_INTERDITS  # jamais lus, même par le Pi (consigne)
 
 
 def liste_pi(bloquees, prioritaires) -> list:
@@ -650,6 +650,13 @@ def main() -> int:
                 deja_lue = json.loads(fichier_cache.read_text(encoding="utf-8")).get("date") == aujourd.isoformat()
             except ValueError:
                 pass
+        # (11 déc. 2026) l'assemblage ne lit jamais une source : sans lecture en cache, elle est passée. Avant, elle était
+        # lue ici, le navigateur plantait (« Playwright Sync API inside the asyncio loop ») et ce plantage écrasait la
+        # lecture (Bain Mathieu, Qu'en dit Raton?, La Mèche courte, Café Campus, Théâtre St-James… à 0)
+        if etape == "assemblage" and not fichier_cache.exists():
+            rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": None, "note": "pas encore lue"})
+            print("  pas de lecture en cache : passée (l'assemblage ne lit pas les sources)")
+            continue
         if (etape == "assemblage" or deja_lue or jours and aujourd.weekday() not in jours and not force_s) and fichier_cache.exists():
             c = json.loads(fichier_cache.read_text(encoding="utf-8"))
             if c.get("date", "") < (aujourd - timedelta(days=14)).isoformat():  # lecture trop vieille : écartée
