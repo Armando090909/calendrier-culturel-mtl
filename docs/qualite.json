@@ -2,10 +2,9 @@
  "date": "2026-12-11",
  "regles": {
   "titre mal encodé": 19,
-  "heure improbable": 2,
-  "date absente de la page officielle": 80,
-  "page de la sortie disparue": 23,
-  "heures différentes selon les sources": 72
+  "date absente de la page officielle": 72,
+  "page de la sortie disparue": 19,
+  "heures différentes selon les sources": 73
  },
  "journal": [
   {
@@ -180,29 +179,11 @@
    "url": "https://montreal.ca/evenements/scene-trippers-dream-clippers-what-do-you-feel-what-do-you-make-real-nicole-crozier-114873"
   },
   {
-   "regle": "heure improbable",
-   "action": "heure 05:00 retirée",
-   "titre": "Christopher Willes - Collaborer à travers les partitions",
-   "date": "2027-01-06",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/christopher-willes-collaborer-a-travers-les-partitions-26-27-fr/"
-  },
-  {
-   "regle": "heure improbable",
-   "action": "heure 05:00 retirée",
-   "titre": "Linda Rabin - É(mouvance) au cœur des couleurs",
-   "date": "2027-01-11",
-   "lieu": "Studio 303",
-   "source": "salles",
-   "url": "https://www.studio303.ca/programmation/linda-rabin-continuum-et-soin-de-soi-la-guerison-de-linterieur-26-27-fr/"
-  },
-  {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Daniel Chong – Masterclass, violon",
+   "titre": "Masterclass | Daniel Chong, violin",
    "date": "2026-12-11",
-   "lieu": "Schulich School of Music",
+   "lieu": "Lieu à confirmer",
    "source": "salles",
    "url": "https://www.mcgill.ca/channels/channels/event/masterclass-daniel-chong-violin-375959"
   },
@@ -243,15 +224,6 @@
    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Yegor Dyachkov – Masterclass, violoncelle",
-   "date": "2026-12-11",
-   "lieu": "Schulich School of Music",
-   "source": "salles",
-   "url": "https://www.mcgill.ca/channels/channels/event/masterclass-yegor-dyachkov-cello-375960"
-  },
-  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "Vieille corneille — séance",
@@ -259,15 +231,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/vieille-corneille-2026-12-11-1630"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Theresa Rudolph – Masterclass, alto",
-   "date": "2026-12-11",
-   "lieu": "Schulich School of Music",
-   "source": "salles",
-   "url": "https://www.mcgill.ca/channels/channels/event/masterclass-theresa-rudolph-viola-375962"
   },
   {
    "regle": "page de la sortie disparue",
@@ -344,7 +307,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Croc Jazz & Chœur Muzi – Noël jazz et musique du monde",
+   "titre": "Croc Jazz & Chœur Muzi",
    "date": "2026-12-12",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -371,7 +334,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Duo Trad père et fils",
+   "titre": "Super Plage – Électro et nu-disco",
    "date": "2026-12-12",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -380,43 +343,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Duo Trad père et fils",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Super Plage",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Papagroove – Y'annonce beau!",
+   "titre": "Papagroove – Afro Funk",
    "date": "2026-12-12",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -434,7 +361,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Murmurosi",
+   "titre": "Murmurosi – Musique traditionnelle ukrainienne",
    "date": "2026-12-13",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -443,7 +370,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Irish Tree",
+   "titre": "Irish Tree – Trio celtique, chants irlandais",
    "date": "2026-12-13",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -461,7 +388,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Banitsa",
+   "titre": "Banitsa – Musique du monde",
    "date": "2026-12-13",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -488,7 +415,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Caravane – Tournée d'adieu",
+   "titre": "CARAVANE – Tournée d'adieu",
    "date": "2026-12-11",
    "lieu": "Foufounes Électriques",
    "source": "salles",
@@ -497,7 +424,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "EMO CHRISTMAS: SUCKERPUNCH! + NAKEDBURN + SLACKIN' IDLE",
+   "titre": "EMO CHRISTMAS : SUCKERPUNCH! + NAKEDBURN + SLACKIN' IDLE",
    "date": "2026-12-12",
    "lieu": "Cabaret Fouf",
    "source": "salles",
@@ -542,7 +469,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "De Michel Tremblay, mise en scène de René Richard Cyr (représentation supplémentaire)",
+   "titre": "De Michel Tremblay, mise en scène de René Richard Cyr",
    "date": "2026-12-13",
    "lieu": "Théâtre du Nouveau Monde",
    "source": "sorstu",
@@ -639,85 +566,22 @@
    "url": "https://piranhabar.ca/"
   },
   {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "L'Orange Noël avec Peer Pressure, Cross Check, Fake Friends, Midlife",
-   "date": "2026-12-11",
-   "lieu": "Petit Campus",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "PONTEIX",
-   "date": "2026-12-12",
-   "lieu": "Le Verre Bouteille",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Trio Java – Noël",
-   "date": "2026-12-13",
-   "lieu": "Basilique Notre-Dame",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Studio de musique ancienne de Montréal – Les noëls du Roi-Soleil",
-   "date": "2026-12-13",
-   "lieu": "Musée des beaux-arts de Montréal",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Trio Java – Noël",
-   "date": "2026-12-13",
-   "lieu": "Basilique Notre-Dame",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Belle Grand Fille – Noël nouvelet, avec Jeanne Côté, Sandra Contour et Sainte Béatrix",
-   "date": "2026-12-13",
-   "lieu": "La Chapelle Saint-Louis",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Joe Bocan",
-   "date": "2026-12-13",
-   "lieu": "Chez Bozo",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Nathan Fielder et Lance Oppenheim – You Can See Everything",
-   "date": "2026-12-11",
-   "lieu": "Cinéma Moderne",
-   "source": "salles",
-   "url": "https://www.cinemamoderne.com/horaire/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Noël dans le parc",
+   "titre": "L'EMPIRE MUSICAL",
    "date": "2026-12-11",
    "lieu": "Cabaret du Casino de Montréal",
    "source": "sorstu",
-   "url": "https://casinos.lotoquebec.com/"
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "L'EMPIRE MUSICAL",
+   "date": "2026-12-12",
+   "lieu": "Cabaret du Casino de Montréal",
+   "source": "sorstu",
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
   },
   {
    "regle": "date absente de la page officielle",
@@ -754,24 +618,6 @@
    "lieu": "NWHR",
    "source": "salles",
    "url": "https://fr.ra.co/events/2599954"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "World Famous Fridays",
-   "date": "2026-12-11",
-   "lieu": "Quai des Brumes",
-   "source": "sorstu",
-   "url": "https://quaidesbrumes.ca/2019/11/21/hello-world/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Leftfield Encounters 002",
-   "date": "2026-12-11",
-   "lieu": "Rocket Science Room",
-   "source": "salles",
-   "url": "https://fr.ra.co/events/2596259"
   },
   {
    "regle": "date absente de la page officielle",
@@ -927,6 +773,33 @@
    "url": "https://www.facebook.com/events/1196525216267482"
   },
   {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "PONTEIX",
+   "date": "2026-12-12",
+   "lieu": "Le Verre Bouteille",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Noël nouvelet, avec Jeanne Côté, Sandra Contour et Sainte Béatrix",
+   "date": "2026-12-13",
+   "lieu": "La Chapelle Saint-Louis",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Joe Bocan",
+   "date": "2026-12-13",
+   "lieu": "Chez Bozo",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
+  },
+  {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
    "titre": "Saturday After Dusk Comedy",
@@ -961,15 +834,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-12-2030"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "L'EMPIRE MUSICAL",
-   "date": "2026-12-12",
-   "lieu": "Cabaret du Casino de Montréal",
-   "source": "sorstu",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/l-empire-musical"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1019,15 +883,6 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "NWHR INVITES: Markus Suckut (DE), Dylan Cherry, Manolow",
-   "date": "2026-12-12",
-   "lieu": "NWHR",
-   "source": "salles",
-   "url": "https://fr.ra.co/events/2548964"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "Saturday Late Night Comedy (Edgy)",
    "date": "2026-12-12",
    "lieu": "Estrella",
@@ -1051,6 +906,15 @@
    "lieu": "Salon Daomé",
    "source": "salles",
    "url": "https://fr.ra.co/events/2584043"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Leftfield Encounters 002",
+   "date": "2026-12-12",
+   "lieu": "Rocket Science Room",
+   "source": "salles",
+   "url": "https://fr.ra.co/events/2596259"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1109,11 +973,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "De cape et d'épée (représentation en anglais)",
+   "titre": "Décembre",
    "date": "2026-12-13",
-   "lieu": "Théâtre Centaur",
+   "lieu": "Salle Pierre-Mercure",
    "source": "sorstu",
-   "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/"
+   "url": "https://sorstu.ca/artiste/decembre/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -1123,6 +987,15 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/f-for-fake-2026-12-13-1515"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "De cape et d'épée (représentation en anglais)",
+   "date": "2026-12-13",
+   "lieu": "Théâtre Centaur",
+   "source": "sorstu",
+   "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1162,15 +1035,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "17:00 gardée (sorstu.ca), 16:30 écartée (songkick.com)",
-   "titre": "Belle Grand Fille – Noël nouvelet, avec Jeanne Côté, Sandra Contour et Sainte Béatrix",
-   "date": "2026-12-13",
-   "lieu": "La Chapelle Saint-Louis",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (sorstu.ca), 19:00 écartée (songkick.com)",
    "titre": "Some Became Hollow Tubes",
    "date": "2026-12-13",
@@ -1198,6 +1062,15 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (rideauvert.qc.ca), 20:00 écartée (sorstu.ca)",
+   "titre": "2026 revue et corrigée",
+   "date": "2026-12-11",
+   "lieu": "Théâtre du Rideau Vert",
+   "source": "theatre",
+   "url": "https://rideauvert.qc.ca/piece/2026-revue-et-corrigee/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (rideauvert.qc.ca), 18:30 écartée (sorstu.ca)",
    "titre": "2026 revue et corrigée",
    "date": "2026-12-12",
@@ -1219,15 +1092,6 @@
    "action": "16:00 gardée (quatsous.com), 16:30 écartée (sorstu.ca)",
    "titre": "Tout ça",
    "date": "2026-12-12",
-   "lieu": "Théâtre de Quat'Sous",
-   "source": "theatre",
-   "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (quatsous.com), 20:00 écartée (sorstu.ca)",
-   "titre": "Tout ça",
-   "date": "2026-12-16",
    "lieu": "Théâtre de Quat'Sous",
    "source": "theatre",
    "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca"
@@ -1279,12 +1143,30 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "18:00 gardée (cabaretdecuriosites.com), 19:00 écartée (cabaretdecuriosites.com)",
+   "action": "18:00 gardée (cabaretdecuriosites.com), 20:00 écartée (lepointdevente.com)",
+   "titre": "YG MEO x ANKA",
+   "date": "2026-12-11",
+   "lieu": "Cabaret de Curiosités",
+   "source": "salles",
+   "url": "https://cabaretdecuriosites.com/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "18:00 gardée (cabaretdecuriosites.com), 19:00 écartée (eventbrite.com)",
    "titre": "The Diamond Showdown: A Variety Show",
    "date": "2026-12-16",
    "lieu": "Cabaret de Curiosités",
    "source": "salles",
    "url": "https://cabaretdecuriosites.com/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (foufouneselectriques.com), 19:30 écartée (sorstu.ca)",
+   "titre": "CARAVANE – Tournée d'adieu",
+   "date": "2026-12-11",
+   "lieu": "Foufounes Électriques",
+   "source": "salles",
+   "url": "https://foufouneselectriques.com/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1307,11 +1189,20 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "14:00 gardée (robindesbois.ca), 15:00 écartée (robindesbois.ca)",
-   "titre": "Olivier Dumoulin – Atelier de dessin (1re séance)",
+   "titre": "Olivier Dumoulin – Atelier de dessin",
    "date": "2026-12-29",
    "lieu": "Robin des Bois",
    "source": "salles",
-   "url": "https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content"
+   "url": "https://robindesbois.ca/programmation_events/%f0%9f%8e%84-temps-des-fetes-au-robin-cours-de-dessin-%f0%9f%8e%84-29-dec/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (quaidesbrumes.ca), 22:00 écartée (sorstu.ca)",
+   "titre": "Salsalazar",
+   "date": "2026-12-11",
+   "lieu": "Quai des Brumes",
+   "source": "salles",
+   "url": "https://quaidesbrumes.ca/evenements/salsalazar-8/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1370,7 +1261,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (casadelpopolo.com), 22:00 écartée (sorstu.ca)",
-   "titre": "Francbâtards",
+   "titre": "Francbâtards @ Montréal Casa Del Popolo",
    "date": "2026-12-12",
    "lieu": "Casa del Popolo",
    "source": "salles",
@@ -1393,6 +1284,15 @@
    "lieu": "Quai des Brumes",
    "source": "salles",
    "url": "https://quaidesbrumes.ca/evenements/kallisto-4/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (lepointdevente.com), 20:30 écartée (sorstu.ca)",
+   "titre": "Sudden Waves : L'Orange Noël",
+   "date": "2026-12-11",
+   "lieu": "Petit Campus",
+   "source": "salles",
+   "url": "https://lepointdevente.com/tickets/cafecampusshows"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1460,7 +1360,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
-   "titre": "Tonton Idriss Wassolo – Acoustic",
+   "titre": "Tonton Idriss Wassolo Acoustic",
    "date": "2026-12-17",
    "lieu": "Club Balattou",
    "source": "salles",
@@ -1532,7 +1432,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (balattou.com), 20:30 écartée (lepointdevente.com)",
-   "titre": "Bal de réveillon à la Tropicale",
+   "titre": "Bal de Réveillon à la Tropicale",
    "date": "2026-12-31",
    "lieu": "Club Balattou",
    "source": "salles",
@@ -1639,17 +1539,8 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "18:30 gardée (calendrier.umontreal.ca), 19:30 écartée (panm360.com)",
-   "titre": "Ultrasons",
-   "date": "2026-12-16",
-   "lieu": "Salle Claude-Champagne",
-   "source": "salles",
-   "url": "https://calendrier.umontreal.ca/activite/ultrasons-6"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (panm360.com)",
-   "titre": "Tonton Idriss Wassolo – Acoustic",
+   "titre": "Tonton Idriss Wassolo Acoustic",
    "date": "2026-12-17",
    "lieu": "Club Balattou",
    "source": "salles",
@@ -1694,7 +1585,7 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "11:00 gardée (noeldansleparc.com), 12:00 écartée (sorstu.ca)",
-   "titre": "Croc Jazz & Chœur Muzi – Noël jazz et musique du monde",
+   "titre": "Croc Jazz & Chœur Muzi",
    "date": "2026-12-12",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -1711,8 +1602,8 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "15:15 gardée (noeldansleparc.com), 15:30 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
+   "action": "19:30 gardée (noeldansleparc.com), 20:00 écartée (sorstu.ca)",
+   "titre": "Super Plage – Électro et nu-disco",
    "date": "2026-12-12",
    "lieu": "Parc La Fontaine",
    "source": "festival",
@@ -1720,18 +1611,9 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "16:45 gardée (noeldansleparc.com), 18:00 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:30 gardée (noeldansleparc.com), 21:00 écartée (sorstu.ca)",
-   "titre": "Banitsa",
-   "date": "2026-12-13",
+   "action": "20:15 gardée (noeldansleparc.com), 19:00 écartée (sorstu.ca)",
+   "titre": "Bon Débarras",
+   "date": "2026-12-18",
    "lieu": "Parc La Fontaine",
    "source": "festival",
    "url": "https://noeldansleparc.com"
@@ -1774,11 +1656,11 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 200,
-  "date absente de la page": 80,
-  "lien mort remplacé": 23,
-  "page illisible": 14,
-  "non relues (limite)": 68
+  "date confirmée": 195,
+  "date absente de la page": 72,
+  "non relues (limite)": 78,
+  "lien mort remplacé": 19,
+  "page illisible": 13
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1819,16 +1701,16 @@
    "taux": 37.9
   },
   {
+   "source": "quaidesbrumes.ca",
+   "erreurs": 44,
+   "sorties": 184,
+   "taux": 23.9
+  },
+  {
    "source": "fbdm-mcaf.ca",
    "erreurs": 31,
    "sorties": 131,
    "taux": 23.7
-  },
-  {
-   "source": "quaidesbrumes.ca",
-   "erreurs": 43,
-   "sorties": 185,
-   "taux": 23.2
   },
   {
    "source": "legesu.com",
@@ -1875,7 +1757,7 @@
   {
    "source": "espacestdenis.com",
    "erreurs": 54,
-   "sorties": 476,
+   "sorties": 477,
    "taux": 11.3
   },
   {
@@ -1898,15 +1780,15 @@
   },
   {
    "source": "sorstu.ca",
-   "erreurs": 190,
-   "sorties": 1892,
-   "taux": 10.0
+   "erreurs": 185,
+   "sorties": 1887,
+   "taux": 9.8
   },
   {
    "source": "foufouneselectriques.com",
-   "erreurs": 13,
+   "erreurs": 14,
    "sorties": 151,
-   "taux": 8.6
+   "taux": 9.3
   },
   {
    "source": "casadelpopolo.com",
@@ -1916,7 +1798,7 @@
   },
   {
    "source": "lepointdevente.com",
-   "erreurs": 196,
+   "erreurs": 197,
    "sorties": 2897,
    "taux": 6.8
   },
@@ -1929,14 +1811,14 @@
   {
    "source": "panm360.com",
    "erreurs": 30,
-   "sorties": 462,
+   "sorties": 463,
    "taux": 6.5
   },
   {
    "source": "noeldansleparc.com",
-   "erreurs": 101,
+   "erreurs": 100,
    "sorties": 1641,
-   "taux": 6.2
+   "taux": 6.1
   },
   {
    "source": "casinos.lotoquebec.com",
@@ -1946,7 +1828,7 @@
   }
  ],
  "recoupees": {
-  "total": 2351,
-  "deux_sources_ou_plus": 281
+  "total": 2329,
+  "deux_sources_ou_plus": 271
  }
 }
