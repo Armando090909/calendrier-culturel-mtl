@@ -121,7 +121,14 @@ def main():
     fait = os.path.join(DOSSIER, "dernier_jour.txt")
     aujourd = date.today().isoformat()
     if not ESSAI and os.path.exists(fait) and open(fait).read().strip() == aujourd:
-        return  # déjà fait aujourd'hui
+        # déjà fait aujourd'hui ; mais une page ajoutée à la liste dans la journée est lue à l'heure suivante
+        # (11 déc. 2026 : la Cinémathèque, ajoutée en matinée, aurait sinon attendu jusqu'à la nuit suivante)
+        try:
+            jeton = open(os.path.join(DOSSIER, "jeton"), encoding="utf-8").read().strip()
+            pages_bloquees(jeton, aujourd, rattrapage=True)
+        except Exception as exc:
+            journal(f"Rattrapage des pages : erreur ({exc}).")
+        return
     jeton = ""
     if not ESSAI:
         try:
@@ -200,15 +207,32 @@ def envoyer(jeton, chemin, res, jours_gardes, message):
     return False
 
 
-def pages_bloquees(jeton, aujourd):
+def pages_bloquees(jeton, aujourd, rattrapage=False):
     """Pages de programmation de salles qui refusent les serveurs de GitHub : lues d'ici, allégées (sans scripts ni
-    styles), compressées et envoyées. Le robots.txt de chaque site est respecté."""
+    styles), compressées et envoyées. Le robots.txt de chaque site est respecté. « rattrapage » : seulement les pages
+    pas encore essayées aujourd'hui (ajoutées à la liste dans la journée) ; chaque page est essayée une fois par jour."""
     import gzip
     code, txt = curl("https://ccmtl.ca/pages_a_lire.json")
     if code != 200:
         return True
+    f_faites = os.path.join(DOSSIER, "pages_du_jour.json")
+    try:
+        faites = json.load(open(f_faites, encoding="utf-8"))
+        deja = set(faites["urls"]) if faites.get("jour") == aujourd else set()
+    except (OSError, ValueError, KeyError):
+        deja = set()
+    liste = json.loads(txt)[:150]
+    if rattrapage:
+        liste = [u for u in liste if u not in deja]
+        if not liste:
+            return True
+        journal(f"Rattrapage : {len(liste)} page(s) ajoutée(s) à la liste aujourd'hui.")
+    try:
+        json.dump({"jour": aujourd, "urls": sorted(deja | set(liste))}, open(f_faites, "w", encoding="utf-8"))
+    except OSError:
+        pass
     robots, res, refus = {}, {}, []
-    for url in json.loads(txt)[:150]:
+    for url in liste:
         hote = "/".join(url.split("/")[:3])
         if hote not in robots:
             rp = RobotFileParser()
