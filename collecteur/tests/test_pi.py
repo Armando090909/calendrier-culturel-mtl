@@ -23,6 +23,12 @@ class TestPi(unittest.TestCase):
         src = (ICI / "collecte.py").read_text(encoding="utf-8")
         self.assertIn("connecteurs.BLOQUEES.update(pages_du_pi(sources))", src)
 
+    def test_liste_sans_interdits_et_pi_en_tete(self):
+        import collecte
+        l = collecte.liste_pi({"https://ra.co/clubs/1", "https://www.zeffy.com/x", "https://a.ca/", "https://m.facebook.com/p"},
+                              {"https://z.ca/cine"})
+        self.assertEqual(l, ["https://z.ca/cine", "https://a.ca/"])
+
 
 if __name__ == "__main__":
     unittest.main()
