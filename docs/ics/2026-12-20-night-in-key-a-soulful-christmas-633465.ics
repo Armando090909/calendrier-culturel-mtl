@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-night-in-key-a-soulful-christmas-633465@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261220T193000
+DTEND;TZID=America/Toronto:20261220T213000
+SUMMARY:Night in Key – A Soulful Christmas
+LOCATION:Ausgang Plaza\, Montréal
+URL:https://www.ausgangplaza.com/evenements/night-in-key-a-soulful-christma
+ s
+DESCRIPTION:Édition des Fêtes d'une soirée soul et R&B réunissant music
+ iens et artistes de couleur\, avec performances live et set DJ.\nDétails 
+ : https://dice.fm/event/w8w3ar-night-in-key-a-soulful-christmas-20th-dec-a
+ usgang-plaza-montreal-tickets?lng=en-US\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

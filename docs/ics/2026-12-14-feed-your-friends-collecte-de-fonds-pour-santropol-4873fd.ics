@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-14-feed-your-friends-collecte-de-fonds-pour-santropol-4873fd@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261214T193000
+DTEND;TZID=America/Toronto:20261214T213000
+SUMMARY:Feed Your Friends : collecte de fonds pour Santropol Roulant
+LOCATION:Casa del Popolo\, Montréal
+URL:https://casadelpopolo.com/fr/events/2026-12-15-feed-your-friends-fundra
+ iser-for-santropol-roulant
+DESCRIPTION:Soirée-bénéfice au profit de l'organisme Santropol Roulant.\
+ nPrix : 12\,00 $\nDétails : https://www.venuepilot.co/fr/events/208087/or
+ ders/new\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

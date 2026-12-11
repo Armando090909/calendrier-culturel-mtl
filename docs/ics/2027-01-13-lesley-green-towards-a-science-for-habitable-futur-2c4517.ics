@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-13-lesley-green-towards-a-science-for-habitable-futur-2c4517@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270113T140000
+DTEND;TZID=America/Toronto:20270113T160000
+SUMMARY:Lesley Green – Towards a Science for Habitable Futures: Innovatio
+ ns and Gaps in Environment-Society Research
+LOCATION:Engineering\, Computer Science and Visual Arts Integrated Complex\
+ , Montréal
+URL:https://www.concordia.ca/cuevents/main/2027/01/13/towards-a-science-for
+ -habitable-futures-innovations-and-gaps-in-environment-society-research.ht
+ ml
+DESCRIPTION:Conférence de la série Speculative Life sur la recherche en e
+ nvironnement et société\, et sur une science de l'habitabilité fondée 
+ sur la justice environnementale en Afrique australe.\nDétails : https://w
+ ww.concordia.ca/cuevents/main/2027/01/13/towards-a-science-for-habitable-f
+ utures-innovations-and-gaps-in-environment-society-research.html\n(ccmtl.c
+ a)
+END:VEVENT
+END:VCALENDAR
