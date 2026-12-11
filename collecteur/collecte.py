@@ -547,6 +547,42 @@ def cumuler(nouveaux: list, anciens: list, auj: str) -> tuple:
     return nouveaux + gardees, len(gardees)
 
 
+REJET_LOT_DEC_2026 = "2027-10-01"  # (11 déc. 2026, Alexandre) lot mis de côté en déc. 2026 : écarté en octobre 2027
+
+
+def suivre_de_cote(etat: dict, nom: str, n: int, lue: bool, auj: date) -> str | None:
+    """Sources lues mais vides (11 déc. 2026, demande d'Alexandre) : après 3 lectures vides sur au moins 14 jours, la
+    source est mise de côté et relue toutes les 2 semaines ; un résultat la remet en lecture normale ; rien pendant un
+    an : écartée pour toujours. Une page illisible (panne, refus) ne compte pas : elle n'a pas été lue. Testé :
+    test_de_cote.py. Renvoie « de_cote », « revenue », « ecartee » ou None."""
+    a = auj.isoformat()
+    v = etat.get(nom)
+    if n > 0:
+        if v:
+            etat.pop(nom)
+            return "revenue" if v.get("de_cote") else None
+        return None
+    if not lue:
+        return None
+    v = etat.setdefault(nom, {"premier_vide": a, "vides": 0})
+    v["vides"] = v.get("vides", 0) + 1
+    v["derniere"] = a
+    if not v.get("de_cote"):
+        if v["vides"] >= 3 and (auj - date.fromisoformat(v["premier_vide"])).days >= 14:
+            v["de_cote"] = a
+            v["rejet_le"] = REJET_LOT_DEC_2026 if a <= "2026-12-31" else (auj + timedelta(days=365)).isoformat()
+            return "de_cote"
+    elif a >= v.get("rejet_le", "9999"):
+        v["ecartee"] = a
+        return "ecartee"
+    return None
+
+
+def de_cote_pas_due(v: dict | None, auj: date) -> bool:
+    """Source mise de côté et relue il y a moins de 14 jours : pas relue aujourd'hui."""
+    return bool(v and v.get("de_cote")) and (v.get("derniere") or "") > (auj - timedelta(days=14)).isoformat()
+
+
 def pages_du_pi(sources: list) -> set:
     """Pages que le Pi doit lire chaque nuit : toutes celles des sources « par_le_pi » (testé : test_pi.py)."""
     return {s["url"] for s in sources if s.get("par_le_pi") and "{" not in s.get("url", "")}
@@ -637,6 +673,12 @@ def main() -> int:
     connecteurs.BLOQUEES.update(pages_du_pi(sources))
     if os.environ.get("ESSAI_SOURCES"):  # collecte d'essai : quelques sources seulement (expression sur le nom)
         sources = [s for s in sources if re.search(os.environ["ESSAI_SOURCES"], s["nom"])]
+    f_cote = CACHE / "sources_de_cote.json"
+    try:
+        de_cote = json.loads(f_cote.read_text(encoding="utf-8")) if f_cote.exists() else {}
+    except ValueError:
+        de_cote = {}
+    changements_cote = []
     for i_src, s in enumerate(sources):
         print(f"→ {s['nom']} ({s['type']})")
         fichier_cache = CACHE / (re.sub(r"[^a-z0-9]+", "-", plat(s["nom"]))[:60] + ".json")
@@ -650,6 +692,13 @@ def main() -> int:
                 deja_lue = json.loads(fichier_cache.read_text(encoding="utf-8")).get("date") == aujourd.isoformat()
             except ValueError:
                 pass
+        etat_cote = de_cote.get(s["nom"])
+        if etat_cote and etat_cote.get("ecartee") and not force_s:
+            rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": None,
+                            "note": f"écartée le {etat_cote['ecartee']} : rien trouvé pendant un an"})
+            print(f"  écartée le {etat_cote['ecartee']} (rien pendant un an) : plus lue")
+            continue
+        pas_due = de_cote_pas_due(etat_cote, aujourd) and not force_s
         # (11 déc. 2026) l'assemblage ne lit jamais une source : sans lecture en cache, elle est passée. Avant, elle était
         # lue ici, le navigateur plantait (« Playwright Sync API inside the asyncio loop ») et ce plantage écrasait la
         # lecture (Bain Mathieu, Qu'en dit Raton?, La Mèche courte, Café Campus, Théâtre St-James… à 0)
@@ -657,7 +706,8 @@ def main() -> int:
             rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": None, "note": "pas encore lue"})
             print("  pas de lecture en cache : passée (l'assemblage ne lit pas les sources)")
             continue
-        if (etape == "assemblage" or deja_lue or jours and aujourd.weekday() not in jours and not force_s) and fichier_cache.exists():
+        if (etape == "assemblage" or deja_lue or pas_due or jours and aujourd.weekday() not in jours and not force_s) \
+                and fichier_cache.exists():
             c = json.loads(fichier_cache.read_text(encoding="utf-8"))
             if c.get("date", "") < (aujourd - timedelta(days=14)).isoformat():  # lecture trop vieille : écartée
                 c["evenements"], c["series"] = [], []
@@ -755,6 +805,12 @@ def main() -> int:
             print(f"  {len(e)} événements, {len(sr)} séries")
             # (10 déc. 2026) une lecture vide est aussi enregistrée : sinon l'assemblage reprenait indéfiniment une
             # vieille lecture (LIM du 11 nov., Danse Danse du 10 nov.) comme si elle était fraîche
+            if etape != "assemblage":
+                lue = not any("illisible" in str(d) or str(d).startswith("IA en échec") for d in connecteurs.DIAG)
+                ch = suivre_de_cote(de_cote, s["nom"], len(e) + len(sr), lue, aujourd)
+                if ch:
+                    changements_cote.append(f"{s['nom']} : {ch}")
+                    print(f"  mise de côté : {ch}")
             if True:
                 fichier_cache.write_text(json.dumps({"date": aujourd.isoformat(), "evenements": e, "series": sr,
                                                      "diagnostic": connecteurs.DIAG[:12],
@@ -773,6 +829,10 @@ def main() -> int:
                     note = f"en panne depuis le {c['date']} : données trop vieilles, écartées"
             rapport.append({"source": s["nom"], "evenements": 0, "series": 0, "erreur": str(exc)[:300], "note": note})
 
+    if etape != "assemblage" and not os.environ.get("ESSAI_SOURCES"):
+        f_cote.write_text(json.dumps(de_cote, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+        if changements_cote:
+            print("Sources mises de côté / revenues / écartées : " + " ; ".join(changements_cote))
     if etape == "lecture":
         sauver_memoire(aujourd)
         f_bloq.write_text(json.dumps(sorted(connecteurs.BLOQUEES), ensure_ascii=False), encoding="utf-8")

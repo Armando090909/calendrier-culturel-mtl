@@ -90,6 +90,19 @@ def garde_fous(rapport, etat, jour) -> dict:
                               f"{len(touchees)} source(s) en échec à cause d'un bogue du collecteur (pas du site) :\n"
                               + "\n".join(f"- {t}" for t in touchees[:20]),
                               "Lire le diagnostic de ces sources dans docs/rapport.json et corriger le code.")
+    # (11 déc. 2026) sources écartées pour toujours aujourd'hui (rien trouvé pendant un an de mise de côté)
+    try:
+        f_c = Path(__file__).resolve().parent.parent / "collecteur" / "cache" / "sources_de_cote.json"
+        ecartees = [n for n, v in json.loads(f_c.read_text(encoding="utf-8")).items() if v.get("ecartee") == jour] \
+            if f_c.exists() else []
+        if ecartees:
+            out["garde:ecartees"] = ("Sources écartées pour toujours",
+                                     "Rien trouvé pendant un an de mise de côté ; elles ne sont plus lues :\n"
+                                     + "\n".join(f"- {n}" for n in ecartees),
+                                     "Les retirer de sources.yaml, ou les relancer avec outils/diag/relire.txt si "
+                                     "leur site a changé.")
+    except (OSError, ValueError):
+        pass
     # (11 déc. 2026) pages lues par le Pi (sites qui refusent GitHub, ex. Cinémathèque) : copie absente ou de plus de
     # 2 jours = la source est figée sans erreur visible. Alerte tout de suite.
     try:
