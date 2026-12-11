@@ -1,18 +1,10 @@
 {
  "total": 1136,
- "echecs": 139,
+ "echecs": 91,
  "par_site": {
-  "cinemapublic.ca": {
-   "affiches": 28,
-   "echecs": 28
-  },
   "www.cinemamoderne.com": {
    "affiches": 22,
    "echecs": 22
-  },
-  "pauline-julien.com": {
-   "affiches": 16,
-   "echecs": 16
   },
   "www.comedyville.ca": {
    "affiches": 9,
@@ -21,10 +13,6 @@
   "theatreplaza.ca": {
    "affiches": 6,
    "echecs": 6
-  },
-  "cinemamoderne.com": {
-   "affiches": 5,
-   "echecs": 5
   },
   "www.mado.qc.ca": {
    "affiches": 5,
@@ -126,6 +114,10 @@
    "affiches": 1,
    "echecs": 1
   },
+  "artmur.com": {
+   "affiches": 1,
+   "echecs": 1
+  },
   "res.cloudinary.com": {
    "affiches": 408,
    "echecs": 0
@@ -138,8 +130,16 @@
    "affiches": 1,
    "echecs": 0
   },
+  "cinemapublic.ca": {
+   "affiches": 28,
+   "echecs": 0
+  },
   "offloadmedia.feverup.com": {
    "affiches": 1,
+   "echecs": 0
+  },
+  "cinemamoderne.com": {
+   "affiches": 5,
    "echecs": 0
   },
   "www.concordia.ca": {
@@ -270,6 +270,10 @@
    "affiches": 1,
    "echecs": 0
   },
+  "pauline-julien.com": {
+   "affiches": 16,
+   "echecs": 0
+  },
   "quaidesbrumes.ca": {
    "affiches": 2,
    "echecs": 0
@@ -382,10 +386,6 @@
    "affiches": 1,
    "echecs": 0
   },
-  "artmur.com": {
-   "affiches": 1,
-   "echecs": 0
-  },
   "espacego.com": {
    "affiches": 1,
    "echecs": 0
@@ -416,16 +416,6 @@
   }
  },
  "exemples": {
-  "cinemapublic.ca": [
-   "https://cinemapublic.ca/wp-content/uploads/2026/11/mother-water-01.jpg",
-   "https://cinemapublic.ca/wp-content/uploads/2026/11/VIEILLE_CORNEILLE_02.jpg",
-   "https://cinemapublic.ca/wp-content/uploads/2026/12/Josephine_Film_01.jpg"
-  ],
-  "cinemamoderne.com": [
-   "https://cinemamoderne.com/wp-content/uploads/2026/12/violence-du-corps-de-l-autre-1796852732615.webp",
-   "https://cinemamoderne.com/wp-content/uploads/2026/12/quebec-courts-metrages-dans-la-course-1796247308201.webp",
-   "https://cinemamoderne.com/wp-content/uploads/2026/12/you-can-see-everything-1796249528485.webp"
-  ],
   "centaurtheatre.com": [
    "https://centaurtheatre.com/wp-content/uploads/2026/10/Hooligan-Theory-Square.jpg",
    "https://centaurtheatre.com/wp-content/uploads/2026/10/Nohkoms-Knick-Knacks-Square.jpg",
@@ -473,11 +463,6 @@
   "www.lacomedie.ca": [
    "https://www.lacomedie.ca/wp-content/uploads/2024/07/Affiche-jamin-se-devoile-2-copie.jpg",
    "https://www.lacomedie.ca/wp-content/uploads/2024/07/Affiche-LE-GRAND-SOIR-HIVER-2026-2027-copie.jpg"
-  ],
-  "pauline-julien.com": [
-   "https://pauline-julien.com/wp-content/uploads/2024/04/CH_MMDesrosiers@Michel-Pinault-1.jpg",
-   "https://pauline-julien.com/wp-content/uploads/2026/01/BD_MG3@Vitor-Munhoz.jpg",
-   "https://pauline-julien.com/wp-content/uploads/2026/02/CC_Etranger.jpg"
   ],
   "laserre.ca": [
    "https://laserre.ca/wp-content/uploads/2026/08/DD-rectangle-final.jpg"
@@ -531,6 +516,9 @@
    "https://robindesbois.ca/wp-content/uploads/2f40de20-318c-451d-8593-a1c9dc867fbd.png",
    "https://robindesbois.ca/wp-content/uploads/DSC_5620-copy-scaled.jpg",
    "https://robindesbois.ca/wp-content/uploads/POIRIER-1-photo-par-Bruno-Aiello-Destombes-2-scaled.jpg"
+  ],
+  "artmur.com": [
+   "https://artmur.com/wp-content/uploads/Karine-Giboulo-National-Geographic-03-1.jpg"
   ],
   "tuxedov1.blob.core.windows.net": [
    "https://tuxedov1.blob.core.windows.net/tuxedo-theatreoutremont-default-rtdb/show/Cette%20Voix%20%3A%20Dan%20et%20Gerry%2C%20notre%20histoire_-OiIs8-Z3yLCFaI6im8L_.png",

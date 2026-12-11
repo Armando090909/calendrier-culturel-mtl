@@ -1,10 +1,16 @@
 User-agent: *
-Disallow: /wp-content/uploads/wc-logs/
-Disallow: /wp-content/uploads/woocommerce_transient_files/
-Disallow: /wp-content/uploads/woocommerce_uploads/
-Disallow: /*?add-to-cart=
-Disallow: /*?*add-to-cart=
-Disallow: /wp-admin/
-Allow: /wp-admin/admin-ajax.php
-
-Sitemap: https://cineclubfilmsociety.com/wp-sitemap.xml
+Crawl-delay: 120
+Disallow: /fr/organisation/achat/index.cfm
+Disallow: /fr/organisation/achat/paiement.cfm
+Disallow: /fr/organisation/achat/paiement-confirmer.cfm
+Disallow: /fr/organisation/achat/paiement-confirmation.cfm
+Disallow: /fr/organisation/achat/recherche-manuelle.cfm
+Disallow: /fr/organisation/achat/recherche-automatique.cfm
+Disallow: /fr/organisation/representations/prix.cfm
+Disallow: /en/organisation/achat/index.cfm
+Disallow: /en/organisation/achat/paiement.cfm
+Disallow: /en/organisation/achat/paiement-confirmer.cfm
+Disallow: /en/organisation/achat/paiement-confirmation.cfm
+Disallow: /en/organisation/achat/recherche-manuelle.cfm
+Disallow: /en/organisation/achat/recherche-automatique.cfm
+Disallow: /en/organisation/representations/prix.cfm
