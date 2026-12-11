@@ -603,6 +603,12 @@ def main() -> int:
     f_bloq = CACHE / "bloquees_lecture.json"
     if etape == "assemblage" and f_bloq.exists():
         connecteurs.BLOQUEES.update(json.loads(f_bloq.read_text(encoding="utf-8")))
+    # (11 déc. 2026) les pages « par_le_pi » sont sur la liste du Pi à CHAQUE collecte, pas seulement les jours où
+    # leur source est lue : sinon une collecte de relecture écrasait la liste et la Cinémathèque n'était plus lue
+    # (1 film au calendrier, copie du Pi périmée)
+    for s_pi in sources:
+        if s_pi.get("par_le_pi") and "{" not in s_pi.get("url", ""):
+            connecteurs.BLOQUEES.add(s_pi["url"])
     if os.environ.get("ESSAI_SOURCES"):  # collecte d'essai : quelques sources seulement (expression sur le nom)
         sources = [s for s in sources if re.search(os.environ["ESSAI_SOURCES"], s["nom"])]
     for i_src, s in enumerate(sources):
