@@ -1,10 +1,14 @@
 {
  "date": "2026-12-11",
  "statut": "publié",
- "evenements": 2329,
+ "evenements": 2332,
  "expositions": 185,
  "nouvelles_salles": [
-  "Macdonald Campus de McGill"
+  "Bronfman Building, Room 423",
+  "Pavillon J.-A.-DeSève",
+  "Redpath Hall",
+  "Strathcona Music Building",
+  "Tanna Schulich Hall"
  ],
  "notes": {
   "fiches_ville": {
@@ -16,14 +20,11 @@
    "salles_trouvees": 529
   },
   "redites_retirees": [
-   "2026-12-11 : « Masterclass | Yegor Dyachkov, cello » (Lieu à confirmer) = « Masterclass | Daniel Chong, violin » (Lieu à confirmer)",
-   "2026-12-11 : « Masterclass | Theresa Rudolph, viola » (Lieu à confirmer) = « Masterclass | Daniel Chong, violin » (Lieu à confirmer)",
    "2026-12-11 : « Handel's Messiah » (Maison symphonique) = « Le Messie de Haendel » (Maison symphonique)",
    "2026-12-11 : « Soir 1 » (La Sotterenea) = « Noise for Society Night 1 » (La Sotterenea)",
    "2026-12-11 : « The Last Waltzon @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « PALOMINE ALBUM RELEASE » (Bar Le Ritz PDB)",
    "2026-12-11 : « Noël dans le parc » (Parc La Fontaine) = « Mana’O – Musique du monde » (Parc La Fontaine)",
    "2026-12-11 : « Friday Late Night Comedy (Edgy Pro-Am) » (Estrella) = « Friday Night Comedy (Early Show) » (Deli Planet)",
-   "2026-12-12 : « Célébration des fêtes des parents aux études » (Lieu à confirmer) = « CELEBRATION » (Le Balcon)",
    "2026-12-12 : « Brico-contes (3 à 8 ans) » (Bibliothèque du Boisé) = « Brico-contes du samedi » (Bibliothèque)",
    "2026-12-12 : « Gabriel & Camil Girouard » (Parc La Fontaine) = « Duo Trad père et fils » (Parc La Fontaine)",
    "2026-12-12 : « Le Casse-Noisette Irlandais/The Irish Nutcracker » (Théâtre Desjardins) = « Casse-Noisette » (Salle Wilfrid-Pelletier)",
@@ -74,29 +75,93 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Valeria Yegupov"
+   },
+   {
+    "nom": "Pascal « PER » Veillette"
+   },
+   {
+    "nom": "Nicolas Pellerin",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : folk"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : folk"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album belle isabelle)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dumb Chamber",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "DJ Miracle mART"
+   },
+   {
+    "nom": "DJ Modeste Blaise"
+   },
+   {
+    "nom": "Grippin"
+   }
+  ],
   "qualite": {
-   "regles": 183,
+   "regles": 197,
    "contreverif": {
-    "date confirmée": 195,
-    "date absente de la page": 72,
-    "non relues (limite)": 78,
-    "lien mort remplacé": 19,
-    "page illisible": 13
+    "date confirmée": 256,
+    "date absente de la page": 80,
+    "lien mort remplacé": 24,
+    "page illisible": 20
    },
    "controle": null
   },
+  "robots_refus": {
+   "www.facebook.com/events/3706398689501572": 1,
+   "www.facebook.com/events/1054228183857943": 1,
+   "www.facebook.com/events/1660032845065977": 1,
+   "www.facebook.com/events/2117384358906565/": 1
+  },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2329,
-   "sans_heure": 51,
-   "lieu_a_confirmer": 9,
+   "evenements": 2332,
+   "sans_heure": 49,
+   "lieu_a_confirmer": 5,
    "fiches_ville_pi": 1371,
    "liens_salle": {
     "agregateur": 431,
     "salle introuvable : agrégateur gardé": 220,
-    "page du spectacle chez la salle": 118,
-    "accueil du site de la salle": 93,
-    "pages lues": 0
+    "page du spectacle chez la salle": 122,
+    "accueil du site de la salle": 89,
+    "pages lues": 79
    }
   }
  },

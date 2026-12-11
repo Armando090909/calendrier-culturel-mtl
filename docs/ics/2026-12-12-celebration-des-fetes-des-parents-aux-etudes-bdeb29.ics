@@ -21,14 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-kontrast-montreal-06bb0b@ccmtl.ca
+UID:2026-12-12-celebration-des-fetes-des-parents-aux-etudes-bdeb29@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:KONTRAST MONTREAL
-LOCATION:Salon Daomé\, Montréal
-URL:https://fr.ra.co/events/2595076
-DESCRIPTION:Heure à confirmer. Détails : https://fr.ra.co/events/2595076\
- n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261212T093000
+DTEND;TZID=America/Toronto:20261212T113000
+SUMMARY:Célébration des fêtes des parents aux études
+LOCATION:Pavillon J.-A.-DeSève\, Montréal
+URL:https://calendrier.umontreal.ca/activite/celebration-des-fetes-des-pare
+ nts-aux-etudes
+DESCRIPTION:Prix : Gratuit\nDétails : https://evelya.co/universite-de-mont
+ real/faecum/celebrations-des-parents-aux-etudes-2026-9650\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

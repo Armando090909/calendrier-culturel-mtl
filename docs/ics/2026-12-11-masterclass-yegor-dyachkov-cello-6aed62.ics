@@ -21,14 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-leftfield-encounters-002-7399d1@ccmtl.ca
+UID:2026-12-11-masterclass-yegor-dyachkov-cello-6aed62@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Leftfield Encounters 002
-LOCATION:Rocket Science Room\, Montréal
-URL:https://fr.ra.co/events/2596259
-DESCRIPTION:Heure à confirmer. Détails : https://fr.ra.co/events/2596259\
- n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20261211T140000
+DTEND;TZID=America/Toronto:20261211T160000
+SUMMARY:Masterclass | Yegor Dyachkov\, cello
+LOCATION:Strathcona Music Building\, Montréal
+URL:https://www.mcgill.ca/channels/channels/event/masterclass-yegor-dyachko
+ v-cello-375960
+DESCRIPTION:Prix : Gratuit\nDétails : https://www.mcgill.ca/channels/chann
+ els/event/masterclass-yegor-dyachkov-cello-375960\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
