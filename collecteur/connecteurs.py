@@ -1189,14 +1189,37 @@ def _moderer(rows: list[dict]) -> dict[str, bool]:
     return out
 
 
-def _date_formulaire(s: str) -> date | None:
+MOIS_FORMULAIRE = {"jan": 1, "fev": 2, "feb": 2, "mar": 3, "avr": 4, "apr": 4, "mai": 5, "may": 5, "juin": 6,
+                   "jun": 6, "juil": 7, "jul": 7, "aou": 8, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+
+
+def _date_formulaire(s: str, auj: date | None = None) -> date | None:
+    """Date saisie dans le formulaire : formats numériques, ou « 18 décembre 2026 », « 18 déc. », « December 18 »
+    (sans année : la prochaine). Testé : test_formulaire_dates.py."""
     s = s.strip()
     for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y", "%Y/%m/%d", "%d-%m-%Y"):
         try:
             return datetime.strptime(s[:10], fmt).date()
         except ValueError:
             pass
-    return None
+    t = plat(s)
+    m = (re.search(r"\b(\d{1,2})(?:er)? ([a-z]{3,9})\b(?: (\d{4}))?", t)
+         or re.search(r"\b([a-z]{3,9}) (\d{1,2})(?:st|nd|rd|th)?\b(?: (\d{4}))?", t))
+    if not m:
+        return None
+    a, b, an = m.groups()
+    jour, mot = (a, b) if a.isdigit() else (b, a)
+    mois = next((v for k, v in MOIS_FORMULAIRE.items() if mot.startswith(k)), None)
+    if not mois:
+        return None
+    auj = auj or date.today()
+    try:
+        d = date(int(an) if an else auj.year, mois, int(jour))
+        if not an and d < auj - timedelta(days=31):
+            d = date(auj.year + 1, mois, int(jour))
+        return d
+    except ValueError:
+        return None
 
 
 def _heure_formulaire(s: str) -> str | None:
@@ -1241,6 +1264,11 @@ def propositions(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
             continue
         d = _date_formulaire(_champ(row, "date"))
         if not d or d < debut or d > fin:
+            # (11 déc. 2026) une proposition approuvée n'est plus écartée en silence : raison dans le rapport
+            FORMULAIRE_RESUME.setdefault("ecartees", []).append({
+                "titre": _champ(row, "titre", "nom de l evenement")[:80], "date saisie": _champ(row, "date")[:40],
+                "raison": "date illisible" if not d else ("date passée" if d < debut else f"après le {fin.isoformat()}")})
+            print(f"  formulaire : écartée — {FORMULAIRE_RESUME['ecartees'][-1]}")
             continue
         discs = _disciplines_formulaire(_champ(row, "discipline", "categorie"))
         jeune = "jeune" in discs
