@@ -1,24 +1,23 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "statut": "publié",
- "evenements": 2367,
- "expositions": 186,
- "nouvelles_salles": [],
+ "evenements": 2259,
+ "expositions": 221,
+ "nouvelles_salles": [
+  "Médialab Maisonneuve",
+  "Parc Lefebvre",
+  "Salle d’exposition Goncourt"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
-   "completees_par_mac": 519,
-   "heures_trouvees": 519,
-   "salles_trouvees": 529
+   "completees_par_mac": 482,
+   "heures_trouvees": 483,
+   "salles_trouvees": 507
   },
   "redites_retirees": [
-   "2026-12-11 : « Handel's Messiah » (Maison symphonique) = « Le Messie de Haendel » (Maison symphonique)",
-   "2026-12-11 : « Soir 1 » (La Sotterenea) = « Noise for Society Night 1 » (La Sotterenea)",
-   "2026-12-11 : « The Last Waltzon @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « PALOMINE ALBUM RELEASE » (Bar Le Ritz PDB)",
-   "2026-12-11 : « Noël dans le parc » (Parc La Fontaine) = « Mana’O – Musique du monde » (Parc La Fontaine)",
-   "2026-12-11 : « Friday Late Night Comedy (Edgy Pro-Am) » (Estrella) = « Friday Night Comedy (Early Show) » (Deli Planet)",
    "2026-12-12 : « Brico-contes (3 à 8 ans) » (Bibliothèque du Boisé) = « Brico-contes du samedi » (Bibliothèque)",
    "2026-12-12 : « Gabriel & Camil Girouard » (Parc La Fontaine) = « Duo Trad père et fils » (Parc La Fontaine)",
    "2026-12-12 : « Le Casse-Noisette Irlandais/The Irish Nutcracker » (Théâtre Desjardins) = « Casse-Noisette » (Salle Wilfrid-Pelletier)",
@@ -69,78 +68,25 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
-  "catalogues": [
-   {
-    "nom": "SUCKERPUNCH!"
-   },
-   {
-    "nom": "Dumb Chamber",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Languid Splendour"
-   },
-   {
-    "nom": "Laura Schembri",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : pop"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : pop"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album disco serge)"
-     ],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
-   "regles": 191,
+   "regles": 84,
    "contreverif": {
-    "date confirmée": 256,
-    "date absente de la page": 74,
-    "lien mort remplacé": 24,
-    "page illisible": 42
+    "non relues (limite)": 340
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 0,
-   "evenements": 2367,
-   "sans_heure": 46,
-   "lieu_a_confirmer": 5,
-   "fiches_ville_pi": 1371,
+   "archives_ajouts": 131,
+   "evenements": 2259,
+   "sans_heure": 83,
+   "lieu_a_confirmer": 26,
+   "fiches_ville_pi": 1438,
    "liens_salle": {
-    "agregateur": 430,
-    "salle introuvable : agrégateur gardé": 220,
-    "page du spectacle chez la salle": 123,
-    "accueil du site de la salle": 87,
-    "pages lues": 48
+    "agregateur": 407,
+    "salle introuvable : agrégateur gardé": 208,
+    "page du spectacle chez la salle": 117,
+    "accueil du site de la salle": 82,
+    "pages lues": 0
    }
   }
  },
@@ -148,20 +94,20 @@
  "sources": [
   {
    "source": "Ville de Montréal – événements publics",
-   "evenements": 700,
-   "series": 69,
+   "evenements": 717,
+   "series": 72,
    "erreur": null,
-   "note": "repris du 2026-12-11",
+   "note": "repris du 2026-12-12",
    "diagnostic": [
     "colonnes du fichier : titre, url_fiche, description, date_debut, date_fin, type_evenement, public_cible, emplacement, inscription, cout, arrondissement, titre_adresse, adresse_principale, adresse_secondaire, code_postal, lat, long, X, Y"
    ]
   },
   {
    "source": "Ask A Punk (DIY, punk, hardcore)",
-   "evenements": 17,
+   "evenements": 15,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
@@ -791,10 +737,10 @@
   },
   {
    "source": "Montreal Art Center – Film Club",
-   "evenements": 6,
+   "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Le Cinéclub de Montréal / The Film Society",
@@ -1242,38 +1188,38 @@
   },
   {
    "source": "LESPACEMAKER – événements",
-   "evenements": 63,
+   "evenements": 64,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "LESPACEMAKER – formations",
-   "evenements": 48,
+   "evenements": 46,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Montréal centre-ville – événements",
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Cinémathèque québécoise – programmation",
-   "evenements": 56,
-   "series": 5,
+   "evenements": 52,
+   "series": 4,
    "erreur": null,
-   "note": "repris du 2026-12-11",
+   "note": "repris du 2026-12-12",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://www.cinematheque.qc.ca/fr/programmation/"
    ]
@@ -2080,12 +2026,12 @@
   },
   {
    "source": "Robin des Bois (parc La Fontaine)",
-   "evenements": 20,
+   "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11",
+   "note": "repris du 2026-12-12",
    "diagnostic": [
-    "page longue lue en 3 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content"
+    "page longue lue en 4 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content"
    ]
   },
   {
@@ -2933,10 +2879,10 @@
   },
   {
    "source": "Soirées quiz (hebdomadaires)",
-   "evenements": 105,
+   "evenements": 107,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Ligues d'improvisation (hebdomadaires)",
@@ -2950,14 +2896,14 @@
    "evenements": 122,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Ateliers hebdomadaires",
    "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "ma.to – communauté (quiz, trivia)",
@@ -3016,17 +2962,17 @@
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 3,
+   "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-11"
+   "note": "repris du 2026-12-12"
   },
   {
    "source": "Festival · ELEKTRA",

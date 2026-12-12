@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-10-cabaret-scientifique-tout-evolue-des-cellules-aux-33994b@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Cabaret scientifique : Tout évolue : des cellules aux téléphones
+  cellulaires - Science pour tous
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/cabaret-scientifique-tout-evolue-des-cel
+ lules-aux-telephones-cellulaires-science-pour-tous-122544
+DESCRIPTION:Heure à confirmer. Découvrez la conférence Tout évolue ! le
+  10 février à 19 h 30. Une réflexion fascinante sur l’évolution du v
+ ivant\, des cultures et des technologies.\nPrix : Gratuit\nDétails : http
+ s://montreal.ca/evenements/cabaret-scientifique-tout-evolue-des-cellules-a
+ ux-telephones-cellulaires-science-pour-tous-122544\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
