@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-10-le-roi-des-singes-naissance-d-un-roi-aurore-liang-b33953@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270210T193000
+DTEND;TZID=America/Toronto:20270210T213000
+SUMMARY:Le Roi des singes\, naissance d'un roi - Aurore Liang
+LOCATION:Maison culturelle et communautaire de Montréal-Nord\, Montréal
+URL:https://montreal.ca/evenements/le-roi-des-singes-naissance-dun-roi-auro
+ re-liang-122808
+DESCRIPTION:Pour le Nouvel An chinois\, découvrez Le Roi des singes\, nais
+ sance d'un roi : une aventure fantastique mêlant mythes\, théâtre et hu
+ mour pour toute la famille.\nPrix : Gratuit\nDétails : https://lepointdev
+ ente.com/billets/le-roi-des-singes-aurore-liang?lang=fr\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

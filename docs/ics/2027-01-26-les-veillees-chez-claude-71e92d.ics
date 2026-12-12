@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-26-les-veillees-chez-claude-71e92d@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270126T173000
+DTEND;TZID=America/Toronto:20270126T193000
+SUMMARY:Les veillées chez Claude
+LOCATION:Maison de la culture de Parc-Extension\, Montréal
+URL:https://montreal.ca/evenements/les-veillees-chez-claude-122459
+DESCRIPTION:Ne manquez pas Les veillées chez Claude\, le mardi 26 janvier\
+ , 17h30\, Cercle de conte\, grand public\, gratuit sur réservation\, 911 
+ rue Jean-Talon Est\nPrix : Gratuit\nDétails : https://lepointdevente.com/
+ billets/les-veillees-chez-claudejanvier?lang=fr\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
