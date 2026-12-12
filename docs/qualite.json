@@ -3,8 +3,8 @@
  "regles": {
   "titre mal encodé": 21,
   "page de la sortie disparue": 22,
-  "date absente de la page officielle": 56,
-  "heures différentes selon les sources": 63
+  "date absente de la page officielle": 58,
+  "heures différentes selon les sources": 65
  },
  "journal": [
   {
@@ -379,6 +379,24 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
+   "titre": "Décembre",
+   "date": "2026-12-12",
+   "lieu": "Salle Pierre-Mercure",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/artiste/decembre/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Décembre – Noël",
+   "date": "2026-12-12",
+   "lieu": "Salle Pierre-Mercure",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/artiste/decembre/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
    "titre": "De Michel Tremblay, mise en scène de René Richard Cyr",
    "date": "2026-12-12",
    "lieu": "Théâtre du Nouveau Monde",
@@ -442,11 +460,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Stoned Level",
+   "titre": "Suzanne va sortir",
    "date": "2026-12-12",
-   "lieu": "Le Studio TD",
+   "lieu": "La Licorne",
    "source": "sorstu",
-   "url": "https://lestudiotd.com/"
+   "url": "https://theatrelalicorne.com/pieces/suzanne/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -464,6 +482,15 @@
    "date": "2026-12-12",
    "lieu": "Cabaret Fouf",
    "source": "salles",
+   "url": "https://foufouneselectriques.com/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Suckerpunch!",
+   "date": "2026-12-12",
+   "lieu": "Foufounes Électriques",
+   "source": "sorstu",
    "url": "https://foufouneselectriques.com/"
   },
   {
@@ -681,15 +708,6 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://www.balattou.com/event-details/reggae-uprising-band-9"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Suzanne va sortir",
-   "date": "2026-12-12",
-   "lieu": "La Licorne",
-   "source": "sorstu",
-   "url": "https://theatrelalicorne.com/pieces/suzanne/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -927,12 +945,12 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "15:00 gardée (sorstu.ca), 16:00 écartée (sorstu.ca)",
-   "titre": "Gabriel & Camil Girouard",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
+   "action": "19:30 gardée (sorstu.ca), 19:00 écartée (montreal.askapunk.net)",
+   "titre": "A Christmas Party",
+   "date": "2026-12-18",
+   "lieu": "La Sotterenea",
    "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/gabriel-camil-girouard/"
+   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -963,21 +981,21 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (rideauvert.qc.ca), 18:30 écartée (sorstu.ca)",
+   "action": "19:30 gardée (rideauvert.qc.ca), 20:00 écartée (sorstu.ca)",
    "titre": "2026 revue et corrigée",
-   "date": "2026-12-12",
+   "date": "2026-12-17",
    "lieu": "Théâtre du Rideau Vert",
    "source": "theatre",
    "url": "https://rideauvert.qc.ca/piece/2026-revue-et-corrigee/"
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "16:00 gardée (quatsous.com), 16:30 écartée (sorstu.ca)",
-   "titre": "Tout ça",
-   "date": "2026-12-12",
-   "lieu": "Théâtre de Quat'Sous",
+   "action": "19:30 gardée (rideauvert.qc.ca), 20:30 écartée (sorstu.ca)",
+   "titre": "2026 revue et corrigée",
+   "date": "2026-12-18",
+   "lieu": "Théâtre du Rideau Vert",
    "source": "theatre",
-   "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca"
+   "url": "https://rideauvert.qc.ca/piece/2026-revue-et-corrigee/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -987,6 +1005,24 @@
    "lieu": "Place des Arts",
    "source": "salles",
    "url": "https://www.placedesarts.com/en/event/dumas"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (orchestremetropolitain.com), 20:00 écartée (sorstu.ca)",
+   "titre": "Des airs de fêtes",
+   "date": "2026-12-19",
+   "lieu": "Maison symphonique",
+   "source": "salles",
+   "url": "https://orchestremetropolitain.com/fr/concerts/des-airs-de-fetes-2026/?show_date_id=33248"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (spectaculos.ca), 18:00 écartée (sorstu.ca)",
+   "titre": "Anas Hassouna à l'Olympia",
+   "date": "2026-12-25",
+   "lieu": "L'Olympia",
+   "source": "salles",
+   "url": "https://spectaculos.ca/fr/spectacle/anas-hassouna-montreal"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1026,18 +1062,18 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (foufouneselectriques.com), 19:30 écartée (sorstu.ca)",
-   "titre": "THE ROCK SHOW",
-   "date": "2026-12-12",
-   "lieu": "Foufounes Électriques",
+   "action": "21:00 gardée (balattou.com), 21:30 écartée (sorstu.ca)",
+   "titre": "Seydina Ndiaye",
+   "date": "2026-12-24",
+   "lieu": "Club Balattou",
    "source": "salles",
-   "url": "https://foufouneselectriques.com/"
+   "url": "https://www.balattou.com/"
   },
   {
    "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (balattou.com), 21:30 écartée (sorstu.ca)",
-   "titre": "Seydina Ndiaye",
-   "date": "2026-12-24",
+   "titre": "Blaise Labamba",
+   "date": "2026-12-25",
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://www.balattou.com/"
@@ -1071,7 +1107,7 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "22:00 gardée (evenko.ca), 21:00 écartée (songkick.com)",
+   "action": "22:00 gardée (evenko.ca), 21:00 écartée (sorstu.ca)",
    "titre": "Virtual Riot & Blanke",
    "date": "2026-12-18",
    "lieu": "MTELUS",
@@ -1098,21 +1134,30 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (casadelpopolo.com), 19:00 écartée (montreal.askapunk.net)",
-   "titre": "Good Question: A Christmas Party",
-   "date": "2026-12-18",
-   "lieu": "La Sotterenea",
+   "action": "20:00 gardée (casadelpopolo.com), 19:30 écartée (sorstu.ca)",
+   "titre": "Joel Betts avec Lauryn Macfarlane",
+   "date": "2026-12-17",
+   "lieu": "Casa del Popolo",
    "source": "salles",
-   "url": "https://casadelpopolo.com/fr/events/2026-12-19-good-question-a-christmas-party"
+   "url": "https://casadelpopolo.com/fr/events/2026-12-18-joel-betts-live"
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (casadelpopolo.com), 22:00 écartée (sorstu.ca)",
-   "titre": "Francbâtards @ Montréal Casa Del Popolo",
-   "date": "2026-12-12",
+   "action": "21:00 gardée (casadelpopolo.com), 20:00 écartée (sorstu.ca)",
+   "titre": "Montalbán + Caro. D + Norm Dionne",
+   "date": "2026-12-18",
    "lieu": "Casa del Popolo",
    "source": "salles",
-   "url": "https://casadelpopolo.com/fr/events/2026-12-13-francbatards-montreal-casa-del-popolo"
+   "url": "https://casadelpopolo.com/fr/events/2026-12-19-montalban"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:30 gardée (casadelpopolo.com), 20:00 écartée (sorstu.ca)",
+   "titre": "SEAVER + SHE CAME TO QUIT + MORT D'HOMME",
+   "date": "2026-12-19",
+   "lieu": "Casa del Popolo",
+   "source": "salles",
+   "url": "https://casadelpopolo.com/fr/events/2026-12-20-seaver-she-came-to-quit-mort-d-homme"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1122,15 +1167,6 @@
    "lieu": "Quai des Brumes",
    "source": "salles",
    "url": "https://quaidesbrumes.ca/evenements/kallisto-4/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (lepointdevente.com), 20:30 écartée (sorstu.ca)",
-   "titre": "Inner Turmoil + Daedalean Complex + Suicide Nation + Divine Bloodline",
-   "date": "2026-12-12",
-   "lieu": "Petit Campus",
-   "source": "salles",
-   "url": "https://lepointdevente.com/tickets/cafecampusshows"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1149,15 +1185,6 @@
    "lieu": "Turbo Haüs",
    "source": "salles",
    "url": "https://lepointdevente.com/billets/otayturbo"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:15 gardée (lepointdevente.com), 20:00 écartée (sorstu.ca)",
-   "titre": "CUPIDON AU CLUB SODA",
-   "date": "2026-12-12",
-   "lieu": "Club Soda",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/clb261212002"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1386,39 +1413,12 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "19:30 gardée (panm360.com), 20:00 écartée (sorstu.ca)",
-   "titre": "Orchestre Métropolitain – Des airs de fêtes",
-   "date": "2026-12-19",
-   "lieu": "Maison symphonique",
-   "source": "salles",
-   "url": "https://panm360.com/en/agenda-360/page/{page}/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "20:00 gardée (panm360.com), 19:30 écartée (montreal.ca)",
    "titre": "Orchestre national de jazz de Montréal – Marianne Trudel présente – Sources",
    "date": "2027-01-30",
    "lieu": "Salle Émile-Legault",
    "source": "salles",
    "url": "https://panm360.com/en/agenda-360/page/{page}/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "11:00 gardée (noeldansleparc.com), 12:00 écartée (sorstu.ca)",
-   "titre": "Croc Jazz & Chœur Muzi",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "13:45 gardée (noeldansleparc.com), 14:00 écartée (sorstu.ca)",
-   "titre": "Joe Robicho",
-   "date": "2026-12-12",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1458,6 +1458,42 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "13:00 gardée (noeldansleparc.com), 14:30 écartée (sorstu.ca)",
+   "titre": "Gabriel Girouard – Musique traditionnelle",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (noeldansleparc.com), 16:00 écartée (sorstu.ca)",
+   "titre": "Gabriel Girouard – Musique traditionnelle",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "13:45 gardée (noeldansleparc.com), 15:15 écartée (sorstu.ca)",
+   "titre": "Quatuor manouche Tzygale – Quatuor manouche de Noël",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "15:15 gardée (noeldansleparc.com), 16:45 écartée (sorstu.ca)",
+   "titre": "Quatuor manouche Tzygale – Quatuor manouche de Noël",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "14:30 gardée (duceppe.com), 15:00 écartée (placedesarts.com)",
    "titre": "Janette repas-spectacle sur la scène",
    "date": "2026-12-12",
@@ -1467,11 +1503,11 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 205,
+  "date confirmée": 206,
   "lien mort remplacé": 22,
-  "date absente de la page": 56,
+  "date absente de la page": 58,
   "page illisible": 35,
-  "non relues (limite)": 22
+  "non relues (limite)": 23
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1483,9 +1519,9 @@
   },
   {
    "source": "balattou.com",
-   "erreurs": 347,
+   "erreurs": 348,
    "sorties": 357,
-   "taux": 97.2
+   "taux": 97.5
   },
   {
    "source": "dansedanse.ca",
@@ -1586,7 +1622,7 @@
   {
    "source": "sorstu.ca",
    "erreurs": 192,
-   "sorties": 1930,
+   "sorties": 1940,
    "taux": 9.9
   },
   {
@@ -1597,20 +1633,20 @@
   },
   {
    "source": "foufouneselectriques.com",
-   "erreurs": 14,
-   "sorties": 151,
-   "taux": 9.3
+   "erreurs": 13,
+   "sorties": 153,
+   "taux": 8.5
   },
   {
    "source": "lepointdevente.com",
-   "erreurs": 202,
+   "erreurs": 200,
    "sorties": 2779,
-   "taux": 7.3
+   "taux": 7.2
   },
   {
    "source": "casadelpopolo.com",
-   "erreurs": 175,
-   "sorties": 2478,
+   "erreurs": 176,
+   "sorties": 2477,
    "taux": 7.1
   },
   {
@@ -1621,15 +1657,15 @@
   },
   {
    "source": "noeldansleparc.com",
-   "erreurs": 106,
-   "sorties": 1655,
-   "taux": 6.4
+   "erreurs": 108,
+   "sorties": 1656,
+   "taux": 6.5
   },
   {
    "source": "panm360.com",
-   "erreurs": 29,
+   "erreurs": 28,
    "sorties": 475,
-   "taux": 6.1
+   "taux": 5.9
   },
   {
    "source": "casinos.lotoquebec.com",
@@ -1639,7 +1675,7 @@
   }
  ],
  "recoupees": {
-  "total": 2258,
-  "deux_sources_ou_plus": 245
+  "total": 2271,
+  "deux_sources_ou_plus": 256
  }
 }
