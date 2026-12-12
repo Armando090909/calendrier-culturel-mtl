@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "statut": "publié",
- "evenements": 2362,
+ "evenements": 2367,
  "expositions": 186,
  "nouvelles_salles": [],
  "notes": {
@@ -69,7 +69,6 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
-  "catalogues": [],
   "qualite": {
    "regles": 191,
    "contreverif": {
@@ -82,16 +81,16 @@
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2362,
+   "evenements": 2367,
    "sans_heure": 46,
    "lieu_a_confirmer": 5,
    "fiches_ville_pi": 1371,
    "liens_salle": {
-    "agregateur": 425,
-    "salle introuvable : agrégateur gardé": 216,
-    "page du spectacle chez la salle": 122,
+    "agregateur": 430,
+    "salle introuvable : agrégateur gardé": 220,
+    "page du spectacle chez la salle": 123,
     "accueil du site de la salle": 87,
-    "pages lues": 48
+    "pages lues": 0
    }
   }
  },
@@ -754,11 +753,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "pages de programmation lues aussi : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
-    "aucun événement trouvé dans 851 caractères de texte : https://www.cineclubfilmsociety.com/",
-    "annonces à venir dans la page : 6 (https://www.cineclubfilmsociety.com/)",
-    "page longue lue en 4 morceaux : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
-    "aucun événement trouvé dans 26990 caractères de texte : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/"
+    "page illisible (HTTPSConnectionPool(host='www.cineclubfilmsociety.com', port=443): Max retries e) : https://www.cineclubfilmsociety.com/",
+    "page illisible : données du 2026-12-11 conservées"
    ]
   },
   {
@@ -828,7 +824,7 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "aucun événement trouvé dans 1500 caractères de texte : https://www.librairieleuguelionne.com/",
+    "aucun événement trouvé dans 1499 caractères de texte : https://www.librairieleuguelionne.com/",
     "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
@@ -906,8 +902,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
-    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
+    "page presque vide (93 caractères ; site en JavaScript ?) : https://bainmathieu.ca/programmation/",
+    "annonces à venir dans la page : 0 (https://bainmathieu.ca/programmation/)"
    ]
   },
   {
@@ -917,8 +913,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
-    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
+    "page illisible (TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"http) : https://lechateaumontreal.com/evenements",
+    "page illisible : données du 2026-12-11 conservées"
    ]
   },
   {
@@ -972,10 +968,10 @@
    "note": "repris du 2026-12-11",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://www.quenditraton.com/spectacles/",
-    "aucun événement trouvé dans 20523 caractères de texte : https://www.quenditraton.com/spectacles/",
+    "aucun événement trouvé dans 21704 caractères de texte : https://www.quenditraton.com/spectacles/",
     "récolte mince (0) : recherche élargie à https://www.quenditraton.com/spectacles",
     "page longue lue en 3 morceaux : https://www.quenditraton.com/spectacles",
-    "aucun événement trouvé dans 20522 caractères de texte : https://www.quenditraton.com/spectacles"
+    "aucun événement trouvé dans 21703 caractères de texte : https://www.quenditraton.com/spectacles"
    ]
   },
   {
@@ -1661,8 +1657,7 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
-    "annonces à venir dans la page : 4 (https://cafecampus.com/)"
+    "page presque vide (93 caractères ; site en JavaScript ?) : https://cafecampus.com/"
    ]
   },
   {
@@ -2712,7 +2707,7 @@
   },
   {
    "source": "Café Campus (billetterie)",
-   "evenements": 6,
+   "evenements": 7,
    "series": 2,
    "erreur": null,
    "note": "repris du 2026-12-11",
@@ -2722,7 +2717,7 @@
   },
   {
    "source": "Café Campus et Petit Campus – shows (billetterie)",
-   "evenements": 19,
+   "evenements": 22,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-11",
@@ -2967,7 +2962,7 @@
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 2,
+   "evenements": 3,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-11"
