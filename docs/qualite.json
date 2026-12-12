@@ -4,7 +4,7 @@
   "titre mal encodé": 21,
   "page de la sortie disparue": 23,
   "date absente de la page officielle": 61,
-  "heures différentes selon les sources": 65
+  "heures différentes selon les sources": 68
  },
  "journal": [
   {
@@ -1359,6 +1359,33 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (wiggleroom.ca), 21:00 écartée (ma.to)",
+   "titre": "Gatsby!",
+   "date": "2026-12-12",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (wiggleroom.ca), 20:00 écartée (ma.to)",
+   "titre": "Solidarity Sunday",
+   "date": "2026-12-13",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (wiggleroom.ca), 20:00 écartée (ma.to)",
+   "titre": "Velvet Pistol's Sapphic Open Stage!",
+   "date": "2026-12-20",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (panm360.com)",
    "titre": "Reggae Uprising Band",
    "date": "2026-12-12",
@@ -1542,7 +1569,8 @@
   "date confirmée": 225,
   "lien mort remplacé": 23,
   "date absente de la page": 61,
-  "page illisible": 35
+  "page illisible": 35,
+  "non relues (limite)": 4
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1710,7 +1738,7 @@
   }
  ],
  "recoupees": {
-  "total": 2271,
-  "deux_sources_ou_plus": 256
+  "total": 2283,
+  "deux_sources_ou_plus": 258
  }
 }
