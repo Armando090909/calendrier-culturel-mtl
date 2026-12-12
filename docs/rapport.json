@@ -66,14 +66,33 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Voix de Ville",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 173,
+   "regles": 175,
    "contreverif": {
-    "date confirmée": 225,
+    "date confirmée": 227,
     "lien mort remplacé": 23,
-    "date absente de la page": 61,
-    "page illisible": 35,
-    "non relues (limite)": 4
+    "date absente de la page": 63,
+    "page illisible": 35
    },
    "controle": null
   },
@@ -88,7 +107,7 @@
     "salle introuvable : agrégateur gardé": 219,
     "page du spectacle chez la salle": 118,
     "accueil du site de la salle": 83,
-    "pages lues": 0
+    "pages lues": 45
    }
   }
  },

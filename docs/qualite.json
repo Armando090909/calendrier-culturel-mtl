@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 21,
   "page de la sortie disparue": 23,
-  "date absente de la page officielle": 61,
+  "date absente de la page officielle": 63,
   "heures différentes selon les sources": 68
  },
  "journal": [
@@ -537,6 +537,24 @@
    "lieu": "La Cabine Comédie Club",
    "source": "salles",
    "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Gatsby!",
+   "date": "2026-12-12",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Solidarity Sunday",
+   "date": "2026-12-13",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1566,11 +1584,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 225,
+  "date confirmée": 227,
   "lien mort remplacé": 23,
-  "date absente de la page": 61,
-  "page illisible": 35,
-  "non relues (limite)": 4
+  "date absente de la page": 63,
+  "page illisible": 35
  },
  "controle": null,
  "sources_a_surveiller": [
