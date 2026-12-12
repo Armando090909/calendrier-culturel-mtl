@@ -112,8 +112,13 @@ def garde_fous(rapport, etat, jour) -> dict:
         f_mac = racine / "collecteur" / "cache" / "pages_mac.json"
         mac = json.loads(f_mac.read_text(encoding="utf-8")) if f_mac.exists() else {}
         limite = (date.fromisoformat(jour) - timedelta(days=2)).isoformat()
-        vieilles = [f"{s['nom']} : {(mac.get(s['url']) or {}).get('le', 'jamais lue')}" for s in srcs
-                    if s.get("par_le_pi") and "{" not in s.get("url", "") and (mac.get(s["url"]) or {}).get("le", "") < limite]
+        f_rep = racine / "collecteur" / "cache" / "reparations.json"
+        rep = json.loads(f_rep.read_text(encoding="utf-8")) if f_rep.exists() else {}
+
+        def page(s):  # l'adresse réellement lue (réparée automatiquement, ex. Rialto → /calendrier)
+            return (rep.get(s["nom"]) or {}).get("url") or s["url"]
+        vieilles = [f"{s['nom']} : {(mac.get(page(s)) or {}).get('le', 'jamais lue')}" for s in srcs
+                    if s.get("par_le_pi") and "{" not in s.get("url", "") and (mac.get(page(s)) or {}).get("le", "") < limite]
         if vieilles:
             out["garde:pi"] = ("Pages lues par le Pi : copie absente ou périmée",
                                "Ces sources dépendent du Pi (leur site refuse GitHub) et n'ont pas de copie de moins de "
