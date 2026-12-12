@@ -69,58 +69,6 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
-  "catalogues": [
-   {
-    "nom": "Les Fils du Curé",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : folk"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album les fils du cure)"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album les fils du cure)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Dumb Chamber",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Morgan Garrett",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
    "regles": 191,
    "contreverif": {
@@ -142,7 +90,7 @@
     "salle introuvable : agrégateur gardé": 220,
     "page du spectacle chez la salle": 123,
     "accueil du site de la salle": 87,
-    "pages lues": 54
+    "pages lues": 0
    }
   }
  },
@@ -805,8 +753,11 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page illisible (HTTPSConnectionPool(host='www.cineclubfilmsociety.com', port=443): Max retries e) : https://www.cineclubfilmsociety.com/",
-    "page illisible : données du 2026-12-11 conservées"
+    "pages de programmation lues aussi : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
+    "aucun événement trouvé dans 851 caractères de texte : https://www.cineclubfilmsociety.com/",
+    "annonces à venir dans la page : 6 (https://www.cineclubfilmsociety.com/)",
+    "page longue lue en 4 morceaux : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/",
+    "aucun événement trouvé dans 26990 caractères de texte : https://cineclubfilmsociety.com/programme-automne-2026-fall-program/"
    ]
   },
   {
@@ -876,7 +827,7 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "aucun événement trouvé dans 1499 caractères de texte : https://www.librairieleuguelionne.com/",
+    "aucun événement trouvé dans 1507 caractères de texte : https://www.librairieleuguelionne.com/",
     "annonces à venir dans la page : 0 (https://www.librairieleuguelionne.com/)"
    ]
   },
@@ -954,8 +905,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page presque vide (93 caractères ; site en JavaScript ?) : https://bainmathieu.ca/programmation/",
-    "annonces à venir dans la page : 0 (https://bainmathieu.ca/programmation/)"
+    "page longue lue en 2 morceaux : https://bainmathieu.ca/programmation/",
+    "aucun événement trouvé dans 12797 caractères de texte : https://bainmathieu.ca/programmation/"
    ]
   },
   {
@@ -965,8 +916,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page illisible (TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"http) : https://lechateaumontreal.com/evenements",
-    "page illisible : données du 2026-12-11 conservées"
+    "aucun événement trouvé dans 1389 caractères de texte : https://lechateaumontreal.com/evenements",
+    "annonces à venir dans la page : 0 (https://lechateaumontreal.com/evenements)"
    ]
   },
   {
@@ -1709,7 +1660,8 @@
    "erreur": null,
    "note": "repris du 2026-12-11",
    "diagnostic": [
-    "page presque vide (93 caractères ; site en JavaScript ?) : https://cafecampus.com/"
+    "page presque vide (349 caractères ; site en JavaScript ?) : https://cafecampus.com/",
+    "annonces à venir dans la page : 4 (https://cafecampus.com/)"
    ]
   },
   {
