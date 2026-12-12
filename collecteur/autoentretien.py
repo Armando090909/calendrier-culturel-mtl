@@ -65,6 +65,24 @@ def appliquer(sources: list[dict]) -> list[dict]:
     return sources
 
 
+# (12 déc. 2026) pages à ne jamais prendre comme programmation : une autre ville (ma.to/events/philadelphia à la place
+# de la page du Wiggle Room), les spectacles scolaires (Danse Danse), les seuls open mics (Le Bordel)…
+PAGES_EXCLUES = re.compile(r"(?i)scolaire|education|school|open-?mic|pricing|tarifs-groupes|emploi|careers|benevol|"
+                    r"philadelphia|washington|boston|new-york|baltimore|toronto|ottawa|quebec-city")
+LANGUES = {"fr", "en", "fr-ca", "en-ca"}
+
+
+def candidat_permis(origine: str, lien: str) -> bool:
+    """Une page de remplacement doit rester dans la même partie du site quand l'adresse d'origine est profonde
+    (« /venue/wiggleroommtl » ne peut pas devenir « /events/philadelphia »). Testé : test_autoentretien.py."""
+    if PAGES_EXCLUES.search(urlparse(lien).path):
+        return False
+    seg = [x for x in urlparse(origine).path.split("/") if x and x.lower() not in LANGUES]
+    if len(seg) >= 2:
+        return seg[-1].lower() in urlparse(lien).path.lower()
+    return True
+
+
 def _candidats(url: str, telecharger, page_rendue) -> list[str]:
     """Pages du même site qui ressemblent à une programmation."""
     u = urlparse(url)
@@ -86,14 +104,16 @@ def _candidats(url: str, telecharger, page_rendue) -> list[str]:
             html = ""
     for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
         lien = urljoin(racine, a["href"]).split("#")[0]
-        if urlparse(lien).netloc.replace("www.", "") != hote or lien.rstrip("/") == url.rstrip("/"):
+        if urlparse(lien).netloc.replace("www.", "") != hote or lien.rstrip("/") == url.rstrip("/") \
+                or not candidat_permis(url, lien):
             continue
         texte = a.get_text(" ", strip=True)
         score = (2 if MOTS.search(texte) else 0) + (1 if MOTS.search(urlparse(lien).path) else 0)
         if score:
             out.append((score, lien))
     for chemin in CHEMINS:
-        out.append((1, racine.rstrip("/") + chemin))
+        if candidat_permis(url, racine.rstrip("/") + chemin):
+            out.append((1, racine.rstrip("/") + chemin))
     vus, liste = set(), []
     for _, lien in sorted(out, key=lambda x: -x[0]):
         if lien not in vus:
