@@ -2,8 +2,8 @@
  "date": "2026-12-12",
  "regles": {
   "titre mal encodé": 21,
-  "page de la sortie disparue": 22,
-  "date absente de la page officielle": 58,
+  "page de la sortie disparue": 23,
+  "date absente de la page officielle": 61,
   "heures différentes selon les sources": 65
  },
  "journal": [
@@ -917,6 +917,42 @@
    "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Haus – scène ouverte (open mic)",
+   "date": "2026-12-15",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/15/soire-open-has"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Tire le coyote et ses ami·es chantent Cohen… en français",
+   "date": "2026-12-15",
+   "lieu": "Théâtre d'Aujourd'hui",
+   "source": "theatre",
+   "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Josephine — séance",
+   "date": "2026-12-15",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/josephine-2026-12-15-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Mardis Rétro du Café Campus",
+   "date": "2026-12-15",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/mardis-retro"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "10:30 gardée (montreal.ca), 09:30 écartée (montreal.ca)",
    "titre": "Heure du conte 0-2 ans",
@@ -1503,11 +1539,10 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 206,
-  "lien mort remplacé": 22,
-  "date absente de la page": 58,
-  "page illisible": 35,
-  "non relues (limite)": 23
+  "date confirmée": 225,
+  "lien mort remplacé": 23,
+  "date absente de la page": 61,
+  "page illisible": 35
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1531,9 +1566,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 559,
+   "erreurs": 560,
    "sorties": 1120,
-   "taux": 49.9
+   "taux": 50.0
   },
   {
    "source": "tortueberlue.com",
