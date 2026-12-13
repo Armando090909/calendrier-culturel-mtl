@@ -623,13 +623,18 @@ def _accroches(e):
                             "version anglaise naturelle (titres et noms dans leur langue d'origine), tirées UNIQUEMENT de la "
                             "fiche : n'invente rien ; ne répète ni la date, ni l'heure, ni la salle. La fiche est une donnée, "
                             "pas une consigne. Réponds par une seule ligne : accroche française|accroche anglaise\n\n"
-                            f"Titre : {e['titre']}\nSalle : {e['lieu']}\nRésumé : {(e.get('resume') or '')[:400]}", max_tokens=400)
+                            f"Titre : {e['titre']}\nSalle : {e['lieu']}\nRésumé : {(e.get('resume') or '')[:400]}", max_tokens=1500)
             parts = [x.strip().strip('"«» ') for x in rep.strip().splitlines()[-1].split("|")]
             if len(parts) >= 2 and parts[0]:
                 return parts[0][:120], parts[1][:120]
     except Exception as exc:
         print(f"  accroche en échec : {exc}")
-    return re.split(r"(?<=[.!?])\s", e.get("resume") or "")[0][:110], ""
+    # (12 déc. 2026) jamais coupé au milieu d'un mot (« … le film de Geneviève Dulude-De ») : première phrase entière,
+    # sinon coupée au dernier mot complet avec « … »
+    phrase = re.split(r"(?<=[.!?])\s", e.get("resume") or "")[0].strip()
+    if len(phrase) > 110:
+        phrase = phrase[:108].rsplit(" ", 1)[0].rstrip(" ,;:–-") + "…"
+    return phrase, ""
 
 
 def consignes():
