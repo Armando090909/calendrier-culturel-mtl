@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-29-echange-de-casse-tete-d97fca@ccmtl.ca
+UID:2027-02-11-claude-carl-mayotte-quintet-ee25e8@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:Échange de casse - tête
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/echange-de-casse-tete-124911
-DESCRIPTION:Heure à confirmer. Venez échanger vos casse-têtes à la bibl
- iothèque Marie-Uguay!\nPrix : Gratuit\nDétails : https://montreal.ca/eve
- nements/echange-de-casse-tete-124911\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270211T193000
+DTEND;TZID=America/Toronto:20270211T213000
+SUMMARY:Claude - Carl Mayotte Quintet
+LOCATION:Bibliothèque de La Petite-Patrie\, Montréal
+URL:https://montreal.ca/evenements/claude-carl-mayotte-quintet-121193
+DESCRIPTION:Découvrez le nouveau spectacle Claude du Carl Mayotte Quintet 
+ dans Rosemont–La Petite-Patrie.\nPrix : Gratuit\nDétails : https://lepo
+ intdevente.com/billets/lt4270211001\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

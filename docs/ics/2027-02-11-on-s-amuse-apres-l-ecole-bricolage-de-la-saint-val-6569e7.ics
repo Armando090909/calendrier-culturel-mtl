@@ -21,18 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-on-s-amuse-apres-l-ecole-bricolage-de-la-saint-val-eec55d@cc
+UID:2027-02-11-on-s-amuse-apres-l-ecole-bricolage-de-la-saint-val-6569e7@cc
  mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T160000
+DTEND;TZID=America/Toronto:20270211T180000
 SUMMARY:On s'amuse après l'école : Bricolage de la Saint-Valentin
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque L'Octogone\, Montréal
 URL:https://montreal.ca/evenements/samuse-apres-lecole-bricolage-de-la-sain
  t-valentin-123956
-DESCRIPTION:Heure à confirmer. Participez à cette activité offerte par l
- a bibliothèque L'Octogone.\nPrix : Gratuit\nDétails : https://montreal.c
- a/evenements/samuse-apres-lecole-bricolage-de-la-saint-valentin-123956\n(c
- cmtl.ca)
+DESCRIPTION:Participez à cette activité offerte par la bibliothèque L'Oc
+ togone.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/samuse-
+ apres-lecole-bricolage-de-la-saint-valentin-123956\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

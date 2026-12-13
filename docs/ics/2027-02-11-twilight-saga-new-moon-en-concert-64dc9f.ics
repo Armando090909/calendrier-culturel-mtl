@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-twilight-saga-new-moon-en-concert-64dc9f@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270211T193000
+DTEND;TZID=America/Toronto:20270211T213000
+SUMMARY:Twilight Saga: New Moon en concert
+LOCATION:Salle Wilfrid-Pelletier\, Montréal
+URL:https://www.placedesarts.com/evenement/twilight-saga-new-moon-en-concer
+ t
+DESCRIPTION:Projection du film New Moon accompagnée en direct par un orche
+ stre symphonique.\nPrix : 109\,99 $\nDétails : https://am.ticketmaster.co
+ m/pda/fr-ca/buy/virtual-venue/UDdXMDIxMQ==\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-twilight-saga-new-moon-en-concert-18bb08@ccmtl.ca
+UID:2027-02-11-pause-ados-f3d8c1@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Twilight Saga: New Moon en concert
-LOCATION:Salle Wilfrid-Pelletier\, Montréal
-URL:https://www.placedesarts.com/evenement/twilight-saga-new-moon-en-concer
- t
-DESCRIPTION:Heure à confirmer. Projection du film New Moon accompagnée en
-  direct par un orchestre symphonique.\nDétails : https://www.placedesarts
- .com/evenement/twilight-saga-new-moon-en-concert\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270211T160000
+DTEND;TZID=America/Toronto:20270211T180000
+SUMMARY:Pause ados
+LOCATION:Bibliothèque L'Octogone\, Montréal
+URL:https://montreal.ca/evenements/pause-ados-123454
+DESCRIPTION:Participez à cette activité ados offerte par la bibliothèque
+  L'Octogone.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/pa
+ use-ados-123454\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

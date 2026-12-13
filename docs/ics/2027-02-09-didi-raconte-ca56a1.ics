@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-09-didi-raconte-f6d2b1@ccmtl.ca
+UID:2027-02-09-didi-raconte-ca56a1@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
+DTSTART;TZID=America/Toronto:20270209T103000
+DTEND;TZID=America/Toronto:20270209T123000
 SUMMARY:Didi raconte
 LOCATION:Bibliothèque Réjean-Ducharme\, Montréal
 URL:https://montreal.ca/evenements/didi-raconte-122126
-DESCRIPTION:Heure à confirmer. Heure du conte pour les enfants de 0-2 ans\
- , à la bibliothèque Réjean-Ducharme. Gratuit.\nPrix : Gratuit\nDétails
-  : https://montreal.ca/evenements/didi-raconte-122126\n(ccmtl.ca)
+DESCRIPTION:Heure du conte pour les enfants de 0-2 ans\, à la bibliothèqu
+ e Réjean-Ducharme. Gratuit.\nPrix : Gratuit\nDétails : https://montreal.
+ ca/evenements/didi-raconte-122126\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

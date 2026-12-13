@@ -21,18 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-eveil-musical-en-francais-avec-les-petits-menestre-eee755@cc
+UID:2027-02-11-eveil-musical-en-francais-avec-les-petits-menestre-3bb1c4@cc
  mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T103000
+DTEND;TZID=America/Toronto:20270211T123000
 SUMMARY:Éveil musical en français avec Les Petits Ménestrels
 LOCATION:Benny Fab\, Montréal
 URL:https://montreal.ca/evenements/eveil-musical-en-francais-avec-les-petit
  s-menestrels-124450
-DESCRIPTION:Heure à confirmer. Activité d’éveil à la musique pour les
-  bébés et tout-petits de 0 à 3 ans.\nPrix : Gratuit\nDétails : https:/
- /montreal.ca/evenements/eveil-musical-en-francais-avec-les-petits-menestre
- ls-124450\n(ccmtl.ca)
+DESCRIPTION:Activité d’éveil à la musique pour les bébés et tout-pet
+ its de 0 à 3 ans.\nPrix : Gratuit\nDétails : https://loisirs.montreal.ca
+ /IC3/#/U5200/view/191412\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,17 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-il-est-tard-et-j-ai-mal-partout-frais-dispo-06da85@ccmtl.ca
+UID:2027-02-11-il-est-tard-et-j-ai-mal-partout-frais-dispo-98a6cd@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T193000
+DTEND;TZID=America/Toronto:20270211T213000
 SUMMARY:Il est tard et j'ai mal partout - Frais Dispo
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Maison de la culture Marie-Uguay\, Montréal
 URL:https://montreal.ca/evenements/il-est-tard-et-jai-mal-partout-frais-dis
  po-122295
-DESCRIPTION:Heure à confirmer. Des chansons sincères et un univers visuel
-  immersif avec Frais Dispo. Gratuit\, 11 février à 19h30 à la maison de
-  la culture Marie-Uguay.\nPrix : Gratuit\nDétails : https://montreal.ca/e
- venements/il-est-tard-et-jai-mal-partout-frais-dispo-122295\n(ccmtl.ca)
+DESCRIPTION:Des chansons sincères et un univers visuel immersif avec Frais
+  Dispo. Gratuit\, 11 février à 19h30 à la maison de la culture Marie-Ug
+ uay.\nPrix : Gratuit\nDétails : https://marieuguay.tuxedobillet.com/Marie
+ -Uguay/frais-dispo\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

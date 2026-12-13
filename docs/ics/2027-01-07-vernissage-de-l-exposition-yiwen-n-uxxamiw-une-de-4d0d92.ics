@@ -21,20 +21,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-07-vernissage-de-l-exposition-yiwen-n-uxxamiw-une-de-8b1d73@ccm
+UID:2027-01-07-vernissage-de-l-exposition-yiwen-n-uxxamiw-une-de-4d0d92@ccm
  tl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;TZID=America/Toronto:20270107T170000
+DTEND;TZID=America/Toronto:20270107T190000
 SUMMARY:Vernissage de l'exposition Yiwen n Uxxamiw : Une de mes Maisons - C
  lara Tissot
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Galerie d'Outremont\, Montréal
 URL:https://montreal.ca/evenements/vernissage-de-lexposition-yiwen-n-uxxami
  w-une-de-mes-maisons-clara-tissot-123840
-DESCRIPTION:Heure à confirmer. L'arrondissement d'Outremont vous invite au
-  vernissage de l'exposition Yiwen n Uxxamiw - Une de mes Maisons le 7 janv
- ier 2027 à la Galerie d'Outremont.\nPrix : Gratuit\nDétails : https://mo
- ntreal.ca/evenements/vernissage-de-lexposition-yiwen-n-uxxamiw-une-de-mes-
- maisons-clara-tissot-123840\n(ccmtl.ca)
+DESCRIPTION:L'arrondissement d'Outremont vous invite au vernissage de l'exp
+ osition Yiwen n Uxxamiw - Une de mes Maisons le 7 janvier 2027 à la Galer
+ ie d'Outremont.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements
+ /vernissage-de-lexposition-yiwen-n-uxxamiw-une-de-mes-maisons-clara-tissot
+ -123840\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

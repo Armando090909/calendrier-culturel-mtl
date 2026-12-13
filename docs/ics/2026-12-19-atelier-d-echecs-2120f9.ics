@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-atelier-d-echecs-d5267d@ccmtl.ca
+UID:2026-12-19-atelier-d-echecs-2120f9@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;TZID=America/Toronto:20261219T153000
+DTEND;TZID=America/Toronto:20261219T173000
 SUMMARY:Atelier d'échecs
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque Marie-Uguay\, Montréal
 URL:https://montreal.ca/evenements/atelier-dechecs-124903
-DESCRIPTION:Heure à confirmer. Un atelier pour jouer et progresser aux éc
- hecs.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/atelier-d
- echecs-124903\n(ccmtl.ca)
+DESCRIPTION:Un atelier pour jouer et progresser aux échecs.\nPrix : Gratui
+ t\nDétails : https://montreal.ca/evenements/atelier-dechecs-124903\n(ccmt
+ l.ca)
 END:VEVENT
 END:VCALENDAR

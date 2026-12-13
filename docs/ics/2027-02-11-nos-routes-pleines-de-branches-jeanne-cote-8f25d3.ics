@@ -21,17 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-nos-routes-pleines-de-branches-jeanne-cote-535261@ccmtl.ca
+UID:2027-02-11-nos-routes-pleines-de-branches-jeanne-cote-8f25d3@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T190000
+DTEND;TZID=America/Toronto:20270211T210000
 SUMMARY:Nos routes pleines de branches - Jeanne Côté
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Centre culturel et communautaire Henri-Lemieux\, Montréal
 URL:https://montreal.ca/evenements/nos-routes-pleines-de-branches-jeanne-co
  te-124045
-DESCRIPTION:Heure à confirmer. Programmation culturelle\, LaSalle\, cultur
- e\, billetterie\, musique\, spectacle\, ccchl\, maison de la culture\nPrix
-  : Gratuit\nDétails : https://montreal.ca/evenements/nos-routes-pleines-d
- e-branches-jeanne-cote-124045\n(ccmtl.ca)
+DESCRIPTION:Programmation culturelle\, LaSalle\, culture\, billetterie\, mu
+ sique\, spectacle\, ccchl\, maison de la culture\nPrix : Gratuit\nDétails
+  : https://lepointdevente.com/billets/o98270211001?lang=fr\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

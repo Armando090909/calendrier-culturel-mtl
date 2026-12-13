@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-09-des-mots-sur-mesure-4f222c@ccmtl.ca
+UID:2027-02-09-des-mots-sur-mesure-74c624@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
+DTSTART;TZID=America/Toronto:20270209T193000
+DTEND;TZID=America/Toronto:20270209T213000
 SUMMARY:Des mots sur mesure
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque de Saint-Léonard\, Montréal
 URL:https://montreal.ca/evenements/des-mots-sur-mesure-124892
-DESCRIPTION:Heure à confirmer. Découvrez des artistes de Montréal issus 
- de cultures musicales diverses qui mettent en musique les plus beaux texte
- s de la chanson québécoise.\nPrix : Gratuit\nDétails : https://montreal
- .ca/evenements/des-mots-sur-mesure-124892\n(ccmtl.ca)
+DESCRIPTION:Découvrez des artistes de Montréal issus de cultures musicale
+ s diverses qui mettent en musique les plus beaux textes de la chanson qué
+ bécoise.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/des-m
+ ots-sur-mesure-124892\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

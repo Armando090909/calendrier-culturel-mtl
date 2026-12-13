@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-09-eveil-a-la-lecture-767df5@ccmtl.ca
+UID:2027-01-26-eveil-a-la-lecture-d2b7d3@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
+DTSTART;TZID=America/Toronto:20270126T103000
+DTEND;TZID=America/Toronto:20270126T123000
 SUMMARY:Éveil à la lecture
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/eveil-la-lecture-124912
-DESCRIPTION:Heure à confirmer. Participez à une heure du conte toute spé
- ciale pour les tout-petits\, incluant des histoires\, des chansons et des 
- comptines.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/evei
- l-la-lecture-124912\n(ccmtl.ca)
+LOCATION:Bibliothèque de Saint-Léonard\, Montréal
+URL:https://montreal.ca/evenements/eveil-la-lecture-124910
+DESCRIPTION:Participez à une heure du conte toute spéciale pour les tout-
+ petits\, incluant des histoires\, des chansons et des comptines.\nPrix : G
+ ratuit\nDétails : https://montreal.ca/evenements/eveil-la-lecture-124910\
+ n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

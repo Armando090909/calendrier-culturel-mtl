@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-midi-musique-concours-omni-27eee0@ccmtl.ca
+UID:2027-02-11-midi-musique-concours-omni-05dcae@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T120000
+DTEND;TZID=America/Toronto:20270211T140000
 SUMMARY:Midi musique - Concours OMNI
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Centre Sanaaq\, Montréal
 URL:https://montreal.ca/evenements/midi-musique-concours-omni-122162
-DESCRIPTION:Heure à confirmer. En collaboration avec l’Orchestre Métrop
- olitain de Montréal et le Centre Sanaaq\, ce concert met à l’honneur l
- es meilleurs talents de la relève musicale\nPrix : Gratuit\nDétails : ht
- tps://montreal.ca/evenements/midi-musique-concours-omni-122162\n(ccmtl.ca)
+DESCRIPTION:En collaboration avec l’Orchestre Métropolitain de Montréal
+  et le Centre Sanaaq\, ce concert met à l’honneur les meilleurs talents
+  de la relève musicale\nPrix : Gratuit\nDétails : https://lepointdevente
+ .com/billets/ut9270211001?lang=fr\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

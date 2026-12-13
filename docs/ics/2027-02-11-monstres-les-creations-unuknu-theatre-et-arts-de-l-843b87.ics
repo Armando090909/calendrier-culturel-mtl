@@ -21,18 +21,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-11-monstres-les-creations-unuknu-theatre-et-arts-de-l-fbf5ae@cc
+UID:2027-02-11-monstres-les-creations-unuknu-theatre-et-arts-de-l-843b87@cc
  mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;TZID=America/Toronto:20270211T200000
+DTEND;TZID=America/Toronto:20270211T220000
 SUMMARY:Monstres Les Créations Unuknu - Théâtre et arts de la parole
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Théâtre Outremont\, Montréal
 URL:https://montreal.ca/evenements/monstres-les-creations-unuknu-theatre-et
  -arts-de-la-parole-114476
-DESCRIPTION:Heure à confirmer. Triptyque chorégraphique qui interroge l
- ’artificialité comme construction majeure de notre société post-indus
- trielle.\nPrix : Payant\nDétails : https://montreal.ca/evenements/monstre
- s-les-creations-unuknu-theatre-et-arts-de-la-parole-114476\n(ccmtl.ca)
+DESCRIPTION:Triptyque chorégraphique qui interroge l’artificialité comm
+ e construction majeure de notre société post-industrielle.\nPrix : Payan
+ t\nDétails : https://theatreoutremont.tuxedobillet.com/web/monstres?axept
+ io_token=2HCy4Mg9NMPsYLqgmQ7pAaWOsl&ea-euidl-bypass=y9kmIm_MsuHmBTYd3oNdme
+ prm7bJzClNQBDWqkH8IknsO3OW6UwjEg\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

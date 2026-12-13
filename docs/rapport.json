@@ -1,20 +1,17 @@
 {
  "date": "2026-12-13",
  "statut": "publié",
- "evenements": 2126,
+ "evenements": 2125,
  "expositions": 215,
- "nouvelles_salles": [
-  "Les Enfants Terribles",
-  "Plage de l'Est"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 25,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 423,
-   "heures_trouvees": 462,
-   "salles_trouvees": 478
+   "heures_trouvees": 487,
+   "salles_trouvees": 496
   },
   "redites_retirees": [
    "2026-12-13 : « Murmurosi – Noël dans le parc » (Parc La Fontaine) = « George Serafini – Trio de jazz » (Parc La Fontaine)",
@@ -62,25 +59,62 @@
    "2027-01-31 : « Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala Phoenix » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)"
   ],
+  "catalogues": [
+   {
+    "nom": "Dumb Chamber",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "John Klepko Trio"
+   },
+   {
+    "nom": "Empanadas Illegales"
+   }
+  ],
   "qualite": {
-   "regles": 66,
+   "regles": 130,
    "contreverif": {
-    "non relues (limite)": 272
+    "date confirmée": 178,
+    "lien mort remplacé": 19,
+    "date absente de la page": 45,
+    "page illisible": 30
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Arsenal art contemporain (expositions) (3 pages essayées)",
+   "non réparée : OFFTA (8 pages essayées)"
+  ],
+  "decouverte": [
+   "sans piste : Chez Bozo (4 événements dans les agendas)",
+   "sans piste : Salle La Découverte (3 événements dans les agendas)"
+  ],
   "etapes": {
-   "archives_ajouts": 197,
-   "evenements": 2126,
-   "sans_heure": 70,
-   "lieu_a_confirmer": 22,
+   "archives_ajouts": 0,
+   "evenements": 2125,
+   "sans_heure": 44,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1443,
    "liens_salle": {
     "agregateur": 381,
-    "page du spectacle chez la salle": 107,
-    "accueil du site de la salle": 81,
+    "page du spectacle chez la salle": 127,
+    "accueil du site de la salle": 61,
     "salle introuvable : agrégateur gardé": 193,
-    "pages lues": 0
+    "pages lues": 165
    }
   }
  },

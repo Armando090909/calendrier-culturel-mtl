@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-10-arts-creatifs-8a041e@ccmtl.ca
+UID:2027-01-10-arts-creatifs-193fbb@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART;TZID=America/Toronto:20270110T140000
+DTEND;TZID=America/Toronto:20270110T160000
 SUMMARY:Arts créatifs
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque de Saint-Léonard\, Montréal
 URL:https://montreal.ca/evenements/arts-creatifs-124904
-DESCRIPTION:Heure à confirmer. Participez une activité d'apprentissage lu
- dique d'arts créatifs pour les 8-12 ans et développez vos talents: dessi
- n\, bricolage\, ateliers artistiques.\nPrix : Gratuit\nDétails : https://
- montreal.ca/evenements/arts-creatifs-124904\n(ccmtl.ca)
+DESCRIPTION:Participez une activité d'apprentissage ludique d'arts créati
+ fs pour les 8-12 ans et développez vos talents: dessin\, bricolage\, atel
+ iers artistiques.\nPrix : Gratuit\nDétails : https://montreal.ca/evenemen
+ ts/arts-creatifs-124904\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
