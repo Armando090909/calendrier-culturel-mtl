@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-transmissions-sovann-rochon-prom-tep-et-claudia-ch-1731a0@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Transmissions - Sovann Rochon-Prom Tep et Claudia Chan Tak
+LOCATION:Benny Fab\, Montréal
+URL:https://montreal.ca/evenements/transmissions-sovann-rochon-prom-tep-et-
+ claudia-chan-tak-122726
+DESCRIPTION:Heure à confirmer. Venez assister à un spectacle gratuit au C
+ entre culturel Notre-dame-de-Grâce!\nPrix : Gratuit\nDétails : https://m
+ ontreal.ca/evenements/transmissions-sovann-rochon-prom-tep-et-claudia-chan
+ -tak-122726\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

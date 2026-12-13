@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-11-celebrez-la-saint-valentin-chez-les-enfants-terrib-b86de2@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Célébrez la Saint-Valentin chez Les Enfants Terribles
+LOCATION:Les Enfants Terribles\, Montréal
+URL:https://montrealcentreville.ca/evenement/celebrez-la-saint-valentin-che
+ z-les-enfants-terribles-2/
+DESCRIPTION:Heure à confirmer. Du 11 au 15 février\, laissez-vous séduir
+ e par la Semaine de l’amour À l’occasion de la Semaine de l’amour\,
+  du mercredi 11 au dimanche 15 février\, Les Enfants Terribles proposent 
+ une Saint-Valentin résolument assumée et élégante. Ici\, pas de menu 
+ à prix fixe :…\nDétails : https://montrealcentreville.ca/evenement/cel
+ ebrez-la-saint-valentin-chez-les-enfants-terribles-2/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
