@@ -12,7 +12,7 @@ on:
     types: [created]           # réponse dans l'avis d'aperçu : consignes appliquées tout de suite
   push:
     branches: [main]
-    paths: ["outils/reseaux/demande-essai.txt", "outils/reseaux/demande-test.txt", "outils/reseaux/demande-envoi-apercu.txt", "outils/reseaux/demande-ponctuelle.txt"]
+    paths: ["outils/reseaux/demande-essai.txt", "outils/reseaux/demande-test.txt", "outils/reseaux/demande-envoi-apercu.txt", "outils/reseaux/demande-ponctuelle.txt", "outils/reseaux/demande-consignes.txt"]
     # demande-essai.txt : essai de connexion (rien n'est publié)
     # demande-test.txt : publie pour vrai les seuls formats écrits dans le fichier (ex. instagram_story,facebook_story),
     # ou « tout » pour la publication normale de la semaine
@@ -90,6 +90,12 @@ jobs:
           # demande-ponctuelle.txt (20 nov. 2026) : une publication hors semaine (1re ligne : dossier ; 2e : « publier » ou essai)
           if [ "$GITHUB_EVENT_NAME" = push ] && git diff --name-only HEAD~1 HEAD | grep -q "outils/reseaux/demande-ponctuelle.txt"; then
             export ETAPE=ponctuelle
+          fi
+          # demande-consignes.txt (12 déc. 2026) : consignes d'Alexandre reçues ailleurs que dans l'avis (ex. dans la
+          # conversation), appliquées comme une réponse dans l'avis. 1re ligne : numéro de l'avis ; suite : consignes.
+          if [ "$GITHUB_EVENT_NAME" = push ] && git diff --name-only HEAD~1 HEAD | grep -q "outils/reseaux/demande-consignes.txt"; then
+            export ETAPE=consignes NUMERO_AVIS="$(head -1 outils/reseaux/demande-consignes.txt | tr -dc 0-9)"
+            export COMMENTAIRE="$(tail -n +2 outils/reseaux/demande-consignes.txt)"
           fi
           # demande-envoi-apercu.txt : envoyer l'aperçu du dimanche tout de suite (rien n'est publié)
           if [ "$GITHUB_EVENT_NAME" = push ] && git diff --name-only HEAD~1 HEAD | grep -q "outils/reseaux/demande-envoi-apercu.txt"; then
