@@ -30,6 +30,42 @@
    "mode": "connu"
   },
   {
+   "k": "cinema",
+   "e": {
+    "date": "2026-12-14",
+    "heure": "19:30",
+    "discipline": "cinema",
+    "titre": "Nina Roza - Geneviève Dulude-De Celles",
+    "lieu": "L'Entrepôt – maison de la culture de Lachine",
+    "url": "https://montreal.ca/evenements/nina-roza-genevieve-dulude-de-celles-115477",
+    "complet": false,
+    "jeunePublic": false,
+    "source": "ville",
+    "resume": "Récipiendaire de l'Ours d'argent du meilleur scénario de la dernière Berlinale, le film de Geneviève Dulude-De Celles nous fait voyager du Québec à la Bulgarie.",
+    "prix": "Payant",
+    "billets": "https://lachine.tuxedobillet.com/Entrepot2022/nina-roza",
+    "affiche": {
+     "url": "https://res.cloudinary.com/villemontreal/image/upload/w_1000,ar_16:9,c_lfill/f_auto,dpr_auto,q_auto/v1/portail/lfdj3kzypytwluc3zyy3.jpg",
+     "petit": "https://res.cloudinary.com/villemontreal/image/upload/w_240,ar_16:9,c_lfill/f_auto,dpr_auto,q_auto/v1/portail/lfdj3kzypytwluc3zyy3.jpg",
+     "credit": "Ville de Montréal",
+     "lien": "https://montreal.ca/evenements/nina-roza-genevieve-dulude-de-celles-115477"
+    },
+    "confirmations": 1,
+    "liens": [
+     {
+      "type": "bande-annonce",
+      "url": "https://www.youtube.com/watch?v=75kM_nd1g-U",
+      "source": "tmdb"
+     }
+    ],
+    "resume_en": "Winner of the Silver Bear for Best Screenplay at the most recent Berlinale, Geneviève Dulude-De Celles's film takes you on a journey from Quebec to Bulgaria.",
+    "ics": "2026-12-14-nina-roza-genevieve-dulude-de-celles-5b70bc"
+   },
+   "accroche": "Récipiendaire de l'Ours d'argent du meilleur scénario de la dernière Berlinale, le film de Geneviève Dulude-De",
+   "accroche_en": "",
+   "mode": "découverte"
+  },
+  {
    "k": "theatre",
    "e": {
     "date": "2026-12-15",
@@ -136,41 +172,6 @@
    "accroche": "Liz Miele présente son tout nouveau stand-up, « Live Laugh Leave ».",
    "accroche_en": "Liz Miele brings her newest stand-up hour, « Live Laugh Leave », back to Montreal.",
    "mode": "tête d'affiche"
-  },
-  {
-   "k": "cinema",
-   "e": {
-    "date": "2026-12-19",
-    "heure": "15:45",
-    "discipline": "cinema",
-    "titre": "Pauline Julien: Femme pays (VOF + Q&A)",
-    "lieu": "Cinéma Moderne",
-    "url": "https://www.cinemamoderne.com/films/details/pauline-julien-femme-pays/",
-    "complet": false,
-    "jeunePublic": false,
-    "source": "salles",
-    "resume": "Film d'Anaïs Barbeau-Lavalette sur Pauline Julien, suivi d'une période de questions.",
-    "prix": "13,88 à 16,96 $",
-    "billets": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21245",
-    "confirmations": 1,
-    "affiche": {
-     "url": "https://www.cinemamoderne.com/wp-content/uploads/2026/12/pauline-still-siteweb-e1796165388602.jpg",
-     "credit": "cinemamoderne.com",
-     "lien": "https://www.cinemamoderne.com/films/details/pauline-julien-femme-pays/"
-    },
-    "liens": [
-     {
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=FKGBMddLCn0?feature=oembed",
-      "source": "page"
-     }
-    ],
-    "resume_en": "Film by Anaïs Barbeau-Lavalette on Pauline Julien, followed by a question period.",
-    "ics": "2026-12-19-pauline-julien-femme-pays-vof-q-a-fab454"
-   },
-   "accroche": "Un film d'Anaïs Barbeau-Lavalette sur Pauline Julien, suivi d'une période de questions.",
-   "accroche_en": "A film by Anaïs Barbeau-Lavalette on Pauline Julien, followed by a Q&A.",
-   "mode": "découverte"
   },
   {
    "k": "musique",
@@ -371,11 +372,9 @@
    }
   },
   "cinema": {
-   "salle": {
-    "compte": "cinemamoderne",
-    "sur": true,
-    "source": "https://www.cinemamoderne.com/"
-   }
+   "ajouts": [
+    "colonellefilms"
+   ]
   },
   "musique": {
    "salle": {
@@ -492,31 +491,35 @@
   "cinema": {
    "liste": [
     {
-     "nom": "Anaïs Barbeau-Lavalette",
-     "role": "réalisation"
+     "nom": "Geneviève Dulude-De Celles",
+     "role": "réalisation et scénario"
     },
     {
-     "nom": "Véronique Côté",
-     "role": "scénario"
+     "nom": "Galin Stoev",
+     "role": "interprète principal"
     },
     {
-     "nom": "Suzanne Clément",
-     "role": "interprète de Pauline Julien"
+     "nom": "Christian Bégin",
+     "role": "interprète principal"
     },
     {
-     "nom": "Patrice Dubois",
-     "role": "interprète de Gérald Godin"
+     "nom": "Michelle Tzontchev",
+     "role": "interprète principale"
     },
     {
-     "nom": "Alexa-Jeanne Dubé",
-     "role": "interprète de Pascale (adulte)"
+     "nom": "Fanny Drew",
+     "role": "productrice"
     },
     {
-     "nom": "Steve Gagnon",
-     "role": "interprète de Nicolas (adulte)"
+     "nom": "Sarah Mannering",
+     "role": "productrice"
+    },
+    {
+     "nom": "Alexandre Nour Desjardins",
+     "role": "direction photo"
     }
    ],
-   "source": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21245&DetectionCookies=TestComplet"
+   "source": "https://montreal.ca/evenements/nina-roza-genevieve-dulude-de-celles-115477 ; https://www.filmsquebec.com/films/nina-roza-genevieve-dulude-de-celles/ ; https://cultureillimitee.com/presse/nina-roza-de-"
   },
   "musique": {
    "liste": [
