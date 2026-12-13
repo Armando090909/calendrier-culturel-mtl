@@ -1566,15 +1566,21 @@ def main() -> int:
         if len(t) < 12:
             return max(titres[t], n_mots)
         return max(titres[t], n_mots, sum(1 for te in par_salle.get(x["lieu"], []) if t in te or (len(te) >= 12 and te[:25].strip() in plat(x["titre"]))))
+    # (13 déc. 2026) cinéma : un film « à l'affiche du 11 au 16 » a ses séances datées et à l'heure ; la série vague ne
+    # les remplace jamais (Minotaure et Nuisance Bear avaient disparu de la Cinémathèque). Testé : test_series_cinema.py.
+    seances_cine = {(plat(e["titre"])[:25], e["lieu"]) for e in events if e.get("discipline") == "cinema"}
     pages, gardees, absorbees = set(), [], set()
     for x in expos:
         if x["discipline"] != "expo":
             t = plat(x["titre"])[:25]
+            if (t, x["lieu"]) in seances_cine:
+                rejeter("série de film : les séances datées suffisent", x)
+                continue
             if x.get("festival") or _dates_connues(x) >= 3:
                 rejeter("série remplacée par ses dates précises" if not x.get("festival") else "série de festival (les séances datées suffisent)", x)
                 continue
             if titres[t]:
-                absorbees.add((t, x["debut"], x["fin"]))
+                absorbees.add((t, x["debut"], x["fin"], x["lieu"]))
             # même page à une ponctuation près (16 nov. 2026 : « …quon-avait- » et « …quon-avait-> », reste de « <lien> »)
             u = re.sub(r"[>\-/\s]+$", "", x.get("url") or "")
             if u and u in pages:
@@ -1585,9 +1591,11 @@ def main() -> int:
     if absorbees:
         avant_n = len(events)
         for e in events:
-            if any(plat(e["titre"])[:25] == t and d1 <= e["date"] <= d2 for t, d1, d2 in absorbees):
+            if any(plat(e["titre"])[:25] == t and d1 <= e["date"] <= d2 and e["lieu"] == li for t, d1, d2, li in absorbees):
                 rejeter("fiche isolée remplacée par la série du spectacle", e)
-        events = [e for e in events if not any(plat(e["titre"])[:25] == t and d1 <= e["date"] <= d2 for t, d1, d2 in absorbees)]
+        # (13 déc. 2026) même salle seulement : un titre identique ailleurs n'est pas le même spectacle
+        events = [e for e in events
+                  if not any(plat(e["titre"])[:25] == t and d1 <= e["date"] <= d2 and e["lieu"] == li for t, d1, d2, li in absorbees)]
         print(f"Fiches isolées remplacées par la série complète du spectacle : {avant_n - len(events)}")
     # La même exposition annoncée deux fois (« Exposition : X » à « Lieu à confirmer » et « X » à la bibliothèque) :
     # même titre (sans « Exposition : »), même date de fin -> on garde la version qui a une vraie salle.
