@@ -3,7 +3,9 @@
  "regles": {
   "titre mal encodé": 17,
   "heure improbable": 1,
-  "heures différentes selon les sources": 64
+  "date absente de la page officielle": 52,
+  "page de la sortie disparue": 13,
+  "heures différentes selon les sources": 65
  },
  "journal": [
   {
@@ -161,12 +163,597 @@
   },
   {
    "regle": "heure improbable",
-   "action": "heure 03:35 retirée",
-   "titre": "25 ans LFÉ — Exposition",
+   "action": "heure 04:02 retirée",
+   "titre": "Les Filles électriques – 25 ans LFÉ — Exposition",
    "date": "2027-01-28",
    "lieu": "Cinémathèque québécoise",
    "source": "festival",
-   "url": "https://electriques.ca/filles/fr/evenement/48959-25-ans-de-fantaisie-et-d-indiscipline-25-ans-lfe-exposition"
+   "url": "https://festivalphenomena.com/filles/fr/evenement/48959-25-ans-de-fantaisie-et-d-indiscipline-25-ans-lfe-exposition"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "The Backstage",
+   "date": "2026-12-14",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/14/the-backstage"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La bola negra — séance",
+   "date": "2026-12-14",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-14-1330"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Vieille corneille — séance",
+   "date": "2026-12-14",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/vieille-corneille-2026-12-14-1645"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Minotaure — séance",
+   "date": "2026-12-14",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/minotaure-2026-12-14-1800"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Quiz Tonic: 4 Elements",
+   "date": "2026-12-14",
+   "lieu": "Les Sœurs Grises Vieux-Rosemont",
+   "source": "salles",
+   "url": "https://ma.to/venue/wiggleroommtl"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Bain Public Takeover at Pichai",
+   "date": "2026-12-14",
+   "lieu": "Chez Pichai",
+   "source": "salles",
+   "url": "https://ma.to/venue/wiggleroommtl"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "La Routine Club #1",
+   "date": "2026-12-14",
+   "lieu": "Chez l'Éditeur",
+   "source": "salles",
+   "url": "https://ma.to/venue/wiggleroommtl"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "The Imperial Gathering",
+   "date": "2026-12-14",
+   "lieu": "Kaizen Manga Café",
+   "source": "salles",
+   "url": "https://ma.to/venue/wiggleroommtl"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A tour de rôle",
+   "date": "2026-12-14",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Lundi quiz",
+   "date": "2026-12-14",
+   "lieu": "Les Sœurs Grises Vieux-Rosemont",
+   "source": "recurrents",
+   "url": "https://ma.to/event/lundi-quiz-sugar-10-aug-2026"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Tyler Hilton",
+   "date": "2026-12-14",
+   "lieu": "Foufounes Électriques",
+   "source": "salles",
+   "url": "https://foufouneselectriques.com/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Jim Queen — séance",
+   "date": "2026-12-14",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/jim-queen-2026-12-14-2045"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Coca-Cola Caravan at Bell Centre",
+   "date": "2026-12-14",
+   "lieu": "Centre Bell",
+   "source": "salles",
+   "url": "https://www.centrebell.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Kiosque de Noël",
+   "date": "2026-12-14",
+   "lieu": "Centre Bell",
+   "source": "salles",
+   "url": "https://www.centrebell.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Bulles d'Hiver",
+   "date": "2026-12-14",
+   "lieu": "Hôtel Ritz-Carlton",
+   "source": "salles",
+   "url": "https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/experiences/holidays/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Pauline Julien : femme pays — séance",
+   "date": "2026-12-15",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/pauline-julien-femme-pays-2026-12-15-1630"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Holiday Episode",
+   "date": "2026-12-15",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Holiday Episode",
+   "date": "2026-12-17",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette repas-spectacle sur la scène",
+   "date": "2026-12-15",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette repas-spectacle sur la scène",
+   "date": "2026-12-16",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette-repas-spectacle-sur-la-scene/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Haus – scène ouverte (open mic)",
+   "date": "2026-12-15",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/15/soire-open-has"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-15",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-16",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic Tête d'affiche à La Cabine",
+   "date": "2026-12-17",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Le 20/20/20 100% Féminin",
+   "date": "2026-12-17",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Louis T",
+   "date": "2026-12-15",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Véronique Isabel Filion",
+   "date": "2026-12-16",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Neev",
+   "date": "2026-12-16",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Josiane Aubuchon",
+   "date": "2026-12-17",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Janette – Rébecca Déraspe",
+   "date": "2026-12-15",
+   "lieu": "Duceppe",
+   "source": "theatre",
+   "url": "https://duceppe.com/janette/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "De cape et d'épée",
+   "date": "2026-12-15",
+   "lieu": "Théâtre Centaur",
+   "source": "sorstu",
+   "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "De cape et d'épée",
+   "date": "2026-12-16",
+   "lieu": "Théâtre Centaur",
+   "source": "sorstu",
+   "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "De cape et d'épée",
+   "date": "2026-12-17",
+   "lieu": "Théâtre Centaur",
+   "source": "sorstu",
+   "url": "https://centaurtheatre.com/shows/swashbuckling-or-de-cape-et-depee/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Tire le coyote et ses ami·es chantent Cohen… en français",
+   "date": "2026-12-15",
+   "lieu": "Théâtre d'Aujourd'hui",
+   "source": "theatre",
+   "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Tire le coyote et ses amis chantent Cohen en français",
+   "date": "2026-12-16",
+   "lieu": "Théâtre d'Aujourd'hui",
+   "source": "sorstu",
+   "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Tire le coyote et ses amis chantent Cohen en français",
+   "date": "2026-12-17",
+   "lieu": "Théâtre d'Aujourd'hui",
+   "source": "sorstu",
+   "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Josephine — séance",
+   "date": "2026-12-15",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/josephine-2026-12-15-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Mardis Rétro du Café Campus",
+   "date": "2026-12-15",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/mardis-retro"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Festival Noël dans le Parc",
+   "date": "2026-12-15",
+   "lieu": "Parc La Fontaine",
+   "source": "salles",
+   "url": "https://noeldansleparc.com/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Murmures — séance",
+   "date": "2026-12-16",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/murmures-2026-12-16-1600"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Nuisance Bear — séance",
+   "date": "2026-12-16",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/nuisance-bear-2026-12-16-1800"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Slow Dating Montréal #253 (Hétéro 20-30) 💛",
+   "date": "2026-12-16",
+   "lieu": "Chez l'Éditeur",
+   "source": "salles",
+   "url": "https://luma.com/slow-dating-253"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Concert de Décembre 2026 - Musique-Études Vents et Percussions - Secondaire 1 et 3 - École",
+   "date": "2026-12-16",
+   "lieu": "Salle La Découverte",
+   "source": "salles",
+   "url": "https://lepointdevente.com/lemonastere"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Concert de Décembre 2026 - Musique-Études Vents et Percussions - Secondaire 2, 4 et 5 - Éc",
+   "date": "2026-12-17",
+   "lieu": "Salle La Découverte",
+   "source": "salles",
+   "url": "https://lepointdevente.com/lemonastere"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Voix de Ville",
+   "date": "2026-12-16",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Christmas Carol",
+   "date": "2026-12-17",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les 7 doigts – Heredis - Un spectacle Assassin's Creed",
+   "date": "2026-12-16",
+   "lieu": "Théâtre Maisonneuve",
+   "source": "sorstu",
+   "url": "https://www.placedesarts.com/evenement/au-bout-des-doigts"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Adib Alkhalidey – Comme les Mongols à Baghdad",
+   "date": "2026-12-16",
+   "lieu": "Place des Arts",
+   "source": "sorstu",
+   "url": "https://www.placedesarts.com/evenement/adib-alkhalidey-sale-arabe-en-therapie"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Archipel : Samy Benammar — séance",
+   "date": "2026-12-16",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/archipel-samy-benammar-2026-12-16-2000"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Silvi Tourigny",
+   "date": "2026-12-16",
+   "lieu": "La Chapelle Scènes contemporaines",
+   "source": "sorstu",
+   "url": "https://www.lachapelle.org/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Sabbath Revisited",
+   "date": "2026-12-17",
+   "lieu": "La Chapelle Scènes contemporaines",
+   "source": "sorstu",
+   "url": "https://www.lachapelle.org/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Soirée open jam avec Growve",
+   "date": "2026-12-16",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/16/soire-open-jam-avec-growve"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Soirées Improvisation",
+   "date": "2026-12-16",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/improvisation/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Michael Jackson – Legacy",
+   "date": "2026-12-17",
+   "lieu": "Cabaret du Casino de Montréal",
+   "source": "sorstu",
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/michael-jackson-legacy"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Autofiction — séance",
+   "date": "2026-12-17",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/autofiction-2026-12-17-1215"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Sustainable Canals and Sustainable Cows – Dr Roberto Forte Taylor",
+   "date": "2026-12-17",
+   "lieu": "Macdonald Campus de McGill",
+   "source": "salles",
+   "url": "https://www.mcgill.ca/channels/channels/event/sustainable-canals-and-sustainable-cows-dr-roberto-forte-taylor-375981"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La bola negra — séance",
+   "date": "2026-12-17",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-17-1445"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La meilleure façon, c’est par accident — séance",
+   "date": "2026-12-17",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2026-12-17-1745"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Atelier de modèle vivant",
+   "date": "2026-12-17",
+   "lieu": "Livart",
+   "source": "recurrents",
+   "url": "https://lelivart.com/produit/atelier-de-modele-vivant-les-jeudis-18h30-a-20h30/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Cabaret syndical des wobs du communautaire de MTL",
+   "date": "2026-12-17",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/17/cabaret-syndical-des-wobs-du-communautaire-de-mtl"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Le Faiseur",
+   "date": "2026-12-17",
+   "lieu": "Théâtre Aux Écuries",
+   "source": "theatre",
+   "url": "https://auxecuries.com/evenements/le-faiseur/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Steve Veilleux",
+   "date": "2026-12-17",
+   "lieu": "Place des Arts",
+   "source": "sorstu",
+   "url": "https://www.placedesarts.com/evenement/steve-normandin-chante-edith-piaf"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Ikiru — séance",
+   "date": "2026-12-17",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/ikiru-2026-12-17-2015"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Thursday Night Comedy",
+   "date": "2026-12-17",
+   "lieu": "Deli Planet",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/comedy-montreal-comedy-show-montreal-at-comedy-club-montreal-830-tickets-158294327595?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Jeudis 2000 du Café Campus",
+   "date": "2026-12-17",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/jeudis-2000"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -743,10 +1330,22 @@
    "lieu": "Parc La Fontaine",
    "source": "festival",
    "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "04:02 gardée (festivalphenomena.com), 03:35 écartée (electriques.ca)",
+   "titre": "Les Filles électriques – 25 ans LFÉ — Exposition",
+   "date": "2027-01-28",
+   "lieu": "Cinémathèque québécoise",
+   "source": "festival",
+   "url": "https://festivalphenomena.com/filles/fr/evenement/48959-25-ans-de-fantaisie-et-d-indiscipline-25-ans-lfe-exposition"
   }
  ],
  "contreverif": {
-  "non relues (limite)": 262
+  "date absente de la page": 52,
+  "date confirmée": 181,
+  "lien mort remplacé": 13,
+  "page illisible": 19
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -759,20 +1358,20 @@
   {
    "source": "balattou.com",
    "erreurs": 368,
-   "sorties": 360,
-   "taux": 102.2
+   "sorties": 361,
+   "taux": 101.9
   },
   {
    "source": "dansedanse.ca",
    "erreurs": 56,
-   "sorties": 103,
-   "taux": 54.4
+   "sorties": 102,
+   "taux": 54.9
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 547,
+   "erreurs": 560,
    "sorties": 1122,
-   "taux": 48.8
+   "taux": 49.9
   },
   {
    "source": "zeffy.com",
@@ -879,7 +1478,7 @@
   {
    "source": "casadelpopolo.com",
    "erreurs": 171,
-   "sorties": 2403,
+   "sorties": 2404,
    "taux": 7.1
   },
   {
@@ -897,7 +1496,7 @@
   {
    "source": "panm360.com",
    "erreurs": 30,
-   "sorties": 528,
+   "sorties": 527,
    "taux": 5.7
   },
   {
@@ -908,7 +1507,7 @@
   }
  ],
  "recoupees": {
-  "total": 2173,
+  "total": 2178,
   "deux_sources_ou_plus": 208
  }
 }

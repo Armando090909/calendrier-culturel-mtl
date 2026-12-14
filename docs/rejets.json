@@ -10,14 +10,14 @@
   "série de film : les séances datées suffisent": 7,
   "retirée à la main (corrections.json)": 7,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 7,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 5,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 5,
   "Sors-tu sans salle (peut-être hors de Montréal)": 4,
   "série : pas culturelle ou sans titre": 4,
   "série déjà au calendrier par ses représentations": 3,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "fiche isolée remplacée par la série du spectacle": 2,
-  "page anglaise de la Place des Arts (la page française est lue)": 2,
-  "série de festival (les séances datées suffisent)": 1
+  "série de festival (les séances datées suffisent)": 1,
+  "page anglaise de la Place des Arts (la page française est lue)": 1
  },
  "par_motif": {
   "pas une sortie culturelle": {
@@ -114,7 +114,7 @@
    "L'Opale · Saint-Lin": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 5
+   "https://ma.to/events/montreal/anytime/live-music": 2
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "14 DÉCEMBRE 2026 — Théâtre Fairmount": 1,
@@ -163,8 +163,7 @@
    "mot « marche aux puces » dans le titre": 1
   },
   "page anglaise de la Place des Arts (la page française est lue)": {
-   "https://www.placedesarts.com/en/event/mossbed": 1,
-   "https://www.placedesarts.com/en/event/luminotherapie": 1
+   "https://www.placedesarts.com/en/event/mossbed": 1
   },
   "série déjà au calendrier par ses représentations": {
    "https://duceppe.com/janette/": 1,
@@ -861,30 +860,6 @@
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-14",
     "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Poinkaraoké Karaoke Night",
-    "date": "2026-12-15",
-    "lieu": "Poincaré Chinatown",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Spaghettimas",
-    "date": "2026-12-15",
-    "lieu": "Casa del Popolo",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Benefit Concert at Vices & Versa",
-    "date": "2026-12-16",
-    "lieu": "Vices & Versa",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
@@ -1950,14 +1925,6 @@
     "url": "https://www.placedesarts.com/en/event/mossbed",
     "source": "",
     "detail": "https://www.placedesarts.com/en/event/mossbed"
-   },
-   {
-    "titre": "Lumino",
-    "date": "2027-01-21 → 2027-03-07",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/en/event/luminotherapie",
-    "source": "",
-    "detail": "https://www.placedesarts.com/en/event/luminotherapie"
    }
   ],
   "série déjà au calendrier par ses représentations": [
@@ -2046,7 +2013,7 @@
   ]
  },
  "disparues": {
-  "total": 316,
+  "total": 319,
   "liste": [
    {
     "titre": "Atelier de dessin",
@@ -2081,6 +2048,13 @@
     "date": "2026-12-14",
     "lieu": "La Brassée",
     "url": "https://labrassee.cafe/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Trivia du lundi (bilingue)",
+    "date": "2026-12-14",
+    "lieu": "Bar de Courcelle",
+    "url": "https://ma.to/venue/bardecourcelle",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2284,13 +2258,6 @@
     "date": "2026-12-17",
     "lieu": "Casa del Popolo",
     "url": "https://casadelpopolo.com/fr/events/2026-12-18-joel-betts-live",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Marc Hanania | Concert de piano",
-    "date": "2026-12-17",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/programmation",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2721,6 +2688,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Le Noël de Charlie Brown symphonique",
+    "date": "2026-12-22",
+    "lieu": "Maison symphonique",
+    "url": "https://panm360.com/en/agenda-360/page/{page}/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Paruline – Indie, folk et trad",
     "date": "2026-12-22",
     "lieu": "Parc La Fontaine",
@@ -2924,6 +2898,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Trivia du lundi (bilingue)",
+    "date": "2026-12-28",
+    "lieu": "Bar de Courcelle",
+    "url": "https://ma.to/venue/bardecourcelle",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "FREE Comedy Show in Montreal",
     "date": "2026-12-28",
     "lieu": "Honey Martin",
@@ -2949,6 +2930,13 @@
     "date": "2026-12-29",
     "lieu": "Théâtre Maisonneuve",
     "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "HOMMAGE AUX COLOCS | 18+ (ENTRÉE GARANTIE AVEC UN BILLET PAYANT)",
+    "date": "2026-12-29",
+    "lieu": "Club Soda",
+    "url": "https://clubsoda.ca/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -4072,6 +4060,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Monstres Les Créations Unuknu - Théâtre et arts de la parole",
+    "date": "2027-02-11",
+    "lieu": "Théâtre Outremont",
+    "url": "https://montreal.ca/evenements/monstres-les-creations-unuknu-theatre-et-arts-de-la-parole-114476",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Ces mots que je ne dirai jamais de Marie-Claude Robillard",
     "date": "2026-11-05 → 2026-12-19",
     "lieu": "Arprim",
@@ -4118,34 +4113,6 @@
     "date": "2026-11-11 → 2027-01-07",
     "lieu": "EISODE",
     "url": "https://reseauartactuel.org/evenement/dlsse-dalexis-langevin-tetrault-et-guillaume-cote/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Christopher Willes – Collaborer à travers les partitions",
-    "date": "2027-01-06 → 2027-01-08",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/programmation/christopher-willes-collaborer-a-travers-les-partitions-26-27-fr/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Linda Rabin – É(mouvance) au cœur des couleurs",
-    "date": "2027-01-11 → 2027-01-15",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/programmation/linda-rabin-continuum-et-soin-de-soi-la-guerison-de-linterieur-26-27-fr/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Lara Kramer – Galaxies que j’aimerais rencontrer",
-    "date": "2027-01-18 → 2027-01-21",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/programmation/lara-kramer-galaxies-que-jaimerais-rencontrer-26-27-fr/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Nothing to Declare de Miko Revereza",
-    "date": "2026-11-19 → 2027-01-23",
-    "lieu": "Dazibao",
-    "url": "https://reseauartactuel.org/evenement/nothing-to-declare-de-miko-revereza/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    }
   ]

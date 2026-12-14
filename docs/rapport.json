@@ -1,41 +1,29 @@
 {
  "date": "2026-12-14",
  "statut": "publié",
- "evenements": 2173,
- "expositions": 223,
- "nouvelles_salles": [
-  "Arboretum du parc de la Paix",
-  "Chez Pichai",
-  "Galerie ELEKTRA",
-  "Hôtel SonoLux",
-  "Kaizen Manga Café",
-  "La Pastèque",
-  "Moulin Michel",
-  "Poincaré Chinatown",
-  "Pointe-Claire Public Library – Valois Branch",
-  "Stewart Hall Art Gallery",
-  "Vices & Versa"
- ],
+ "evenements": 2178,
+ "expositions": 224,
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 7,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 381,
-   "heures_trouvees": 447,
-   "salles_trouvees": 455
+   "heures_trouvees": 454,
+   "salles_trouvees": 461
   },
   "redites_retirees": [
    "2026-12-15 : « Kim Richardson » (Duceppe) = « Janette – Rébecca Déraspe » (Duceppe)",
    "2026-12-16 : « Cie Saltimbanque – Muses » (Théâtre La Comédie de Montréal) = « Soirées Improvisation » (Théâtre La Comédie de Montréal)",
    "2026-12-16 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
+   "2026-12-17 : « Marc Hanania – Piano Concert » (Place des Arts) = « Marc Hanania – Concert de piano » (Place des Arts)",
    "2026-12-17 : « Le Vent du Nord – Holiday Traditions » (Maison symphonique) = « Le Vent du Nord – Tradition des Fêtes » (Maison symphonique)",
    "2026-12-17 : « Le Vent du nord – avec l'OSM » (Maison symphonique) = « Le Vent du Nord – Tradition des Fêtes » (Maison symphonique)",
    "2026-12-17 : « Orchestre symphonique de Montréal – Le Vent du Nor » (Maison symphonique) = « Le Vent du Nord – Tradition des Fêtes » (Maison symphonique)",
    "2026-12-18 : « Friday Night Comedy » (Deli Planet) = « Friday Night Comedy » (Estrella)",
    "2026-12-18 : « Global Holocaust » (Foufounes Électriques) = « Global Holocaust + Oath of Anguish + Ballistix + A » (Cabaret Fouf)",
    "2026-12-18 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
-   "2026-12-19 : « Orchestre Métropolitain – Holiday Melodies » (Maison symphonique) = « Orchestre Métropolitain – Des airs de fêtes » (Maison symphonique)",
    "2026-12-19 : « Grease » (Théâtre St-Denis) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-19 : « Saturday Late Night Comedy » (Estrella) = « Saturday Night Comedy » (Deli Planet)",
    "2026-12-20 : « Orchestre Métropolitain – Holiday Melodies » (Maison symphonique) = « Orchestre Métropolitain – Des airs de fêtes » (Maison symphonique)",
@@ -67,28 +55,125 @@
    "2027-01-29 : « Michel Faubert – 30 ans de contes | La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
    "2027-01-31 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-31 : « Canadian Chinese New Year Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
-   "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Espace Orange Danse) = « Morin/Leroux – Euphoric Thresholds » (Agora de la danse)",
-   "2027-02-12 : « Djata : Conversations du Manden - Kira Arts » (Lieu à confirmer) = « Kira Arts – Djata : conversations du Manden » (Maison culturelle et communautaire de Montréal-Nord)"
+   "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Espace Orange Danse)"
+  ],
+  "catalogues": [
+   {
+    "nom": "Noches de Despecho"
+   },
+   {
+    "nom": "Seasons Grievances"
+   },
+   {
+    "nom": "Stephen Barry",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Thee Male Nurse",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album everything is amazing and no one is happy)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : rock"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "LILIANE BLANCO-BINETTE"
+   },
+   {
+    "nom": "Christian Cardinal"
+   },
+   {
+    "nom": "Bog Wench"
+   },
+   {
+    "nom": "Kingdom of Birds",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Morgan Garrett",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Muhoza",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Ben Cornel & The North Stars"
+   }
   ],
   "qualite": {
-   "regles": 82,
+   "regles": 148,
    "contreverif": {
-    "non relues (limite)": 262
+    "date absente de la page": 52,
+    "date confirmée": 181,
+    "lien mort remplacé": 13,
+    "page illisible": 19
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Théâtre MainLine (8 pages essayées)",
+   "non réparée : Bistro à Jojo (8 pages essayées)",
+   "non réparée : Bain Mathieu (8 pages essayées)",
+   "non réparée : Le Château (Ciné-Théâtre) (8 pages essayées)"
+  ],
   "etapes": {
-   "archives_ajouts": 145,
-   "evenements": 2173,
-   "sans_heure": 80,
-   "lieu_a_confirmer": 7,
+   "archives_ajouts": 0,
+   "evenements": 2178,
+   "sans_heure": 46,
+   "lieu_a_confirmer": 1,
    "fiches_ville_pi": 1448,
    "liens_salle": {
-    "agregateur": 411,
-    "page du spectacle chez la salle": 109,
-    "salle introuvable : agrégateur gardé": 199,
-    "accueil du site de la salle": 103,
-    "pages lues": 0
+    "agregateur": 415,
+    "page du spectacle chez la salle": 145,
+    "salle introuvable : agrégateur gardé": 200,
+    "accueil du site de la salle": 70,
+    "pages lues": 228
    }
   }
  },
