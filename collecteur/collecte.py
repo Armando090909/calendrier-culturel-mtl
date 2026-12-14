@@ -311,8 +311,11 @@ def traduire_resumes(elements: list[dict]) -> None:
         t = None if e.get("resume_en") else memo.get(r)
         if t and t != r:
             e["resume_en"] = t
-    # le cache ne garde que les résumés encore au calendrier (plus les traductions du jour)
-    f_tr.write_text(json.dumps({k: v for k, v in memo.items() if k in utiles}, ensure_ascii=False), encoding="utf-8")
+    # le cache ne garde que les résumés encore au calendrier (plus les traductions du jour). (14 déc. 2026) Pas à la
+    # publication rapide : ses résumés ne sont pas encore complétés, le tri vidait la moitié du cache (1187 → 576) et
+    # l'enrichissement retraduisait ~400 résumés par l'IA chaque jour.
+    garder = memo if RAPIDE else {k: v for k, v in memo.items() if k in utiles}
+    f_tr.write_text(json.dumps(garder, ensure_ascii=False), encoding="utf-8")
     print(f"Traductions : {faits} nouveaux résumés traduits, {len(a_faire) - faits} restants ; "
           f"{sum(1 for e in elements if e.get('resume_en'))} éléments avec résumé anglais.")
 
@@ -581,6 +584,25 @@ def suivre_de_cote(etat: dict, nom: str, n: int, lue: bool, auj: date) -> str | 
 def de_cote_pas_due(v: dict | None, auj: date) -> bool:
     """Source mise de côté et relue il y a moins de 14 jours : pas relue aujourd'hui."""
     return bool(v and v.get("de_cote")) and (v.get("derniere") or "") > (auj - timedelta(days=14)).isoformat()
+
+
+# (14 déc. 2026, triangulation du 13) salles hors de l'île souvent annoncées « Montréal » par les agrégateurs
+SALLES_HORS_ILE = re.compile(r"\b(fonderie 1901|pub west shefford|salle albert rousseau|"
+                             r"salle louis frechette|salle octave cremazie|theatre manuvie|club dix30|maurice o bready|"
+                             r"theatre le patriote|studio azrieli|zenith de saint eustache|le zenith)\b")
+
+
+def sans_heures_sorstu(events: list, rejeter=lambda *a: None) -> list:
+    autres = {(plat(e["titre"])[:25], e["lieu"], e["date"]) for e in events if e.get("source") != "sorstu"}
+    heures = {(plat(e["titre"])[:25], e["lieu"], e["date"], e.get("heure")) for e in events if e.get("source") != "sorstu"}
+    out = []
+    for e in events:
+        k = (plat(e["titre"])[:25], e["lieu"], e["date"])
+        if e.get("source") == "sorstu" and k in autres and k + (e.get("heure"),) not in heures:
+            rejeter("séance sorstu à une heure que la salle ne donne pas", e)
+            continue
+        out.append(e)
+    return out
 
 
 def pages_du_pi(sources: list) -> set:
@@ -861,6 +883,8 @@ def main() -> int:
         """Nom canonique de la salle, ou None si elle est hors de l'île."""
         nonlocal geo_restants
         nom = (nom or "").strip() or (adresse or "").split(",")[0].strip()
+        if SALLES_HORS_ILE.search(plat(nom)):
+            return None  # (14 déc. 2026, triangulation) salles hors de l'île que sorstu dit « Montréal »
         if _EN_LIGNE_LIEU.search(plat(nom)) or _EN_LIGNE_LIEU.search(plat(ville or "")):
             return "En ligne"  # 14 nov. 2026 : conférences en visio affichées « En ligne », plus « Lieu à confirmer »
         if not nom or plat(nom) in PAS_DES_SALLES:
@@ -1597,6 +1621,10 @@ def main() -> int:
         events = [e for e in events
                   if not any(plat(e["titre"])[:25] == t and d1 <= e["date"] <= d2 and e["lieu"] == li for t, d1, d2, li in absorbees)]
         print(f"Fiches isolées remplacées par la série complète du spectacle : {avant_n - len(events)}")
+    # (14 déc. 2026, triangulation du 13) sorstu ajoute des heures improbables (Charles Brunet 19 déc. 10 h, Trio Java
+    # 4 fois le 13) : sa séance est écartée quand la salle ou la billetterie donne le même spectacle le même jour à une
+    # autre heure. Testé : test_sorstu_heures.py.
+    events = sans_heures_sorstu(events, rejeter)
     # La même exposition annoncée deux fois (« Exposition : X » à « Lieu à confirmer » et « X » à la bibliothèque) :
     # même titre (sans « Exposition : »), même date de fin -> on garde la version qui a une vraie salle.
     def _cle_expo(x):
