@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-27-duo-odei-et-marc-antoine-souvenirs-de-noel-b0f426@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261227T130000
+DTEND;TZID=America/Toronto:20261227T150000
+SUMMARY:Duo Odéi et Marc-Antoine – Souvenirs de Noël
+LOCATION:Cabaret Lion d'Or\, Montréal
+URL:https://cabaretliondor.com/evenement/souvenirs-de-noel-duo-odei-et-marc
+ -antoine-avec-mathieu-gaulin-et-etienne-genier/?id=3677
+DESCRIPTION:Le duo vocal Odéi et Marc-Antoine reprend des standards de No
+ ël au chant lyrique\, soutenus au piano\, aux saxophones et à la clarine
+ tte par deux musiciens.\nPrix : 15 à 69 $\nDétails : https://lepointdeve
+ nte.com/billets/clo261227002\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
