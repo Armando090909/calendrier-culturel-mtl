@@ -1,18 +1,19 @@
 {
  "date": "2026-12-14",
  "regles": {
-  "hors de l'île": 189,
-  "pas une sortie culturelle": 188,
+  "pas une sortie culturelle": 191,
+  "hors de l'île": 190,
   "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 36,
   "série mise de côté : trop peu d'information (salle inconnue)": 30,
   "série : hors de l'île": 25,
   "série remplacée par ses dates précises": 15,
+  "série : pas culturelle ou sans titre": 7,
   "série de film : les séances datées suffisent": 7,
-  "retirée à la main (corrections.json)": 7,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 7,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 5,
   "Sors-tu sans salle (peut-être hors de Montréal)": 4,
-  "série : pas culturelle ou sans titre": 4,
+  "séance sorstu à une heure que la salle ne donne pas": 3,
+  "retirée à la main (corrections.json)": 3,
   "série déjà au calendrier par ses représentations": 3,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "fiche isolée remplacée par la série du spectacle": 2,
@@ -34,6 +35,7 @@
    "mot « bingo » dans le titre": 3,
    "mot « ludotheque » dans le titre": 3,
    "mot « atelier de francais » dans le titre": 3,
+   "mot « flea market » dans le titre": 3,
    "mot « robotique » dans le titre": 2,
    "mot « ipad » dans le titre": 2,
    "mot « aide aux devoirs » dans le titre": 2,
@@ -92,6 +94,7 @@
    "Salle Vincent-Spain — Complexe culturel Félix-Leclerc · 725 Boulevard Ducharme La Tuque · La Tuque": 2,
    "Grand Théâtre, Salle Octave-Crémazie · Québec": 2,
    "Salle Louis-Fréchette · Québec": 2,
+   "Fonderie 1901 · Montréal": 1,
    "Rogers Arena · Vancouver": 1,
    "Le Zaricot · Montréal": 1,
    "L'Espace Mandeville · Montréal": 1,
@@ -110,8 +113,7 @@
    "Théâtre Manuvie · Brossard": 1,
    "Salle Louis-Fréchette · Lévis": 1,
    "Au Vieux - Brasserie Festive · None Beauharnois · Beauharnois": 1,
-   "Cabaret André-H.-Gagnon · Saint-Hyacinthe": 1,
-   "L'Opale · Saint-Lin": 1
+   "Cabaret André-H.-Gagnon · Saint-Hyacinthe": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
    "https://ma.to/events/montreal/anytime/live-music": 2
@@ -159,7 +161,9 @@
   },
   "série : pas culturelle ou sans titre": {
    "mot « marche de noel » dans le titre": 2,
+   "mot « christmas market » dans le titre": 2,
    "mot « marche des fetes » dans le titre": 1,
+   "mot « flea market » dans le titre": 1,
    "mot « marche aux puces » dans le titre": 1
   },
   "page anglaise de la Place des Arts (la page française est lue)": {
@@ -521,6 +525,14 @@
     "detail": "History · Montréal"
    },
    {
+    "titre": "Gene Simmons Band",
+    "date": "2026-12-14",
+    "lieu": "Fonderie 1901",
+    "url": "https://sorstu.ca/artiste/gene-simmons-band/",
+    "source": "sorstu",
+    "detail": "Fonderie 1901 · Montréal"
+   },
+   {
     "titre": "Pierre Lapointe – Soirée intime",
     "date": "2026-12-15",
     "lieu": "Salle Octave-Crémazie",
@@ -807,14 +819,6 @@
     "url": "https://sorstu.ca/artiste/parapapam/",
     "source": "sorstu",
     "detail": "Salle Louis-Fréchette"
-   },
-   {
-    "titre": "La Librairie",
-    "date": "2026-12-20",
-    "lieu": "Théâtre de la Bordée",
-    "url": "https://sorstu.ca/artiste/la-librairie/",
-    "source": "sorstu",
-    "detail": "Théâtre de la Bordée · Québec"
    },
    {
     "titre": "La Librairie",
@@ -1675,6 +1679,30 @@
     "detail": "mot « marche de noel » dans le titre"
    },
    {
+    "titre": "Pop Winter Flea Market (Puces Pop d'hiver)",
+    "date": "2026-12-11 → 2026-12-20",
+    "lieu": "Église Saint-Denis",
+    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
+    "source": "festival",
+    "detail": "mot « flea market » dans le titre"
+   },
+   {
+    "titre": "Montreal Grand Christmas Market",
+    "date": "2026-11-13 → 2027-01-03",
+    "lieu": "Place des Arts",
+    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
+    "source": "festival",
+    "detail": "mot « christmas market » dans le titre"
+   },
+   {
+    "titre": "The Ritz-Carlton Christmas Market",
+    "date": "2026-12-10 → 2026-12-31",
+    "lieu": "Hôtel Ritz-Carlton",
+    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
+    "source": "festival",
+    "detail": "mot « christmas market » dans le titre"
+   },
+   {
     "titre": "Marché aux puces Pop d'hiver",
     "date": "2026-12-11 → 2026-12-20",
     "lieu": "Église Saint-Denis",
@@ -1866,6 +1894,29 @@
     "source": "theatre"
    }
   ],
+  "séance sorstu à une heure que la salle ne donne pas": [
+   {
+    "titre": "Zach Scott",
+    "date": "2026-12-17",
+    "lieu": "Petit Campus",
+    "url": "https://sorstu.ca/artiste/zach-scott/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Canicule Tropicale",
+    "date": "2026-12-19",
+    "lieu": "La Sala Rossa",
+    "url": "https://sorstu.ca/artiste/canicule-tropicale/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Quatuor manouche tzygale – Noël dans le parc",
+    "date": "2026-12-22",
+    "lieu": "Parc La Fontaine",
+    "url": "https://sorstu.ca/artiste/quatuor-manouche-tzygale/",
+    "source": "sorstu"
+   }
+  ],
   "retirée à la main (corrections.json)": [
    {
     "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies – Aerospace",
@@ -1873,13 +1924,6 @@
     "lieu": "Lieu à confirmer",
     "url": "https://www.concordia.ca/cuevents/offices/vprgs/international/2026/12/14/concordia-malaysia-symposium-aerospace.html",
     "source": "salles"
-   },
-   {
-    "titre": "Gene Simmons Band",
-    "date": "2026-12-14",
-    "lieu": "Fonderie 1901",
-    "url": "https://sorstu.ca/artiste/gene-simmons-band/",
-    "source": "sorstu"
    },
    {
     "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies- Artificial Intelligence",
@@ -1894,27 +1938,6 @@
     "lieu": "Lieu à confirmer",
     "url": "https://www.concordia.ca/cuevents/offices/vprgs/international/2026/12/16/concordia-malaysia-symposium-cybersecurity.html",
     "source": "salles"
-   },
-   {
-    "titre": "Pop Winter Flea Market (Puces Pop)",
-    "date": "2026-12-18",
-    "lieu": "Église Saint-Denis",
-    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
-    "source": "festival"
-   },
-   {
-    "titre": "Pop Winter Flea Market (Puces Pop)",
-    "date": "2026-12-19",
-    "lieu": "Église Saint-Denis",
-    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
-    "source": "festival"
-   },
-   {
-    "titre": "Pop Winter Flea Market (Puces Pop)",
-    "date": "2026-12-20",
-    "lieu": "Église Saint-Denis",
-    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
-    "source": "festival"
    }
   ],
   "page anglaise de la Place des Arts (la page française est lue)": [
@@ -2013,7 +2036,7 @@
   ]
  },
  "disparues": {
-  "total": 319,
+  "total": 322,
   "liste": [
    {
     "titre": "Atelier de dessin",
@@ -4095,6 +4118,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Pop Winter Flea Market (Puces Pop d'hiver)",
+    "date": "2026-12-11 → 2026-12-20",
+    "lieu": "Église Saint-Denis",
+    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
+    "raison": "série : pas culturelle ou sans titre"
+   },
+   {
     "titre": "The Nutcracker",
     "date": "2026-12-05 → 2026-12-30",
     "lieu": "Salle Wilfrid-Pelletier",
@@ -4102,18 +4132,11 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Le théâtre imaginaire de Ouled Saïd de Sfiya",
-    "date": "2026-11-19 → 2027-01-03",
-    "lieu": "Maison de la culture Notre-Dame-de-Grâce - Monkland",
-    "url": "https://reseauartactuel.org/evenement/le-theatre-imaginaire-de-ouled-said-de-sfiya/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "DLSSE d'Alexis Langevin-Tétrault et Guillaume Côté",
-    "date": "2026-11-11 → 2027-01-07",
-    "lieu": "EISODE",
-    "url": "https://reseauartactuel.org/evenement/dlsse-dalexis-langevin-tetrault-et-guillaume-cote/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "titre": "The Ritz-Carlton Christmas Market",
+    "date": "2026-12-10 → 2026-12-31",
+    "lieu": "Hôtel Ritz-Carlton",
+    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
+    "raison": "série : pas culturelle ou sans titre"
    }
   ]
  }
