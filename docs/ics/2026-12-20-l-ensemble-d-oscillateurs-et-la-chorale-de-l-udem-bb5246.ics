@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-l-ensemble-d-oscillateurs-et-la-chorale-de-l-udem-bb5246@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261220T193000
+DTEND;TZID=America/Toronto:20261220T213000
+SUMMARY:L'ensemble d'oscillateurs et la Chorale de l'UdeM en concert
+LOCATION:Salle Claude-Champagne\, Montréal
+URL:https://calendrier.umontreal.ca/activite/lensemble-doscillateurs-et-la-
+ chorale-de-ludem-en-concert
+DESCRIPTION:Une chorale universitaire et un ensemble de synthétiseurs asso
+ cient voix et sons électroniques\, dans un programme qui va de la Renaiss
+ ance à la création contemporaine.\nPrix : Gratuit\nDétails : https://ca
+ lendrier.umontreal.ca/activite/lensemble-doscillateurs-et-la-chorale-de-lu
+ dem-en-concert\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
