@@ -283,11 +283,14 @@ def choisir(data, debut, etat):
                       for i in range(7) if x["debut"] <= (debut + timedelta(days=i)).isoformat() <= x["fin"]]
             if jour_voulu and any(e["date"] == jour_voulu for e in cs):  # aussi pour une série (expo le mercredi)
                 cs = [e for e in cs if e["date"] == jour_voulu]
+            sans = bool(cs)
+            cs = [e for e in cs if a_image(e)]  # (14 déc. 2026, Alexandre) rien sans image
             if cs:
                 cs.sort(key=lambda e: (-score(e), e["date"]))
                 cands[k] = cs[:7]
                 continue
-            print(f"  souhait « {prefs['choix'][k]} » ({k}) : introuvable cette semaine, choix habituel")
+            print(f"  souhait « {prefs['choix'][k]} » ({k}) : "
+                  + ("sans image, pas publié (règle du 14 déc.)" if sans else "introuvable cette semaine") + ", choix habituel")
         cs = [e for e in evs if (e["discipline"] == k or k in (e.get("aussi") or [])) and score(e) >= 5
               and not PAS_VEDETTE.search(e["titre"] + " " + (e.get("resume") or ""))
               and not deja_vu(e["titre"], deja_vus)]
@@ -295,6 +298,9 @@ def choisir(data, debut, etat):
         # les 12 meilleures fiches, plus la meilleure de chaque jour (pour pouvoir couvrir toute la semaine)
         garde = cs[:12] + [next(e for e in cs if e["date"] == j) for j in sorted({e["date"] for e in cs})]
         garde = list({id(e): e for e in garde}.values())
+        # (14 déc. 2026, Alexandre) « ne poste plus rien qui n'a pas d'image » : seules les sorties avec une affiche ou
+        # une image de partage de leur page restent candidates
+        garde = [e for e in garde if a_image(e)]
         if garde:
             cands[k] = garde[:20]
     classes = _ia_choisir(cands, modes) if cands else {}
@@ -545,6 +551,20 @@ def _affiche(e):
             img = ""
         credit = urlparse(page).netloc.removeprefix("www.") if img else ""
     return img, (credit if img else "")
+
+
+_A_IMAGE = {}
+
+
+def a_image(e) -> bool:
+    """La sortie a une image utilisable (affiche, image fournie, ou image de partage de sa page). Mémorisé."""
+    cle = (e.get("titre"), e.get("url"), e.get("date"))
+    if cle not in _A_IMAGE:
+        try:
+            _A_IMAGE[cle] = bool(_affiche(e)[0])
+        except Exception:
+            _A_IMAGE[cle] = False
+    return _A_IMAGE[cle]
 
 
 def slide_pick(p, n, tot):
