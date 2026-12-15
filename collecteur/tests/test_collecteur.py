@@ -164,7 +164,7 @@ class TestAutres(unittest.TestCase):
                 mock.patch.object(connecteurs, "F_MODERATION", Path(t) / "m.json"), \
                 mock.patch.object(connecteurs, "telecharger", return_value=Rep(prop)), \
                 mock.patch.object(ia, "disponible", return_value=True), \
-                mock.patch.object(ia, "moderer_lot", return_value={0: (True, "concert"), 1: (False, "pourriel")}) as m:
+                mock.patch.object(ia, "moderer_lot", return_value={0: (True, "concert", ""), 1: (False, "pourriel", "Merci, mais ceci ressemble à une publicité.")}) as m:
             evs, _ = connecteurs.propositions({"url": "x"}, D1, D2)
             self.assertEqual([e["titre"] for e in evs], ["Lancement vinyle"])
             self.assertEqual(len(m.call_args[0][0]), 2)  # la ligne « non » n'est pas soumise
