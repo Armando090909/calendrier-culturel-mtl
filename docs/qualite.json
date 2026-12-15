@@ -2,10 +2,10 @@
  "date": "2026-12-15",
  "regles": {
   "titre mal encodé": 17,
-  "heure improbable": 1,
+  "heure improbable": 3,
   "date absente de la page officielle": 98,
   "page de la sortie disparue": 13,
-  "heures différentes selon les sources": 76
+  "heures différentes selon les sources": 75
  },
  "journal": [
   {
@@ -160,6 +160,24 @@
    "lieu": "Place Gennevilliers-Laliberté",
    "source": "",
    "url": "https://montreal.ca/evenements/dans-loeil-du-lievre-christine-sioui-wawanoloath-87905"
+  },
+  {
+   "regle": "heure improbable",
+   "action": "heure 05:00 retirée",
+   "titre": "Linda Rabin - É(mouvance) au cœur des couleurs",
+   "date": "2027-01-11",
+   "lieu": "Studio 303",
+   "source": "salles",
+   "url": "https://www.studio303.ca/programmation/linda-rabin-continuum-et-soin-de-soi-la-guerison-de-linterieur-26-27-fr/"
+  },
+  {
+   "regle": "heure improbable",
+   "action": "heure 04:30 retirée",
+   "titre": "Lara Kramer - Galaxies que j'aimerais rencontrer",
+   "date": "2027-01-18",
+   "lieu": "Studio 303",
+   "source": "salles",
+   "url": "https://www.studio303.ca/programmation/lara-kramer-galaxies-que-jaimerais-rencontrer-26-27-fr/"
   },
   {
    "regle": "heure improbable",
@@ -1216,6 +1234,15 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "19:30 gardée (rideauvert.qc.ca), 19:00 écartée (sorstu.ca)",
+   "titre": "2026 revue et corrigée (supplémentaire)",
+   "date": "2026-12-20",
+   "lieu": "Théâtre du Rideau Vert",
+   "source": "theatre",
+   "url": "https://rideauvert.qc.ca/piece/2026-revue-et-corrigee/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "19:30 gardée (orchestremetropolitain.com), 20:00 écartée (sorstu.ca)",
    "titre": "Des airs de fêtes",
    "date": "2026-12-19",
@@ -1240,6 +1267,15 @@
    "lieu": "Deli Planet",
    "source": "salles",
    "url": "https://www.eventbrite.com/e/comedy-show-montreal-7-pm-early-evening-comedy-at-a-montreal-comedy-club-tickets-2004565966768?aff=oddtdtcreator"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "19:00 gardée (lacabinecomedie.ca), 20:00 écartée (sorstu.ca)",
+   "titre": "Comedie Club à La Cabine",
+   "date": "2026-12-19",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1348,15 +1384,6 @@
    "lieu": "Bibliothèque",
    "source": "salles",
    "url": "https://www.beaconsfield.ca/fr/evenements/activites-pour-enfants/heure-du-conte-en-mouvement-2026-12-16"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (casadelpopolo.com), 19:30 écartée (sorstu.ca)",
-   "titre": "Joel Betts with Lauryn Macfarlane",
-   "date": "2026-12-17",
-   "lieu": "Casa del Popolo",
-   "source": "salles",
-   "url": "https://casadelpopolo.com/fr/events/2026-12-18-joel-betts-live"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1780,37 +1807,11 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:15 gardée (noeldansleparc.com), 19:00 écartée (sorstu.ca)",
-   "titre": "Bon Débarras",
-   "date": "2026-12-18",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:30 gardée (noeldansleparc.com), 15:00 écartée (sorstu.ca)",
-   "titre": "Les frères Lemay",
-   "date": "2026-12-19",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "16:00 gardée (noeldansleparc.com), 16:30 écartée (sorstu.ca)",
-   "titre": "Les frères Lemay",
-   "date": "2026-12-19",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
   }
  ],
  "contreverif": {
-  "date confirmée": 174,
+  "date confirmée": 163,
+  "non relues (limite)": 16,
   "date absente de la page": 98,
   "page illisible": 31,
   "lien mort remplacé": 13
@@ -1916,7 +1917,7 @@
   {
    "source": "sorstu.ca",
    "erreurs": 181,
-   "sorties": 1806,
+   "sorties": 1805,
    "taux": 10.0
   },
   {
@@ -1938,20 +1939,20 @@
    "taux": 7.7
   },
   {
-   "source": "noeldansleparc.com",
-   "erreurs": 125,
-   "sorties": 1653,
-   "taux": 7.6
-  },
-  {
    "source": "lebelmont.ca",
    "erreurs": 8,
    "sorties": 106,
    "taux": 7.5
   },
   {
+   "source": "noeldansleparc.com",
+   "erreurs": 123,
+   "sorties": 1653,
+   "taux": 7.4
+  },
+  {
    "source": "casadelpopolo.com",
-   "erreurs": 167,
+   "erreurs": 166,
    "sorties": 2374,
    "taux": 7.0
   },
@@ -1981,7 +1982,7 @@
   }
  ],
  "recoupees": {
-  "total": 2250,
-  "deux_sources_ou_plus": 207
+  "total": 2289,
+  "deux_sources_ou_plus": 206
  }
 }
