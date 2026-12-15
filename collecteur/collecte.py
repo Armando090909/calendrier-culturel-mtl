@@ -857,6 +857,10 @@ def main() -> int:
             print("Sources mises de côté / revenues / écartées : " + " ; ".join(changements_cote))
     if etape == "lecture":
         sauver_memoire(aujourd)
+        if connecteurs.FORMULAIRE_RESUME or connecteurs.MODERATION:  # repris par l'assemblage (avis à juger)
+            (CACHE / "formulaire_du_jour.json").write_text(json.dumps(
+                {"date": aujourd.isoformat(), "resume": connecteurs.FORMULAIRE_RESUME, "tri": connecteurs.MODERATION},
+                ensure_ascii=False), encoding="utf-8")
         f_bloq.write_text(json.dumps(sorted(connecteurs.BLOQUEES), ensure_ascii=False), encoding="utf-8")
         print(f"Lecture terminée : {len(bruts)} événements et {len(series)} séries en cache ; l'assemblage suit.")
         return 0
@@ -1073,6 +1077,20 @@ def main() -> int:
                               "heures_trouvees": sum(1 for e in a_lire if e["heure"]),
                               "salles_trouvees": sum(1 for e in a_lire if e["lieu"] != "Lieu à confirmer")}}
     print(f"Fiches de la Ville : {notes['fiches_ville']}")
+    # (15 déc. 2026) le formulaire est lu à l'étape « lecture » ; l'assemblage (autre machine) n'avait plus le tri et
+    # l'avis « Proposition à juger » n'était jamais envoyé. La lecture le garde ici, l'assemblage le reprend.
+    f_form = CACHE / "formulaire_du_jour.json"
+    if not (connecteurs.FORMULAIRE_RESUME or connecteurs.MODERATION) and f_form.exists():
+        try:
+            fj = json.loads(f_form.read_text(encoding="utf-8"))
+            if fj.get("date") == aujourd.isoformat():
+                connecteurs.FORMULAIRE_RESUME.update(fj.get("resume") or {})
+                connecteurs.MODERATION.extend(fj.get("tri") or [])
+                # l'avis est envoyé une seule fois : la lecture suivante du jour réécrit le fichier (nouveau = False)
+                fj["tri"] = [dict(x, nouveau=False) for x in fj.get("tri") or []]
+                f_form.write_text(json.dumps(fj, ensure_ascii=False), encoding="utf-8")
+        except ValueError:
+            pass
     if connecteurs.FORMULAIRE_RESUME:
         notes["formulaire"] = connecteurs.FORMULAIRE_RESUME
     if connecteurs.MODERATION:
