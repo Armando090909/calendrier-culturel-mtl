@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-magic-xmas-plan-b-entertainment-b1213f@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261226T220000
+DTEND;TZID=America/Toronto:20261227T000000
+SUMMARY:MAGIC XMAS — Plan B Entertainment
+LOCATION:Roasters BBQ Grill & Bar\, Montréal
+URL:https://planbentertainment.ca/events/magic-xmas/
+DESCRIPTION:MAGIC XMAS — soirée de Noël de Plan B Entertainment\, samed
+ i 26 décembre 2026 dès 22 h au Roasters BBQ Grill & Bar (Marché Central
+ \, Montréal). DJ MLNK\, hits préférés en version club. Entrée 40 $ à
+  la porte · stationnement gratuit · 18+. Réservation :…\nPrix : 40 $ 
+ CAD à la porte\nDétails : https://planbentertainment.ca/events/magic-xma
+ s/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -1,88 +1,92 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "regles": {
-  "pas une sortie culturelle": 191,
-  "hors de l'île": 190,
-  "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 36,
-  "série mise de côté : trop peu d'information (salle inconnue)": 30,
+  "pas une sortie culturelle": 210,
+  "hors de l'île": 208,
+  "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": 34,
+  "série mise de côté : trop peu d'information (salle inconnue)": 31,
   "série : hors de l'île": 25,
-  "série remplacée par ses dates précises": 15,
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 18,
+  "série remplacée par ses dates précises": 14,
   "série : pas culturelle ou sans titre": 7,
-  "série de film : les séances datées suffisent": 7,
-  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 7,
-  "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 5,
-  "Sors-tu sans salle (peut-être hors de Montréal)": 4,
-  "séance sorstu à une heure que la salle ne donne pas": 3,
+  "fiche isolée remplacée par la série du spectacle": 6,
+  "série de film : les séances datées suffisent": 5,
+  "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 4,
+  "Sors-tu sans salle (peut-être hors de Montréal)": 3,
   "retirée à la main (corrections.json)": 3,
-  "série déjà au calendrier par ses représentations": 3,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
-  "fiche isolée remplacée par la série du spectacle": 2,
+  "annulé selon la source": 2,
+  "série déjà au calendrier par ses représentations": 2,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 1,
   "série de festival (les séances datées suffisent)": 1,
+  "séance sorstu à une heure que la salle ne donne pas": 1,
   "page anglaise de la Place des Arts (la page française est lue)": 1
  },
  "par_motif": {
   "pas une sortie culturelle": {
-   "catégorie « sport »": 52,
+   "catégorie « sport »": 55,
+   "catégorie « soutien et echange »": 25,
    "mot « yoga » dans le titre": 24,
-   "catégorie « soutien et echange »": 22,
    "catégorie « bien etre »": 21,
    "mot « lego » dans le titre": 12,
-   "catégorie « langues »": 8,
-   "catégorie « informatique »": 6,
-   "mot « seance du » dans le titre": 4,
-   "mot « cardio » dans le titre": 4,
+   "catégorie « informatique »": 10,
+   "catégorie « langues »": 10,
+   "mot « robotique » dans le titre": 5,
+   "mot « atelier de francais » dans le titre": 4,
+   "mot « marche des fetes » dans le titre": 4,
    "mot « comite » dans le titre": 4,
    "mot « bingo » dans le titre": 3,
+   "catégorie « jardinage »": 3,
+   "mot « seance du » dans le titre": 3,
+   "mot « cardio » dans le titre": 3,
    "mot « ludotheque » dans le titre": 3,
-   "mot « atelier de francais » dans le titre": 3,
    "mot « flea market » dans le titre": 3,
-   "mot « robotique » dans le titre": 2,
    "mot « ipad » dans le titre": 2,
    "mot « aide aux devoirs » dans le titre": 2,
-   "catégorie « jardinage »": 2,
    "mot « impression 3d » dans le titre": 2,
+   "mot « zumba » dans le titre": 2,
    "mot « marche d hiver » dans le titre": 2,
    "mot « parlons francais » dans le titre": 1,
    "mot « soutien technique » dans le titre": 1,
    "mot « consultation » dans le titre": 1,
-   "mot « cerveaux actifs » dans le titre": 1,
    "catégorie « assemblee publique »": 1,
    "catégorie « conseil et comite »": 1,
    "mot « ping » dans le titre": 1,
    "catégorie « rencontre avec personne elue »": 1,
-   "mot « seance d information » dans le titre": 1,
-   "mot « marche des fetes » dans le titre": 1
+   "mot « seance d information » dans le titre": 1
   },
   "hors de l'île": {
    "Le Saint-Jean Comédie Club · Québec": 23,
-   "Place Bell · Laval": 16,
+   "Place Bell · Laval": 14,
    "Salle Raoul-Jobin du Palais Montcalm · Québec": 11,
    "Theatre Manuvie · Montréal · Montréal": 9,
    "Salle Albert-Rousseau · Québec": 6,
    "Le Club Square Dix30 · 9200 Boulevard Leduc Brossard · Brossard": 6,
-   "Théâtre de la Bordée · Québec": 5,
-   "Théâtre Manuvie · Montréal": 4,
-   "Théâtre Capitole · Québec": 4,
+   "Théâtre Capitole · Québec": 5,
+   "Maurice O'Bready · Montréal": 4,
    "Le Club Dix30 · Montréal · Montréal": 4,
    "salle Albert-Rousseau · Québec": 4,
-   "Salle Octave-Crémazie · Montréal": 3,
-   "Meridian Hall · Toronto": 3,
-   "Maurice O'Bready · Montréal": 3,
+   "Théâtre Petit Champlain · Québec": 3,
+   "Grizzly Fuzz · Montréal": 3,
    "Théâtre Capitole": 3,
    "Théâtre Le Patriote · Montréal": 3,
+   "Théâtre de la Bordée · Québec": 3,
+   "Théâtre Manuvie · Montréal": 3,
    "Théâtre Manuvie · 6000 bd. de Rome Brossard · Brossard": 3,
+   "UQAM - Pavillon Sherbrooke (SH) · Montréal": 3,
    "Grizzly Fuzz · Québec": 3,
-   "Le Minotaure · Montréal": 2,
-   "History · Montréal": 2,
-   "Le Zénith Promutuel Assurances · Québec": 2,
-   "Grizzly Fuzz · Montréal": 2,
-   "Théâtre Petit Champlain · Québec": 2,
-   "Théâtre Hector-Charland · Montréal": 2,
+   "L'Espace Mandeville · Montréal": 2,
+   "History": 2,
+   "Théâtre Gilles-Vigneault": 2,
+   "Impérial Bell · Montréal": 2,
    "Studio Azrieli · Montréal": 2,
-   "Southern Alberta Jubilee Auditorium · Calgary": 2,
-   "Under the Big Top! Langley Riders Society · Langley": 2,
-   "Algonquin Commons Theatre · Ottawa": 2,
-   "The Avalon Theatre At Niagara Fallsview Casino Resort · Niagara Falls": 2,
+   "Salle Octave-Crémazie · Montréal": 2,
+   "Théâtre Hector-Charland · L'Assomption": 2,
+   "Théâtre du Casino du Lac-Leamy · Gatineau": 2,
+   "OLG Stage at Fallsview Casino · Niagara Falls": 2,
+   "Le Minotaure · Montréal": 2,
+   "Meridian Hall": 2,
+   "Place d'Youville · Québec": 2,
+   "Salle André-Mathieu · Laval": 2,
    "Théâtre de la Ville · 180, rue de Gentilly Est Longueuil · Longueuil": 2,
    "Théâtre des Muses · None Laval · Laval": 2,
    "Cabaret BMO Sainte-Thérèse · 57-59, rue Turgeon Sainte-Thérèse · Sainte-Thérèse": 2,
@@ -94,44 +98,41 @@
    "Salle Vincent-Spain — Complexe culturel Félix-Leclerc · 725 Boulevard Ducharme La Tuque · La Tuque": 2,
    "Grand Théâtre, Salle Octave-Crémazie · Québec": 2,
    "Salle Louis-Fréchette · Québec": 2,
-   "Fonderie 1901 · Montréal": 1,
-   "Rogers Arena · Vancouver": 1,
-   "Le Zaricot · Montréal": 1,
-   "L'Espace Mandeville · Montréal": 1,
-   "Salle Odyssée · Montréal": 1,
-   "London Music Hall · London (Ontario)": 1,
+   "Le Zaricot · non précisée": 1,
+   "Salle Odyssée · non précisée": 1,
+   "Salle Octave-Crémazie · Québec": 1,
    "Théâtre Télébec · Montréal": 1,
-   "Salle André-Mathieu · Laval": 1,
-   "Centre des arts Juliette-Lassonde · Longueuil": 1,
-   "Le Club Square Dix30 · Brossard": 1,
-   "Impérial Bell · Montréal": 1,
+   "Théâtre du Cuivre · Montréal": 1,
+   "Salle André-Mathieu · Montréal": 1,
+   "Le Zaricot · Montréal": 1,
+   "Salle Odyssée": 1,
+   "Théâtre du Rift · Montréal": 1,
+   "Théâtre Hector-Charland · Montréal": 1,
    "Massey Hall · Montréal": 1,
-   "Salle Louis-Fréchette": 1,
-   "Meadowvale Theatre · Mississauga": 1,
-   "History Ottawa · Ottawa": 1,
-   "Théâtre du Vieux-Terrebonne · Terrebonne": 1,
-   "Théâtre Manuvie · Brossard": 1,
-   "Salle Louis-Fréchette · Lévis": 1,
-   "Au Vieux - Brasserie Festive · None Beauharnois · Beauharnois": 1,
-   "Cabaret André-H.-Gagnon · Saint-Hyacinthe": 1
+   "The Axis Club · Montréal": 1,
+   "The Danforth Music Hall · Toronto": 1,
+   "Under the Big Top! Langley Riders Society · Langley": 1,
+   "Thunder Bay Community Auditorium · Thunder Bay": 1,
+   "Le Club Square Dix30 · Longueuil": 1,
+   "FirstOntario Centre · Hamilton": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 2
+   "https://ma.to/events/montreal/anytime/live-music": 1
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
-   "14 DÉCEMBRE 2026 — Théâtre Fairmount": 1,
    "18 DÉCEMBRE 2026 — Bar le Ritz PDB": 1,
    "19 DÉCEMBRE 2026 — Bar le Ritz PDB": 1,
    "31 DÉCEMBRE 2026 — Théâtre Fairmount": 1,
    "1 FÉVRIER 2027 — Théâtre Fairmount": 1
   },
   "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": {
-   "Studio 303": 36
+   "Studio 303": 34
   },
   "série mise de côté : trop peu d'information (salle inconnue)": {
    "https://www.placedesarts.com/evenement/adib-alkhalidey": 13,
    "https://www.placedesarts.com/evenement/louis-jose-houde-jusqua-fin-labeaute": 12,
-   "https://montreal.ca/evenements/venus-en-retrograde-scorpion-oeuvres-de-marie-danielle-duval-et-niti-marcelle-mueth-123036": 1,
+   "https://montreal.ca/evenements/pratiques-de-la-presence-habiter-emery-vanderburgh-et-sandra-murillo-morales-arq-runicos-123551": 1,
+   "https://montreal.ca/evenements/les-esprits-du-metal-jean-eddy-remy-125039": 1,
    "https://www.placedesarts.com/en/event/adib-alkhalidey": 1,
    "https://www.placedesarts.com/en/event/louis-jose-houde-jusqua-fin-labeaute": 1,
    "https://reseauartactuel.org/evenement/le-nouveau-louvre/": 1,
@@ -171,14 +172,19 @@
   },
   "série déjà au calendrier par ses représentations": {
    "https://duceppe.com/janette/": 1,
-   "https://theatrelalicorne.com/pieces/suzanne/": 1,
-   "https://www.maisontheatre.com/spectacle/baobab/": 1
+   "https://theatrelalicorne.com/pieces/suzanne/": 1
   },
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": {
+   "Under the Big Top Killeen Civic Center": 4,
+   "Club Saw": 2,
+   "Scotiabank Centre": 2,
+   "Théâtre des Eskers": 1,
    "La Cale - pub zéro déchet": 1,
    "The Studio": 1,
-   "Club Saw": 1,
+   "Salle Albert-Dumouchel": 1,
+   "27 Club": 1,
    "Le Mouton Noir": 1,
+   "Salle Montaigne": 1,
    "Le Pantoum": 1,
    "Auditorium Fernand-Bilodeau": 1,
    "Club Aléa": 1
@@ -379,22 +385,6 @@
     "detail": "catégorie « sport »"
    },
    {
-    "titre": "Cercle de bien-être",
-    "date": "2026-12-15",
-    "lieu": "@45.45708820893512,-73.5474710438433",
-    "url": "https://montreal.ca/evenements/cercle-de-bien-etre-116220",
-    "source": "ville",
-    "detail": "catégorie « bien etre »"
-   },
-   {
-    "titre": "Si proche et si loin",
-    "date": "2026-12-19",
-    "lieu": "@45.45708820893512,-73.5474710438433",
-    "url": "https://montreal.ca/evenements/si-proche-et-si-loin-116236",
-    "source": "ville",
-    "detail": "catégorie « soutien et echange »"
-   },
-   {
     "titre": "Club de LEGO à la bibliothèque de L'Île-des-Sœurs",
     "date": "2027-01-08",
     "lieu": "@45.45708820893512,-73.5474710438433",
@@ -505,64 +495,32 @@
     "url": "https://montreal.ca/evenements/cercle-de-bien-etre-120885",
     "source": "ville",
     "detail": "catégorie « bien etre »"
+   },
+   {
+    "titre": "Cercle de bien-être",
+    "date": "2027-02-09",
+    "lieu": "@45.45708820893512,-73.5474710438433",
+    "url": "https://montreal.ca/evenements/cercle-de-bien-etre-120886",
+    "source": "ville",
+    "detail": "catégorie « bien etre »"
+   },
+   {
+    "titre": "Si proche et si loin",
+    "date": "2027-01-09",
+    "lieu": "@45.45708820893512,-73.5474710438433",
+    "url": "https://montreal.ca/evenements/si-proche-et-si-loin-120904",
+    "source": "ville",
+    "detail": "catégorie « soutien et echange »"
    }
   ],
   "hors de l'île": [
-   {
-    "titre": "Lundi Jazz",
-    "date": "2026-12-14",
-    "lieu": "Le Minotaure",
-    "url": "https://sorstu.ca/artiste/lundi-jazz/",
-    "source": "sorstu",
-    "detail": "Le Minotaure · Montréal"
-   },
-   {
-    "titre": "Shakey Graves",
-    "date": "2026-12-14",
-    "lieu": "History",
-    "url": "https://sorstu.ca/artiste/shakey-graves/",
-    "source": "sorstu",
-    "detail": "History · Montréal"
-   },
-   {
-    "titre": "Gene Simmons Band",
-    "date": "2026-12-14",
-    "lieu": "Fonderie 1901",
-    "url": "https://sorstu.ca/artiste/gene-simmons-band/",
-    "source": "sorstu",
-    "detail": "Fonderie 1901 · Montréal"
-   },
-   {
-    "titre": "Pierre Lapointe – Soirée intime",
-    "date": "2026-12-15",
-    "lieu": "Salle Octave-Crémazie",
-    "url": "https://sorstu.ca/artiste/pierre-lapointe/",
-    "source": "sorstu",
-    "detail": "Salle Octave-Crémazie · Montréal"
-   },
-   {
-    "titre": "Noël, une tradition en chanson",
-    "date": "2026-12-15",
-    "lieu": "Théâtre Manuvie",
-    "url": "https://sorstu.ca/artiste/noel-une-tradition-en-chanson/",
-    "source": "sorstu",
-    "detail": "Théâtre Manuvie · Montréal"
-   },
-   {
-    "titre": "Rush",
-    "date": "2026-12-15",
-    "lieu": "Rogers Arena",
-    "url": "https://sorstu.ca/artiste/rush/",
-    "source": "sorstu",
-    "detail": "Rogers Arena · Vancouver"
-   },
    {
     "titre": "Le Retour de l'humour",
     "date": "2026-12-15",
     "lieu": "Le Zaricot",
     "url": "https://sorstu.ca/artiste/le-retour-de-l-humour/",
     "source": "sorstu",
-    "detail": "Le Zaricot · Montréal"
+    "detail": "Le Zaricot · non précisée"
    },
    {
     "titre": "Les Mardis de l'humour animés par Alexandre Bisaillon",
@@ -573,36 +531,36 @@
     "detail": "L'Espace Mandeville · Montréal"
    },
    {
-    "titre": "P-A Méthot – Pardon!?",
-    "date": "2026-12-15",
-    "lieu": "Le Zénith Promutuel Assurances",
-    "url": "https://sorstu.ca/artiste/p-a-methot/",
-    "source": "sorstu",
-    "detail": "Le Zénith Promutuel Assurances · Québec"
-   },
-   {
     "titre": "Tocadéo",
     "date": "2026-12-15",
     "lieu": "Salle Odyssée",
     "url": "https://sorstu.ca/artiste/tocadeo/",
     "source": "sorstu",
-    "detail": "Salle Odyssée · Montréal"
+    "detail": "Salle Odyssée · non précisée"
    },
    {
-    "titre": "Down with Webster",
+    "titre": "Bee Gees Celebration",
     "date": "2026-12-16",
-    "lieu": "London Music Hall",
-    "url": "https://sorstu.ca/artiste/down-with-webster/",
+    "lieu": "Théâtre Capitole",
+    "url": "https://sorstu.ca/artiste/bee-gees-celebration/",
     "source": "sorstu",
-    "detail": "London Music Hall · London (Ontario)"
+    "detail": "Théâtre Capitole · Québec"
    },
    {
-    "titre": "Cirque Du Soleil - 'twas The Night Before...",
+    "titre": "Matthieu Pepper",
     "date": "2026-12-16",
-    "lieu": "Meridian Hall",
-    "url": "https://sorstu.ca/artiste/cirque-du-soleil-twas-the-night-before/",
+    "lieu": "Théâtre Petit Champlain",
+    "url": "https://sorstu.ca/artiste/mathieu-pepper/",
     "source": "sorstu",
-    "detail": "Meridian Hall · Toronto"
+    "detail": "Théâtre Petit Champlain · Québec"
+   },
+   {
+    "titre": "Pierre Lapointe – Soirée intime",
+    "date": "2026-12-16",
+    "lieu": "Salle Octave-Crémazie",
+    "url": "https://sorstu.ca/artiste/pierre-lapointe/",
+    "source": "sorstu",
+    "detail": "Salle Octave-Crémazie · Québec"
    },
    {
     "titre": "Kim Richardson",
@@ -613,14 +571,6 @@
     "detail": "Théâtre Télébec · Montréal"
    },
    {
-    "titre": "On s'lâche pas",
-    "date": "2026-12-16",
-    "lieu": "Salle André-Mathieu",
-    "url": "https://sorstu.ca/artiste/on-slache-pas/",
-    "source": "sorstu",
-    "detail": "Salle André-Mathieu · Laval"
-   },
-   {
     "titre": "Serge Fiori – Seul Ensemble",
     "date": "2026-12-16",
     "lieu": "Maurice O'Bready",
@@ -629,28 +579,12 @@
     "detail": "Maurice O'Bready · Montréal"
    },
    {
-    "titre": "Simon Gouache – Pour l'instant",
-    "date": "2026-12-16",
-    "lieu": "Centre des arts Juliette-Lassonde",
-    "url": "https://sorstu.ca/artiste/simon-gouache/",
-    "source": "sorstu",
-    "detail": "Centre des arts Juliette-Lassonde · Longueuil"
-   },
-   {
     "titre": "Tom Chicoine",
     "date": "2026-12-16",
     "lieu": "Grizzly Fuzz",
     "url": "https://sorstu.ca/artiste/tom-chicoine/",
     "source": "sorstu",
     "detail": "Grizzly Fuzz · Montréal"
-   },
-   {
-    "titre": "Guillaume Pineault",
-    "date": "2026-12-16",
-    "lieu": "Le Club Square Dix30",
-    "url": "https://sorstu.ca/artiste/guillaume-pineault/",
-    "source": "sorstu",
-    "detail": "Le Club Square Dix30 · Brossard"
    },
    {
     "titre": "Disney On Ice",
@@ -677,12 +611,92 @@
     "detail": "Théâtre Petit Champlain · Québec"
    },
    {
+    "titre": "Apéro Pleine Lune – La lune des lumières",
+    "date": "2026-12-17",
+    "lieu": "Grizzly Fuzz",
+    "url": "https://sorstu.ca/artiste/apero-pleine-lune/",
+    "source": "sorstu",
+    "detail": "Grizzly Fuzz · Montréal"
+   },
+   {
+    "titre": "Down with Webster",
+    "date": "2026-12-17",
+    "lieu": "History",
+    "url": "https://sorstu.ca/artiste/down-with-webster/",
+    "source": "sorstu",
+    "detail": "History"
+   },
+   {
+    "titre": "Fredz – On s'enverra des fleurs",
+    "date": "2026-12-17",
+    "lieu": "Théâtre Gilles-Vigneault",
+    "url": "https://sorstu.ca/artiste/fredz/",
+    "source": "sorstu",
+    "detail": "Théâtre Gilles-Vigneault"
+   },
+   {
+    "titre": "Serge Fiori – Seul Ensemble",
+    "date": "2026-12-17",
+    "lieu": "Maurice O'Bready",
+    "url": "https://sorstu.ca/artiste/serge-fiori-seul-ensemble/",
+    "source": "sorstu",
+    "detail": "Maurice O'Bready · Montréal"
+   },
+   {
+    "titre": "Cabaret Drag avec Eva Moist",
+    "date": "2026-12-17",
+    "lieu": "L'Espace Mandeville",
+    "url": "https://sorstu.ca/artiste/cabaret-drag-avec-eva-moist/",
+    "source": "sorstu",
+    "detail": "L'Espace Mandeville · Montréal"
+   },
+   {
     "titre": "Christine Morency – Bien faite",
     "date": "2026-12-17",
     "lieu": "Théâtre Le Patriote",
     "url": "https://sorstu.ca/artiste/christine-morency/",
     "source": "sorstu",
     "detail": "Théâtre Le Patriote · Montréal"
+   },
+   {
+    "titre": "Kim Richardson",
+    "date": "2026-12-17",
+    "lieu": "Théâtre du Cuivre",
+    "url": "https://sorstu.ca/artiste/kim-richardson/",
+    "source": "sorstu",
+    "detail": "Théâtre du Cuivre · Montréal"
+   },
+   {
+    "titre": "L'Ensemble En Direct De L'Univers",
+    "date": "2026-12-17",
+    "lieu": "Salle André-Mathieu",
+    "url": "https://sorstu.ca/artiste/lensemble-en-direct-de-lunivers/",
+    "source": "sorstu",
+    "detail": "Salle André-Mathieu · Montréal"
+   },
+   {
+    "titre": "Les Chiens de Ruelles – avec Dany Nicolas",
+    "date": "2026-12-17",
+    "lieu": "Le Zaricot",
+    "url": "https://sorstu.ca/artiste/les-chiens-de-ruelles/",
+    "source": "sorstu",
+    "detail": "Le Zaricot · Montréal"
+   },
+   {
+    "titre": "Les Trois Accords – Toujours en vacances",
+    "date": "2026-12-17",
+    "lieu": "Salle Odyssée",
+    "url": "https://sorstu.ca/artiste/les-trois-accords/",
+    "source": "sorstu",
+    "detail": "Salle Odyssée"
+   },
+   {
+    "titre": "Lou-Adriane Cassidy",
+    "date": "2026-12-17",
+    "lieu": "Théâtre du Rift",
+    "url": "https://sorstu.ca/artiste/lou-adriane-cassidy/",
+    "source": "sorstu",
+    "detail": "Théâtre du Rift · Montréal"
    },
    {
     "titre": "Disney On Ice",
@@ -757,6 +771,14 @@
     "detail": "Massey Hall · Montréal"
    },
    {
+    "titre": "Dirt Monkey",
+    "date": "2026-12-18",
+    "lieu": "The Axis Club",
+    "url": "https://sorstu.ca/artiste/dirt-monkey/",
+    "source": "sorstu",
+    "detail": "The Axis Club · Montréal"
+   },
+   {
     "titre": "Je suis William",
     "date": "2026-12-19",
     "lieu": "Studio Azrieli",
@@ -773,12 +795,28 @@
     "detail": "Salle Octave-Crémazie · Montréal"
    },
    {
-    "titre": "Le Dîner de cons",
+    "titre": "Skydiggers",
     "date": "2026-12-19",
-    "lieu": "Théâtre Manuvie",
-    "url": "https://sorstu.ca/artiste/le-diner-de-cons/",
+    "lieu": "The Danforth Music Hall",
+    "url": "https://sorstu.ca/artiste/skydiggers/",
     "source": "sorstu",
-    "detail": "Théâtre Manuvie · Montréal"
+    "detail": "The Danforth Music Hall · Toronto"
+   },
+   {
+    "titre": "Casse-Noisette (Ballet Ouest Montréal)",
+    "date": "2026-12-19",
+    "lieu": "Théâtre Hector-Charland",
+    "url": "https://sorstu.ca/artiste/casse-noisette-ballet-ouest-montreal/",
+    "source": "sorstu",
+    "detail": "Théâtre Hector-Charland · L'Assomption"
+   },
+   {
+    "titre": "Europa Super Circus",
+    "date": "2026-12-19",
+    "lieu": "Under the Big Top! Langley Riders Society",
+    "url": "https://sorstu.ca/artiste/europa-super-circus/",
+    "source": "sorstu",
+    "detail": "Under the Big Top! Langley Riders Society · Langley"
    },
    {
     "titre": "Serge Fiori – Seul Ensemble",
@@ -789,54 +827,15 @@
     "detail": "Maurice O'Bready · Montréal"
    },
    {
-    "titre": "Parapapam",
+    "titre": "Thunder Bay Symphony Orchestra",
     "date": "2026-12-19",
-    "lieu": "Maurice O'Bready",
-    "url": "https://sorstu.ca/artiste/parapapam/",
+    "lieu": "Thunder Bay Community Auditorium",
+    "url": "https://sorstu.ca/artiste/thunder-bay-symphony-orchestra/",
     "source": "sorstu",
-    "detail": "Maurice O'Bready · Montréal"
-   },
-   {
-    "titre": "Jason Ross – The True North",
-    "date": "2026-12-19",
-    "lieu": "History",
-    "url": "https://sorstu.ca/artiste/jason-ross/",
-    "source": "sorstu",
-    "detail": "History · Montréal"
-   },
-   {
-    "titre": "Disney On Ice",
-    "date": "2026-12-20",
-    "lieu": "Place Bell",
-    "url": "https://sorstu.ca/artiste/disney-on-ice/",
-    "source": "sorstu",
-    "detail": "Place Bell · Laval"
-   },
-   {
-    "titre": "Parapapam",
-    "date": "2026-12-20",
-    "lieu": "Salle Louis-Fréchette",
-    "url": "https://sorstu.ca/artiste/parapapam/",
-    "source": "sorstu",
-    "detail": "Salle Louis-Fréchette"
-   },
-   {
-    "titre": "La Librairie",
-    "date": "2026-12-20",
-    "lieu": "Théâtre de la Bordée",
-    "url": "https://sorstu.ca/artiste/la-librairie/",
-    "source": "sorstu",
-    "detail": "Théâtre de la Bordée · Québec"
+    "detail": "Thunder Bay Community Auditorium · Thunder Bay"
    }
   ],
   "Sors-tu sans salle (peut-être hors de Montréal)": [
-   {
-    "titre": "Janette",
-    "date": "2026-12-15",
-    "lieu": "",
-    "url": "https://sorstu.ca/artiste/janette/",
-    "source": "sorstu"
-   },
    {
     "titre": "2026 revue et corrigée",
     "date": "2026-12-20",
@@ -859,15 +858,23 @@
     "source": "sorstu"
    }
   ],
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
+  "annulé selon la source": [
    {
-    "titre": "Festival Noël dans le Parc",
-    "date": "2026-12-14",
-    "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
+    "titre": "Ultrasons",
+    "date": "2026-12-18",
+    "lieu": "",
+    "url": "https://calendrier.umontreal.ca/activite/ultrasons-6-3",
+    "source": "salles"
    },
+   {
+    "titre": "Ultrasons",
+    "date": "2026-12-18",
+    "lieu": "",
+    "url": "https://calendrier.umontreal.ca/activite/ultrasons-6-3",
+    "source": "salles"
+   }
+  ],
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
    {
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-16",
@@ -878,14 +885,6 @@
    }
   ],
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": [
-   {
-    "titre": "14 DÉCEMBRE 2026 — Théâtre Fairmount",
-    "date": "2026-12-14",
-    "lieu": "Théâtre Fairmount",
-    "url": "https://theatrefairmount.com/vnements/unkle-theatre-fairmount/20261214-g3bn5-a4zkr-hwk6t-44pc7-td99j-d2hwd-55k3-ya9ht-n54tc",
-    "source": "salles",
-    "detail": "14 DÉCEMBRE 2026 — Théâtre Fairmount"
-   },
    {
     "titre": "18 DÉCEMBRE 2026 — Bar le Ritz PDB",
     "date": "2026-12-18",
@@ -922,25 +921,9 @@
   "même activité chaque jour pendant 14 jours (résidence ou cours, pas un spectacle)": [
    {
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
-    "date": "2026-12-14",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
-    "source": "salles",
-    "detail": "Studio 303"
-   },
-   {
-    "titre": "Michael Toppings – Rehearsals for dying in colour",
-    "date": "2026-12-14",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
-    "source": "salles",
-    "detail": "Studio 303"
-   },
-   {
-    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-15",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -948,7 +931,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-15",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -956,7 +939,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-16",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -964,7 +947,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-16",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -972,7 +955,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-17",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -980,7 +963,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-17",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -988,7 +971,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-18",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -996,7 +979,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-18",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1004,7 +987,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-19",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1012,7 +995,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-19",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1020,7 +1003,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-20",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1028,7 +1011,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-20",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1036,7 +1019,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-21",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1044,7 +1027,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-21",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1052,7 +1035,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-22",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1060,7 +1043,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-22",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1068,7 +1051,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-23",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1076,7 +1059,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-23",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1084,7 +1067,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-24",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1092,7 +1075,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-24",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1100,7 +1083,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-25",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1108,7 +1091,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-25",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1116,7 +1099,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-26",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1124,7 +1107,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-26",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1132,7 +1115,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-27",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1140,7 +1123,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-27",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1148,7 +1131,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-28",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1156,7 +1139,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-28",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1164,7 +1147,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-29",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1172,7 +1155,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-29",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1180,7 +1163,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-30",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1188,7 +1171,7 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-30",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1196,7 +1179,7 @@
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-31",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    },
@@ -1204,19 +1187,27 @@
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-31",
     "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/en/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-en/",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles",
     "detail": "Studio 303"
    }
   ],
   "série mise de côté : trop peu d'information (salle inconnue)": [
    {
-    "titre": "Vénus en rétrograde (scorpion)- Œuvres de Marie-Danielle Duval et Niti Marcelle Mueth",
-    "date": "2027-02-12 → 2027-03-23",
-    "lieu": "@45.553373,-73.662956",
-    "url": "https://montreal.ca/evenements/venus-en-retrograde-scorpion-oeuvres-de-marie-danielle-duval-et-niti-marcelle-mueth-123036",
+    "titre": "Pratiques de la présence : Habiter - Emery Vanderburgh et Sandra Murillo-Morales (arQ RunicoS)",
+    "date": "2027-02-13 → 2027-05-02",
+    "lieu": "@45.504489,-73.704747",
+    "url": "https://montreal.ca/evenements/pratiques-de-la-presence-habiter-emery-vanderburgh-et-sandra-murillo-morales-arq-runicos-123551",
     "source": "ville",
-    "detail": "https://montreal.ca/evenements/venus-en-retrograde-scorpion-oeuvres-de-marie-danielle-duval-et-niti-marcelle-mueth-123036"
+    "detail": "https://montreal.ca/evenements/pratiques-de-la-presence-habiter-emery-vanderburgh-et-sandra-murillo-morales-arq-runicos-123551"
+   },
+   {
+    "titre": "Les Esprits du métal-Jean Eddy Rémy",
+    "date": "2027-01-30 → 2027-03-14",
+    "lieu": "@45.582408000551396,-73.65037919678585",
+    "url": "https://montreal.ca/evenements/les-esprits-du-metal-jean-eddy-remy-125039",
+    "source": "ville",
+    "detail": "https://montreal.ca/evenements/les-esprits-du-metal-jean-eddy-remy-125039"
    },
    {
     "titre": "Adib Alkhalidey – Comme les Mongols à Baghdad",
@@ -1734,13 +1725,6 @@
     "source": ""
    },
    {
-    "titre": "Baobab",
-    "date": "2026-12-02 → 2027-01-03",
-    "lieu": "Maison Théâtre",
-    "url": "https://www.maisontheatre.com/spectacle/baobab/",
-    "source": ""
-   },
-   {
     "titre": "New Orleans Blues – Édition du temps des fêtes",
     "date": "2026-12-16 → 2026-12-31",
     "lieu": "Théâtre St-Denis",
@@ -1820,24 +1804,17 @@
   ],
   "série de film : les séances datées suffisent": [
    {
-    "titre": "Autofiction",
-    "date": "2026-12-11 → 2026-12-16",
-    "lieu": "Cinémathèque québécoise",
-    "url": "https://www.cinematheque.qc.ca/fr/cinema/autofiction/",
-    "source": ""
-   },
-   {
     "titre": "Minotaure",
-    "date": "2026-12-11 → 2026-12-16",
+    "date": "2026-12-15 → 2026-12-23",
     "lieu": "Cinémathèque québécoise",
     "url": "https://www.cinematheque.qc.ca/fr/cinema/minotaure/",
     "source": ""
    },
    {
-    "titre": "Nuisance Bear",
-    "date": "2026-12-11 → 2026-12-17",
+    "titre": "Marie Madeleine",
+    "date": "2026-12-15 → 2026-12-20",
     "lieu": "Cinémathèque québécoise",
-    "url": "https://www.cinematheque.qc.ca/fr/cinema/nuisance-bear/",
+    "url": "https://www.cinematheque.qc.ca/fr/cinema/marie-madeleine/",
     "source": ""
    },
    {
@@ -1852,13 +1829,6 @@
     "date": "2026-12-12 → 2026-12-16",
     "lieu": "Cinémathèque québécoise",
     "url": "https://www.cinematheque.qc.ca/fr/cinema/ray-gunn/",
-    "source": ""
-   },
-   {
-    "titre": "Marie Madeleine",
-    "date": "2026-12-12 → 2026-12-16",
-    "lieu": "Cinémathèque québécoise",
-    "url": "https://www.cinematheque.qc.ca/fr/cinema/marie-madeleine/",
     "source": ""
    },
    {
@@ -1892,52 +1862,66 @@
     "lieu": "Théâtre de Quat'Sous",
     "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca",
     "source": "theatre"
+   },
+   {
+    "titre": "Baobab",
+    "date": "2026-12-19",
+    "lieu": "Maison Théâtre",
+    "url": "https://sorstu.ca/artiste/baobab/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Baobab",
+    "date": "2026-12-27",
+    "lieu": "Maison Théâtre",
+    "url": "https://sorstu.ca/artiste/baobab/",
+    "source": "sorstu"
+   },
+   {
+    "titre": "Linda Rabin - É(mouvance) au cœur des couleurs",
+    "date": "2027-01-11",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/linda-rabin-continuum-et-soin-de-soi-la-guerison-de-linterieur-26-27-fr/",
+    "source": "salles"
+   },
+   {
+    "titre": "Lara Kramer - Galaxies que j'aimerais rencontrer",
+    "date": "2027-01-18",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/lara-kramer-galaxies-que-jaimerais-rencontrer-26-27-fr/",
+    "source": "salles"
    }
   ],
   "séance sorstu à une heure que la salle ne donne pas": [
-   {
-    "titre": "Zach Scott",
-    "date": "2026-12-17",
-    "lieu": "Petit Campus",
-    "url": "https://sorstu.ca/artiste/zach-scott/",
-    "source": "sorstu"
-   },
    {
     "titre": "Canicule Tropicale",
     "date": "2026-12-19",
     "lieu": "La Sala Rossa",
     "url": "https://sorstu.ca/artiste/canicule-tropicale/",
     "source": "sorstu"
-   },
-   {
-    "titre": "Quatuor manouche tzygale – Noël dans le parc",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://sorstu.ca/artiste/quatuor-manouche-tzygale/",
-    "source": "sorstu"
    }
   ],
   "retirée à la main (corrections.json)": [
    {
-    "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies – Aerospace",
-    "date": "2026-12-14",
-    "lieu": "Lieu à confirmer",
-    "url": "https://www.concordia.ca/cuevents/offices/vprgs/international/2026/12/14/concordia-malaysia-symposium-aerospace.html",
-    "source": "salles"
-   },
-   {
-    "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies- Artificial Intelligence",
+    "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies - Artificial Intelligence",
     "date": "2026-12-15",
     "lieu": "Lieu à confirmer",
     "url": "https://www.concordia.ca/cuevents/offices/vprgs/international/2026/12/15/concordia-malaysia-symposium-artificial-intelligence.html",
     "source": "salles"
    },
    {
-    "titre": "Concordia-Malaysia: Exploring New Frontiers in Strategic Technologies- Cybersecurity",
+    "titre": "Concordia-Malaysia : Exploring New Frontiers in Strategic Technologies – Cybersecurity",
     "date": "2026-12-16",
     "lieu": "Lieu à confirmer",
     "url": "https://www.concordia.ca/cuevents/offices/vprgs/international/2026/12/16/concordia-malaysia-symposium-cybersecurity.html",
     "source": "salles"
+   },
+   {
+    "titre": "Zénith – Le spectacle",
+    "date": "2026-12-17",
+    "lieu": "Le Ministère",
+    "url": "https://leministere.ca/",
+    "source": "sorstu"
    }
   ],
   "page anglaise de la Place des Arts (la page française est lue)": [
@@ -1966,22 +1950,22 @@
     "url": "https://theatrelalicorne.com/pieces/suzanne/",
     "source": "",
     "detail": "https://theatrelalicorne.com/pieces/suzanne/"
-   },
-   {
-    "titre": "Baobab (3-8 ans)",
-    "date": "2026-12-02 → 2027-01-03",
-    "lieu": "Maison Théâtre",
-    "url": "https://www.maisontheatre.com/spectacle/baobab/",
-    "source": "",
-    "detail": "https://www.maisontheatre.com/spectacle/baobab/"
    }
   ],
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": [
    {
+    "titre": "Kim Richardson",
+    "date": "2026-12-15",
+    "lieu": "Théâtre des Eskers",
+    "url": "https://sorstu.ca/artiste/kim-richardson/",
+    "source": "sorstu",
+    "detail": "Théâtre des Eskers"
+   },
+   {
     "titre": "BAD SANTA, édition spéciale de Noël",
     "date": "2026-12-15",
     "lieu": "La Cale - pub zéro déchet",
-    "url": "https://sorstu.ca/salle/la-cale-pub-zero-dechet/",
+    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
     "source": "sorstu",
     "detail": "La Cale - pub zéro déchet"
    },
@@ -1994,12 +1978,28 @@
     "detail": "The Studio"
    },
    {
-    "titre": "Spectrasonic Holiday Banger",
+    "titre": "Bruno Pelletier – Concert de Noël : quatuor à cordes",
+    "date": "2026-12-17",
+    "lieu": "Salle Albert-Dumouchel",
+    "url": "https://sorstu.ca/artiste/bruno-pelletier/",
+    "source": "sorstu",
+    "detail": "Salle Albert-Dumouchel"
+   },
+   {
+    "titre": "Spectrasonic – Holiday Banger",
     "date": "2026-12-18",
     "lieu": "Club Saw",
     "url": "https://sorstu.ca/artiste/spectrasonic-holiday-banger/",
     "source": "sorstu",
     "detail": "Club Saw"
+   },
+   {
+    "titre": "We Were Sharks",
+    "date": "2026-12-19",
+    "lieu": "27 Club",
+    "url": "https://sorstu.ca/artiste/we-were-sharks/",
+    "source": "sorstu",
+    "detail": "27 Club"
    },
    {
     "titre": "Excavation & Poésie",
@@ -2008,6 +2008,22 @@
     "url": "https://sorstu.ca/artiste/excavation-poesie/",
     "source": "sorstu",
     "detail": "Le Mouton Noir"
+   },
+   {
+    "titre": "Get The Shot – Lancement d'EP",
+    "date": "2026-12-19",
+    "lieu": "Salle Montaigne",
+    "url": "https://sorstu.ca/artiste/get-the-shot/",
+    "source": "sorstu",
+    "detail": "Salle Montaigne"
+   },
+   {
+    "titre": "Amos The Transparent – Rockin' Around The Xmas Tree",
+    "date": "2026-12-19",
+    "lieu": "Club Saw",
+    "url": "https://sorstu.ca/artiste/amos-the-transparent/",
+    "source": "sorstu",
+    "detail": "Club Saw"
    },
    {
     "titre": "Kid Kouna",
@@ -2032,2111 +2048,346 @@
     "url": "https://sorstu.ca/artiste/paul-leblanc/",
     "source": "sorstu",
     "detail": "Club Aléa"
+   },
+   {
+    "titre": "Disney On Ice – Magic of Family",
+    "date": "2026-12-27",
+    "lieu": "Scotiabank Centre",
+    "url": "https://sorstu.ca/artiste/disney-on-ice/",
+    "source": "sorstu",
+    "detail": "Scotiabank Centre"
+   },
+   {
+    "titre": "The Great Benjamin Circus",
+    "date": "2026-12-27",
+    "lieu": "Under the Big Top Killeen Civic Center",
+    "url": "https://sorstu.ca/artiste/the-great-benjamin-circus/",
+    "source": "sorstu",
+    "detail": "Under the Big Top Killeen Civic Center"
+   },
+   {
+    "titre": "Disney On Ice – Magic of Family",
+    "date": "2026-12-27",
+    "lieu": "Scotiabank Centre",
+    "url": "https://sorstu.ca/artiste/disney-on-ice/",
+    "source": "sorstu",
+    "detail": "Scotiabank Centre"
+   },
+   {
+    "titre": "The Great Benjamin Circus",
+    "date": "2026-12-27",
+    "lieu": "Under the Big Top Killeen Civic Center",
+    "url": "https://sorstu.ca/artiste/the-great-benjamin-circus/",
+    "source": "sorstu",
+    "detail": "Under the Big Top Killeen Civic Center"
+   },
+   {
+    "titre": "The Great Benjamin Circus",
+    "date": "2026-12-27",
+    "lieu": "Under the Big Top Killeen Civic Center",
+    "url": "https://sorstu.ca/artiste/the-great-benjamin-circus/",
+    "source": "sorstu",
+    "detail": "Under the Big Top Killeen Civic Center"
+   },
+   {
+    "titre": "The Great Benjamin Circus",
+    "date": "2026-12-28",
+    "lieu": "Under the Big Top Killeen Civic Center",
+    "url": "https://sorstu.ca/artiste/the-great-benjamin-circus/",
+    "source": "sorstu",
+    "detail": "Under the Big Top Killeen Civic Center"
    }
   ]
  },
  "disparues": {
-  "total": 322,
+  "total": 41,
   "liste": [
    {
-    "titre": "Atelier de dessin",
-    "date": "2026-12-14",
-    "lieu": "Bibliothèque de Saint-Pierre",
-    "url": "https://montreal.ca/evenements/atelier-de-dessin-116369",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tissé serré (Tight Lettuce)",
-    "date": "2026-12-14",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Lecture et levée de fonds – Coco, de Nathalie Doummar",
-    "date": "2026-12-14",
-    "lieu": "La Sala Rossa",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-15-lecture-et-levee-de-fonds-coco-de-nathalie-doummar",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Feed Your Friends – Collecte de fonds pour Santropol Roulant",
-    "date": "2026-12-14",
-    "lieu": "Casa del Popolo",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-15-feed-your-friends-fundraiser-for-santropol-roulant",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ligue d'impro Underdog",
-    "date": "2026-12-14",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Trivia du lundi (bilingue)",
-    "date": "2026-12-14",
-    "lieu": "Bar de Courcelle",
-    "url": "https://ma.to/venue/bardecourcelle",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Monday Night Comedy (Open Mic)",
-    "date": "2026-12-14",
-    "lieu": "McKibbin's",
-    "url": "https://admitone.com/events/montreal/community/comedy/english-standup-comedy-show-monday-nights-at-mckibins-irish-pub/H3T8LR",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "IMPRO INCUBATEUR DÉBUTANT - Spectacle de fin de session (La Rocambolesque)",
-    "date": "2026-12-14",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-incubateur1",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mason Jeffery-Off Trio",
+    "titre": "Galerie de l'UQAM – Anahita Norouzi. Rift",
     "date": "2026-12-15",
-    "lieu": "Upstairs Jazz Bar & Grill",
-    "url": "https://www.upstairsjazz.com/",
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-anahita-norouzi-rift/34708?date=2026-12-15_12-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Janette",
+    "titre": "Galerie de l'UQAM – Lucia Choulakian. Le ciel était d'un bleu éclatant",
     "date": "2026-12-15",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "Sors-tu sans salle (peut-être hors de Montréal)"
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-lucia-choulakian-le-ciel-etait-d-un-bleu-eclatant/34711?date=2026-12-15_12-00-00",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Soirée Bluegrass avec François Jalbert",
+    "titre": "Dramaturgy Reading Circle – Fall 2026",
     "date": "2026-12-15",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/en/programmation/dramaturgy-reading-circle-fall-2026-26-27-en/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Tout ça",
+    "titre": "Mick Martel – et les Rebelles, avec Dupuis et Lavoie",
     "date": "2026-12-15",
-    "lieu": "Théâtre de Quat'Sous",
-    "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca",
-    "raison": "fiche isolée remplacée par la série du spectacle"
+    "lieu": "Le Verre Bouteille",
+    "url": "https://sorstu.ca/artiste/mick-martel/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "BAD SANTA, édition spéciale de Noël",
+    "titre": "Récital de cor (Fin Baccalauréat) - Ana Macario Bello",
     "date": "2026-12-15",
-    "lieu": "Théâtre Centaur",
-    "url": "https://centaurtheatre.com/",
-    "raison": "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île"
-   },
-   {
-    "titre": "Newbie Tuesday",
-    "date": "2026-12-15",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/newbie-tuesday-dec-15/",
+    "lieu": "Salle Serge-Garant",
+    "url": "https://calendrier.umontreal.ca/activite/recital-de-cor-fin-baccalaureat-ana-macario-bello",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "TUESDAY Night Pro Stand-Up Comedy | The Main Comedy Night in Montreal",
-    "date": "2026-12-15",
-    "lieu": "Bootlegger Cocktail Bar & Cuisine Montréal",
-    "url": "https://lepointdevente.com/billets/61z261215001",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Impro LIGE - Bleus vs Verts (La Rocambolesque)",
-    "date": "2026-12-15",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/ligue-improvisation-lige6",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Heure du conte (18 mois à 5 ans)",
+    "titre": "Écomusée du fier monde – Tisser nos vies: l'art comme force d'action",
     "date": "2026-12-16",
-    "lieu": "Bibliothèque du Boisé",
-    "url": "https://montreal.ca/evenements/heure-du-conte-18-mois-5-ans-119883",
+    "lieu": "Écomusée du fier monde",
+    "url": "https://evenements.uqam.ca/evenements/tisser-nos-vies-l-art-comme-force-d-action/34495?date=2026-12-16_10-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "IMPRO INCUBATEUR APPRENTI - Spectacle de fin de session (La Rocambolesque)",
+    "titre": "Grande conférence de fin d'année avec professeure Antonella Badia",
     "date": "2026-12-16",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/incubateurimpro",
+    "lieu": "En personne",
+    "url": "https://calendrier.umontreal.ca/activite/grande-conference-de-fin-dannee-avec-professeure-antonella-badia",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
+    "titre": "Galerie de l'UQAM – Anahita Norouzi. Rift",
     "date": "2026-12-16",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-anahita-norouzi-rift/34708?date=2026-12-16_12-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Janette (surtitres anglais)",
+    "titre": "Galerie de l'UQAM – Lucia Choulakian. Le ciel était d'un bleu éclatant",
     "date": "2026-12-16",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-lucia-choulakian-le-ciel-etait-d-un-bleu-eclatant/34711?date=2026-12-16_12-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Tout ça",
+    "titre": "Chamber Ensembles Concert",
     "date": "2026-12-16",
-    "lieu": "Théâtre de Quat'Sous",
-    "url": "https://quatsous.com/programmation/saison-2026-2027/tout-ca",
-    "raison": "fiche isolée remplacée par la série du spectacle"
+    "lieu": "Oscar Peterson Concert Hall",
+    "url": "https://www.concordia.ca/cuevents/finearts/music/2026/12/16/chamber-ensemble-concert.html",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Jordan Hart + Emily Schultz – Blue Skies Turn Black présente",
+    "titre": "Faculté de Musique de l’UdeM – Ultrasons",
     "date": "2026-12-16",
-    "lieu": "Casa del Popolo",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-17-blue-skies-turn-black-presente-jordan-hart",
+    "lieu": "Salle Claude-Champagne",
+    "url": "https://panm360.com/en/agenda/faculte-de-musique-de-ludem-ultrasons-a-la-salle-claude-champagne/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Stand-Up Comedy at Estrella",
-    "date": "2026-12-16",
-    "lieu": "Estrella",
-    "url": "https://mtlcomedyclub.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Comedy Lab Show",
-    "date": "2026-12-16",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/the-comedy-lab-show-december-16/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "IMPRO INCUBATEUR AVANCÉ - Spectacle de fin de session (La Rocambolesque)",
-    "date": "2026-12-16",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-incubateur3",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Zach Scott avec T.H.A. Lord et Abach",
+    "titre": "Écomusée du fier monde – Tisser nos vies: l'art comme force d'action",
     "date": "2026-12-17",
-    "lieu": "Petit Campus",
-    "url": "https://sorstu.ca/artiste/zach-scott/",
+    "lieu": "Écomusée du fier monde",
+    "url": "https://evenements.uqam.ca/evenements/tisser-nos-vies-l-art-comme-force-d-action/34495?date=2026-12-17_10-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Dédicaces des Fêtes! Gautier Langevin, Jeik Dion et Cab",
+    "titre": "Éveil musical en français avec Les Petits Ménestrels",
     "date": "2026-12-17",
-    "lieu": "Planète BD",
-    "url": "https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-gautier-langevin-jeik-dion-et-cab/",
+    "lieu": "Benny Fab",
+    "url": "https://montreal.ca/evenements/eveil-musical-en-francais-avec-les-petits-menestrels-117561",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Concert - Noël nouvelet!",
+    "titre": "Galerie de l'UQAM – Anahita Norouzi. Rift",
     "date": "2026-12-17",
-    "lieu": "La Livrerie",
-    "url": "https://www.lalivrerie.com/programmation/concert-nol-nouvelet",
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-anahita-norouzi-rift/34708?date=2026-12-17_12-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Concert de piano : Marc Hanania",
+    "titre": "Galerie de l'UQAM – Lucia Choulakian. Le ciel était d'un bleu éclatant",
     "date": "2026-12-17",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/evenement/marc-hanania-concert-de-piano",
+    "lieu": "Galerie de l'UQAM",
+    "url": "https://evenements.uqam.ca/evenements/exposition-lucia-choulakian-le-ciel-etait-d-un-bleu-eclatant/34711?date=2026-12-17_12-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "L'espace entre nous - Production Pendar",
+    "titre": "Sustainable Canals and Sustainable Cows – Dr Roberto Forte Taylor",
     "date": "2026-12-17",
-    "lieu": "Centre culturel et communautaire Henri-Lemieux",
-    "url": "https://montreal.ca/evenements/lespace-entre-nous-production-pendar-117323",
+    "lieu": "Macdonald Campus de McGill",
+    "url": "https://www.mcgill.ca/channels/channels/event/sustainable-canals-and-sustainable-cows-dr-roberto-forte-taylor-375981",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Paralime Trio, Jazz Nouveau",
+    "titre": "Quiz Kahoot! sur place",
     "date": "2026-12-17",
-    "lieu": "Pub West Shefford",
-    "url": "https://sorstu.ca/artiste/paralime-trio/",
+    "lieu": "Benny Fab",
+    "url": "https://montreal.ca/evenements/quiz-kahoot-sur-place-119338",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Casse-Noisette",
+    "titre": "A Buzz Brass Christmas",
     "date": "2026-12-17",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
+    "lieu": "Victoria Hall",
+    "url": "https://westmount.org/en/events/community-events/concert-a-buzz-brass-christmas",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "IMPRO INCUBATEUR AVANCÉ - Spectacle de fin de session (La Rocambolesque)",
+    "titre": "Trio Java",
     "date": "2026-12-17",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-incubateur4",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Janette",
-    "date": "2026-12-17",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Joel Betts avec Lauryn Macfarlane",
-    "date": "2026-12-17",
-    "lieu": "Casa del Popolo",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-18-joel-betts-live",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Marie Chouinard | Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-17",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tradition des Fêtes avec Le Vent du Nord",
-    "date": "2026-12-17",
-    "lieu": "Maison symphonique",
-    "url": "https://www.placedesarts.com/evenement/le-vent-du-nord-osm",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "X + Hayley Bleho + Steora (formerly Paradise Sprites)",
-    "date": "2026-12-17",
-    "lieu": "P'tit Ours",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-18-x-hayley-bleho-steora-formally-paradise-sprites",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Yves Lambert & son orchestre",
-    "date": "2026-12-17",
-    "lieu": "Salle Pauline-Julien",
-    "url": "https://pauline-julien.com/artistes/yves-lambert/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Thursday Night Comedy (Professional-Amateur)",
-    "date": "2026-12-17",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/comedy-montreal-comedy-show-montreal-at-comedy-club-montreal-830-tickets-158294327595?aff=oddtdtcreator",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Trio Java - Noël",
-    "date": "2026-12-18",
     "lieu": "Basilique Notre-Dame",
     "url": "https://sorstu.ca/artiste/trio-java/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Trio Java - Noël",
+    "titre": "Écomusée du fier monde – Tisser nos vies: l'art comme force d'action",
     "date": "2026-12-18",
-    "lieu": "Basilique Notre-Dame",
-    "url": "https://sorstu.ca/artiste/trio-java/",
+    "lieu": "Écomusée du fier monde",
+    "url": "https://evenements.uqam.ca/evenements/tisser-nos-vies-l-art-comme-force-d-action/34495?date=2026-12-18_10-00-00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "LA BOOM",
+    "titre": "Ce qui demeure avec la communauté de Learning Loop",
     "date": "2026-12-18",
-    "lieu": "Café Campus",
-    "url": "https://www.cafecampus.com/",
+    "lieu": "Canadian Centre for Architecture",
+    "url": "https://www.cca.qc.ca/fr/evenements/106613/ce-qui-demeure",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-18",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Raquel and friends – Stand-up comedy show (early show)",
-    "date": "2026-12-18",
-    "lieu": "P'tit Ours",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-19-raquel-and-friends-a-stand-up-comedy-show",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CABARET - Édition spéciale du temps des Fêtes",
-    "date": "2026-12-18",
-    "lieu": "Caf'Conc'",
-    "url": "https://cafeconcert.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Friday Night Comedy (Early Show)",
-    "date": "2026-12-18",
-    "lieu": "Estrella",
-    "url": "https://www.eventbrite.com/e/montreal-comedy-show-at-estrella-bar-friday-madmix-early-show-tickets-2006128604660?aff=oddtdtcreator",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "IMPRO INCUBATEUR APPRENTI - Spectacle de fin de session (La Rocambolesque)",
-    "date": "2026-12-18",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-incubateur5",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Marie Chouinard | Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-18",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tire le coyote et ses amis chantent Cohen en français",
+    "titre": "Tire le coyote et ses amis – Tire le coyote et ses amis chantent Cohen en français",
     "date": "2026-12-18",
     "lieu": "Théâtre d'Aujourd'hui",
     "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Okapi et Regeneration – Le Réveillon, 9e édition",
-    "date": "2026-12-18",
-    "lieu": "Quai des Brumes",
-    "url": "https://quaidesbrumes.ca/evenements/reveillon-okapi-8e-edition/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Friday Late Night Comedy (Edgy Pro-Am)",
-    "date": "2026-12-18",
-    "lieu": "Estrella",
-    "url": "https://www.eventbrite.com/e/madmix-late-night-stand-up-comedy-fridays-on-st-laurent-downtown-mtl-tickets-1329084931809?aff=oddtdtcreator",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Charles Brunet - Tres Tres Bon Show",
+    "titre": "Brico-conte bilingue avec Tania Baladi",
     "date": "2026-12-19",
-    "lieu": "L'Olympia",
-    "url": "https://sorstu.ca/artiste/charles-brunet/",
+    "lieu": "Benny Fab",
+    "url": "https://montreal.ca/evenements/brico-conte-bilingue-avec-tania-baladi-118323",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Music With Shawny",
+    "titre": "Baobab",
     "date": "2026-12-19",
-    "lieu": "Sports and Recreation Centre",
-    "url": "https://montreal-west.ca/en/events/en/calendar/?mois=12&annee=2026&evenement=1797638400",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
+    "raison": "fiche isolée remplacée par la série du spectacle"
    },
    {
-    "titre": "Fabrique café et pinceaux",
+    "titre": "Spectacle « Le chat du père Noël » présenté par La petite valise",
     "date": "2026-12-19",
-    "lieu": "Bibliothèque Saul-Bellow",
-    "url": "https://montreal.ca/evenements/fabrique-cafe-et-pinceaux-117995",
+    "lieu": "Benny Fab",
+    "url": "https://montreal.ca/evenements/spectacle-le-chat-du-pere-noel-presente-par-la-petite-valise-119408",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Club techno Saul-Bellow",
+    "titre": "Tire le coyote – Tire le coyote et ses amis chantent Cohen en français",
     "date": "2026-12-19",
-    "lieu": "Bibliothèque Saul-Bellow",
-    "url": "https://montreal.ca/evenements/club-techno-saul-bellow-120100",
+    "lieu": "Théâtre d'Aujourd'hui",
+    "url": "https://theatredaujourdhui.qc.ca/spectacles/tire-le-coyote-cohen",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Les Frères Lemay – Néo-Trad Festi",
-    "date": "2026-12-19",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-19",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-19",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les Frères Lemay – Néo-Trad Festi",
-    "date": "2026-12-19",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les frères Lemay – Noël dans le parc",
-    "date": "2026-12-19",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com/events/samedi-13h-14h30-16h-les-freres-lemay/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les Frères Lemay – Néo-Trad Festi",
-    "date": "2026-12-19",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les frères Lemay – Noël dans le parc",
-    "date": "2026-12-19",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com/events/samedi-13h-14h30-16h-les-freres-lemay/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Sundown Comedy (Very Early Show)",
-    "date": "2026-12-19",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/comedy-show-montreal-7-pm-early-evening-comedy-at-a-montreal-comedy-club-tickets-2004565966768?aff=oddtdtcreator",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Souper Stompin' Sing Along avec Lake of Stew",
-    "date": "2026-12-19",
-    "lieu": "Sala Resto",
-    "url": "https://casadelpopolo.com/fr/events/2026-12-20-souper-stumping-sing-along-avec-lake-of-stew",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Qafila – The Closing Note — Chapter Two",
-    "date": "2026-12-19",
-    "lieu": "Théâtre Plaza",
-    "url": "https://theatreplaza.ca/evenements/the-closing-note-chapter-two-presented-by-qafila/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CARMEN",
-    "date": "2026-12-19",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-19",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-19",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ballroom 4 Community – Le Naughty List IV - Kiki Ball",
-    "date": "2026-12-19",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/le-naughty-list-iv-kiki-ball",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mégan Brouillard",
-    "date": "2026-12-19",
-    "lieu": "Chez Bozo",
-    "url": "https://sorstu.ca/artiste/megan-brouillard/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "PARTY 9999",
-    "date": "2026-12-19",
-    "lieu": "Quai 30",
-    "url": "https://sorstu.ca/artiste/party-9999/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tres Tres Bon Show",
-    "date": "2026-12-19",
-    "lieu": "L'Olympia",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Montreal Comedy Show 9 PM Live Stand-Up",
-    "date": "2026-12-19",
-    "lieu": "Estrella",
-    "url": "https://www.eventbrite.com/e/montreal-comedy-show-9-pm-live-stand-up-at-comedyville-central-station-tickets-122823952749",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Night Comedy (Early Show)",
-    "date": "2026-12-19",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/montreal-comedy-show-9-pm-live-stand-up-at-comedyville-central-station-tickets-122823952749?aff=oddtdtcreator",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Late Night (Estrella @ 10:15 PM)",
-    "date": "2026-12-19",
-    "lieu": "Estrella",
-    "url": "https://www.comedyville.ca/sktevents/saturday-late-night-estrella-1015-pm/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CARMEN",
+    "titre": "Baobab",
     "date": "2026-12-20",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Casse-Noisette",
+    "titre": "Baobab",
     "date": "2026-12-20",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-20",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Concert de Noël immersif",
+    "titre": "Anne-Marie Dubois – Concert de Noël immersif",
     "date": "2026-12-20",
     "lieu": "École de musique Vincent d'Indy",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "https://sorstu.ca/artiste/anne-marie-dubois/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Circus and LED Light Show by MTrenka Productions (Salon B)",
-    "date": "2026-12-21",
-    "lieu": "Aquatic and Community Centre",
-    "url": "https://cotesaintluc.org/events/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Princess Proms",
-    "date": "2026-12-21",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/the-princess-proms-concert",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Vivaldi et moi",
-    "date": "2026-12-21",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les Dames d'abord – Musique traditionnelle québécoise",
-    "date": "2026-12-21",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ligue d'impro Underdog",
-    "date": "2026-12-21",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/scene",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Violons du Roy – À la messe de minuit",
-    "date": "2026-12-21",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Martine fait de l'impro - Histoires d'improvisatrices (La Rocambolesque)",
-    "date": "2026-12-21",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-feminin3",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Dédicaces des Fêtes! Alexandre Fontaine Rousseau, Thom, Éloïse Marseille et Frédérique Marseille",
-    "date": "2026-12-22",
-    "lieu": "Planète BD",
-    "url": "https://www.fbdm-mcaf.ca/event/dedicaces-des-fetes-alexandre-fontaine-rousseau-thom-eloise-marseille-et-frederique-marseille/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Gabriel Girouard – Musique traditionnelle",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mixed Media Art Workshop by Animation Kidz (Salon B)",
-    "date": "2026-12-22",
-    "lieu": "Aquatic and Community Centre",
-    "url": "https://cotesaintluc.org/events/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Quatuor manouche Tzygale – Quatuor manouche de Noël",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Décembre – Noël",
+    "titre": "Décembre",
     "date": "2026-12-22",
     "lieu": "Salle Pierre-Mercure",
-    "url": "https://sorstu.ca/calendrier-spectacles/decembre-2026/22/?contexte=tous",
+    "url": "https://sorstu.ca/artiste/decembre/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Gabriel Girouard – Musique traditionnelle",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Quatuor manouche Tzygale – Quatuor manouche de Noël",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Gabriel Girouard – Musique traditionnelle",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Quatuor manouche Tzygale – Quatuor manouche de Noël",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Le Noël de Charlie Brown symphonique",
-    "date": "2026-12-22",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Paruline – Indie, folk et trad",
-    "date": "2026-12-22",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-22",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Jazz & Jam Manouche",
-    "date": "2026-12-22",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/scene",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Newbie Tuesday",
-    "date": "2026-12-22",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/newbie-tuesday-dec-22-2/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Café Gris – Musique de lendemain de veille",
-    "date": "2026-12-23",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Holiday Picture Frame Decorating with Funtastik Boogie (Salon B)",
-    "date": "2026-12-23",
-    "lieu": "Aquatic and Community Centre",
-    "url": "https://cotesaintluc.org/events/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Café Gris – Musique de lendemain de veille",
-    "date": "2026-12-23",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Café Gris – Musique de lendemain de veille",
-    "date": "2026-12-23",
-    "lieu": "Parc La Fontaine",
-    "url": "https://noeldansleparc.com",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-23",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Open Mic in Griffintown",
-    "date": "2026-12-23",
-    "lieu": "Lord William Pub",
-    "url": "https://www.laughitoffmtl.ca/fr/spectacles/mercredi/open-mic-in-griffintown-december-23",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Late Night Comedy",
-    "date": "2026-12-24",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/saturday-night-comedy-after-dark-montreal-1015-pm-comedyville-tickets-184944833977",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Thursday Night Comedy",
-    "date": "2026-12-25",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/comedy-montreal-comedy-show-montreal-at-comedy-club-montreal-830-tickets-158294327595",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-26",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-26",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Parapapam : le spectacle de Noël",
-    "date": "2026-12-26",
-    "lieu": "Maison symphonique",
-    "url": "https://www.placedesarts.com/evenement/parapapam",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Rachid Badouri",
-    "date": "2026-12-26",
-    "lieu": "L'Olympia",
-    "url": "https://sorstu.ca/artiste/rachid-badouri/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-26",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "BRMX | MARTABA en tournée",
-    "date": "2026-12-26",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/evenement/martaba-tour-canada",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "JURO Productions – FUNKYTOWN",
-    "date": "2026-12-26",
-    "lieu": "Le Balcon",
-    "url": "https://www.lebalcon.ca/funky-town",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Kon-Fusion et Alex Paquette",
-    "date": "2026-12-26",
-    "lieu": "Quai des Brumes",
-    "url": "https://quaidesbrumes.ca/evenements/lancement-alex-paquette-kon-fusion/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Friday Late Night Comedy",
-    "date": "2026-12-26",
-    "lieu": "Estrella",
-    "url": "https://www.eventbrite.com/e/madmix-late-night-stand-up-comedy-fridays-on-st-laurent-downtown-mtl-tickets-1329084931809",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "SOUVENIRS DE NOËL – Duo Odéi et Marc-Antoine, avec Mathieu Gaulin et Étienne Génier",
+    "titre": "Baobab",
     "date": "2026-12-27",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/souvenirs-de-noel-duo-odei-et-marc-antoine-avec-mathieu-gaulin-et-etienne-genier/?id=3677",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "lieu": "Maison Théâtre",
+    "url": "https://www.maisontheatre.com/spectacle/baobab/",
+    "raison": "Sors-tu sans salle (peut-être hors de Montréal)"
    },
    {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-27",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-27",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Parapapam : le spectacle de Noël",
-    "date": "2026-12-27",
-    "lieu": "Maison symphonique",
-    "url": "https://www.placedesarts.com/evenement/parapapam",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Coralie LaPerrière, Octave Savoie-Lortie et Xavier Boisrond – 2026 - Le Débrief 18h00",
-    "date": "2026-12-27",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/2026-le-dbrief-18h00",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Coralie LaPerrière, Octave Savoie-Lortie et Xavier Boisrond – 2026 - Le Débrief 20h30",
-    "date": "2026-12-27",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/2026-le-dbrief-18h00-5fnh8",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-28",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "La bataille de Gaulle : Résistance (partie 1)",
-    "date": "2026-12-28",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Trivia du lundi (bilingue)",
-    "date": "2026-12-28",
-    "lieu": "Bar de Courcelle",
-    "url": "https://ma.to/venue/bardecourcelle",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "FREE Comedy Show in Montreal",
-    "date": "2026-12-28",
-    "lieu": "Honey Martin",
-    "url": "https://www.laughitoffmtl.ca/fr/spectacles/lundi/free-comedy-show-in-montreal-on-december-28",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Coralie LaPerrière, Octave Savoie-Lortie et Xavier Boisrond – 2026 - Le Débrief 18h00",
-    "date": "2026-12-28",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/2026-le-dbrief-18h00",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-29",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-29",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HOMMAGE AUX COLOCS | 18+ (ENTRÉE GARANTIE AVEC UN BILLET PAYANT)",
-    "date": "2026-12-29",
-    "lieu": "Club Soda",
-    "url": "https://clubsoda.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "LE LAST CALL : LE DERNIER SPECTACLE D'IMPRO DE 2026 ! (La Rocambolesque)",
-    "date": "2026-12-29",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/improlastcall2026",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Punch Créole",
-    "date": "2026-12-29",
-    "lieu": "Gesù",
-    "url": "https://funnation.ca/spectacle/richardson-zephir-punch-creole-le-gesu-montreal-29-dec-2026-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Casse-Noisette",
-    "date": "2026-12-30",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "O Christmas Tea: A British Comedy",
-    "date": "2026-12-30",
-    "lieu": "Duceppe",
-    "url": "https://www.placedesarts.com/evenement/o-christmas-tea-a-british-comedy",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "HEREDIS, un spectacle Assassin's Creed",
-    "date": "2026-12-30",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/heredis-spectacle-assassins-creed",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "O Christmas Tea: A British Comedy",
-    "date": "2026-12-30",
-    "lieu": "Duceppe",
-    "url": "https://www.placedesarts.com/evenement/o-christmas-tea-a-british-comedy",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "29e édition de La Veillée de l'avant-Veille",
-    "date": "2026-12-30",
-    "lieu": "Club Soda",
-    "url": "https://clubsoda.ca/en/events/29e-edition-de-la-veillee-de-lavant-veille",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Party du Nouvel An Aux Angles Ronds (La Rocambolesque)",
-    "date": "2026-12-31",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/nouvelanauxanglesronds2027",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "FRIKITON avec Luc Bélaire et Bumbu – FRIKITON NYE 2027",
-    "date": "2026-12-31",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/frikiton-nye-2027",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Marie Davidson, Rose Kourts, Alan Harman, Quan, Naë – Homegrown Harvest presents: NYE 2027 with MUTEK",
-    "date": "2026-12-31",
-    "lieu": "Entrepôts Dominion",
-    "url": "https://montreal.mutek.org/en/all-year-round/homegrown-harvest-presents-nye-2027-with-mutek-marie-davidson-rose-kourts-alan-harman-quan-nae",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Late Night Comedy (Nouvel An)",
-    "date": "2026-12-31",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/saturday-night-comedy-after-dark-montreal-1015-pm-comedyville-tickets-184944833977",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Friday Night Comedy (Deli @ 9 PM)",
-    "date": "2027-01-01",
-    "lieu": "Deli Planet",
-    "url": "https://www.comedyville.ca/sktevents/friday-night-boom-comedy-show-early/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Saturday Stand Up (Deli @ 7 PM)",
-    "date": "2027-01-02",
-    "lieu": "Deli Planet",
-    "url": "https://www.comedyville.ca/sktevents/english-comedy-show-montreal-saturday-stand-up-deli-7-pm/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "New Year's Eve Underground Comedy",
-    "date": "2027-01-02",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/montreal-new-years-eve-comedy-2026-8-pm-show-estrella-tickets-2003750573906",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Illusionist and Magician show by Blair Marshall (Salon A)",
-    "date": "2027-01-04",
-    "lieu": "Aquatic and Community Centre",
-    "url": "https://cotesaintluc.org/events/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "La bataille de Gaulle : Liberté (partie 2)",
-    "date": "2027-01-04",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "MONDAY Pro Stand-Up Comedy",
-    "date": "2027-01-04",
-    "lieu": "Memento! - Brasserie Artisanale",
-    "url": "https://www.laughitoffmtl.ca/fr/spectacles/lundi/monday-pro-stand-up-comedy-january-4",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CRAVE TV's Daniel Woodrow",
-    "date": "2027-01-07",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/crave-tvs-daniel-woodrow/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ménopause, la parodie musicale",
-    "date": "2027-01-08",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/menopause-la-parodie-musicale",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Au sommet",
-    "date": "2027-01-08",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/philippe-laprise-au-sommet-salle-pierre-mercure-montreal-8-jan-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CRAVE TV's Daniel Woodrow",
-    "date": "2027-01-08",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/crave-tvs-daniel-woodrow/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ga-lé aller - Sam Breton",
-    "date": "2027-01-09",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/sam-breton-ga-le-aller",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Gala de la Fête du Printemps",
-    "date": "2027-01-09",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/evenement/gala-de-la-fete-du-printemps",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Sam Breton au Cabaret du Casino de Montréal",
-    "date": "2027-01-09",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/sam-breton-ga-le-aller",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Foie Gras",
-    "date": "2027-01-09",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/mariana-mazza-foie-gras-salle-pierre-mercure-montreal-9-jan-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "PARTY 80e ANNIVERSAIRE de STEPHEN BARRY With The STEPHEN BARRY BAND and SPECIAL GUESTS",
-    "date": "2027-01-09",
-    "lieu": "La Sala Rossa",
-    "url": "https://casadelpopolo.com/fr/events/2027-01-10-party-80e-anniversaire-de-stephen-barry-with-the-stephen-barry-band-and-special-guests",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CRAVE TV's Daniel Woodrow",
-    "date": "2027-01-09",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/crave-tvs-daniel-woodrow/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Cercle de scrabble",
-    "date": "2027-01-11",
-    "lieu": "Bibliothèque Saul-Bellow",
-    "url": "https://montreal.ca/evenements/cercle-de-scrabble-121869",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un été en hiver (Two Seasons, Two Strangers)",
-    "date": "2027-01-11",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "OSM : Renée Fleming – la voix de la nature",
+    "titre": "Rencontre Spirituali-tea",
     "date": "2027-01-12",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
+    "lieu": "Henry F. Hall Building",
+    "url": "https://www.concordia.ca/cuevents/offices/provost/mfsc/2027/01/12.html",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Le Main : spectacle d'humour en français au Bar Bootlegger",
-    "date": "2027-01-12",
-    "lieu": "Bootlegger Cocktail Bar & Cuisine Montréal",
-    "url": "https://spectaculos.ca/fr/spectacle/le-main-french-comedy-show-montreal",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Montréal, ma belle - Xiaodan He",
-    "date": "2027-01-13",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://lepointdevente.com/billets/montrealmabelle",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Montréal, ma belle - Xiaodan He",
-    "date": "2027-01-13",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://lepointdevente.com/billets/8zy270113002",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "OSM : Renée Fleming – la voix de la nature",
-    "date": "2027-01-13",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-13",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "série remplacée par ses dates précises"
-   },
-   {
-    "titre": "On s'amuse après l'école : Ciné-jeunes : Histoire de jouets 5",
-    "date": "2027-01-14",
-    "lieu": "Bibliothèque L'Octogone",
-    "url": "https://montreal.ca/evenements/samuse-apres-lecole-cine-jeunes-histoire-de-jouets-5-117773",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Atsuko Okatsuka à L'Olympia de Montréal",
-    "date": "2027-01-14",
-    "lieu": "L'Olympia",
-    "url": "https://spectaculos.ca/fr/spectacle/atsuko-okatsuka-the-big-bowl-tour-montreal",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Trace ton chemin - Organisme C.A.U.S.E.",
-    "date": "2027-01-14",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://lepointdevente.com/billets/8zy270114001",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Réal Béland - Comme chez nous au Cabaret du Casino de Montréal",
-    "date": "2027-01-14",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/comme-chez-nous",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CTV Comedy Channel's Jen Grant",
-    "date": "2027-01-14",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ctv-comedy-channels-jen-grant/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir (première)",
-    "date": "2027-01-14",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "François Bellefeuille au Théâtre Manuvie",
-    "date": "2027-01-15",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/francois-bellefeuille-sauvage",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-15",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CTV Comedy Channel's Jen Grant",
-    "date": "2027-01-15",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ctv-comedy-channels-jen-grant/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Jimmy Moore personnifie Madonna: The Celebration Tour",
-    "date": "2027-01-16",
-    "lieu": "Cabaret Mado",
-    "url": "http://www.mado.qc.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-16",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ça change toute (Dernière représentation!)",
-    "date": "2027-01-16",
-    "lieu": "Théâtre St-Denis",
-    "url": "https://funnation.ca/spectacle/melanie-couture-ca-change-toute-derniere-representation-studio-st-denis-1594-rue-saint-denis-montreal-quebec-h2x-3k2-16-jan-2027-1900/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Anna Wilder",
-    "date": "2027-01-16",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/anna-wilder",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "No Police",
-    "date": "2027-01-16",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/no-police",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Cette Voix : Dan et Gerry, notre histoire",
-    "date": "2027-01-16",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Li'l Andy (full band & album launch) with Erika Angell",
-    "date": "2027-01-16",
-    "lieu": "La Sala Rossa",
-    "url": "https://casadelpopolo.com/fr/events/2027-01-17-li-l-andy-full-band-album-launch-with-erika-angell",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Musical Box – And Then There Was… Phil",
-    "date": "2027-01-16",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/voyage-musical-intime",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CTV Comedy Channel's Jen Grant",
-    "date": "2027-01-16",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ctv-comedy-channels-jen-grant/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "DJ Fred Savard – La Grande soirée dansante",
-    "date": "2027-01-17",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/la-grande-soire-dansante-de-dj-fred-savard",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un renversement",
-    "date": "2027-01-18",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "good shows presents: @ avec Wendy Eisenberg",
-    "date": "2027-01-18",
-    "lieu": "La Sala Rossa",
-    "url": "https://casadelpopolo.com/fr/events/2027-01-19-good-shows-presents-avec-invitees-speciaux",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Metropolis in Cine-Concert",
-    "date": "2027-01-19",
-    "lieu": "Maison symphonique",
-    "url": "https://www.placedesarts.com/en/event/metropolis-in-cine-concert",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "New Year's Brunch",
-    "date": "2027-01-19",
-    "lieu": "Lieu à confirmer",
-    "url": "https://montreal-west.ca/en/events/en/calendar/?mois=01&annee=2027&evenement=1800316800",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-20",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Open mic à Griffintown",
-    "date": "2027-01-20",
-    "lieu": "Lord William Pub",
-    "url": "https://www.laughitoffmtl.ca/fr/spectacles/mercredi/open-mic-a-griffintown-20-janv",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Yoann Bourgeois & Patrick Watson",
-    "date": "2027-01-20",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/yoann-bourgeois-patrick-watson",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Lia Plutonic",
-    "date": "2027-01-21",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/lia-plutonic",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-21",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Yoann Bourgeois & Patrick Watson",
-    "date": "2027-01-21",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/yoann-bourgeois-patrick-watson",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mystery guests",
-    "date": "2027-01-21",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/mystery-guests",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Fatboy Slim",
-    "date": "2027-01-21",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/fatboy-slim",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Chippy Nonstop b2b Nino Brown b2b Young Teesh",
-    "date": "2027-01-22",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/chippy-nonstop-b2b-nino-brown-b2b-young-teesh",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "syd woz",
-    "date": "2027-01-22",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/syd-woz",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Bienveillant",
-    "date": "2027-01-22",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/guy-nantel-bienveillant-salle-pierre-mercure-montreal-22-jan-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-22",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Elvis Guetta",
-    "date": "2027-01-22",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/elvis-guetta",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Robbie Doherty",
-    "date": "2027-01-22",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/robbie-doherty",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "KETTAMA",
-    "date": "2027-01-22",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/kettama",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Là-Bas - Théâtre de l'Aubergine",
+    "titre": "Oupelaye!- Les Productions Drôle de Monde",
     "date": "2027-01-23",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://lepointdevente.com/billets/la-bas-theatre-de-laubergine",
+    "lieu": "Centre culturel et communautaire Henri-Lemieux",
+    "url": "https://montreal.ca/evenements/oupelaye-les-productions-drole-de-monde-124042",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-23",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
+    "titre": "Pour François Duchesneau – Leibniz, le vivant et l'histoire des sciences",
+    "date": "2027-01-25",
+    "lieu": "Le Port de tête",
+    "url": "https://www.leportdetete.com/evenements",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Beamskii",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/beamskii",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Cardinal 4tet",
-    "date": "2027-01-23",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/scene",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Isla Den (DJ SET)",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/sla-den-dj-set",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Orchestra 2 avec The Beatles Story Band",
-    "date": "2027-01-23",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/orchestra-2-avec-le-beatles-story-band",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Philippe Laprise à la salle Richard-Sauvageau",
-    "date": "2027-01-23",
-    "lieu": "Salle Richard-Sauvageau",
-    "url": "https://spectaculos.ca/fr/spectacle/philippe-laprise-montreal",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-23",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "JURO Productions – FUNKYTOWN",
-    "date": "2027-01-23",
-    "lieu": "Le Balcon",
-    "url": "https://www.lebalcon.ca/funky-town",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "swedm® (Varg²™ + jamesjamesjames)",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/swedm-varg2-jamesjamesjames",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "MGNA Crrrta (DJ SET)",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/mgnacrrrtadjset",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Frost Children (DJ SET)",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/frost-children-dj-set",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mowie B2B the bald girl",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/mowie-b2b-the-bald-girl",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "ZORZA's ''internet niche fame Tour''",
-    "date": "2027-01-23",
-    "lieu": "Newspeak",
-    "url": "https://newspeakmtl.com/evenements/2027-01-23-zorzas-internet-niche-fame-tour",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ninajirachi",
-    "date": "2027-01-23",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/ninajirachi",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Les ailes de Clara la Mouche",
-    "date": "2027-01-24",
-    "lieu": "Théâtre Outremont",
-    "url": "http://www.theatreoutremont.ca/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-24",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Nos échos - Philippe Arsenault",
+    "titre": "Classe météo – Verglas : attention, ça va couper!",
     "date": "2027-01-26",
-    "lieu": "Centre culturel et communautaire Henri-Lemieux",
-    "url": "https://montreal.ca/evenements/nos-echos-philippe-arsenault-124138",
+    "lieu": "UQAM Pavillon PK",
+    "url": "https://coeurdessciences.uqam.ca/evenements/verglas-attention-ca-va-couper-2/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Un tramway nommé Désir (soirée-rencontre)",
+    "titre": "Visite – Biodôme | Espace pour la vie : Biodôme, protéger le vivant",
     "date": "2027-01-27",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
+    "lieu": "Biodôme | Espace pour la vie",
+    "url": "https://coeurdessciences.uqam.ca/evenements/biodome-proteger-le-vivant-2/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Orchestre Métropolitain – Der Rosenkavalier",
-    "date": "2027-01-28",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "V!A",
-    "date": "2027-01-28",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/v-a",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
-    "date": "2027-01-28",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/en/event/michel-faubert",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CBS Late Show's Ali Sultan",
-    "date": "2027-01-28",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ali-sultan/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "FRANNIE HOLDER | SPECTACLE LANCEMENT DU PREMIER ALBUM \"DE GRÂCE\"",
-    "date": "2027-01-28",
-    "lieu": "Club Soda",
-    "url": "https://clubsoda.ca/fr/evenements/frannie-holder",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Suzi Silva – O Som Do Fado",
-    "date": "2027-01-28",
-    "lieu": "Le Balcon",
-    "url": "https://www.lebalcon.ca/o-som-do-fado",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-28",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tony Romera",
-    "date": "2027-01-28",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/tony-romera",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Mosimann",
-    "date": "2027-01-28",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/mosimann",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Grant Lab de janvier",
-    "date": "2027-01-29",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/programmation/grant-lab-de-janvier-26-27-fr/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "5 à 7 musicaux avec Vision Diversité",
-    "date": "2027-01-29",
-    "lieu": "Salon urbain",
-    "url": "https://www.placedesarts.com/evenement/5-7-musicaux-vision-diversite",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "FANFICTION ÉROTIQUE - Avec Coco Belliveau",
-    "date": "2027-01-29",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/fanfiction-erotique-avec-coco-belliveau/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Party d'huître 2027 – Gamache Tailleur",
-    "date": "2027-01-29",
-    "lieu": "Théâtre Plaza",
-    "url": "https://theatreplaza.ca/evenements/party-dhuitre-2027-gamache-tailleur/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "DUZA",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/duza",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "MUST DIE!",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/must-die",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "30 ans de contes avec Michel Faubert | La nuit des temps",
-    "date": "2027-01-29",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/en/event/michel-faubert",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Champion",
-    "date": "2027-01-29",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/mario-tessier-champion-salle-pierre-mercure-montreal-29-jan-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "MARCO EMA ET INVITÉ.ES PRÉSENTENT SOLEIL MÂCHÉ",
-    "date": "2027-01-29",
-    "lieu": "Club Soda",
-    "url": "https://clubsoda.ca/en/events/marco-ema-et-invite-es-presentent-soleil-mache",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Proleter w/ Special Guests",
-    "date": "2027-01-29",
-    "lieu": "La Sala Rossa",
-    "url": "https://casadelpopolo.com/fr/events/2027-01-30-proleter-w-special-guests",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-29",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Moti (CR)",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/moti-cr",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Chris Luno",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Vidéotron",
-    "url": "https://igloofest.ca/fr/artistes/chris-luno",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Trivecta",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/trivecta",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CBS Late Show's Ali Sultan",
-    "date": "2027-01-29",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ali-sultan/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Seven Lions",
-    "date": "2027-01-29",
-    "lieu": "Quai Jacques-Cartier, Scène Sapporo",
-    "url": "https://igloofest.ca/fr/artistes/seven-lions",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Jimmy Moore personnifie Tina / Britney / Shania / Mariah",
+    "titre": "Carnet V01 : Dessiner à la wimmelbilder avec l'artiste Gabrielle van der Schoot",
     "date": "2027-01-30",
-    "lieu": "Cabaret Mado",
-    "url": "http://www.mado.qc.ca/",
+    "lieu": "Quai 5160 – Maison de la culture de Verdun",
+    "url": "https://montreal.ca/evenements/carnet-v01-dessiner-la-wimmelbilder-avec-lartiste-gabrielle-van-der-schoot-122130",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-30",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "5 à 7 musicaux avec Vision Diversité",
-    "date": "2027-01-30",
-    "lieu": "Salon urbain",
-    "url": "https://www.placedesarts.com/evenement/5-7-musicaux-vision-diversite",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Martine fait de l'impro - Histoires d'improvisatrices (La Rocambolesque)",
-    "date": "2027-01-30",
-    "lieu": "Aux Angles Ronds",
-    "url": "https://lepointdevente.com/billets/spectacle-improvisation-feminin1",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Si elle - Céleste Lévis",
-    "date": "2027-01-30",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-30",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "CBS Late Show's Ali Sultan",
-    "date": "2027-01-30",
-    "lieu": "The Comedy Nest",
-    "url": "https://comedynest.com/shows/ali-sultan/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-01-31",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "ESPWA - Isabelle DePelteau et Noémie Ferron",
-    "date": "2027-02-01",
+    "titre": "J'Arrive - Anas Hassouna",
+    "date": "2027-02-12",
     "lieu": "L'Entrepôt – maison de la culture de Lachine",
-    "url": "https://montreal.ca/evenements/espwa-isabelle-depelteau-et-noemie-ferron-122505",
+    "url": "https://montreal.ca/evenements/jarrive-anas-hassouna-115725",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Les Idées heureuses – RSVP!",
-    "date": "2027-02-01",
-    "lieu": "Salle Bourgie",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
+    "titre": "Germination des vestiges, Élise M. Pomerlo",
+    "date": "2026-11-24 → 2027-01-10",
+    "lieu": "La Cenne",
+    "url": "https://www.lacenne.com/event-details/exposition-germination-des-vestiges-delise-m-pomerlo",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "MONDAY Pro Stand-Up Comedy",
-    "date": "2027-02-01",
-    "lieu": "Memento! - Brasserie Artisanale",
-    "url": "https://www.laughitoffmtl.ca/fr/spectacles/lundi/monday-pro-stand-up-comedy-february-1",
+    "titre": "Exposition - Cent portraits pour la chanson québécoise, deuxième partie, de Sylvie Laurin",
+    "date": "2027-02-05 → 2027-02-24",
+    "lieu": "Bibliothèque Saul-Bellow",
+    "url": "https://montreal.ca/evenements/exposition-cent-portraits-pour-la-chanson-quebecoise-deuxieme-partie-de-sylvie-laurin-122107",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "OSM – Voyage nordique avec Osmo Vänskä",
-    "date": "2027-02-02",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
+    "titre": "Tisser nos vies : l'art comme force d'action",
+    "date": "2026-10-08 → 2027-02-28",
+    "lieu": "Écomusée du fier monde",
+    "url": "https://ecomusee.qc.ca/programmation/tisser-nos-vies/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Coeur d'enfant - Daniel Grenier",
-    "date": "2027-02-02",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/coeur-denfant-daniel-grenier/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Cordes - Ludotek-art",
-    "date": "2027-02-03",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://lepointdevente.com/billets/8zy270203001",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Faculté de Musique de l'UdeM – Les Noces de Figaro",
-    "date": "2027-02-03",
-    "lieu": "Salle Claude-Champagne",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir (rencontre post-spectacle)",
-    "date": "2027-02-03",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Forêt pour deux pianos - ROMAN ZAVADA",
-    "date": "2027-02-03",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/orchestre-national-de-jazz-montreal-dans-la-foret-de-ma-memoire/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Brahms – Mendelssohn",
-    "date": "2027-02-04",
-    "lieu": "Maison symphonique",
-    "url": "https://panm360.com/en/agenda-360/page/{page}/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Machine de rêve - Bruno Boulianne",
-    "date": "2027-02-04",
-    "lieu": "Centre culturel et communautaire Henri-Lemieux",
-    "url": "https://montreal.ca/evenements/machine-de-reve-bruno-boulianne-109480",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "NOUVEAUX VISAGES JUSTE POUR RIRE",
-    "date": "2027-02-04",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/nouveaux-visages-juste-pour-rire/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-02-04",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "5 à 7 musicaux avec la Faculté de musique de l'UdeM",
-    "date": "2027-02-05",
-    "lieu": "Salon urbain",
-    "url": "https://www.placedesarts.com/evenement/5-7-musicaux-avec-udm",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Après seulement 32 ans d'absence sur scène",
-    "date": "2027-02-05",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/patrice-lecuyer-apres-seulement-32-ans-dabsence-sur-scene-salle-pierre-mercure-montreal-5-fev-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Barbara par Pietragalla",
-    "date": "2027-02-05",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/en/event/pietragalla-barbara",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Meredith Marks – DJ Meredith Marks",
-    "date": "2027-02-05",
-    "lieu": "Ausgang Plaza",
-    "url": "https://www.ausgangplaza.com/evenements/dj-meredith-marks",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Sunshine Tour - Dominique Fils-Aimé",
-    "date": "2027-02-05",
-    "lieu": "L'Entrepôt – maison de la culture de Lachine",
-    "url": "https://montreal.ca/evenements/sunshine-tour-dominique-fils-aime-116430",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir (Duceppe en famille)",
-    "date": "2027-02-05",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Valley",
-    "date": "2027-02-05",
-    "lieu": "Le Studio TD",
-    "url": "https://evenko.ca/fr/evenements/le-studio-td/valley?code=e009215",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ga-lé aller - Sam Breton",
-    "date": "2027-02-06",
-    "lieu": "Cabaret du Casino de Montréal",
-    "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/sam-breton-ga-le-aller",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-02-06",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "5 à 7 musicaux avec la Faculté de musique de l'UdeM",
-    "date": "2027-02-06",
-    "lieu": "Salon urbain",
-    "url": "https://www.placedesarts.com/evenement/5-7-musicaux-avec-udm",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Lequel est un Basquiat - Théâtre de la Sentinelle",
-    "date": "2027-02-06",
-    "lieu": "Centre communautaire Gerry-Robertson",
-    "url": "https://montreal.ca/evenements/lequel-est-un-basquiat-theatre-de-la-sentinelle-122619",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Se7en Bubbles - Waahli",
-    "date": "2027-02-06",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://montreal.ca/evenements/se7en-bubbles-waahli-109215",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Barbara par Pietragalla",
-    "date": "2027-02-06",
-    "lieu": "Théâtre Maisonneuve",
-    "url": "https://www.placedesarts.com/en/event/pietragalla-barbara",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Foie Gras",
-    "date": "2027-02-06",
-    "lieu": "Salle Pierre-Mercure",
-    "url": "https://funnation.ca/spectacle/mariana-mazza-foie-gras-salle-pierre-mercure-montreal-6-fev-2027-2000/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "SCC 2027 – Match #1 | JAUNES vs VERTS | Montréal (QC)",
-    "date": "2027-02-07",
-    "lieu": "MTELUS",
-    "url": "https://lni.ca/evenement/scc-2027-match-1-jaunes-vs-verts-montreal-qc/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Un tramway nommé Désir",
-    "date": "2027-02-07",
-    "lieu": "Duceppe",
-    "url": "https://duceppe.com/50ans/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Vernissage · Sabine Monnin — Collages poétiques",
-    "date": "2027-02-07",
-    "lieu": "La Brassée",
-    "url": "https://labrassee.cafe/scene",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "SCC 2027 – Match #2 | ORANGES vs ROUGES | MONTRÉAL (QC)",
-    "date": "2027-02-08",
-    "lieu": "MTELUS",
-    "url": "https://lni.ca/evenement/scc-2027-match-2-oranges-vs-rouges-montreal-qc/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Tricoté serré crépu - Joseph Hillel",
-    "date": "2027-02-09",
-    "lieu": "Centre culturel et communautaire Henri-Lemieux",
-    "url": "https://montreal.ca/evenements/tricote-serre-crepu-joseph-hillel-124139",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Le Roi des singes, naissance d'un roi - Aurore Liang",
-    "date": "2027-02-10",
-    "lieu": "Maison culturelle et communautaire de Montréal-Nord",
-    "url": "https://montreal.ca/evenements/le-roi-des-singes-naissance-dun-roi-aurore-liang-122808",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Nos routes pleines de branches - Jeanne Côté",
-    "date": "2027-02-11",
-    "lieu": "Centre culturel et communautaire Henri-Lemieux",
-    "url": "https://montreal.ca/evenements/nos-routes-pleines-de-branches-jeanne-cote-124045",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Twilight Saga: New Moon en concert",
-    "date": "2027-02-11",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/evenement/twilight-saga-new-moon-en-concert",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Monstres Les Créations Unuknu - Théâtre et arts de la parole",
-    "date": "2027-02-11",
-    "lieu": "Théâtre Outremont",
-    "url": "https://montreal.ca/evenements/monstres-les-creations-unuknu-theatre-et-arts-de-la-parole-114476",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Ces mots que je ne dirai jamais de Marie-Claude Robillard",
-    "date": "2026-11-05 → 2026-12-19",
-    "lieu": "Arprim",
-    "url": "https://reseauartactuel.org/evenement/ces-mots-que-je-ne-dirai-jamais-de-marie-claude-robillard/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "L'endroit où se cache le temps de Poli Wilhelm",
-    "date": "2026-11-05 → 2026-12-19",
-    "lieu": "Arprim",
-    "url": "https://reseauartactuel.org/evenement/poli-wilhelm-et-marie-claude-robillard/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "L'archéosténographe de Véronique Béland et Julie Hétu",
-    "date": "2026-11-05 → 2026-12-19",
-    "lieu": "TOPO",
-    "url": "https://reseauartactuel.org/evenement/expositions-en-vitrine-2026-2029/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Excavation et ablution de Janeva L. Fauve",
-    "date": "2026-11-05 → 2026-12-19",
-    "lieu": "CIRCA art actuel",
-    "url": "https://reseauartactuel.org/evenement/excavation-et-ablution-de-janeva-l-fauve/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Pop Winter Flea Market (Puces Pop d'hiver)",
-    "date": "2026-12-11 → 2026-12-20",
-    "lieu": "Église Saint-Denis",
-    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
-    "raison": "série : pas culturelle ou sans titre"
-   },
-   {
-    "titre": "The Nutcracker",
-    "date": "2026-12-05 → 2026-12-30",
-    "lieu": "Salle Wilfrid-Pelletier",
-    "url": "https://www.placedesarts.com/en/event/nutcracker-grands-ballets",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "The Ritz-Carlton Christmas Market",
-    "date": "2026-12-10 → 2026-12-31",
-    "lieu": "Hôtel Ritz-Carlton",
-    "url": "https://montrealsecret.co/en/2026-holiday-market-calendar-in-montreal/",
-    "raison": "série : pas culturelle ou sans titre"
    }
   ]
  }
