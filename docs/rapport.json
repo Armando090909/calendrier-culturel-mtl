@@ -3,9 +3,7 @@
  "statut": "publié",
  "evenements": 2289,
  "expositions": 225,
- "nouvelles_salles": [
-  "Complexe intégré d'ingénierie, d'informatique et d'arts visuels (EV), salle 1.615"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -58,12 +56,72 @@
    "2027-01-31 : « Canadian Chinese New Year Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
    "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Espace Orange Danse)"
   ],
+  "catalogues": [
+   {
+    "nom": "Les Mardis Big Band"
+   },
+   {
+    "nom": "Altsys Orchestra"
+   },
+   {
+    "nom": "CANICULE TROPICALE"
+   },
+   {
+    "nom": "Jean Millaire"
+   },
+   {
+    "nom": "Andrée Dupré"
+   },
+   {
+    "nom": "Bass Cathedral"
+   },
+   {
+    "nom": "Orchestre national de jazz de Montréal",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "maison de disques : atma classique",
+      "genre concordant : classique"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "maison de disques : montreal"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "maison de disques : atma classique"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Dear Evangeline",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 206,
+   "regles": 218,
    "contreverif": {
-    "date confirmée": 163,
-    "non relues (limite)": 16,
-    "date absente de la page": 98,
+    "date confirmée": 167,
+    "date absente de la page": 110,
     "page illisible": 31,
     "lien mort remplacé": 13
    },
@@ -80,7 +138,7 @@
     "accueil du site de la salle": 69,
     "salle introuvable : agrégateur gardé": 215,
     "page du spectacle chez la salle": 142,
-    "pages lues": 0
+    "pages lues": 69
    }
   }
  },
