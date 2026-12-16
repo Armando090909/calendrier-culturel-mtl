@@ -9,8 +9,8 @@
   "série remplacée par ses dates précises": 15,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 10,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 8,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 7,
   "série : pas culturelle ou sans titre": 7,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 6,
   "série de film : les séances datées suffisent": 4,
   "Sors-tu sans salle (peut-être hors de Montréal)": 3,
   "séance sorstu à une heure que la salle ne donne pas": 3,
@@ -117,7 +117,7 @@
    "Salle Odyssée": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 7
+   "https://ma.to/events/montreal/anytime/live-music": 6
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "Concert pop (titre non indiqué)": 1,
@@ -878,14 +878,6 @@
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-16",
     "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Scott Cook",
-    "date": "2026-12-16",
-    "lieu": "Bar de Courcelle",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
@@ -2064,8 +2056,22 @@
   ]
  },
  "disparues": {
-  "total": 68,
+  "total": 72,
   "liste": [
+   {
+    "titre": "Voix de Ville",
+    "date": "2026-12-16",
+    "lieu": "Wiggle Room",
+    "url": "https://www.wiggleroom.ca/fr/shows",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Blue Skies Turn Black présente : Jordan Hart + Emily Schultz",
+    "date": "2026-12-16",
+    "lieu": "Casa del Popolo",
+    "url": "https://casadelpopolo.com/fr/events/2026-12-17-blue-skies-turn-black-presente-jordan-hart",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
    {
     "titre": "VES",
     "date": "2026-12-17",
@@ -2085,6 +2091,13 @@
     "date": "2026-12-17",
     "lieu": "Parc La Fontaine",
     "url": "https://noeldansleparc.com/events/jeudi-19h-20h30-festival-de-la-poesie/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Le Concert de l'Isle – Noël nouvelet!",
+    "date": "2026-12-17",
+    "lieu": "La Livrerie",
+    "url": "https://www.lalivrerie.com/programmation/concert-nol-nouvelet",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
@@ -2499,6 +2512,13 @@
     "lieu": "Monument-National",
     "url": "https://www.placedesarts.com/en/event/marie-chouinard-henri-michaux",
     "raison": "série déjà au calendrier par ses représentations"
+   },
+   {
+    "titre": "Somber Solstice Market",
+    "date": "2026-12-19 → 2026-12-20",
+    "lieu": "Château Saint-Ambroise",
+    "url": "https://montrealsecret.co/en/montreal-holiday-calendar-2026/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
     "titre": "Minotaure",

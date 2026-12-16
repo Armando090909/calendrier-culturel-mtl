@@ -1,20 +1,17 @@
 {
  "date": "2026-12-16",
  "statut": "publié",
- "evenements": 2381,
+ "evenements": 2379,
  "expositions": 224,
- "nouvelles_salles": [
-  "L'Abreuvoir Bar et Terrasse",
-  "Subterra"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 75,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 350,
-   "heures_trouvees": 476,
-   "salles_trouvees": 514
+   "heures_trouvees": 551,
+   "salles_trouvees": 559
   },
   "formulaire": {
    "lignes": 10,
@@ -134,7 +131,7 @@
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Place des Arts – Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
    "2027-01-09 : « Mariana Mazza - Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-19 : « Metropolis in Cine-Concert » (Maison symphonique) = « Orchestre symphonique de Montréal – Metropolis en  » (Maison symphonique)",
-   "2027-01-22 : « CES SOIRÉES-LÀ – Vendredi 22 janvier » (Robin des Bois) = « Ces Soirées-là – DJ Miracle mART et DJ Modeste Bla » (Parc La Fontaine)",
+   "2027-01-22 : « Ces Soirées-là – DJ Miracle mART et DJ Modeste Bla » (Parc La Fontaine) = « CES SOIRÉES-LÀ – Vendredi 22 janvier » (Robin des Bois)",
    "2027-01-22 : « Guy Nantel - Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel – Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-28 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose » (Maison symphonique)",
    "2027-01-28 : « Michel Faubert – 30 ans de contes | La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
@@ -144,25 +141,153 @@
    "2027-01-31 : « Canadian Chinese New Year Gala » (Salle Wilfrid-Pelletier) = « Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
    "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Espace Orange Danse)"
   ],
+  "catalogues": [
+   {
+    "nom": "Le petit peuple"
+   },
+   {
+    "nom": "Per Veillette",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Pierre-Luc Houde"
+   },
+   {
+    "nom": "Coral Egan Trio"
+   },
+   {
+    "nom": "La touche manouche"
+   },
+   {
+    "nom": "WaveLink",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "L'Ensemble de saxophonistes de l'Orchestre national de jazz de Montréal"
+   },
+   {
+    "nom": "Pilot's Sudden Death"
+   },
+   {
+    "nom": "Devon Gillingham",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Louis-Étienne Doré",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : folk"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album la balle est dans ton camp)"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album la balle est dans ton camp)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "SILENCIO!",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Morgan Garrett",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Ben Cornel & The North Stars"
+   },
+   {
+    "nom": "Los Desperados",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre monde ≠ rock"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre monde ≠ rock"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 92,
+   "regles": 199,
    "contreverif": {
-    "non relues (limite)": 367
+    "date confirmée": 164,
+    "date absente de la page": 102,
+    "lien mort remplacé": 1,
+    "page illisible": 50,
+    "non relues (limite)": 51
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 93,
-   "evenements": 2381,
-   "sans_heure": 132,
-   "lieu_a_confirmer": 49,
+   "archives_ajouts": 0,
+   "evenements": 2379,
+   "sans_heure": 52,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1456,
    "liens_salle": {
-    "agregateur": 430,
-    "salle introuvable : agrégateur gardé": 208,
-    "page du spectacle chez la salle": 145,
-    "accueil du site de la salle": 77,
-    "pages lues": 0
+    "agregateur": 433,
+    "salle introuvable : agrégateur gardé": 209,
+    "page du spectacle chez la salle": 155,
+    "accueil du site de la salle": 69,
+    "pages lues": 121
    }
   }
  },
