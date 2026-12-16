@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-26-louis-etienne-dore-chante-les-grands-succes-countr-3cda9a@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Louis-Étienne Doré chante les grands succès country-western qué
+ bécois
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/louis-etienne-dore-chante-les-grands-suc
+ ces-country-western-quebecois-123239
+DESCRIPTION:Heure à confirmer. Retrouvez les grands succès country-wester
+ n québécois lors d'une activité de chant en chœur animée par Louis-É
+ tienne Doré à la bibliothèque de Pierrefonds\nPrix : Gratuit\nDétails 
+ : https://montreal.ca/evenements/louis-etienne-dore-chante-les-grands-succ
+ es-country-western-quebecois-123239\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

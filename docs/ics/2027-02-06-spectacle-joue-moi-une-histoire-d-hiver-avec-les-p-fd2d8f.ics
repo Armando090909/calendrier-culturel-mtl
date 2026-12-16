@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-06-spectacle-joue-moi-une-histoire-d-hiver-avec-les-p-fd2d8f@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Spectacle : Joue-moi une histoire d'hiver avec Les Petits Ménestre
+ ls (3 à 8 ans)
+LOCATION:Bibliothèque Mordecai-Richler\, Montréal
+URL:https://montreal.ca/evenements/spectacle-joue-moi-une-histoire-dhiver-a
+ vec-les-petits-menestrels-3-8-ans-125219
+DESCRIPTION:Heure à confirmer. Spectacle d'histoires et de chansons avec L
+ es Petits Ménestrel à la Bibliothèque Mordecai-Richler pour les jeunes 
+ de 3 à 8 ans.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/
+ spectacle-joue-moi-une-histoire-dhiver-avec-les-petits-menestrels-3-8-ans-
+ 125219\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
