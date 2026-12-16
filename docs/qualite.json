@@ -3,9 +3,9 @@
  "regles": {
   "titre mal encodé": 19,
   "heure improbable": 3,
-  "date absente de la page officielle": 102,
-  "page de la sortie disparue": 1,
-  "heures différentes selon les sources": 74
+  "date absente de la page officielle": 112,
+  "page de la sortie disparue": 4,
+  "heures différentes selon les sources": 71
  },
  "journal": [
   {
@@ -1134,6 +1134,123 @@
    "url": "https://www.maisontheatre.com/spectacle/baobab/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Olivier Perrault – Après-midi musical",
+   "date": "2026-12-19",
+   "lieu": "Parc La Fontaine",
+   "source": "salles",
+   "url": "https://robindesbois.ca/programmation_events/apres-midi-olivier-perrault-19-decembre/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Steinway Holiday with Don Irwin",
+   "date": "2026-12-19",
+   "lieu": "Hanifl Performing Arts Centre",
+   "source": "salles",
+   "url": "https://lakeshoreplayers.app.getcuebox.com/o/WPCPY64Y/shows/MM2R8Z35"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Wildwood — séance",
+   "date": "2026-12-19",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/wildwood-2026-12-19-1600"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Cabaret Caf'Conc'",
+   "date": "2026-12-19",
+   "lieu": "Caf'Conc'",
+   "source": "salles",
+   "url": "https://cafeconcert.ca/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "A Question of Silence — séance",
+   "date": "2026-12-19",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/a-question-of-silence-2026-12-19-1845"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Créations d'opérettes du Québec – Carmen",
+   "date": "2026-12-19",
+   "lieu": "Théâtre Outremont",
+   "source": "theatre",
+   "url": "https://theatreoutremont.ca/arts-vivants/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "The Looney Lutherans Present: I'm Dreaming of a Looney Christmas",
+   "date": "2026-12-19",
+   "lieu": "Hanifl Performing Arts Centre",
+   "source": "salles",
+   "url": "https://lakeshoreplayers.app.getcuebox.com/o/WPCPY64Y/shows/3GWMD76K"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Le Grand Soir",
+   "date": "2026-12-19",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://cutt.ly/JwQ7TFro"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Night Lovell",
+   "date": "2026-12-19",
+   "lieu": "MTELUS",
+   "source": "sorstu",
+   "url": "https://mtelus.com/"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Mysterious Skin — séance",
+   "date": "2026-12-19",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/mysterious-skin-2026-12-19-2100"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Saturday Night Comedy",
+   "date": "2026-12-19",
+   "lieu": "Deli Planet",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/montreal-comedy-show-9-pm-live-stand-up-at-comedyville-central-station-tickets-122823952749?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Samedis X-Larges du Café Campus",
+   "date": "2026-12-19",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/samedis-x-large"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Marie Chouinard – Henri-Michaux : Mouvements + Solos et duos choisis",
+   "date": "2026-12-19",
+   "lieu": "Lieu à confirmer",
+   "source": "salles",
+   "url": "https://www.dansedanse.ca/fr/spectacles"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "14:00 gardée (montreal.ca), 15:00 écartée (montreal.ca)",
    "titre": "Lis avec Poilu",
@@ -1249,33 +1366,6 @@
    "lieu": "Cabaret de Curiosités",
    "source": "salles",
    "url": "https://cabaretdecuriosites.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "17:00 gardée (cinematheque.qc.ca), 18:00 écartée (cinematheque.qc.ca)",
-   "titre": "Le corset",
-   "date": "2026-12-18",
-   "lieu": "Cinémathèque québécoise",
-   "source": "salles",
-   "url": "https://www.cinematheque.qc.ca/fr/programmation/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "17:00 gardée (cinematheque.qc.ca), 18:00 écartée (cinematheque.qc.ca)",
-   "titre": "Le corset",
-   "date": "2026-12-18",
-   "lieu": "Cinémathèque québécoise",
-   "source": "salles",
-   "url": "https://www.cinematheque.qc.ca/fr/programmation/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "17:00 gardée (cinematheque.qc.ca), 18:00 écartée (cinematheque.qc.ca)",
-   "titre": "Le corset",
-   "date": "2026-12-18",
-   "lieu": "Cinémathèque québécoise",
-   "source": "salles",
-   "url": "https://www.cinematheque.qc.ca/fr/programmation/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1717,95 +1807,13 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Afirka",
-   "date": "2026-12-18",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Afirka",
-   "date": "2026-12-18",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (panm360.com), 19:30 écartée (montreal.ca)",
-   "titre": "Orchestre national de jazz de Montréal : Marianne Trudel présente – Sources",
-   "date": "2027-01-30",
-   "lieu": "Salle Émile-Legault",
-   "source": "salles",
-   "url": "https://panm360.com/en/agenda-360/page/{page}/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Quinteto de Montréal",
-   "date": "2026-12-19",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Quinteto de Montréal",
-   "date": "2026-12-19",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Quinteto de Montréal",
-   "date": "2026-12-19",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (panm360.com)",
-   "titre": "Quinteto de Montréal",
-   "date": "2026-12-19",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "20:15 gardée (noeldansleparc.com), 19:00 écartée (sorstu.ca)",
-   "titre": "Bon Débarras",
-   "date": "2026-12-18",
-   "lieu": "Parc La Fontaine",
-   "source": "festival",
-   "url": "https://noeldansleparc.com"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "04:02 gardée (festivalphenomena.com), 03:35 écartée (electriques.ca)",
-   "titre": "Les Filles électriques – 25 ans LFÉ — Exposition",
-   "date": "2027-01-28",
-   "lieu": "Cinémathèque québécoise",
-   "source": "festival",
-   "url": "https://festivalphenomena.com/filles/fr/evenement/48959-25-ans-de-fantaisie-et-d-indiscipline-25-ans-lfe-exposition"
   }
  ],
  "contreverif": {
-  "date confirmée": 159,
-  "date absente de la page": 102,
-  "lien mort remplacé": 1,
-  "page illisible": 48,
-  "non relues (limite)": 53
+  "date confirmée": 199,
+  "date absente de la page": 112,
+  "lien mort remplacé": 4,
+  "page illisible": 49
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1829,9 +1837,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 559,
+   "erreurs": 562,
    "sorties": 1100,
-   "taux": 50.8
+   "taux": 51.1
   },
   {
    "source": "zeffy.com",
@@ -1914,7 +1922,7 @@
   {
    "source": "sorstu.ca",
    "erreurs": 175,
-   "sorties": 1787,
+   "sorties": 1786,
    "taux": 9.8
   },
   {
@@ -1961,7 +1969,7 @@
   }
  ],
  "recoupees": {
-  "total": 2366,
+  "total": 2367,
   "deux_sources_ou_plus": 195
  }
 }

@@ -8,8 +8,8 @@
   "série : hors de l'île": 25,
   "série remplacée par ses dates précises": 15,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 12,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 7,
   "série : pas culturelle ou sans titre": 7,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 6,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 6,
   "Sors-tu sans salle (peut-être hors de Montréal)": 3,
   "séance sorstu à une heure que la salle ne donne pas": 3,
@@ -117,7 +117,7 @@
    "Massey Hall · Toronto": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 7
+   "https://ma.to/events/montreal/anytime/live-music": 6
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "18 DÉCEMBRE 2026 — Bar le Ritz PDB": 1,
@@ -877,14 +877,6 @@
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-16",
     "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Scott Cook – Live at Bar de Courcelle",
-    "date": "2026-12-16",
-    "lieu": "Bar de Courcelle",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
@@ -2049,7 +2041,7 @@
   ]
  },
  "disparues": {
-  "total": 55,
+  "total": 56,
   "liste": [
    {
     "titre": "Voix de Ville",
@@ -2077,6 +2069,13 @@
     "date": "2026-12-17",
     "lieu": "La Livrerie",
     "url": "https://www.lalivrerie.com/programmation/concert-nol-nouvelet",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Décembre",
+    "date": "2026-12-17",
+    "lieu": "Salle Pierre-Mercure",
+    "url": "https://sorstu.ca/artiste/decembre/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
