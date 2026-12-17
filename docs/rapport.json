@@ -144,6 +144,59 @@
    "2027-02-03 : « Lasso Sanou – Voyage au pays des griots » (Centre des musiciens du monde) = « Lasso Sanou – Voyage au pays des griots » (Église Saint-Enfant-Jésus-du-Mile-End)",
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)"
   ],
+  "catalogues": [
+   {
+    "nom": "Baie vitrée"
+   },
+   {
+    "nom": "Tali Rose",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Back5pin",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album backroom)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "SILENCIO!",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Hysteria"
+   }
+  ],
   "qualite": {
    "regles": 222,
    "contreverif": {
@@ -165,7 +218,7 @@
     "salle introuvable : agrégateur gardé": 237,
     "page du spectacle chez la salle": 124,
     "accueil du site de la salle": 83,
-    "pages lues": 0
+    "pages lues": 54
    }
   }
  },
