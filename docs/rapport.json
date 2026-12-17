@@ -1,22 +1,20 @@
 {
  "date": "2026-12-17",
  "statut": "publié",
- "evenements": 2483,
+ "evenements": 2471,
  "expositions": 231,
  "nouvelles_salles": [
-  "Anaïs-Allard-Rousseau",
-  "Grand Chapiteau, Quays of the Old Port of Montreal",
-  "Salon B",
-  "Stock Cabaret"
+  "Café Viger",
+  "Nous joindre"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 102,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 333,
-   "heures_trouvees": 533,
-   "salles_trouvees": 559
+   "heures_trouvees": 635,
+   "salles_trouvees": 642
   },
   "formulaire": {
    "lignes": 10,
@@ -129,14 +127,14 @@
    "2026-12-31 : « New Year's Eve Underground » (Estrella) = « New Year's Eve 2026 Underground Comedy in Montreal » (Comedyville)",
    "2026-12-31 : « New Year's Eve Late Comedy » (Deli Planet) = « Late New Year's Eve 2026 Comedy Show in Montreal – » (Comedyville)",
    "2026-12-31 : « Gino Durante – Réveillon au Comedy Nest » (The Comedy Nest) = « Gino Durante – New Year's Eve at The Comedy Nest » (The Comedy Nest)",
-   "2027-01-02 : « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – CharleboisScope 2 » (Salle Wilfrid-Pelletier)",
+   "2027-01-01 : « Salute to Vienna – New Year's Concert » (Salle Wilfrid-Pelletier) = « Hommage à Vienne – Le concert du Nouvel An » (Salle Wilfrid-Pelletier)",
+   "2027-01-02 : « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Robert en CharleboisScope 2 » (Salle Wilfrid-Pelletier)",
    "2027-01-02 : « Saturday Late Night Comedy » (Estrella) = « Saturday Night Comedy » (Deli Planet)",
-   "2027-01-03 : « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – CharleboisScope 2 » (Salle Wilfrid-Pelletier)",
+   "2027-01-03 : « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Robert en CharleboisScope 2 » (Salle Wilfrid-Pelletier)",
    "2027-01-08 : « Philippe Laprise – Au Sommet » (Centre Pierre-Peladeau) = « Philippe Laprise – Au sommet » (Salle Pierre-Mercure)",
    "2027-01-09 : « Brico-contes (3 à 6 ans) » (FabricARThèque du Vieux-Saint-Laurent) = « Brico-contes du samedi » (Bibliothèque)",
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
    "2027-01-09 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
-   "2027-01-15 : « Poirier – DJ set et soirée musicale » (Parc La Fontaine) = « Sissadix avec Poirier » (Robin des Bois)",
    "2027-01-19 : « Metropolis in Cine-Concert » (Maison symphonique) = « Orchestre symphonique de Montréal – Metropolis en  » (Maison symphonique)",
    "2027-01-22 : « Guy Nantel – Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel – Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-28 : « Richard Strauss – Le Chevalier à la rose » (Maison symphonique) = « Le Chevalier à la rose – Richard Strauss » (Maison symphonique)",
@@ -149,25 +147,85 @@
    "2027-02-03 : « Lasso Sanou – Voyage au pays des griots » (Centre des musiciens du monde) = « Lasso Sanou – Voyage au pays des griots » (Église Saint-Enfant-Jésus-du-Mile-End)",
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)"
   ],
+  "catalogues": [
+   {
+    "nom": "HomeSick"
+   },
+   {
+    "nom": "Tali Rose",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "maolie fleurent",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk ≠ electro"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "ERGO MUTA"
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Une Vie d'Amour"
+   },
+   {
+    "nom": "jamvpchoir"
+   },
+   {
+    "nom": "African Guitar Spirit"
+   }
+  ],
   "qualite": {
-   "regles": 100,
+   "regles": 222,
    "contreverif": {
-    "non relues (limite)": 364
+    "date confirmée": 233,
+    "date absente de la page": 89,
+    "lien mort remplacé": 20,
+    "page illisible": 22
    },
    "controle": null
   },
+  "reparations": [
+   "non réparée : Orchestre Métropolitain (8 pages essayées)",
+   "réparée : MAC – Musée d'art contemporain (expositions) → https://macm.org/quoi-faire-au-mac (4)"
+  ],
   "etapes": {
-   "archives_ajouts": 101,
-   "evenements": 2483,
-   "sans_heure": 160,
-   "lieu_a_confirmer": 85,
+   "archives_ajouts": 0,
+   "evenements": 2471,
+   "sans_heure": 52,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
    "liens_salle": {
-    "agregateur": 446,
-    "salle introuvable : agrégateur gardé": 239,
-    "page du spectacle chez la salle": 115,
-    "accueil du site de la salle": 92,
-    "pages lues": 0
+    "agregateur": 444,
+    "salle introuvable : agrégateur gardé": 237,
+    "page du spectacle chez la salle": 124,
+    "accueil du site de la salle": 83,
+    "pages lues": 167
    }
   }
  },

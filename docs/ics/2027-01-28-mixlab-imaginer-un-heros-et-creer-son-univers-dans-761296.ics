@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-28-mixlab-imaginer-un-heros-et-creer-son-univers-dans-761296@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270128T163000
+DTEND;TZID=America/Toronto:20270128T183000
+SUMMARY:Mixlab : Imaginer un héros et créer son univers dans RPG Maker
+LOCATION:Bibliothèque du Boisé\, Montréal
+URL:https://montreal.ca/evenements/mixlab-imaginer-un-heros-et-creer-son-un
+ ivers-dans-rpg-maker-124069
+DESCRIPTION:Activité gratuite pour enfants de 8 à 12 ans\, au Mixlab de l
+ a Bibliothèque du Boisé.\nPrix : Gratuit\nDétails : https://forms.cloud
+ .microsoft/r/2P6GLsn5bj\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
