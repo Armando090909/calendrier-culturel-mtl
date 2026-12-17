@@ -174,7 +174,10 @@ def reparer(sources: list[dict], rapport: list[dict], page_ia, page_rendue, tele
         if dernier >= (aujourd - timedelta(days=7)).isoformat() or essais >= 4:
             continue
         essais += 1
-        cands = _candidats(s.get("url_origine") or s["url"], telecharger, page_rendue)
+        # (17 déc. 2026) jamais la page d'une AUTRE source (MAC expositions → « quoi faire », déjà lue par MAC programme)
+        deja = {(x.get("url_origine") or x["url"]).rstrip("/") for x in sources if x is not s}
+        cands = [u for u in _candidats(s.get("url_origine") or s["url"], telecharger, page_rendue)
+                 if u.rstrip("/") not in deja]
         url, nb, e, sr = _essayer(s, cands, page_ia, aujourd, fin, telecharger)
         info = rep.setdefault(s["nom"], {})
         info["essai"] = aujourd.isoformat()
