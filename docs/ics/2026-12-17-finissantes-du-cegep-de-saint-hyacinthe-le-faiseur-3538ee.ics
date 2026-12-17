@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-17-finissantes-du-cegep-de-saint-hyacinthe-le-faiseur-3538ee@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261217T193000
+DTEND;TZID=America/Toronto:20261217T213000
+SUMMARY:Finissant·es du Cégep de Saint-Hyacinthe – LE FAISEUR
+LOCATION:Théâtre Aux Écuries\, Montréal
+URL:https://auxecuries.com/evenements/le-faiseur/
+DESCRIPTION:Adaptation québécoise contemporaine de Mercadet de Balzac : u
+ ne famille endettée cherche désespérément une issue dans le monde des 
+ affaires\, dans une comédie qui moque la haute finance.\nDétails : https
+ ://auxecuries.com/billetterie/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-14-l-ia-en-2027-emplois-capacite-et-gouvernance-558c6b@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:L'IA en 2027: Emplois\, capacité et gouvernance
+LOCATION:FabricARThèque du Vieux-Saint-Laurent\, Montréal
+URL:https://montreal.ca/evenements/lia-en-2027-emplois-capacite-et-gouverna
+ nce-124769
+DESCRIPTION:Heure à confirmer. Conférence gratuite sur l'intelligence art
+ ificielle à la bibliothèque du Vieux-Saint-Laurent\, située dans l'arro
+ ndissement de Saint-Laurent.\nPrix : Gratuit\nDétails : https://montreal.
+ ca/evenements/lia-en-2027-emplois-capacite-et-gouvernance-124769\n(ccmtl.c
+ a)
+END:VEVENT
+END:VCALENDAR

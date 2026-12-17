@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-12-high-fidelity-haute-fidelite-soiree-dansante-de-la-477076@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270212T180000
+DTEND;TZID=America/Toronto:20270212T200000
+SUMMARY:High Fidelity / Haute Fidélité – Soirée dansante de la Saint-V
+ alentin new wave
+LOCATION:Parc La Fontaine\, Montréal
+URL:https://robindesbois.ca/programmation_events/nw-party-st-valentin-12-fe
+ vrier-new-wave/
+DESCRIPTION:Soirée dansante de Saint-Valentin animée par Brendan Kelly et
+  Geneviève Borne\, sur des classiques new wave britannique des années 80
+  et du disco.\nPrix : 21 $ adulte \; 5 $ enfant et adolescent…\nDétails
+  : https://robindesbois.ca/programmation_events/nw-party-st-valentin-12-fe
+ vrier-new-wave/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

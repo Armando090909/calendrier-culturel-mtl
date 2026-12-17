@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-28-igloofest-thursday-pass-2027-grand-chapiteau-quays-85dba9@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270128T193000
+DTEND;TZID=America/Toronto:20270128T213000
+SUMMARY:Igloofest (Thursday Pass) 2027 @ Grand Chapiteau\, Quays of the Old
+  Port of Montreal
+LOCATION:Grand Chapiteau\, Quays of the Old Port of Montreal\, Montréal
+URL:https://www.songkick.com/festivals/3763787-igloofest-thursday-pass/id/4
+ 3542832-igloofest-thursday-pass-2027?utm_medium=organic&utm_source=microfo
+ rmat
+DESCRIPTION:Détails : http://www.songkick.com/festivals/3763787-igloofest-
+ thursday-pass/id/43542832-igloofest-thursday-pass-2027?utm_medium=organic&
+ utm_source=microformat\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

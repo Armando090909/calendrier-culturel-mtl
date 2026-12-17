@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-24-les-genies-du-dimanche-animation-image-par-image-t-c43e15@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:LES GÉNIES DU DIMANCHE | Animation image par image : technique de 
+ la pâte à modeler
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/les-genies-du-dimanche-animation-image-p
+ ar-image-technique-de-la-pate-modeler-125383
+DESCRIPTION:Heure à confirmer. Atelier de stop motion avec pâte à modele
+ r\, à la bibliothèque Jean-Corbeil d'Anjou.\nPrix : Gratuit\nDétails : 
+ https://montreal.ca/evenements/les-genies-du-dimanche-animation-image-par-
+ image-technique-de-la-pate-modeler-125383\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

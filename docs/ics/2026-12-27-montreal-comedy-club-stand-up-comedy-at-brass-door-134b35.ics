@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-27-montreal-comedy-club-stand-up-comedy-at-brass-door-134b35@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261227T200000
+DTEND;TZID=America/Toronto:20261227T220000
+SUMMARY:Montreal Comedy Club – Stand-Up Comedy at Brass Door
+LOCATION:Brass Door\, Montréal
+URL:https://mtlcomedyclub.com/
+DESCRIPTION:Soirée de stand-up en anglais avec les meilleurs humoristes de
+  Montréal\, précédée d'un souper sur place.\nDétails : https://admito
+ ne.com/events/montreal/community/comedy/english-stand-up-comedy-show-sunda
+ y-8pm-at-the-montreal-comedy-club/71CMXG\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
