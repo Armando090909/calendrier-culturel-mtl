@@ -541,12 +541,32 @@ def liste_pi(bloquees, prioritaires) -> list:
     return sorted(tout & set(prioritaires)) + sorted(tout - set(prioritaires))
 
 
-def cumuler(nouveaux: list, anciens: list, auj: str) -> tuple:
-    """Ajoute aux séances lues les séances à venir de la lecture précédente qui manquent (même film + même jour =
-    déjà relu, la nouvelle lecture l'emporte). Testé : test_cumul.py."""
-    cles = {(plat(x.get("titre", ""))[:40], x.get("date")) for x in nouveaux}
-    gardees = [x for x in anciens if str(x.get("date") or "") >= auj
-               and (plat(x.get("titre", ""))[:40], x.get("date")) not in cles]
+def cumuler(nouveaux: list, anciens: list, auj: str, cle_date: str = "date", jours_max: int = 14) -> tuple:
+    """Ajoute à la lecture les sorties à venir de la lecture précédente qui manquent (même titre + même date = déjà
+    relue, la nouvelle lecture l'emporte). Une sortie absente des lectures depuis plus de « jours_max » jours est
+    abandonnée (annulée pour de vrai). Pour les séries : cle_date="debut", et « à venir » = pas encore finie.
+    Testé : test_cumul.py."""
+    cles = {(plat(x.get("titre", ""))[:40], x.get(cle_date)) for x in nouveaux}
+
+    def mots(t):
+        return {m for m in plat(t).split() if len(m) > 2}
+    par_date = {}
+    for x in nouveaux:
+        par_date.setdefault(x.get(cle_date), []).append(mots(x.get("titre", "")))
+
+    def reformule(x):  # même sortie, titre reformulé par l'IA (« CELEBRATION - Le meilleur party » → « CELEBRATION »)
+        m = mots(x.get("titre", ""))
+        return bool(m) and any(len(m & k) >= max(1, min(len(m), len(k)) / 2) for k in par_date.get(x.get(cle_date), []))
+    limite = (date.fromisoformat(auj) - timedelta(days=jours_max)).isoformat()
+    gardees = []
+    for x in anciens:
+        fin = str(x.get("fin") or x.get(cle_date) or "")
+        if fin < auj or (plat(x.get("titre", ""))[:40], x.get(cle_date)) in cles or reformule(x):
+            continue
+        absent = x.get("absent_depuis") or auj
+        if absent < limite:
+            continue
+        gardees.append(dict(x, absent_depuis=absent))
     return nouveaux + gardees, len(gardees)
 
 
@@ -787,14 +807,19 @@ def main() -> int:
             # une séance à venir que l'IA ne relevait pas la 2e fois disparaissait (Cinémathèque, 3 déc. : 7 séances des
             # 4-5 déc. perdues). Les séances à venir de la lecture précédente restent, sauf si le même film est relu
             # le même jour (changement d'heure : la nouvelle lecture l'emporte).
-            if s.get("cumuler") and fichier_cache.exists() and etape != "assemblage" and (e or sr):
+            # (17 déc. 2026) étendu à toutes les pages lues par l'IA (Rideau Vert : « Glenn Gould » oublié à une
+            # lecture et disparu), séries comprises ; une sortie absente de toutes les lectures 14 jours est abandonnée.
+            cumul = s.get("cumuler", s.get("type") == "page_ia")
+            if cumul and fichier_cache.exists() and etape != "assemblage" and (e or sr):
                 try:
                     c = json.loads(fichier_cache.read_text(encoding="utf-8"))
                     if c.get("date", "") >= (aujourd - timedelta(days=21)).isoformat():
-                        e, n_gardees = cumuler(e, c.get("evenements", []), aujourd.isoformat())
-                        if n_gardees:
-                            connecteurs.DIAG.append(f"cumul : {n_gardees} séances à venir de la lecture du {c['date']} gardées")
-                            print(f"  cumul : {n_gardees} séances de la lecture du {c['date']} gardées")
+                        e, n_e = cumuler(e, c.get("evenements", []), aujourd.isoformat())
+                        sr, n_s = cumuler(sr, c.get("series", []), aujourd.isoformat(), cle_date="debut")
+                        if n_e or n_s:
+                            connecteurs.DIAG.append(f"cumul : {n_e} sorties et {n_s} séries à venir de la lecture du "
+                                                    f"{c['date']} gardées")
+                            print(f"  cumul : {n_e} sorties et {n_s} séries de la lecture du {c['date']} gardées")
                 except (ValueError, KeyError):
                     pass
             # (10 déc. 2026) l'IA donne parfois la même adresse à plusieurs sorties différentes (ma.to : Lopez,
