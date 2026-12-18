@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-24-les-matchs-preparatoires-de-la-lni-2027-4-les-roug-4927ee@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270124T150000
+DTEND;TZID=America/Toronto:20270124T170000
+SUMMARY:Les Matchs préparatoires de la LNI 2027 #4 — Les ROUGES | MONTR
+ ÉAL (QC)
+LOCATION:Place des Festivals\, Montréal
+URL:https://lni.ca/evenement/les-matchs-preparatoires-de-la-lni-2027-4-les-
+ rouges-montreal-qc/
+DESCRIPTION:Fabiola N. ALADIN - Louis CARRIÈRE - Mathieu LEPAGE - Lauriane
+  S. THIBODEAU - - - - - - Arbitre : Simon ROUSSEAU Animateur·rices : Sylv
+ ie MOREAU\, et un animateur·rice à confirmer Directeur…\nDétails : ht
+ tps://lni.ca/evenement/les-matchs-preparatoires-de-la-lni-2027-4-les-rouge
+ s-montreal-qc/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
