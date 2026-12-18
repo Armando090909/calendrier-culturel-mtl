@@ -26,7 +26,9 @@ def erreur(r):
 
 def main():
     sortie = {"etapes": []}
-    jeton, page = os.environ.get("FACEBOOK_JETON"), os.environ.get("FACEBOOK_PAGE_ID")
+    jeton = os.environ.get("IG_LECTURE_JETON") or os.environ.get("FACEBOOK_JETON")  # app « lecture » séparée d'abord
+    page = os.environ.get("FACEBOOK_PAGE_ID")
+    sortie["jeton"] = "IG_LECTURE_JETON" if os.environ.get("IG_LECTURE_JETON") else "FACEBOOK_JETON"
     if not jeton or not page:
         sortie["etapes"].append({"etape": "secrets", "ok": False, "detail": "FACEBOOK_JETON ou FACEBOOK_PAGE_ID absent"})
     else:

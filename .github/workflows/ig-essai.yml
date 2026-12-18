@@ -20,6 +20,7 @@ jobs:
       - run: pip install requests
       - run: python outils/essai_ig_decouverte.py
         env:
+          IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
           FACEBOOK_JETON: ${{ secrets.FACEBOOK_JETON }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
       - run: |
