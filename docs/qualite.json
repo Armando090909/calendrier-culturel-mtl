@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 21,
   "heure improbable": 3,
-  "date absente de la page officielle": 108,
+  "date absente de la page officielle": 107,
   "page de la sortie disparue": 23,
   "heures différentes selon les sources": 76
  },
@@ -412,15 +412,6 @@
    "lieu": "Upstairs Jazz Bar & Grill",
    "source": "salles",
    "url": "https://www.upstairsjazz.com/events/michelle-sweeney-2/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski – Échos contemporains",
-   "date": "2026-12-18",
-   "lieu": "Atrium des Grands Ballets (Édifice Wilder)",
-   "source": "salles",
-   "url": "https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1807,11 +1798,20 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://lepointdevente.com/billets/pna261220001?lang=fr"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
+   "titre": "Seydina Ndiaye",
+   "date": "2026-12-24",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://lepointdevente.com/billets/pna261220002?lang=fr"
   }
  ],
  "contreverif": {
-  "date confirmée": 189,
-  "date absente de la page": 108,
+  "date confirmée": 188,
+  "date absente de la page": 107,
   "lien mort remplacé": 23,
   "page illisible": 33
  },
@@ -2005,7 +2005,7 @@
   }
  ],
  "recoupees": {
-  "total": 2601,
+  "total": 2599,
   "deux_sources_ou_plus": 213
  }
 }
