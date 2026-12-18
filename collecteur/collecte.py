@@ -1636,6 +1636,9 @@ def main() -> int:
     # (13 déc. 2026) cinéma : un film « à l'affiche du 11 au 16 » a ses séances datées et à l'heure ; la série vague ne
     # les remplace jamais (Minotaure et Nuisance Bear avaient disparu de la Cinémathèque). Testé : test_series_cinema.py.
     seances_cine = {(plat(e["titre"])[:25], e["lieu"]) for e in events if e.get("discipline") == "cinema"}
+    # (18 déc. 2026) toutes disciplines : des représentations datées ET à l'heure, à la même salle, ne sont jamais
+    # remplacées par une série vague (Tangente : Pierre-Marc Ouellette 18 et 19 déc. 19 h avaient disparu)
+    a_lheure = {(plat(e["titre"])[:25], e["lieu"]) for e in events if e.get("heure")}
     pages, gardees, absorbees = set(), [], set()
     for x in expos:
         if x["discipline"] != "expo":
@@ -1645,6 +1648,9 @@ def main() -> int:
                 continue
             if x.get("festival") or _dates_connues(x) >= 3:
                 rejeter("série remplacée par ses dates précises" if not x.get("festival") else "série de festival (les séances datées suffisent)", x)
+                continue
+            if (t, x["lieu"]) in a_lheure:
+                rejeter("série : les représentations datées à l'heure suffisent", x)
                 continue
             if titres[t]:
                 absorbees.add((t, x["debut"], x["fin"], x["lieu"]))
