@@ -625,6 +625,27 @@ def sans_heures_sorstu(events: list, rejeter=lambda *a: None) -> list:
     return out
 
 
+def cle_resume(e: dict) -> str:
+    return f"{plat(e.get('titre') or '')[:40]}|{e.get('date') or e.get('debut') or ''}|{plat(e.get('lieu') or '')}"
+
+
+def completer_resumes_memoire(elements: list, memo: dict) -> int:
+    n = 0
+    for e in elements:
+        if len((e.get("resume") or "").strip()) < 25 and memo.get(cle_resume(e)):
+            e["resume"] = memo[cle_resume(e)]
+            n += 1
+    return n
+
+
+def memoriser_resumes(elements: list, memo: dict, auj: str) -> None:
+    for e in elements:
+        if len((e.get("resume") or "").strip()) >= 25:
+            memo[cle_resume(e)] = e["resume"]
+    for k in [k for k in memo if "" < k.split("|")[1] < auj]:  # date passée : plus utile
+        memo.pop(k, None)
+
+
 def pages_du_pi(sources: list) -> set:
     """Pages que le Pi doit lire chaque nuit : toutes celles des sources « par_le_pi » (testé : test_pi.py)."""
     return {s["url"] for s in sources if s.get("par_le_pi") and "{" not in s.get("url", "")}
@@ -2093,8 +2114,9 @@ def main() -> int:
             faits_rp += 1
             try:
                 html_rp = telecharger(u, "text/html").text
-            except Exception as exc:  # page illisible : réessayée un autre jour (pas mémorisée)
-                st_rp["illisibles"] += 1
+            except Exception as exc:  # (18 déc. 2026) page illisible : pas réessayée avant 7 jours (31 pages relues en
+                st_rp["illisibles"] += 1  # vain à chaque passage, au détriment des autres)
+                memo_rp[u] = {"resume": "", "le": aujourd.isoformat(), "illisible": True}
                 if st_rp["illisibles"] <= 3:
                     print(f"  résumé : page illisible {u} : {exc}")
                 continue
@@ -2108,14 +2130,27 @@ def main() -> int:
             st_rp["écrits" if r_rp else "vides"] += 1
             memo_rp[u] = {"resume": r_rp, "le": aujourd.isoformat(), "v": 2}
         limite_rp = (aujourd - timedelta(days=60)).isoformat()
-        memo_rp = {k: v for k, v in memo_rp.items() if v.get("le", "") >= limite_rp}
+        limite_ill = (aujourd - timedelta(days=7)).isoformat()
+        memo_rp = {k: v for k, v in memo_rp.items()
+                   if v.get("le", "") >= (limite_ill if v.get("illisible") else limite_rp)}
         f_rp.write_text(json.dumps(memo_rp, ensure_ascii=False), encoding="utf-8")
         print(f"Résumés écrits depuis la page : {faits_rp} pages lues, {st_rp}")
     for e in events + expos:
         r = (memo_rp.get(e.get("url") or "") or {}).get("resume")
         if r and len((e.get("resume") or "").strip()) < 25:
             e["resume"] = r
+    # (18 déc. 2026) mémoire des résumés : une sortie qui avait un résumé le garde si une lecture suivante n'en donne
+    # plus (227 résumés perdus les 11 et 14 déc. ; couverture tombée de 92 % à 66 %). Testé : test_resumes_memoire.py.
+    f_rm = CACHE / "resumes_memoire.json"
+    try:
+        memo_rm = json.loads(f_rm.read_text(encoding="utf-8")) if f_rm.exists() else {}
+    except ValueError:
+        memo_rm = {}
+    n_rm = completer_resumes_memoire(events + expos, memo_rm)
     nettoyer_resumes(events + expos)
+    memoriser_resumes(events + expos, memo_rm, aujourd.isoformat())
+    f_rm.write_text(json.dumps(memo_rm, ensure_ascii=False), encoding="utf-8")
+    print(f"Résumés repris de la mémoire : {n_rm} ; mémoire : {len(memo_rm)}")
     print(f"[{datetime.now():%H:%M:%S}] exactitude…", flush=True)
 
     # ---- Exactitude (collecteur/qualite.py) : règles, contre-vérification des 3 prochains jours, contrôle du lundi
