@@ -18,6 +18,7 @@
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "série déjà au calendrier par ses représentations": 2,
   "série de festival (les séances datées suffisent)": 1,
+  "retirée à la main (corrections.json)": 1,
   "page anglaise de la Place des Arts (la page française est lue)": 1
  },
  "par_motif": {
@@ -1921,6 +1922,15 @@
     "source": "sorstu"
    }
   ],
+  "retirée à la main (corrections.json)": [
+   {
+    "titre": "Dr Sun Yat Sen",
+    "date": "2026-12-22",
+    "lieu": "Monument-National",
+    "url": "https://monumentnational.com/",
+    "source": "sorstu"
+   }
+  ],
   "page anglaise de la Place des Arts (la page française est lue)": [
    {
     "titre": "Mossbed",
@@ -2065,7 +2075,7 @@
   ]
  },
  "disparues": {
-  "total": 61,
+  "total": 62,
   "liste": [
    {
     "titre": "Raquel and friends – A stand-up comedy show (early show)",
@@ -2108,6 +2118,13 @@
     "lieu": "Salle Claude-Champagne",
     "url": "https://calendrier.umontreal.ca/activite/recital-de-piano-doctorat-ii-krystal-do",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Dr Sun Yat Sen",
+    "date": "2026-12-22",
+    "lieu": "Monument-National",
+    "url": "https://monumentnational.com/",
+    "raison": "retirée à la main (corrections.json)"
    },
    {
     "titre": "Alex Bellegarde Trio – Hichem Khalfa (invité) + jam session",
