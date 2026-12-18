@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 21,
   "heure improbable": 3,
-  "date absente de la page officielle": 108,
+  "date absente de la page officielle": 107,
   "page de la sortie disparue": 23,
   "heures différentes selon les sources": 76
  },
@@ -717,7 +717,7 @@
    "date": "2026-12-18",
    "lieu": "Club Soda",
    "source": "salles",
-   "url": "https://clubsoda.ca/en/events/le-sapin-a-des-boules-2026-17d%C3%A9cembre"
+   "url": "https://clubsoda.ca/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -726,16 +726,7 @@
    "date": "2026-12-19",
    "lieu": "Club Soda",
    "source": "salles",
-   "url": "https://clubsoda.ca/en/events/le-sapin-a-des-boules-2026-17d%C3%A9cembre"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "LE SAPIN A DES BOULES",
-   "date": "2026-12-19",
-   "lieu": "Club Soda",
-   "source": "salles",
-   "url": "https://clubsoda.ca/en/events/le-sapin-a-des-boules-2026-17d%C3%A9cembre"
+   "url": "https://clubsoda.ca/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -744,7 +735,7 @@
    "date": "2026-12-20",
    "lieu": "Club Soda",
    "source": "salles",
-   "url": "https://clubsoda.ca/en/events/le-sapin-a-des-boules-2026-17d%C3%A9cembre"
+   "url": "https://clubsoda.ca/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -785,10 +776,10 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Night Lovell",
+   "titre": "Night Lovell – My Blood As The Ink, tournée nord-américaine et européenne",
    "date": "2026-12-19",
    "lieu": "MTELUS",
-   "source": "sorstu",
+   "source": "salles",
    "url": "https://mtelus.com/"
   },
   {
@@ -1109,6 +1100,15 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
+   "titre": "LE SAPIN A DES BOULES",
+   "date": "2026-12-19",
+   "lieu": "Club Soda",
+   "source": "salles",
+   "url": "https://clubsoda.ca/en/events/le-sapin-a-des-boules-2026-17d%C3%A9cembre"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
    "titre": "Le Grand Soir",
    "date": "2026-12-19",
    "lieu": "Théâtre La Comédie de Montréal",
@@ -1118,10 +1118,10 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Two Step – Hommage à Dave Matthews Band",
+   "titre": "Two Step! Hommage à The Band",
    "date": "2026-12-19",
    "lieu": "Le Ministère",
-   "source": "sorstu",
+   "source": "salles",
    "url": "https://leministere.ca/evenements/two-step-hommage-a-dave-matthews-band"
   },
   {
@@ -1348,15 +1348,6 @@
    "lieu": "Théâtre La Comédie de Montréal",
    "source": "salles",
    "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Closed - Happy Holidays!",
-   "date": "2026-12-21",
-   "lieu": "Upstairs Jazz Bar & Grill",
-   "source": "salles",
-   "url": "https://www.upstairsjazz.com/events/closed-happy-holidays/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1807,11 +1798,20 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://lepointdevente.com/billets/pna261220001?lang=fr"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
+   "titre": "Seydina Ndiaye",
+   "date": "2026-12-24",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://lepointdevente.com/billets/pna261220002?lang=fr"
   }
  ],
  "contreverif": {
   "date confirmée": 191,
-  "date absente de la page": 108,
+  "date absente de la page": 107,
   "lien mort remplacé": 23,
   "page illisible": 33
  },
@@ -1940,7 +1940,7 @@
   {
    "source": "lepointdevente.com",
    "erreurs": 186,
-   "sorties": 2095,
+   "sorties": 2094,
    "taux": 8.9
   },
   {
@@ -2005,7 +2005,7 @@
   }
  ],
  "recoupees": {
-  "total": 2603,
+  "total": 2598,
   "deux_sources_ou_plus": 214
  }
 }
