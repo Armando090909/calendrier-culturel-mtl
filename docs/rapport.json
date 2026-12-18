@@ -1,17 +1,12 @@
 {
  "date": "2026-12-18",
  "statut": "publié",
- "evenements": 2595,
- "expositions": 233,
- "nouvelles_salles": [
-  "950, avenue de Beaumont",
-  "Bibliothèque du Haut-Anjou",
-  "Complexe des sciences",
-  "Piscine Sophie-Barat"
- ],
+ "evenements": 2599,
+ "expositions": 232,
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 78,
+   "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 318,
@@ -19,10 +14,10 @@
    "salles_trouvees": 701
   },
   "formulaire": {
-   "lignes": 10,
+   "lignes": 14,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 1,
+   "acceptees_auto": 5,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -95,6 +90,42 @@
     "nouveau": false,
     "date": "19/12/2026",
     "lieu": "La Fermette Urbaine (Brossard, Rive-Sud / South Shore)"
+   },
+   {
+    "titre": "Do Phan Hoi + Vías",
+    "decision": "publié",
+    "raison": "danse, Montréal, titre, date et lieu cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "21/01/2027",
+    "lieu": "Édifice Wilder - salle orange"
+   },
+   {
+    "titre": "Do Phan Hoi + Vías",
+    "decision": "publié",
+    "raison": "danse, Montréal, titre, date et lieu cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "22/01/2027",
+    "lieu": "Édifice Wilder (salle orange)"
+   },
+   {
+    "titre": "Do Phan Hoi + Vías",
+    "decision": "publié",
+    "raison": "danse, Montréal, titre, date et lieu cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "23/01/2027",
+    "lieu": "Édifice Wilder (salle orange)"
+   },
+   {
+    "titre": "Do Phan Hoi + Vías",
+    "decision": "publié",
+    "raison": "danse, Montréal, titre, date et lieu cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "24/01/2027",
+    "lieu": "Édifice Wilder"
    }
   ],
   "redites_retirees": [
@@ -148,264 +179,6 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
-  "catalogues": [
-   {
-    "nom": "Squid Jigger"
-   },
-   {
-    "nom": "Kristina Guison"
-   },
-   {
-    "nom": "Lindred",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Paul Karekezi"
-   },
-   {
-    "nom": "Yannick Rieu Quartet"
-   },
-   {
-    "nom": "WESS BEAUDRY",
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "MacDonald Reiter Bianchi"
-   },
-   {
-    "nom": "CHIBANE",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur apple (album el magnifico)"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur apple (album el magnifico)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "OMAR MBAYE",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album if i am lost)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "MELODJI",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : monde"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album destin de l homme)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Sugarface Belfo"
-   },
-   {
-    "nom": "Hakim Saldae"
-   },
-   {
-    "nom": "Through Line",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "GoldPeach"
-   },
-   {
-    "nom": "Exiled to Life",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Claireyy"
-   },
-   {
-    "nom": "SILENCIO!",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Pomegranate"
-   },
-   {
-    "nom": "Brittany Barry"
-   },
-   {
-    "nom": "Jonathan Lindhorst",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Dimitry"
-   },
-   {
-    "nom": "Kolophane",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album another night)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "McGill Percussion Ensemble",
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : classique"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Hysteria"
-   },
-   {
-    "nom": "Olivier Bergeron",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": [
-      "genre folk/pop ≠ classique"
-     ]
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Joe Evil",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
    "regles": 228,
    "contreverif": {
@@ -419,7 +192,7 @@
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2595,
+   "evenements": 2599,
    "sans_heure": 56,
    "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
@@ -428,7 +201,7 @@
     "accueil du site de la salle": 87,
     "salle introuvable : agrégateur gardé": 258,
     "page du spectacle chez la salle": 131,
-    "pages lues": 117
+    "pages lues": 0
    }
   }
  },
@@ -3380,7 +3153,7 @@
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 3,
+   "evenements": 7,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-18"
