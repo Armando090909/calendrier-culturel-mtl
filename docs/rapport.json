@@ -3,9 +3,7 @@
  "statut": "publié",
  "evenements": 2601,
  "expositions": 232,
- "nouvelles_salles": [
-  "Webdiffusion en ligne"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -184,14 +182,75 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "Isabella Hallia",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : a formal introduction",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : a formal introduction",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : a formal introduction",
+      "album sorti autour du lancement"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Myriam Adam"
+   },
+   {
+    "nom": "AKASHIK NOMAD"
+   },
+   {
+    "nom": "Sugarface Belfo"
+   },
+   {
+    "nom": "Morgan Garrett",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Haodong Ma"
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 230,
+   "regles": 231,
    "contreverif": {
-    "date confirmée": 188,
-    "date absente de la page": 107,
+    "date confirmée": 189,
+    "date absente de la page": 108,
     "lien mort remplacé": 23,
-    "page illisible": 33,
-    "non relues (limite)": 2
+    "page illisible": 33
    },
    "controle": null
   },
@@ -206,7 +265,7 @@
     "accueil du site de la salle": 87,
     "salle introuvable : agrégateur gardé": 258,
     "page du spectacle chez la salle": 131,
-    "pages lues": 0
+    "pages lues": 51
    }
   }
  },
