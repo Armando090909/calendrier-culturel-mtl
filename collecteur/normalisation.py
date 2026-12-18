@@ -181,6 +181,10 @@ def ajuster_discipline(disc: str, titre: str, resume: str = "", lieu: str = "") 
     # (6 déc. 2026, Alexandre) LIMM : des musiciens qui improvisent ; la billetterie la classe en humour
     if re.search(r" (limm|improvisation musicale|impro musicale|musical improv) ", t):
         return "musique"
+    # (18 déc. 2026, Alexandre) la TOHU est la cité des arts du cirque : ses spectacles vont en « Cirque » même quand une
+    # billetterie les dit « Théâtre » ou « Jeune public » (Le Magicien d'Oz) ; le drapeau jeune public reste à part
+    if plat(lieu or "") in ("tohu", "la tohu") and disc in ("theatre", "jeune", "autre", "danse"):
+        return "cirque"
     if disc == "fete" and not FERIES.search(t):
         return "musique" if SOIREE_MUSIQUE.search(t) else "social"
     if disc == "danse" and SOIREE_MUSIQUE.search(t) and not SPECTACLE_DANSE.search(t):
