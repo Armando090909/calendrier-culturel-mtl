@@ -8,7 +8,6 @@
   "série : hors de l'île": 26,
   "série remplacée par ses dates précises": 14,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 14,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 8,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 7,
   "série : pas culturelle ou sans titre": 7,
   "série de film : les séances datées suffisent": 5,
@@ -16,6 +15,7 @@
   "annulé selon la source": 3,
   "fiche isolée remplacée par la série du spectacle": 3,
   "séance sorstu à une heure que la salle ne donne pas": 3,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "série déjà au calendrier par ses représentations": 2,
   "série de festival (les séances datées suffisent)": 1,
   "page anglaise de la Place des Arts (la page française est lue)": 1
@@ -117,7 +117,7 @@
    "Salle Octave-Crémazie": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 8
+   "https://ma.to/events/montreal/anytime/live-music": 2
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "18 DÉCEMBRE 2026 — Bar le Ritz PDB": 1,
@@ -888,38 +888,6 @@
   ],
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
    {
-    "titre": "Festival Noël dans le Parc",
-    "date": "2026-12-18",
-    "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Gran Fiesta Navidad (Arena Latin Band)",
-    "date": "2026-12-18",
-    "lieu": "Bocadillo Bistro",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Jab DJab",
-    "date": "2026-12-18",
-    "lieu": "Hurleys Irish Pub",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Squid Jigger",
-    "date": "2026-12-18",
-    "lieu": "Hurleys Irish Pub",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
     "titre": "Erik Fines – Contraband",
     "date": "2026-12-19",
     "lieu": "Hurleys Irish Pub",
@@ -931,22 +899,6 @@
     "titre": "Festival Noël dans le Parc",
     "date": "2026-12-19",
     "lieu": "Parc La Fontaine",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Harlem of the North XMAS Gala",
-    "date": "2026-12-19",
-    "lieu": "Alūr",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Holiday Concert: Hummingbirds Trio",
-    "date": "2026-12-19",
-    "lieu": "Time Out Market Montréal",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
@@ -2106,7 +2058,7 @@
   ]
  },
  "disparues": {
-  "total": 59,
+  "total": 61,
   "liste": [
    {
     "titre": "Raquel and friends – A stand-up comedy show (early show)",
@@ -2116,11 +2068,25 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Fléau Dicaprio – Lancement",
+    "date": "2026-12-18",
+    "lieu": "Le Ministère",
+    "url": "https://leministere.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
     "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",
     "date": "2026-12-18",
     "lieu": "Monument-National",
     "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
     "raison": "fiche isolée remplacée par la série du spectacle"
+   },
+   {
+    "titre": "Chaude Chaleur + Clara Dahlie",
+    "date": "2026-12-18",
+    "lieu": "Le Ministère",
+    "url": "https://leministere.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
     "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",

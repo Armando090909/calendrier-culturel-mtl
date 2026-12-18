@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-chaud-chaleur-ca-varie-4ccd3e@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261218T200000
+DTEND;TZID=America/Toronto:20261218T220000
+SUMMARY:Chaud Chaleur + Ça Varie
+LOCATION:Le Ministère\, Montréal
+URL:https://leministere.ca/evenements/chaude-chaleur-clara-dahlie
+DESCRIPTION:Ce spectacle est reporté à une date ultérieure. Les détente
+ ur.trice.s de billets seront contactés par courriel et une nouvelle date 
+ sera confirmée dès que possible. ---CHAUDE CHALEUR À vos…\nPrix : 26 
+ $\nDétails : https://lepointdevente.com/billets/mns261106001?lang=fr\n(cc
+ mtl.ca)
+END:VEVENT
+END:VCALENDAR

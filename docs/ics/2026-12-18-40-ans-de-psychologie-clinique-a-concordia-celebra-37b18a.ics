@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-40-ans-de-psychologie-clinique-a-concordia-celebra-37b18a@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261218T093000
+DTEND;TZID=America/Toronto:20261218T113000
+SUMMARY:40 ans de psychologie clinique à Concordia – célébration du pr
+ ogramme
+LOCATION:RF 110 et RF 120\, Montréal
+URL:https://www.concordia.ca/cuevents/artsci/psychology/2026/12/18/40-years
+ -of-clinical-psychology-at-concordia-an-anniversary-celebration-of-the-cli
+ nical-psychology-program.html
+DESCRIPTION:Célébration du 40e anniversaire du programme de psychologie c
+ linique de Concordia\, avec des conférenciers de trois universités québ
+ écoises et ontariennes.\nPrix : Gratuit\nDétails : https://www.concordia
+ .ca/cuevents/artsci/psychology/2026/12/18/40-years-of-clinical-psychology-
+ at-concordia-an-anniversary-celebration-of-the-clinical-psychology-program
+ .html\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

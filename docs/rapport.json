@@ -1,30 +1,22 @@
 {
  "date": "2026-12-18",
  "statut": "publié",
- "evenements": 2599,
+ "evenements": 2595,
  "expositions": 233,
  "nouvelles_salles": [
-  "Alūr",
-  "Bibliothèque J.W. McConnell, pavillon LB-2",
-  "LAB2M",
-  "Place Georges-V",
-  "Place des Festivals",
-  "RF 110 et RF 120",
-  "Site historique Marguerite-Bourgeoys",
-  "Time Out Market Montréal",
-  "VARIA",
-  "Vrin",
-  "Wilson & Lafleur",
-  "Zolevara"
+  "950, avenue de Beaumont",
+  "Bibliothèque du Haut-Anjou",
+  "Complexe des sciences",
+  "Piscine Sophie-Barat"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 78,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 318,
-   "heures_trouvees": 617,
-   "salles_trouvees": 633
+   "heures_trouvees": 695,
+   "salles_trouvees": 701
   },
   "formulaire": {
    "lignes": 10,
@@ -106,8 +98,9 @@
    }
   ],
   "redites_retirees": [
-   "2026-12-18 : « 40 ans de psychologie clinique à Concordia – céléb » (RF 110 et RF 120) = « 40 ans de psychologie clinique à Concordia – Céléb » (Loyola Jesuit Hall and Conference Centre)",
+   "2026-12-18 : « 40 ans de psychologie clinique à Concordia – Céléb » (Loyola Jesuit Hall and Conference Centre) = « 40 ans de psychologie clinique à Concordia – céléb » (RF 110 et RF 120)",
    "2026-12-18 : « Spurs » (La Toscadura) = « SPURSs » (Casa + Sala + Sott)",
+   "2026-12-18 : « Fléau Dicaprio – Lancement » (Le Ministère) = « Chaud Chaleur + Ça Varie » (Le Ministère)",
    "2026-12-18 : « Friday Night Comedy » (Deli Planet) = « Friday Night Comedy » (Estrella)",
    "2026-12-18 : « Global Holocaust » (Foufounes Électriques) = « GLOBAL HOLOCAUST + OATH OF ANGUISH + BALLISTIX + A » (Cabaret Fouf)",
    "2026-12-18 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
@@ -125,7 +118,6 @@
    "2026-12-26 : « Saturday Night Comedy » (Deli Planet) = « Saturday After Dusk Comedy » (Estrella)",
    "2026-12-26 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-27 : « Nicolas Noël – Entre deux mondes » (Duceppe) = « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts)",
-   "2026-12-27 : « Coral Egan – Hommage à Joni Mitchell » (Diese Onze) = « Hommage à Joni Mitchell avec Coral Egan » (Diese Onze)",
    "2026-12-27 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-28 : « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts) = « Nicolas Noël – Entre deux mondes » (Duceppe)",
    "2026-12-29 : « Festival Kaléidoscopes » (Place d'Youville) = « Alice Bro – Festival Kaléidoscopes » (Hôtel de ville)",
@@ -156,25 +148,287 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "Squid Jigger"
+   },
+   {
+    "nom": "Kristina Guison"
+   },
+   {
+    "nom": "Lindred",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Paul Karekezi"
+   },
+   {
+    "nom": "Yannick Rieu Quartet"
+   },
+   {
+    "nom": "WESS BEAUDRY",
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "MacDonald Reiter Bianchi"
+   },
+   {
+    "nom": "CHIBANE",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album el magnifico)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album el magnifico)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "OMAR MBAYE",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album if i am lost)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "MELODJI",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album destin de l homme)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Sugarface Belfo"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Through Line",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "GoldPeach"
+   },
+   {
+    "nom": "Exiled to Life",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Claireyy"
+   },
+   {
+    "nom": "SILENCIO!",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Pomegranate"
+   },
+   {
+    "nom": "Brittany Barry"
+   },
+   {
+    "nom": "Jonathan Lindhorst",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dimitry"
+   },
+   {
+    "nom": "Kolophane",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album another night)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "McGill Percussion Ensemble",
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : classique"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "Olivier Bergeron",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk/pop ≠ classique"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 95,
+   "regles": 228,
    "contreverif": {
-    "non relues (limite)": 346
+    "date confirmée": 184,
+    "date absente de la page": 106,
+    "lien mort remplacé": 22,
+    "page illisible": 33,
+    "non relues (limite)": 6
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 98,
-   "evenements": 2599,
-   "sans_heure": 136,
-   "lieu_a_confirmer": 84,
+   "archives_ajouts": 0,
+   "evenements": 2595,
+   "sans_heure": 56,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
    "liens_salle": {
-    "agregateur": 468,
-    "accueil du site de la salle": 96,
-    "salle introuvable : agrégateur gardé": 255,
-    "page du spectacle chez la salle": 117,
-    "pages lues": 0
+    "agregateur": 476,
+    "accueil du site de la salle": 87,
+    "salle introuvable : agrégateur gardé": 258,
+    "page du spectacle chez la salle": 131,
+    "pages lues": 117
    }
   }
  },
