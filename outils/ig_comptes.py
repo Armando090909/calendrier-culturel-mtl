@@ -140,6 +140,35 @@ class Api:
                 "exemple": ((avec_date or pubs or [{}])[0].get("caption") or "")[:160]}
 
 
+RE_LOCAL = re.compile(r"montr[eé]al|\bmtl\b|qu[eé]bec|\bqc\b|verdun|saint-henri|st-henri|hochelaga|rosemont|villeray|"
+                      r"plateau|mile.?end|ahuntsic|lachine|lasalle|ndg|notre-dame-de-gr[aâ]ce|pointe", re.I)
+
+
+def norme(s: str) -> str:
+    s = s.lower().translate(str.maketrans("éèêëàâäîïôöûüçù", "eeeeaaaiioouucu"))
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def variantes(nom: str) -> list[str]:
+    """Noms de compte plausibles pour un lieu connu seulement par son nom (aucun n'est retenu sans vérification)."""
+    base = re.sub(r"\s*[|(–-].*$", "", nom)
+    mots = [norme(w) for w in base.split() if norme(w)]
+    sans_art = [w for w in mots if w not in ("le", "la", "les", "l", "the", "bar", "cafe")] or mots
+    v = []
+    for m in (mots, sans_art):
+        j = "".join(m)
+        v += [j, j + "mtl", "_".join(m), j + ".mtl", j + "_mtl"]
+    return [h for h in dict.fromkeys(v) if 2 < len(h) <= 30][:6]
+
+
+def correspond(nom: str, res: dict) -> bool:
+    """Compte deviné accepté seulement si son nom reprend celui du lieu ET qu'il se situe à Montréal."""
+    cles = [norme(w) for w in nom.split() if len(norme(w)) > 2 and norme(w) not in ("les", "the", "bar", "cafe", "pub")]
+    nom_ig = norme(res.get("nom_ig") or "")
+    local = RE_LOCAL.search(" ".join(str(res.get(k) or "") for k in ("bio", "site_ig", "nom_ig")))
+    return bool(cles) and all(c in nom_ig for c in cles) and bool(local)
+
+
 def sauver(etat):
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     SORTIE.write_text(json.dumps(etat, ensure_ascii=False, indent=1, sort_keys=True))
@@ -168,6 +197,26 @@ def main():
             proposes, origine = [c["instagram"].lstrip("@").lower()], c.get("source_instagram", c["source"])
         elif c.get("url"):
             proposes, origine = handles_du_site(c["url"], cle), "site de la salle"
+        elif c.get("chercher"):
+            trouve = None
+            try:
+                for h in variantes(cle):
+                    res = api.compte(h)
+                    if res.get("etat") == "ok" and correspond(cle, res):
+                        trouve = (h, res)
+                        break
+            except RuntimeError as e:
+                print("arrêt :", e)
+                break
+            if trouve:
+                etat[cle] = dict(fiche, instagram=trouve[0], origine="nom deviné, vérifié par l'API (nom + Montréal)",
+                                 verifie=auj.isoformat(), **trouve[1])
+                faits += 1
+                print(f"{cle} → @{trouve[0]} (deviné, vérifié)")
+            else:
+                etat[cle] = dict(fiche, etat="compte non trouvé (noms essayés : " + ", ".join(variantes(cle)) + ")",
+                                 verifie=auj.isoformat())
+            continue
         else:
             proposes, origine = [], ""
         if not proposes:
