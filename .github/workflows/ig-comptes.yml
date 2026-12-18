@@ -1,0 +1,30 @@
+# Recensement des comptes Instagram des salles (outils/ig_comptes.py), lecture seule par l'API officielle.
+# Déclenché en modifiant outils/instagram/demande.txt (ou à la main). Résultat : outils/instagram/comptes.json
+name: Comptes Instagram des salles
+on:
+  push:
+    branches: [main]
+    paths: ["outils/instagram/demande.txt"]
+  workflow_dispatch:
+concurrency:
+  group: ig-comptes
+  cancel-in-progress: false
+jobs:
+  recensement:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - run: |
+          git config user.name "collecte-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          python outils/ig_comptes.py
+        env:
+          IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
