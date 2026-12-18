@@ -21,6 +21,7 @@ class TestTriangulation13(unittest.TestCase):
         from connecteurs import plat
         self.assertTrue(SALLES_HORS_ILE.search(plat("Fonderie 1901")))
         self.assertTrue(SALLES_HORS_ILE.search(plat("Salle Albert-Rousseau")))
+        self.assertFalse(SALLES_HORS_ILE.search(plat("Pub West Shefford")))  # 1562, av. du Mont-Royal Est (mtl.org)
         self.assertFalse(SALLES_HORS_ILE.search(plat("La Chapelle Scènes contemporaines")))
 
     def test_marches(self):

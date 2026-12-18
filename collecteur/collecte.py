@@ -607,7 +607,7 @@ def de_cote_pas_due(v: dict | None, auj: date) -> bool:
 
 
 # (14 déc. 2026, triangulation du 13) salles hors de l'île souvent annoncées « Montréal » par les agrégateurs
-SALLES_HORS_ILE = re.compile(r"\b(fonderie 1901|pub west shefford|salle albert rousseau|"
+SALLES_HORS_ILE = re.compile(r"\b(fonderie 1901|salle albert rousseau|"
                              r"salle louis frechette|salle octave cremazie|theatre manuvie|club dix30|maurice o bready|"
                              r"theatre le patriote|studio azrieli|zenith de saint eustache|le zenith)\b")
 
