@@ -20,3 +20,9 @@ class TestLimm(unittest.TestCase):
         self.assertEqual(n.ajuster_discipline("theatre", "Le Magicien d'Oz", "", "TOHU"), "cirque")
         self.assertEqual(n.ajuster_discipline("jeune", "Le Magicien d'Oz", "", "TOHU"), "cirque")
         self.assertEqual(n.ajuster_discipline("theatre", "Le Magicien d'Oz", "", "Théâtre Outremont"), "theatre")
+
+    def test_fermeture(self):
+        # 18 déc. 2026 : « Closed - Happy Holidays! » n'est pas une sortie
+        self.assertTrue(n.est_non_culturel("Closed - Happy Holidays!"))
+        self.assertTrue(n.est_non_culturel("Fermé pour les Fêtes"))
+        self.assertFalse(n.est_non_culturel("Closer : concert de Noël"))

@@ -147,7 +147,14 @@ CATEGORIES_EXCLUES = ["sport", "loisir sportif", "vie democratique", "consultati
 _MARCHE_A_PIED = re.compile(r"\b(defile|grande marche|marche aux flambeaux|marche nocturne|procession)\b")
 
 
+# (18 déc. 2026, Alexandre) avis de fermeture publiés comme des sorties (« Closed - Happy Holidays! » au Upstairs)
+_FERMETURE = re.compile(r"^(closed|ferme|fermee|fermeture|fermes|relache|we are closed|nous sommes fermes|no show|"
+                        r"pas de spectacle|holiday closure|conge)\b")
+
+
 def est_non_culturel(titre: str, categorie: str = "") -> bool:
+    if _FERMETURE.search(plat(titre)):
+        return True
     if _MARCHE_A_PIED.search(plat(titre)) and not _has(titre, [m for m in NON_CULTUREL if not m.startswith("marche ")]):
         return _has(categorie, CATEGORIES_EXCLUES)
     return _has(titre, NON_CULTUREL) or _has(categorie, CATEGORIES_EXCLUES)
@@ -156,6 +163,8 @@ def est_non_culturel(titre: str, categorie: str = "") -> bool:
 def raison_non_culturel(titre: str, categorie: str = "") -> str:
     """Le mot (ou la catégorie) qui écarte la fiche, pour le rapport des fiches écartées."""
     t, c = f" {plat(titre)} ", f" {plat(categorie)} "
+    if _FERMETURE.search(plat(titre)):
+        return "avis de fermeture de la salle"
     m = next((m for m in NON_CULTUREL if f" {m} " in t), None)
     return f"mot « {m} » dans le titre" if m else f"catégorie « {next((m for m in CATEGORIES_EXCLUES if f' {m} ' in c), '?')} »"
 
@@ -646,8 +655,14 @@ def dedoublonner(events: list[dict]) -> list[dict]:
                 # garde le long métrage (« Partout et nulle part » était remplacé par le court qui le précède)
                 _long = lambda x: (bool(re.search(r"(?i)longs?[ -]m[ée]trages?|feature", (x.get("_cat") or "") + " " + (x.get("categorie") or "")))  # noqa: E731
                                    - bool(re.search(r"(?i)courts?[ -]m[ée]trages?|short film", (x.get("_cat") or "") + " " + (x.get("resume") or "")[:60])))
-                mieux = (bool(e.get("heure")), _long(e), -PRIORITE.get(e.get("source", ""), 9)) > \
-                        (bool(old.get("heure")), _long(old), -PRIORITE.get(old.get("source", ""), 9))
+                # (18 déc. 2026, Alexandre) le site de la salle passe avant un agrégateur (Sors-tu, Songkick…), même
+                # sans heure : l'agrégateur complète seulement ce qui manque (heure, prix…) plus bas
+                agr = lambda x: PRIORITE.get(x.get("source", ""), 9) >= 4  # noqa: E731
+                if agr(e) != agr(old):
+                    mieux = agr(old)
+                else:
+                    mieux = (bool(e.get("heure")), _long(e), -PRIORITE.get(e.get("source", ""), 9)) > \
+                            (bool(old.get("heure")), _long(old), -PRIORITE.get(old.get("source", ""), 9))
                 if mieux:
                     garde[i], e = e, old
                 garde[i]["_sources"] = garde[i]["_sources"] | e.get("_sources", set())

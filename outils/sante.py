@@ -127,9 +127,43 @@ def garde_fous(rapport, etat, jour) -> dict:
                                "salles lues depuis Montréal » chaque nuit) ; lire son journal des pages refusées.")
     except Exception as exc:
         print(f"garde:pi : vérification impossible ({exc})")
+    # (18 déc. 2026) taux de qualité des sorties à venir, gardés 30 jours : une baisse de plus de 5 points par rapport au
+    # meilleur des 7 jours précédents = alerte (les descriptions étaient tombées de 92 % à 66 % sans que rien ne le dise)
+    try:
+        d_site = json.loads((Path(__file__).resolve().parent.parent / "docs" / "data.json").read_text(encoding="utf-8"))
+        taux = taux_qualite(d_site, jour)
+        hist = etat.setdefault("taux", {})
+        hist[jour] = taux
+        for k in sorted(hist)[:-30]:
+            hist.pop(k)
+        avant = [v for k, v in hist.items() if k < jour and k >= (date.fromisoformat(jour) - timedelta(days=7)).isoformat()]
+        baisses = [f"- {NOMS_TAUX[m]} : {taux[m]} % aujourd'hui, {max(v.get(m, 0) for v in avant)} % au mieux cette semaine"
+                   for m in NOMS_TAUX if avant and taux[m] < max(v.get(m, 0) for v in avant) - 5]
+        if baisses:
+            out["garde:taux"] = ("Baisse de qualité des sorties à venir",
+                                 "Plus de 5 points de moins que le meilleur des 7 derniers jours :\n" + "\n".join(baisses),
+                                 "Chercher la cause (changement récent du code ou des consignes de l'IA, source en panne) "
+                                 "dans les publications des derniers jours.")
+    except Exception as exc:
+        print(f"garde:taux : vérification impossible ({exc})")
     etat["etapes"] = et or hier
     etat["caches"] = maintenant
     return out
+
+
+NOMS_TAUX = {"resume": "Avec une description", "heure": "Avec une heure", "lien": "Avec un lien vers sa page",
+             "recoupees": "Confirmées par 2 sources ou plus"}
+
+
+def taux_qualite(data: dict, jour: str) -> dict:
+    """Pourcentage des sorties à venir qui ont une description, une heure, un lien précis, 2 sources ou plus."""
+    ev = [e for e in data.get("events", []) if e.get("date", "") >= jour]
+    n = max(len(ev), 1)
+    return {"sorties": len(ev),
+            "resume": round(100 * sum(1 for e in ev if len((e.get("resume") or "").strip()) >= 25) / n),
+            "heure": round(100 * sum(1 for e in ev if e.get("heure")) / n),
+            "lien": round(100 * sum(1 for e in ev if (e.get("url") or "").rstrip("/").count("/") >= 3) / n),
+            "recoupees": round(100 * sum(1 for e in ev if e.get("confirmations", 1) >= 2) / n)}
 
 
 def problemes(rapport, data, etat):
