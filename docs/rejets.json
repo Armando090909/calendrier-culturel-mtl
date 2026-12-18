@@ -11,9 +11,9 @@
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 7,
   "série : pas culturelle ou sans titre": 7,
   "série de film : les séances datées suffisent": 5,
-  "fiche isolée remplacée par la série du spectacle": 5,
   "Sors-tu sans salle (peut-être hors de Montréal)": 4,
   "annulé selon la source": 3,
+  "série : les représentations datées à l'heure suffisent": 3,
   "séance sorstu à une heure que la salle ne donne pas": 3,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "série déjà au calendrier par ses représentations": 2,
@@ -1829,6 +1829,29 @@
     "source": ""
    }
   ],
+  "série : les représentations datées à l'heure suffisent": [
+   {
+    "titre": "Marie Chouinard – Henri Michaux : Mouvements + Selected solos and duets",
+    "date": "2026-12-16 → 2026-12-19",
+    "lieu": "Monument-National",
+    "url": "https://www.placedesarts.com/en/event/marie-chouinard-henri-michaux",
+    "source": ""
+   },
+   {
+    "titre": "Gaëlle Bien-Aimé – Les meetings de Madame Appolon",
+    "date": "2026-12-26 → 2026-12-26",
+    "lieu": "Duceppe",
+    "url": "https://www.placedesarts.com/evenement/gaelle-bien-aime-les-meetings-de-madame-appolon",
+    "source": ""
+   },
+   {
+    "titre": "Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski",
+    "date": "2026-12-16 → 2026-12-27",
+    "lieu": "Tangente",
+    "url": "https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
+    "source": ""
+   }
+  ],
   "série de film : les séances datées suffisent": [
    {
     "titre": "Autofiction",
@@ -1873,43 +1896,6 @@
     "lieu": "Parc La Fontaine",
     "url": "https://noeldansleparc.com/parc-lafontaine/",
     "source": ""
-   }
-  ],
-  "fiche isolée remplacée par la série du spectacle": [
-   {
-    "titre": "Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski – Échos contemporains",
-    "date": "2026-12-18",
-    "lieu": "Tangente",
-    "url": "https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
-    "source": "salles"
-   },
-   {
-    "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-18",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "source": "salles"
-   },
-   {
-    "titre": "Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski – Échos contemporains",
-    "date": "2026-12-19",
-    "lieu": "Tangente",
-    "url": "https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
-    "source": "salles"
-   },
-   {
-    "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-19",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "source": "salles"
-   },
-   {
-    "titre": "Gaëlle Bien-Aimé – Les meetings de Madame Appolon",
-    "date": "2026-12-26",
-    "lieu": "Duceppe",
-    "url": "https://www.placedesarts.com/en/event/gaelle-bien-aime-les-meetings-de-madame-appolon",
-    "source": "salles"
    }
   ],
   "séance sorstu à une heure que la salle ne donne pas": [
@@ -2079,7 +2065,7 @@
   ]
  },
  "disparues": {
-  "total": 63,
+  "total": 61,
   "liste": [
    {
     "titre": "Raquel and friends – A stand-up comedy show (early show)",
@@ -2096,25 +2082,11 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-18",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "raison": "fiche isolée remplacée par la série du spectacle"
-   },
-   {
     "titre": "Chaude Chaleur + Clara Dahlie",
     "date": "2026-12-18",
     "lieu": "Le Ministère",
     "url": "https://leministere.ca/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
-   },
-   {
-    "titre": "Marie Chouinard – Henri Michaux : Mouvements + Solos et duos",
-    "date": "2026-12-19",
-    "lieu": "Monument-National",
-    "url": "https://www.placedesarts.com/evenement/marie-chouinard-henri-michaux",
-    "raison": "fiche isolée remplacée par la série du spectacle"
    },
    {
     "titre": "Chris Ka Long Au – Récital de piano (doctorat I)",
@@ -2485,7 +2457,7 @@
     "date": "2026-12-16 → 2026-12-27",
     "lieu": "Tangente",
     "url": "https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
-    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+    "raison": "série : les représentations datées à l'heure suffisent"
    },
    {
     "titre": "Liminal : Étirer les marges - Maria Ezcurra",
