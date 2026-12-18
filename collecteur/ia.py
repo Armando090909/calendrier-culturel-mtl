@@ -43,8 +43,11 @@ Règles :
   dates administratives et activités réservées aux membres.
 - "titre" : quand la page donne l'artiste (ou la compagnie) ET le titre du spectacle, mets les deux, l'artiste d'abord :
   « Louis-José Houde – Et jusqu'à la fin la beauté », « Michel Rivard – Après, on va où? ». Un titre seul ne dit rien au public.
-- "resume" : écris-le dans tes propres mots, sans recopier les phrases de la page (droit d'auteur). Si la page ne décrit
-  pas l'événement, mets null : jamais de phrase creuse (« sans précision dans la page », « soirée proposée par la salle »).
+- "resume" : écris-le dans tes propres mots, sans recopier les phrases de la page (droit d'auteur). Si la page décrit peu
+  l'événement, écris quand même une phrase factuelle avec ce qu'elle montre : genre, format, artistes, public visé
+  (« Soirée de musique électronique avec Lynnic et ItsArius », « Séance de comptines pour les tout-petits et leur
+  parent », « Cabaret humoristique mené par une drag queen »). null seulement si tu ne sais rien de plus que le titre.
+  Jamais de phrase creuse (« sans précision dans la page », « soirée proposée par la salle »).
 - Un vernissage, finissage ou visite commentée est un événement de discipline "expo" ; une exposition en cours est une série "expo".
 - "fete" = seulement ce qui se rattache à une fête du calendrier ou à un congé, religieux ou non : Halloween, Noël et
   temps des Fêtes, Jour de l'An, Action de grâce, Saint-Jean et Fête nationale, Fête du Canada, Pâques, Hanoukka, Diwali,
