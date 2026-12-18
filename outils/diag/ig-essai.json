@@ -1,0 +1,37 @@
+{
+ "etapes": [
+  {
+   "etape": "compte relié à la page",
+   "ok": true,
+   "detail": "ccmtl.ca"
+  },
+  {
+   "etape": "lecture @rockettebar",
+   "ok": false,
+   "detail": {
+    "code": 10,
+    "sous_code": null,
+    "message": "(#10) Application does not have permission for this action"
+   }
+  },
+  {
+   "etape": "lecture @littleloftmtl",
+   "ok": false,
+   "detail": {
+    "code": 10,
+    "sous_code": null,
+    "message": "(#10) Application does not have permission for this action"
+   }
+  },
+  {
+   "etape": "lecture @_toscadura_",
+   "ok": false,
+   "detail": {
+    "code": 10,
+    "sous_code": null,
+    "message": "(#10) Application does not have permission for this action"
+   }
+  }
+ ],
+ "quota": "{\"call_count\":0,\"total_cputime\":0,\"total_time\":0}"
+}
