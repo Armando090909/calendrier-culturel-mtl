@@ -70,7 +70,8 @@ def candidats() -> list[dict]:
 
 PLATEFORMES = ("ma.to", "lepointdevente", "eventbrite", "tickettailor", "showpass", "universe.com", "songkick",
                "bandsintown", "linktr.ee", "tuxedo", "ticketmaster", "admission", "zeffy", "dice.fm", "sors-tu",
-               "askapunk", "montreal.ca", "donnees.montreal", "google.com", "wixsite", "squarespace")
+               "askapunk", "montreal.ca", "donnees.montreal", "google.com", "wixsite", "squarespace",
+               "restomontreal", "themain.com", "mtl.org", "timeout.com", "facebook.com")
 
 
 def handles_du_site(url: str, nom: str) -> list[str]:
