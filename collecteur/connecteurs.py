@@ -454,7 +454,7 @@ def texte_page(html: str, base_url: str) -> str:
 
 
 def urls_modele(cfg: dict, debut: date, fin: date) -> list[str]:
-    """Développe {jour} {mois_fr} {month_en} {annee} {page} selon cfg['repeter'] : jour | mois | (rien)."""
+    """Développe {jour} {mois_fr} {month_en} {annee} {page} {date} (AAAA-MM-JJ) selon cfg['repeter'] : jour | mois | (rien)."""
     modele = cfg["url"]
     rep = cfg.get("repeter")
     urls = []
@@ -463,13 +463,13 @@ def urls_modele(cfg: dict, debut: date, fin: date) -> list[str]:
         for i in range(n):
             d = debut + timedelta(days=i)
             urls.append(modele.format(jour=d.day, mois_fr=MOIS_FR[d.month - 1], month_en=MOIS_EN[d.month - 1],
-                                      annee=d.year, page=1))
+                                      annee=d.year, page=1, date=d.isoformat()))
     elif rep == "mois":
         d = debut.replace(day=1)
         for _ in range(int(cfg.get("mois", 2))):
             for p in range(1, int(cfg.get("pages", 1)) + 1):
                 urls.append(modele.format(jour=1, mois_fr=MOIS_FR[d.month - 1], month_en=MOIS_EN[d.month - 1],
-                                          annee=d.year, page=p))
+                                          annee=d.year, page=p, date=d.isoformat()))
             d = (d.replace(day=28) + timedelta(days=4)).replace(day=1)
     else:
         urls.append(modele)
