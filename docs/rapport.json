@@ -1,9 +1,11 @@
 {
  "date": "2026-12-18",
  "statut": "publié",
- "evenements": 2599,
+ "evenements": 2601,
  "expositions": 232,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Webdiffusion en ligne"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -167,7 +169,10 @@
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
    "2027-01-09 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-19 : « Metropolis in Cine-Concert » (Maison symphonique) = « Orchestre symphonique de Montréal – Metropolis en  » (Maison symphonique)",
+   "2027-01-21 : « Do Phan Hoi – Rocking Boat + Vías – Nuit devient j » (Atrium des Grands Ballets (Édifice Wilder)) = « Do Phan Hoi + Vías » (Tangente)",
+   "2027-01-22 : « Do Phan Hoi – Rocking Boat + Vías – Nuit devient j » (Atrium des Grands Ballets (Édifice Wilder)) = « Do Phan Hoi + Vías » (Tangente)",
    "2027-01-22 : « Guy Nantel – Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel – Bienveillant » (Salle Pierre-Mercure)",
+   "2027-01-23 : « Do Phan Hoi – Rocking Boat + Vías – Nuit devient j » (Atrium des Grands Ballets (Édifice Wilder)) = « Do Phan Hoi + Vías » (Tangente)",
    "2027-01-28 : « Richard Strauss – Le Chevalier à la rose » (Maison symphonique) = « Le Chevalier à la rose – Richard Strauss » (Maison symphonique)",
    "2027-01-29 : « Mario Tessier – Champion » (Centre Pierre-Peladeau) = « Mario Tessier – Champion » (Salle Pierre-Mercure)",
    "2027-01-30 : « PUST (MTL) @ Turbo Haüs III » (Turbo Haüs) = « Nüshu + PUST + Goudron » (Turbo Haüs)",
@@ -179,43 +184,20 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
-  "catalogues": [
-   {
-    "nom": "Sugarface Belfo"
-   },
-   {
-    "nom": "Hakim Saldae"
-   },
-   {
-    "nom": "Chloé Chabanole"
-   },
-   {
-    "nom": "Joe Evil",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
    "regles": 230,
    "contreverif": {
     "date confirmée": 188,
     "date absente de la page": 107,
     "lien mort remplacé": 23,
-    "page illisible": 33
+    "page illisible": 33,
+    "non relues (limite)": 2
    },
    "controle": null
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2599,
+   "evenements": 2601,
    "sans_heure": 56,
    "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
@@ -224,7 +206,7 @@
     "accueil du site de la salle": 87,
     "salle introuvable : agrégateur gardé": 258,
     "page du spectacle chez la salle": 131,
-    "pages lues": 51
+    "pages lues": 0
    }
   }
  },
@@ -665,12 +647,16 @@
   },
   {
    "source": "Tangente",
-   "evenements": 0,
-   "series": 3,
+   "evenements": 6,
+   "series": 5,
    "erreur": null,
-   "note": "repris du 2026-12-17",
+   "note": "repris du 2026-12-18",
    "diagnostic": [
-    "annonces à venir dans la page : 10 (https://tangentedanse.ca/en/event/)"
+    "annonces à venir dans la page : 10 (https://tangentedanse.ca/en/event/)",
+    "annonces à venir dans la page : 5 (https://tangentedanse.ca/en/event/alexandre-morin-jessica-muszynski/)",
+    "page longue lue en 2 morceaux : https://tangentedanse.ca/en/event/do-phan-hoi-vias/",
+    "annonces à venir dans la page : 5 (https://tangentedanse.ca/en/event/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/)",
+    "cumul : 0 sorties et 3 séries à venir de la lecture du 2026-12-17 gardées"
    ]
   },
   {
