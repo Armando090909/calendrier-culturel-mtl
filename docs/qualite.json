@@ -3,8 +3,8 @@
  "regles": {
   "titre mal encodé": 21,
   "heure improbable": 3,
-  "date absente de la page officielle": 106,
-  "page de la sortie disparue": 22,
+  "date absente de la page officielle": 107,
+  "page de la sortie disparue": 23,
   "heures différentes selon les sources": 76
  },
  "journal": [
@@ -1377,6 +1377,24 @@
    "url": "https://cabaretliondor.com/evenement/zambomba-flamenca-3/?id=3654"
   },
   {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Marie Madeleine — séance",
+   "date": "2026-12-21",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/marie-madeleine-2026-12-21-2045"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Judy Décarie avec Pataugeoire, Embo/Phlébite, Erwan et Mauvaise Augure",
+   "date": "2026-12-21",
+   "lieu": "Quai des Brumes",
+   "source": "salles",
+   "url": "https://quaidesbrumes.ca/evenements/papillon-doux-embo-phlebite-ccf21/"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "14:00 gardée (montreal.ca), 15:00 écartée (montreal.ca)",
    "titre": "Lis avec Poilu",
@@ -1789,32 +1807,13 @@
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://lepointdevente.com/billets/pna261220002?lang=fr"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
-   "titre": "Blaise Labamba",
-   "date": "2026-12-25",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna261225001?lang=fr"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (balattou.com), 21:30 écartée (lepointdevente.com)",
-   "titre": "Team Salsa Sextet",
-   "date": "2026-12-26",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/"
   }
  ],
  "contreverif": {
-  "date confirmée": 184,
-  "date absente de la page": 106,
-  "lien mort remplacé": 22,
-  "page illisible": 33,
-  "non relues (limite)": 6
+  "date confirmée": 188,
+  "date absente de la page": 107,
+  "lien mort remplacé": 23,
+  "page illisible": 33
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1850,9 +1849,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 572,
+   "erreurs": 573,
    "sorties": 1088,
-   "taux": 52.6
+   "taux": 52.7
   },
   {
    "source": "zeffy.com",

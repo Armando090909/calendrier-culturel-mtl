@@ -96,7 +96,7 @@
     "decision": "publié",
     "raison": "danse, Montréal, titre, date et lieu cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "21/01/2027",
     "lieu": "Édifice Wilder - salle orange"
    },
@@ -105,7 +105,7 @@
     "decision": "publié",
     "raison": "danse, Montréal, titre, date et lieu cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "22/01/2027",
     "lieu": "Édifice Wilder (salle orange)"
    },
@@ -114,7 +114,7 @@
     "decision": "publié",
     "raison": "danse, Montréal, titre, date et lieu cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "23/01/2027",
     "lieu": "Édifice Wilder (salle orange)"
    },
@@ -123,7 +123,7 @@
     "decision": "publié",
     "raison": "danse, Montréal, titre, date et lieu cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "24/01/2027",
     "lieu": "Édifice Wilder"
    }
@@ -179,14 +179,37 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "Sugarface Belfo"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 228,
+   "regles": 230,
    "contreverif": {
-    "date confirmée": 184,
-    "date absente de la page": 106,
-    "lien mort remplacé": 22,
-    "page illisible": 33,
-    "non relues (limite)": 6
+    "date confirmée": 188,
+    "date absente de la page": 107,
+    "lien mort remplacé": 23,
+    "page illisible": 33
    },
    "controle": null
   },
@@ -201,7 +224,7 @@
     "accueil du site de la salle": 87,
     "salle introuvable : agrégateur gardé": 258,
     "page du spectacle chez la salle": 131,
-    "pages lues": 0
+    "pages lues": 51
    }
   }
  },
