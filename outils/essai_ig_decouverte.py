@@ -1,0 +1,57 @@
+"""Essai (lecture seule) de l'API officielle « Business Discovery » d'Instagram (Meta).
+
+But : savoir si notre jeton Facebook (secret FACEBOOK_JETON, déjà utilisé pour publier) peut lire les
+publications publiques de comptes Instagram professionnels de salles, par l'API officielle — sans jamais
+ouvrir instagram.com. N'écrit rien sur Instagram. Ne montre jamais le jeton.
+Comptes à essayer : lignes de outils/diag/ig-essai.txt (un nom d'utilisateur par ligne, sans @).
+Résultat : outils/diag/ig-essai.json
+"""
+import json
+import os
+from pathlib import Path
+
+import requests
+
+RACINE = Path(__file__).resolve().parent.parent
+BASE = "https://graph.facebook.com/v26.0"
+
+
+def erreur(r):
+    try:
+        e = r.json().get("error", {})
+        return {"code": e.get("code"), "sous_code": e.get("error_subcode"), "message": e.get("message")}
+    except Exception:
+        return {"http": r.status_code}
+
+
+def main():
+    sortie = {"etapes": []}
+    jeton, page = os.environ.get("FACEBOOK_JETON"), os.environ.get("FACEBOOK_PAGE_ID")
+    if not jeton or not page:
+        sortie["etapes"].append({"etape": "secrets", "ok": False, "detail": "FACEBOOK_JETON ou FACEBOOK_PAGE_ID absent"})
+    else:
+        r = requests.get(f"{BASE}/{page}", params={"fields": "instagram_business_account{id,username}", "access_token": jeton}, timeout=30)
+        compte = r.json().get("instagram_business_account") if r.ok else None
+        sortie["etapes"].append({"etape": "compte relié à la page", "ok": bool(compte),
+                                 "detail": compte.get("username") if compte else erreur(r)})
+        if compte:
+            noms = [l.strip().lstrip("@") for l in (RACINE / "outils/diag/ig-essai.txt").read_text().splitlines()
+                    if l.strip() and not l.startswith("#")]
+            champs = "business_discovery.username({u}){{username,name,media_count,media.limit(6){{caption,timestamp,permalink,media_type}}}}"
+            for u in noms:
+                r = requests.get(f"{BASE}/{compte['id']}", params={"fields": champs.format(u=u), "access_token": jeton}, timeout=30)
+                if not r.ok:
+                    sortie["etapes"].append({"etape": f"lecture @{u}", "ok": False, "detail": erreur(r)})
+                    continue
+                bd = r.json().get("business_discovery", {})
+                pubs = [{"date": m.get("timestamp"), "type": m.get("media_type"), "lien": m.get("permalink"),
+                         "texte": (m.get("caption") or "")[:300]} for m in bd.get("media", {}).get("data", [])]
+                sortie["etapes"].append({"etape": f"lecture @{u}", "ok": True, "nom": bd.get("name"),
+                                         "publications": bd.get("media_count"), "dernieres": pubs})
+            sortie["quota"] = r.headers.get("x-business-use-case-usage") or r.headers.get("x-app-usage")
+    (RACINE / "outils/diag/ig-essai.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
+    print(json.dumps(sortie, ensure_ascii=False, indent=1)[:3000])
+
+
+if __name__ == "__main__":
+    main()

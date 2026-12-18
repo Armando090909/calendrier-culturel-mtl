@@ -1,0 +1,29 @@
+# Essai en lecture seule de l'API officielle Instagram « Business Discovery » (outils/essai_ig_decouverte.py).
+# Déclenché en modifiant outils/diag/ig-essai.txt. Résultat : outils/diag/ig-essai.json
+name: Essai Instagram (lecture officielle)
+on:
+  push:
+    branches: [main]
+    paths: ["outils/diag/ig-essai.txt"]
+  workflow_dispatch:
+jobs:
+  essai:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python outils/essai_ig_decouverte.py
+        env:
+          FACEBOOK_JETON: ${{ secrets.FACEBOOK_JETON }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+      - run: |
+          git config user.name "collecte-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          git add outils/diag/ig-essai.json
+          git commit -m "Essai Instagram (lecture officielle)" && { git pull --rebase -X theirs origin main; git push; } || true
