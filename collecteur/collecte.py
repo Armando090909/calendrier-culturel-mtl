@@ -1429,6 +1429,11 @@ def main() -> int:
 
     # Jeune public : catégorie à part entière (la discipline d'origine est gardée dans « sous »)
     for e in events:
+        # (18 déc. 2026, Alexandre) TOHU : le cirque reste du cirque, même pour toute la famille (« Jeune public » en plus)
+        if e["jeunePublic"] and plat(e.get("lieu") or "") in ("tohu", "la tohu"):
+            e["discipline"] = "cirque"
+            e["aussi"] = (["jeune"] + [a for a in (e.get("aussi") or []) if a != "jeune"])[:2]
+            continue
         if e["jeunePublic"] and e["discipline"] != "jeune":
             e["sous"], e["discipline"] = e["discipline"], "jeune"
 
