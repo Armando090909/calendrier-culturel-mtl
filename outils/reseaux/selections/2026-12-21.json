@@ -110,32 +110,6 @@
    "mode": "connu"
   },
   {
-   "k": "danse",
-   "e": {
-    "date": "2026-12-24",
-    "heure": "09:00",
-    "discipline": "danse",
-    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
-    "lieu": "Studio 303",
-    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
-    "complet": false,
-    "jeunePublic": false,
-    "source": "salles",
-    "confirmations": 1,
-    "affiche": {
-     "url": "https://www.studio303.ca/wp-content/uploads/2026/06/website-chanel-cheiban-rayanne-fawaz-inconnu-1.png",
-     "credit": "studio303.ca",
-     "lien": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/"
-    },
-    "resume": "Résidence de deux chorégraphes libanaises mêlant documentaire et création dansée sur la mémoire, la migration et le dabke, danse traditionnelle du Levant.",
-    "resume_en": "Residency of two Lebanese choreographers blending documentary and dance creation on memory, migration and the dabke, a traditional dance of the Levant.",
-    "ics": "2026-12-24-chanel-cheiban-rayanne-fawaz-buzur-34e540"
-   },
-   "accroche": "Découvre un documentaire dansé sur la mémoire, la migration et le dabke.",
-   "accroche_en": "Discover a danced documentary on memory, migration and the dabke.",
-   "mode": "découverte"
-  },
-  {
    "k": "humour",
    "e": {
     "date": "2026-12-25",
@@ -189,6 +163,34 @@
    },
    "accroche": "Vois du cirque et de l'acrobatie dans l'univers d'Assassin's Creed.",
    "accroche_en": "See circus and acrobatics inspired by the Assassin's Creed universe.",
+   "mode": "découverte"
+  },
+  {
+   "k": "danse",
+   "e": {
+    "date": "2026-12-26",
+    "heure": "19:30",
+    "discipline": "danse",
+    "titre": "Les Grands Ballets – Casse-Noisette",
+    "lieu": "Salle Wilfrid-Pelletier",
+    "url": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets",
+    "complet": false,
+    "jeunePublic": false,
+    "source": "salles",
+    "resume": "Version classique du ballet de Noël présentée par Les Grands Ballets.",
+    "confirmations": 1,
+    "affiche": {
+     "url": "https://cdn.placedesarts.com/tranforms/_1200x630_crop_center-center_82_none_ns/CN2026_2400x1035.jpg?mtime=1793804313",
+     "credit": "placedesarts.com",
+     "lien": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets"
+    },
+    "billets": "https://am.ticketmaster.com/pda/fr-ca/buy/virtual-venue/RzZXMTIwNU0=",
+    "prix": "194 $",
+    "resume_en": "Classic version of the Christmas ballet presented by Les Grands Ballets.",
+    "ics": "2026-12-26-les-grands-ballets-casse-noisette-145245"
+   },
+   "accroche": "Plonge dans la version classique du ballet de Noël signée Les Grands Ballets.",
+   "accroche_en": "Dive into the classic take on the Christmas ballet, by Les Grands Ballets.",
    "mode": "découverte"
   },
   {
@@ -353,10 +355,10 @@
    }
   },
   "danse": {
-   "salle": {
-    "compte": "studio303",
-    "sur": true,
-    "source": "https://www.studio303.ca/"
+   "artiste": {
+    "compte": "placedesarts",
+    "sur": false,
+    "source": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets"
    }
   },
   "humour": {},
@@ -426,15 +428,39 @@
   "danse": {
    "liste": [
     {
-     "nom": "Chanel Cheiban",
-     "role": "chorégraphe"
+     "nom": "Fernand Nault",
+     "role": "chorégraphie (chorégraphies)"
     },
     {
-     "nom": "Rayanne Fawaz",
-     "role": "chorégraphe"
+     "nom": "Piotr Ilitch Tchaïkovski",
+     "role": "musique"
+    },
+    {
+     "nom": "Marius Petipa",
+     "role": "livret ; chorégraphie d'après l'original"
+    },
+    {
+     "nom": "Lev Ivanov",
+     "role": "chorégraphie d'après l'original"
+    },
+    {
+     "nom": "Jean-Claude Picard",
+     "role": "chef d'orchestre"
+    },
+    {
+     "nom": "Peter Horne",
+     "role": "décors"
+    },
+    {
+     "nom": "François Barbeau",
+     "role": "costumes"
+    },
+    {
+     "nom": "Nicolas Cernovitch",
+     "role": "éclairages"
     }
    ],
-   "source": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/"
+   "source": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets"
   },
   "humour": {
    "liste": [
