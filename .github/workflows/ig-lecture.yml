@@ -1,0 +1,31 @@
+# Essai de lecture des publications Instagram des salles (outils/ig_lecture.py) : rien n'est publié sur le site.
+# Déclenché en modifiant outils/instagram/essai_lecture.txt. Résultat : outils/instagram/essai_lecture.md
+name: Lecture Instagram (essai)
+on:
+  push:
+    branches: [main]
+    paths: ["outils/instagram/essai_lecture.txt"]
+  workflow_dispatch:
+jobs:
+  lecture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r collecteur/requirements.txt
+      - run: python outils/ig_lecture.py
+        env:
+          IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      - run: |
+          git config user.name "collecte-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          git add outils/instagram/essai_lecture.json outils/instagram/essai_lecture.md
+          git commit -m "Essai de lecture Instagram" && { git pull --rebase -X theirs origin main; git push; } || true

@@ -1,0 +1,168 @@
+"""Lecture des publications Instagram des salles (API officielle « Business Discovery », lecture seule) → événements.
+
+ESSAI (19 déc. 2026) : rien n'est publié sur le site. Pour chaque salle de outils/instagram/essai_lecture.txt
+(nom tel que dans outils/instagram/comptes.json), lit ses dernières publications, et l'IA en extrait les événements
+à venir : d'abord le texte, puis l'affiche (image) quand le texte ne donne pas de date.
+Résultat : outils/instagram/essai_lecture.json et outils/instagram/essai_lecture.md (à relire avant de brancher).
+Jetons : IG_LECTURE_JETON (Meta, lecture seule) et ANTHROPIC_API_KEY.
+"""
+import json
+import os
+import sys
+import time
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+import requests
+
+RACINE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RACINE / "collecteur"))
+import ia  # noqa: E402
+
+BASE = "https://graph.facebook.com/v26.0"
+DOSSIER = RACINE / "outils/instagram"
+JOURS_PUBS = 45          # publications des 45 derniers jours
+MAX_IMAGES = 5           # affiches envoyées à l'IA par salle (coût)
+FENETRE = 60             # événements des 60 prochains jours (règle du site)
+
+CONSIGNE = """Tu lis les dernières publications Instagram d'un lieu culturel de Montréal, « {nom} » (@{compte}),
+pour un calendrier culturel de l'île de Montréal. Aujourd'hui : {auj}.
+
+Donne seulement les ÉVÉNEMENTS CULTURELS PUBLICS À VENIR (du {auj} au {fin}) annoncés dans ces publications :
+concerts, spectacles, DJ, humour, théâtre, danse, cinéma, vernissages, lectures, soirées thématiques.
+Pas de : happy hour, brunch, menu, match sportif, fermeture, offre d'emploi, événement déjà passé, événement privé.
+
+Règles :
+- La date doit être écrite (texte ou affiche). « Ce soir », « demain », « samedi » : compte à partir de la DATE DE
+  PUBLICATION de la publication, pas d'aujourd'hui. Si l'année manque, prends la prochaine occurrence.
+- Une soirée récurrente (« tous les mardis ») : seulement les dates explicitement annoncées, sinon les 4 prochaines.
+- N'invente rien : heure, prix, artistes seulement s'ils sont écrits. Sinon null.
+- Lieu : « {nom} » sauf si la publication annonce un autre lieu (alors donne ce lieu).
+- « publication » : le numéro de la publication d'où vient l'information.
+- « certitude » : « haute » si date, lieu et titre sont explicites ; « moyenne » si une déduction a été nécessaire.
+
+Réponds uniquement en JSON :
+{{"evenements": [{{"titre": "...", "date": "AAAA-MM-JJ", "heure": "HH:MM" ou null, "lieu": "...",
+"artistes": ["..."], "prix": "..." ou null, "discipline": "musique|humour|theatre|danse|cinema|arts|lettres|autre",
+"resume": "une phrase factuelle", "publication": 0, "certitude": "haute|moyenne"}}]}}
+
+Publications (la plus récente d'abord) :
+"""
+
+
+def appel_ia(contenu: list) -> str:
+    entetes = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
+               "content-type": "application/json"}
+    if os.environ.get("ANTHROPIC_WORKSPACE_ID"):
+        entetes["anthropic-workspace-id"] = os.environ["ANTHROPIC_WORKSPACE_ID"]
+    r = requests.post(ia.API, timeout=240, headers=entetes, json={
+        "model": ia.MODELE, "max_tokens": 6000, "messages": [{"role": "user", "content": contenu}]})
+    if r.status_code >= 400:
+        raise RuntimeError(f"API {r.status_code} : {r.text[:300]}")
+    return "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
+
+
+def publications(jeton, ig, compte):
+    champs = (f"business_discovery.username({compte}){{name,media.limit(15){{caption,timestamp,permalink,media_type,"
+              f"media_url,thumbnail_url,children{{media_url,media_type}}}}}}")
+    r = requests.get(f"{BASE}/{ig}", params={"fields": champs, "access_token": jeton}, timeout=30)
+    r.raise_for_status()
+    return r.json().get("business_discovery", {}).get("media", {}).get("data", [])
+
+
+def image_de(m):
+    if m.get("media_type") == "VIDEO":
+        return m.get("thumbnail_url")
+    if m.get("media_type") == "CAROUSEL_ALBUM":
+        for c in (m.get("children") or {}).get("data", []):
+            if c.get("media_type") == "IMAGE":
+                return c.get("media_url")
+    return m.get("media_url")
+
+
+def main():
+    jeton, page = os.environ["IG_LECTURE_JETON"], os.environ["FACEBOOK_PAGE_ID"]
+    ig = requests.get(f"{BASE}/{page}", params={"fields": "instagram_business_account{id}", "access_token": jeton},
+                      timeout=30).json()["instagram_business_account"]["id"]
+    comptes = json.loads((DOSSIER / "comptes.json").read_text())
+    noms = [l.strip() for l in (DOSSIER / "essai_lecture.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+    auj = date.today()
+    fin = auj + timedelta(days=FENETRE)
+    sortie = {"date": auj.isoformat(), "salles": {}}
+    for nom in noms:
+        compte = (comptes.get(nom) or {}).get("instagram")
+        fiche = {"compte": compte}
+        if not compte:
+            sortie["salles"][nom] = dict(fiche, erreur="compte inconnu")
+            continue
+        try:
+            pubs = publications(jeton, ig, compte)
+        except Exception as e:
+            sortie["salles"][nom] = dict(fiche, erreur=f"lecture Instagram : {e}")
+            continue
+        limite = datetime.now().astimezone() - timedelta(days=JOURS_PUBS)
+        pubs = [m for m in pubs if datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") >= limite]
+        contenu = [{"type": "text", "text": CONSIGNE.format(nom=nom, compte=compte, auj=auj, fin=fin)}]
+        images = 0
+        for i, m in enumerate(pubs):
+            texte = (m.get("caption") or "").strip()
+            contenu.append({"type": "text", "text": f"\n--- Publication {i} — publiée le {m['timestamp'][:10]} ---\n{texte[:2500] or '(sans texte)'}"})
+            # l'affiche seulement si le texte ne donne pas de date (coût) : c'est souvent là qu'est la programmation
+            if images < MAX_IMAGES and not ia_date(texte) and image_de(m):
+                contenu.append({"type": "image", "source": {"type": "url", "url": image_de(m)}})
+                images += 1
+        fiche.update(publications=len(pubs), affiches_lues=images)
+        if not pubs:
+            sortie["salles"][nom] = dict(fiche, evenements=[])
+            continue
+        try:
+            rep = ia.lire_json(appel_ia(contenu))
+            evs = rep.get("evenements", []) if isinstance(rep, dict) else []
+        except Exception as e:
+            # une image refusée (lien expiré) ne doit pas tout faire échouer : nouvel essai, texte seulement
+            try:
+                rep = ia.lire_json(appel_ia([c for c in contenu if c["type"] == "text"]))
+                evs = rep.get("evenements", []) if isinstance(rep, dict) else []
+                fiche["note"] = f"affiches ignorées ({str(e)[:120]})"
+            except Exception as e2:
+                sortie["salles"][nom] = dict(fiche, erreur=f"IA : {e2}")
+                continue
+        for ev in evs:
+            i = ev.get("publication")
+            if isinstance(i, int) and 0 <= i < len(pubs):
+                ev["lien"] = pubs[i].get("permalink")
+                ev["publie_le"] = pubs[i]["timestamp"][:10]
+        evs = [e for e in evs if isinstance(e.get("date"), str) and auj.isoformat() <= e["date"] <= fin.isoformat()]
+        sortie["salles"][nom] = dict(fiche, evenements=sorted(evs, key=lambda e: (e["date"], e.get("heure") or "")))
+        print(f"{nom} (@{compte}) : {len(pubs)} publications, {images} affiches, {len(evs)} événements")
+        time.sleep(3)
+    (DOSSIER / "essai_lecture.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
+    (DOSSIER / "essai_lecture.md").write_text(rapport(sortie))
+
+
+def ia_date(texte: str) -> bool:
+    import re
+    return bool(re.search(r"\b\d{1,2}\s*(janv|f[ée]v|mars|avr|mai|juin|juil|ao[uû]|sept|oct|nov|d[ée]c|jan|feb|apr|may|jun|jul|aug|sep)"
+                          r"|\b(janv|f[ée]v|avr|juil|sept|oct|nov|d[ée]c|jan|feb|apr|jun|jul|aug|sep)[a-zé]*\.?\s+\d{1,2}\b"
+                          r"|\b\d{1,2}/\d{1,2}\b|\b\d{1,2}\.\d{1,2}\b", texte, re.I))
+
+
+def rapport(s):
+    lignes = [f"# Essai de lecture Instagram — {s['date']}", ""]
+    total = 0
+    for nom, f in s["salles"].items():
+        evs = f.get("evenements", [])
+        total += len(evs)
+        lignes.append(f"## {nom} (@{f.get('compte')}) — {len(evs)} événement(s)"
+                      + (f" — ERREUR : {f['erreur']}" if f.get("erreur") else "")
+                      + (f" — {f['note']}" if f.get("note") else ""))
+        for e in evs:
+            lignes.append(f"- {e['date']} {e.get('heure') or '--:--'} · {e.get('titre')} · {e.get('lieu')} · "
+                          f"{e.get('discipline')} · certitude {e.get('certitude')} · [publication]({e.get('lien')})")
+        lignes.append("")
+    lignes.insert(1, f"Total : {total} événements, {len(s['salles'])} salles.")
+    return "\n".join(lignes)
+
+
+if __name__ == "__main__":
+    main()
