@@ -1,11 +1,19 @@
-# Essai de lecture des publications Instagram des salles (outils/ig_lecture.py) : rien n'est publié sur le site.
-# Déclenché en modifiant outils/instagram/essai_lecture.txt. Résultat : outils/instagram/essai_lecture.md
-name: Lecture Instagram (essai)
+# Lecture des publications Instagram des salles (outils/ig_lecture.py, API officielle de Meta, lecture seule).
+# Une fois par jour, après la collecte (le cron de GitHub n'est pas fiable), ou en modifiant outils/instagram/lecture.txt.
+# Résultat : collecteur/cache/instagram_lecture.json (lu par la source « Instagram des salles ») et
+# outils/instagram/essai_lecture.md (rapport lisible).
+name: Lecture Instagram
 on:
+  workflow_run:
+    workflows: ["Collecte des événements"]
+    types: [completed]
   push:
     branches: [main]
-    paths: ["outils/instagram/essai_lecture.txt"]
+    paths: ["outils/instagram/lecture.txt"]
   workflow_dispatch:
+concurrency:
+  group: ig-lecture
+  cancel-in-progress: false
 jobs:
   lecture:
     runs-on: ubuntu-24.04
@@ -14,6 +22,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -27,5 +37,5 @@ jobs:
       - run: |
           git config user.name "collecte-automatique"
           git config user.email "actions@users.noreply.github.com"
-          git add outils/instagram/essai_lecture.json outils/instagram/essai_lecture.md
-          git commit -m "Essai de lecture Instagram" && { git pull --rebase -X theirs origin main; git push; } || true
+          git add outils/instagram/essai_lecture.json outils/instagram/essai_lecture.md collecteur/cache/instagram_lecture.json
+          git commit -m "Lecture Instagram des salles" && { git pull --rebase -X theirs origin main; git push; } || true

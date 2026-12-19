@@ -29,8 +29,9 @@ FENETRE = 60             # événements des 60 prochains jours (règle du site)
 CONSIGNE = """Tu lis les dernières publications Instagram d'un lieu culturel de Montréal, « {nom} » (@{compte}),
 pour un calendrier culturel de l'île de Montréal. Aujourd'hui : {auj}.
 
-Donne seulement les ÉVÉNEMENTS CULTURELS PUBLICS À VENIR (du {auj} au {fin}) annoncés dans ces publications :
-concerts, spectacles, DJ, humour, théâtre, danse, cinéma, vernissages, lectures, soirées thématiques.
+Donne seulement les ÉVÉNEMENTS PUBLICS À VENIR (du {auj} au {fin}) qui sont créatifs, culturels ou artisanaux,
+annoncés dans ces publications : concerts, jams, open mics, spectacles, DJ, humour, théâtre, danse, cinéma,
+vernissages, expositions, lectures, ateliers créatifs ou artisanaux, marchés d'artisans, soirées thématiques.
 Pas de : happy hour, brunch, menu, match sportif, fermeture, offre d'emploi, événement déjà passé, événement privé.
 
 Règles :
@@ -40,12 +41,16 @@ Règles :
 - N'invente rien : heure, prix, artistes seulement s'ils sont écrits. Sinon null.
 - Lieu : « {nom} » sauf si la publication annonce un autre lieu (alors donne ce lieu).
 - « publication » : le numéro de la publication d'où vient l'information.
-- « certitude » : « haute » si date, lieu et titre sont explicites ; « moyenne » si une déduction a été nécessaire.
+- « certitude » : « haute » si date, lieu et titre sont écrits tels quels ; « moyenne » si une déduction a été nécessaire.
+- « deduction » : « aucune » ; « date_relative » (ce soir, demain, samedi, calculé depuis la date de publication) ;
+  « recurrence » (date tirée d'une soirée récurrente, ex. « tous les mardis ») ; « devine » (mois ou année supposés).
 
 Réponds uniquement en JSON :
 {{"evenements": [{{"titre": "...", "date": "AAAA-MM-JJ", "heure": "HH:MM" ou null, "lieu": "...",
-"artistes": ["..."], "prix": "..." ou null, "discipline": "musique|humour|theatre|danse|cinema|arts|lettres|autre",
-"resume": "une phrase factuelle", "publication": 0, "certitude": "haute|moyenne"}}]}}
+"artistes": ["..."], "prix": "..." ou null,
+"discipline": "musique|humour|theatre|danse|cinema|expo|lettres|poesie|cirque|atelier|jeune|fete|autre",
+"resume": "une phrase factuelle", "publication": 0, "certitude": "haute|moyenne",
+"deduction": "aucune|date_relative|recurrence|devine"}}]}}
 
 Publications (la plus récente d'abord) :
 """
@@ -96,11 +101,18 @@ def image_de(m):
 
 
 def main():
+    # une lecture par jour au plus (le workflow démarre après chaque collecte) ; FORCER=1 pour relire
+    sortie_c = RACINE / "collecteur/cache/instagram_lecture.json"
+    if os.environ.get("FORCER") != "1" and sortie_c.exists() and \
+            json.loads(sortie_c.read_text()).get("date") == date.today().isoformat():
+        print("Déjà lu aujourd'hui.")
+        return
     jeton, page = os.environ["IG_LECTURE_JETON"], os.environ["FACEBOOK_PAGE_ID"]
     ig = requests.get(f"{BASE}/{page}", params={"fields": "instagram_business_account{id}", "access_token": jeton},
                       timeout=30).json()["instagram_business_account"]["id"]
     comptes = json.loads((DOSSIER / "comptes.json").read_text())
-    noms = [l.strip() for l in (DOSSIER / "essai_lecture.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+    liste = DOSSIER / ("lecture.txt" if (DOSSIER / "lecture.txt").exists() else "essai_lecture.txt")
+    noms = [l.strip() for l in liste.read_text().splitlines() if l.strip() and not l.startswith("#")]
     auj = date.today()
     fin = auj + timedelta(days=FENETRE)
     sortie = {"date": auj.isoformat(), "salles": {}}
@@ -156,7 +168,29 @@ def main():
         print(f"{nom} (@{compte}) : {len(pubs)} publications, {images} affiches, {len(evs)} événements")
         time.sleep(15)  # limite Meta (~200 appels/heure)
     (DOSSIER / "essai_lecture.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
+    # Pour la collecte (source « Instagram des salles », collecteur/connecteurs.py:instagram) : événements publiables
+    pour_collecte = []
+    for nom, f in sortie["salles"].items():
+        for e in f.get("evenements", []):
+            if publiable(e, auj):
+                lieu = e.get("lieu") or nom
+                if nom.lower() in lieu.lower():  # « Le Billy – 4019, rue Wellington » → « Le Billy »
+                    lieu = nom
+                pour_collecte.append(dict(e, lieu=lieu, compte=f.get("compte"), salle=nom))
+    (RACINE / "collecteur/cache/instagram_lecture.json").write_text(json.dumps(
+        {"date": auj.isoformat(), "evenements": pour_collecte}, ensure_ascii=False, indent=1))
     (DOSSIER / "essai_lecture.md").write_text(rapport(sortie))
+
+
+def publiable(e: dict, auj: date) -> bool:
+    """Règles du 19 déc. 2026 (Alexandre) : haute → oui ; date relative → oui ; soirée récurrente → seulement les
+    14 prochains jours (renouvelée à chaque lecture) ; mois ou année devinés → non."""
+    d = e.get("deduction") or ("aucune" if e.get("certitude") == "haute" else "devine")
+    if d == "devine":
+        return False
+    if d == "recurrence":
+        return e.get("date", "") <= (auj + timedelta(days=14)).isoformat()
+    return True
 
 
 def ia_date(texte: str) -> bool:
