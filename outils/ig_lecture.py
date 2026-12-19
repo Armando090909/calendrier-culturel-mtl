@@ -8,6 +8,7 @@ Jetons : IG_LECTURE_JETON (Meta, lecture seule) et ANTHROPIC_API_KEY.
 """
 import json
 import os
+import re
 import sys
 import time
 from datetime import date, datetime, timedelta
@@ -22,7 +23,7 @@ import ia  # noqa: E402
 BASE = "https://graph.facebook.com/v26.0"
 DOSSIER = RACINE / "outils/instagram"
 JOURS_PUBS = 45          # publications des 45 derniers jours
-MAX_IMAGES = 5           # affiches envoyées à l'IA par salle (coût)
+MAX_IMAGES = 6           # affiches envoyées à l'IA par salle (coût)
 FENETRE = 60             # événements des 60 prochains jours (règle du site)
 
 CONSIGNE = """Tu lis les dernières publications Instagram d'un lieu culturel de Montréal, « {nom} » (@{compte}),
@@ -70,6 +71,20 @@ def publications(jeton, ig, compte):
     return r.json().get("business_discovery", {}).get("media", {}).get("data", [])
 
 
+def image_base64(url):
+    """Télécharge l'image fournie par l'API officielle (l'IA ne peut pas la chercher elle-même : robots.txt du CDN)."""
+    import base64
+    try:
+        r = requests.get(url, timeout=30)
+        r.raise_for_status()
+        typ = r.headers.get("content-type", "image/jpeg").split(";")[0]
+        if typ not in ("image/jpeg", "image/png", "image/webp", "image/gif") or len(r.content) > 4_500_000:
+            return None
+        return typ, base64.b64encode(r.content).decode()
+    except Exception:
+        return None
+
+
 def image_de(m):
     if m.get("media_type") == "VIDEO":
         return m.get("thumbnail_url")
@@ -108,9 +123,13 @@ def main():
             texte = (m.get("caption") or "").strip()
             contenu.append({"type": "text", "text": f"\n--- Publication {i} — publiée le {m['timestamp'][:10]} ---\n{texte[:2500] or '(sans texte)'}"})
             # l'affiche seulement si le texte ne donne pas de date (coût) : c'est souvent là qu'est la programmation
-            if images < MAX_IMAGES and not ia_date(texte) and image_de(m):
-                contenu.append({"type": "image", "source": {"type": "url", "url": image_de(m)}})
-                images += 1
+            # aussi quand le texte est court ou annonce une programmation (« La semaine du 14 au 20 décembre » + affiche)
+            veut = not ia_date(texte) or len(texte) < 120 or re.search(r"semaine|programmation|line.?up|horaire|agenda|calendrier|this week", texte, re.I)
+            if images < MAX_IMAGES and veut and image_de(m):
+                donnees = image_base64(image_de(m))
+                if donnees:
+                    contenu.append({"type": "image", "source": {"type": "base64", "media_type": donnees[0], "data": donnees[1]}})
+                    images += 1
         fiche.update(publications=len(pubs), affiches_lues=images)
         if not pubs:
             sortie["salles"][nom] = dict(fiche, evenements=[])
