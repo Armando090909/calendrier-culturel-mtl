@@ -306,7 +306,8 @@ def hors_ile(*textes: str) -> bool:
     # « Bibliothèque de Salaberry », « Bibliothèque Jacqueline-De Repentigny », « avenue Laval »… ne sont pas hors de l'île
     t = re.sub(r"\b(?:rue|boulevard|boul|bd|blvd|avenue|av|ave|chemin|ch|place|pl|ruelle|montee|cote|parc|pont|"
                r"autoroute|station|metro|street|st|road|rd)(?: (?:de|du|des|d|de la|le|la))? \w+", " ", t)
-    t = re.sub(r"\b(?:bibliotheque de salaberry|jacqueline de repentigny|sherbrooke (?:est|ouest|east|west|e|o|w))\b", " ", t)
+    t = re.sub(r"\b(?:bibliotheque de salaberry|jacqueline de repentigny|pavillon sherbrooke|sherbrooke (?:est|ouest|east|west|e|o|w))\b", " ", t)
+    # (19 déc. 2026) « UQAM - Pavillon Sherbrooke (SH) » : pavillon de l'UQAM rue Sherbrooke, pas la ville
     return any(f" {m} " in f" {t} " for m in HORS_ILE)
 
 
