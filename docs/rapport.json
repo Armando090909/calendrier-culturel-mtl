@@ -1,17 +1,19 @@
 {
  "date": "2026-12-19",
  "statut": "publié",
- "evenements": 2576,
+ "evenements": 2564,
  "expositions": 229,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Centre récréatif de Rivière-des-Prairies"
+ ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 84,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 296,
-   "heures_trouvees": 663,
-   "salles_trouvees": 706
+   "heures_trouvees": 747,
+   "salles_trouvees": 753
   },
   "formulaire": {
    "lignes": 15,
@@ -191,25 +193,78 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "MYSTER JAY",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ monde"
+     ]
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album kozanga)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Alison Notkin"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "Olivier Bergeron",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk/pop ≠ classique"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 80,
+   "regles": 176,
    "contreverif": {
-    "non relues (limite)": 306
+    "date absente de la page": 71,
+    "date confirmée": 190,
+    "lien mort remplacé": 24,
+    "page illisible": 21
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 121,
-   "evenements": 2576,
-   "sans_heure": 136,
-   "lieu_a_confirmer": 50,
+   "archives_ajouts": 0,
+   "evenements": 2564,
+   "sans_heure": 53,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
    "liens_salle": {
     "agregateur": 440,
     "salle introuvable : agrégateur gardé": 243,
-    "page du spectacle chez la salle": 115,
-    "accueil du site de la salle": 82,
-    "pages lues": 0
+    "page du spectacle chez la salle": 121,
+    "accueil du site de la salle": 76,
+    "pages lues": 89
    }
   }
  },
