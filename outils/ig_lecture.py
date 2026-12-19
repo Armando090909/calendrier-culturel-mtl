@@ -154,7 +154,7 @@ def main():
         evs = [e for e in evs if isinstance(e.get("date"), str) and auj.isoformat() <= e["date"] <= fin.isoformat()]
         sortie["salles"][nom] = dict(fiche, evenements=sorted(evs, key=lambda e: (e["date"], e.get("heure") or "")))
         print(f"{nom} (@{compte}) : {len(pubs)} publications, {images} affiches, {len(evs)} événements")
-        time.sleep(3)
+        time.sleep(15)  # limite Meta (~200 appels/heure)
     (DOSSIER / "essai_lecture.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
     (DOSSIER / "essai_lecture.md").write_text(rapport(sortie))
 
