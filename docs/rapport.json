@@ -3,23 +3,7 @@
  "statut": "publié",
  "evenements": 2673,
  "expositions": 227,
- "nouvelles_salles": [
-  "Bar Coop Milton-Parc",
-  "Barbossa",
-  "Black Gxrl Sesh",
-  "Bottes & Whiskey",
-  "Centre sportif et récréatif de Montréal-Ouest",
-  "Chicoutimi",
-  "Club DD's",
-  "Espace Sans Luxe",
-  "Flush",
-  "Foyer Antonia-Nantel",
-  "La poésie partout",
-  "Le Billy",
-  "Ping Pong Club",
-  "Théâtre Symposia",
-  "UQAM - Pavillon Sherbrooke"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -211,29 +195,126 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "heredisshow"
+   },
+   {
+    "nom": "globalholocaust"
+   },
+   {
+    "nom": "JP Groove",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "jalousemusic"
+   },
+   {
+    "nom": "alex_speechless"
+   },
+   {
+    "nom": "roxymoron17"
+   },
+   {
+    "nom": "djhowdyAL"
+   },
+   {
+    "nom": "Konfusion"
+   },
+   {
+    "nom": "Michael Terzian"
+   },
+   {
+    "nom": "Silktits",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album jackpots groove)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Déplogue"
+   },
+   {
+    "nom": "Ferias",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "El Niño"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 166,
+   "regles": 176,
    "contreverif": {
-    "date confirmée": 178,
-    "non relues (limite)": 73,
+    "date confirmée": 194,
+    "page illisible": 68,
     "lien mort remplacé": 24,
-    "date absente de la page": 59,
-    "page illisible": 21
+    "date absente de la page": 69
    },
    "controle": null
   },
   "etapes": {
    "archives_ajouts": 0,
    "evenements": 2673,
-   "sans_heure": 109,
+   "sans_heure": 107,
    "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1457,
    "liens_salle": {
     "agregateur": 621,
     "salle introuvable : agrégateur gardé": 319,
-    "accueil du site de la salle": 167,
-    "page du spectacle chez la salle": 135,
-    "pages lues": 0
+    "page du spectacle chez la salle": 184,
+    "accueil du site de la salle": 118,
+    "pages lues": 409
    }
   }
  },
