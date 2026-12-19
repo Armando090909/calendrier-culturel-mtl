@@ -222,10 +222,27 @@ def moderer_lot(propositions: list[dict]) -> dict[int, tuple[bool, str, str]]:
     """{i: (publier, raison, message à la personne)} pour chaque proposition du formulaire public."""
     lot = "\n".join(f"{i}. " + json.dumps(p, ensure_ascii=False) for i, p in enumerate(propositions))
     rep = lire_json(_appel(MODERATION.format(lot=lot), max_tokens=4000))
+    return _decisions(rep, len(propositions))
+
+
+def _decisions(rep, n: int) -> dict[int, tuple[bool, str, str]]:
+    """Réponse de l'IA → décisions. Tolère un objet seul (une seule proposition), un « i » écrit en texte
+    ({"i": "0"}) ou absent quand il n'y a qu'une proposition (19 déc. 2026 : une proposition restait « pas encore jugé »)."""
+    if isinstance(rep, dict):
+        rep = rep.get("propositions") or rep.get("decisions") or [rep]
     out = {}
     for r in rep if isinstance(rep, list) else []:
-        if isinstance(r, dict) and isinstance(r.get("i"), int):
-            out[r["i"]] = (r.get("publier") is True, str(r.get("raison", ""))[:200], str(r.get("message") or "")[:800])
+        if not isinstance(r, dict):
+            continue
+        i = r.get("i")
+        if isinstance(i, str) and i.strip().isdigit():
+            i = int(i.strip())
+        if i is None and n == 1:
+            i = 0
+        if isinstance(i, int) and 0 <= i < n:
+            pub = r.get("publier")
+            pub = pub is True or (isinstance(pub, str) and pub.strip().lower() in ("true", "oui", "yes"))
+            out[i] = (pub, str(r.get("raison", ""))[:200], str(r.get("message") or "")[:800])
     return out
 
 
