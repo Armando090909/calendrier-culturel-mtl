@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-20-bits-to-blockbusters-59eca4@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261220T200000
+DTEND;TZID=America/Toronto:20261220T220000
+SUMMARY:Bits to Blockbusters
+LOCATION:Montreal Improv\, Montréal
+URL:https://www.montrealimprov.com/shows/bits-to-blockbusters-dec-20-2026
+DESCRIPTION:Six humoristes proposent chacun une idée de film inspirée d'u
+ ne de leurs blagues\; le public vote et des improvisateurs professionnels 
+ créent un film improvisé à partir de l'idée gagnante.\nPrix : 10 $ en 
+ prévente\, 15 $ à la porte\nDétails : https://www.eventbrite.ca/e/bits-
+ to-blockbusters-a-stand-up-and-improv-comedy-show-tickets-2006630415590\n(
+ ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
