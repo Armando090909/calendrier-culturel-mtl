@@ -111,6 +111,41 @@ def signal_lundi():
     journal("Signal du lundi envoyé : publication lancée." if code in (200, 201) else f"Signal du lundi refusé ({code}) : {txt[:200]}")
 
 
+def signal_samedi():
+    """(19 déc. 2026) Chaque samedi dès 8 h (heure de Montréal) : signal d'envoi de l'aperçu des publications du lundi.
+    Le cron de GitHub du samedi n'a jamais démarré à l'heure (5, 12 et 19 déc.). Écrit la date du samedi dans
+    outils/reseaux/demande-envoi-apercu.txt, une seule fois. Côté GitHub, un aperçu déjà envoyé n'est pas renvoyé."""
+    try:
+        from zoneinfo import ZoneInfo
+        from datetime import datetime
+        maintenant = datetime.now(ZoneInfo("America/Toronto"))
+    except Exception:
+        from datetime import datetime
+        maintenant = datetime.now()
+    if maintenant.weekday() != 5 or maintenant.hour < 8 or ESSAI:
+        return
+    try:
+        jeton = open(os.path.join(DOSSIER, "jeton"), encoding="utf-8").read().strip()
+    except OSError:
+        return
+    api = f"https://api.github.com/repos/{DEPOT}/contents/outils/reseaux/demande-envoi-apercu.txt"
+    ent = ["-H", f"Authorization: Bearer {jeton}", "-H", "Accept: application/vnd.github+json"]
+    code, txt = curl(api, *ent)
+    if code != 200:
+        journal(f"Signal du samedi : lecture refusée par GitHub ({code}).")
+        return
+    d = json.loads(txt)
+    samedi = maintenant.date().isoformat()
+    if samedi in base64.b64decode(d.get("content", "")).decode("utf-8", "replace"):
+        return  # déjà envoyé (par cet ordinateur, l'autre, ou à la main)
+    contenu = f"samedi {samedi} : signal du samedi matin (ordinateur à Montréal)\n"
+    corps = {"message": f"Aperçu des publications : signal du samedi {samedi} (ordinateur à Montréal)",
+             "content": base64.b64encode(contenu.encode()).decode(), "sha": d["sha"]}
+    code, txt = curl(api, "-X", "PUT", *ent, "-H", "Content-Type: application/json", "--data-binary", "@-",
+                     entree=json.dumps(corps))
+    journal("Signal du samedi envoyé : aperçu lancé." if code in (200, 201) else f"Signal du samedi refusé ({code}) : {txt[:200]}")
+
+
 def main():
     os.makedirs(DOSSIER, exist_ok=True)
     mise_a_jour()
@@ -118,6 +153,10 @@ def main():
         signal_lundi()
     except Exception as exc:  # ne doit jamais empêcher la lecture des fiches
         journal(f"Signal du lundi : erreur ({exc}).")
+    try:
+        signal_samedi()
+    except Exception as exc:  # ne doit jamais empêcher la lecture des fiches
+        journal(f"Signal du samedi : erreur ({exc}).")
     fait = os.path.join(DOSSIER, "dernier_jour.txt")
     aujourd = date.today().isoformat()
     if not ESSAI and os.path.exists(fait) and open(fait).read().strip() == aujourd:

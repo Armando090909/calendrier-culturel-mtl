@@ -6,7 +6,7 @@ name: Réseaux sociaux
 on:
   schedule:
     - cron: "23 13-21 * * 1"   # lundi, chaque heure de 8 h 23 à 16 h 23 (Montréal, hiver) : la première qui démarre publie
-    - cron: "7 13-23 * * 6"    # samedi, chaque heure de 8 h 07 à 18 h 07 : aperçu envoyé pour approbation (5 déc. 2026, Alexandre : la fin de semaine pour le regarder).
+    - cron: "7 13-23 * * 6"    # (secours : le signal du samedi vient du Pi, docs/mac/ville_mac.py) samedi, chaque heure de 8 h 07 à 18 h 07 : aperçu envoyé pour approbation (5 déc. 2026, Alexandre : la fin de semaine pour le regarder).
                                # (12 déc. 2026) GitHub n'a lancé ni 8 h 07 ni 9 h 07 : la première qui démarre envoie, les autres voient « déjà envoyé »
   issue_comment:
     types: [created]           # réponse dans l'avis d'aperçu : consignes appliquées tout de suite
