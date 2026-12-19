@@ -4,66 +4,287 @@
   "Le Billy": {
    "compte": "lebilly_verdun",
    "publications": 15,
-   "affiches_lues": 4,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": [
     {
-     "titre": "Soirée de chant avec Clé et Arty",
+     "titre": "Artiom & Clé (après le match)",
      "date": "2026-12-19",
      "heure": null,
-     "lieu": "Le Billy – 4019, rue Wellington, Verdun",
+     "lieu": "Le Billy",
      "artistes": [
-      "Clé",
-      "Arty"
+      "Artiom",
+      "Clé"
      ],
      "prix": null,
      "discipline": "musique",
-     "resume": "Soirée toute la nuit où le public est invité à chanter avec Clé et Arty après la partie, avec possibilité d'envoyer des demandes spéciales.",
+     "resume": "Soirée musicale avec Artiom & Clé, présentée par Barstar, après le match, toute la soirée.",
      "publication": 0,
-     "certitude": "moyenne",
+     "certitude": "haute",
      "lien": "https://www.instagram.com/p/DhGWYkmCfx_/",
      "publie_le": "2026-12-18"
     },
     {
-     "titre": "Road to Memphis avec Justin Saladino Band",
+     "titre": "Chansonnier",
+     "date": "2026-12-19",
+     "heure": "22:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée de musique live folk/rock/pop intitulée « Chansonnier ».",
+     "publication": 11,
+     "certitude": "haute",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Aglaé",
+     "date": "2026-12-20",
+     "heure": "20:00",
+     "lieu": "Le Billy",
+     "artistes": [
+      "Aglaé"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Concert punk d'Aglaé au Billy.",
+     "publication": 11,
+     "certitude": "haute",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "LABX Music Workshop",
+     "date": "2026-12-21",
+     "heure": "17:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Atelier musical LABX (Good Ingredients) du lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Billy Jam",
+     "date": "2026-12-21",
+     "heure": "20:00",
+     "lieu": "Le Billy",
+     "artistes": [
+      "Artiom Carelov",
+      "Erik Fines"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Jam session animée par Artiom Carelov et Erik Fines, le lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Open-mic",
+     "date": "2026-12-22",
+     "heure": "19:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée open-mic au Billy, chaque mardi à partir du 15 décembre.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "LABX Music Workshop",
+     "date": "2026-12-28",
+     "heure": "17:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Atelier musical LABX (Good Ingredients) du lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Billy Jam",
+     "date": "2026-12-28",
+     "heure": "20:00",
+     "lieu": "Le Billy",
+     "artistes": [
+      "Artiom Carelov",
+      "Erik Fines"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Jam session animée par Artiom Carelov et Erik Fines, le lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Open-mic",
+     "date": "2026-12-29",
+     "heure": "19:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée open-mic au Billy, chaque mardi à partir du 15 décembre.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "All Star New Year Bash",
+     "date": "2026-12-31",
+     "heure": "21:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée du Nouvel An « All Star New Year Bash » présentée par Barstar.",
+     "publication": 11,
+     "certitude": "haute",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "LABX Music Workshop",
+     "date": "2027-01-04",
+     "heure": "17:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Atelier musical LABX (Good Ingredients) du lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Billy Jam",
+     "date": "2027-01-04",
+     "heure": "20:00",
+     "lieu": "Le Billy",
+     "artistes": [
+      "Artiom Carelov",
+      "Erik Fines"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Jam session animée par Artiom Carelov et Erik Fines, le lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Open-mic",
+     "date": "2027-01-05",
+     "heure": "19:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée open-mic au Billy, chaque mardi à partir du 15 décembre.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Road to Memphis avec Justin Saladino Band (spectacle-bénéfice et jam session)",
      "date": "2027-01-10",
      "heure": "14:00",
-     "lieu": "Le Billy – 4019, rue Wellington, Verdun",
+     "lieu": "Le Billy",
      "artistes": [
       "Justin Saladino Band"
      ],
      "prix": "Entrée gratuite (dons appréciés)",
      "discipline": "musique",
-     "resume": "Après-midi de blues avec le Justin Saladino Band, suivi d'une jam session avec des artistes invités, spectacle-bénéfice pour financer le voyage du groupe au International Blues Challenge à Memphis.",
+     "resume": "Après-midi blues avec le Justin Saladino Band, suivi d'une jam session avec artistes invités, spectacle-bénéfice pour leur voyage à Memphis.",
      "publication": 7,
      "certitude": "haute",
      "lien": "https://www.instagram.com/p/DgkqfzkCciS/",
      "publie_le": "2026-12-05"
+    },
+    {
+     "titre": "LABX Music Workshop",
+     "date": "2027-01-11",
+     "heure": "17:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Atelier musical LABX (Good Ingredients) du lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Billy Jam",
+     "date": "2027-01-11",
+     "heure": "20:00",
+     "lieu": "Le Billy",
+     "artistes": [
+      "Artiom Carelov",
+      "Erik Fines"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Jam session animée par Artiom Carelov et Erik Fines, le lundi au Billy.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
+    },
+    {
+     "titre": "Open-mic",
+     "date": "2027-01-12",
+     "heure": "19:00",
+     "lieu": "Le Billy",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée open-mic au Billy, chaque mardi à partir du 15 décembre.",
+     "publication": 11,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/Dgdh3oBCalr/",
+     "publie_le": "2026-12-02"
     }
    ]
   },
   "Riverside": {
    "compte": "riversidemtl",
    "publications": 13,
-   "affiches_lues": 5,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": []
   },
   "Baby Far West": {
    "compte": "baby_farwest",
    "publications": 4,
    "affiches_lues": 3,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
    "evenements": [
     {
-     "titre": "Soirée de fin d'année (Midnight)",
+     "titre": "Soirée du réveillon du Nouvel An (31.12)",
      "date": "2026-12-31",
      "heure": null,
      "lieu": "Baby Far West",
      "artistes": [],
      "prix": null,
      "discipline": "autre",
-     "resume": "Soirée de fin d'année au Baby Far West pour célébrer le passage à 2027, annoncée sous le thème « Midnight ».",
+     "resume": "Soirée de fin d'année au Baby Far West annoncée pour le 31 décembre, pour les derniers verres de 2026 et les premiers de 2027.",
      "publication": 0,
      "certitude": "moyenne",
      "lien": "https://www.instagram.com/p/DhBIadsuYYp/",
@@ -74,8 +295,7 @@
   "La Brassée": {
    "compte": "labrassee",
    "publications": 15,
-   "affiches_lues": 2,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": [
     {
      "titre": "Noël Jazz",
@@ -83,9 +303,9 @@
      "heure": "19:30",
      "lieu": "La Brassée",
      "artistes": [],
-     "prix": "Entrée libre, chapeau encouragé",
+     "prix": "Entrée libre (chapeau encouragé)",
      "discipline": "musique",
-     "resume": "Soirée jazz de Noël à La Brassée, au 2522 Beaubien Est, avec entrée libre.",
+     "resume": "Soirée de jazz à La Brassée, à quelques jours de Noël, avec entrée libre.",
      "publication": 0,
      "certitude": "haute",
      "lien": "https://www.instagram.com/p/DhIgJ8FDcGX/",
@@ -96,45 +316,56 @@
   "Barfly": {
    "compte": "barflylive",
    "publications": 15,
-   "affiches_lues": 5,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
-   "evenements": []
+   "affiches_lues": 6,
+   "evenements": [
+    {
+     "titre": "Bluegrass Jam",
+     "date": "2026-12-20",
+     "heure": "21:00",
+     "lieu": "Barfly",
+     "artistes": [],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Bluegrass Jam au Barfly le dimanche 20 décembre à 21h.",
+     "publication": 1,
+     "certitude": "moyenne",
+     "lien": "https://www.instagram.com/p/DhDijSwhUnU/",
+     "publie_le": "2026-12-17"
+    }
+   ]
   },
   "Bâtiment 7": {
    "compte": "batiment7anous",
    "publications": 10,
-   "affiches_lues": 4,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": []
   },
   "Café Got Soul": {
    "compte": "cafegotsoul",
    "publications": 11,
-   "affiches_lues": 5,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": []
   },
   "Bar Le Record": {
    "compte": "barlerecord",
    "publications": 1,
    "affiches_lues": 1,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
    "evenements": [
     {
-     "titre": "Soirée DJ du Jour de l'An",
+     "titre": "Bulles & Champagne : soirée DJ du 31 décembre",
      "date": "2026-12-31",
      "heure": "21:00",
      "lieu": "Bar Le Record",
      "artistes": [
-      "Rockwell Midnight",
-      "Vedanta On Vinyl",
-      "VA+"
+      "DJ Rockwell Midnight",
+      "DJ Vedanta On Vinyl",
+      "DJ VA+"
      ],
      "prix": "Gratuit",
      "discipline": "musique",
-     "resume": "Soirée dansante du Nouvel An avec sets vinyles par trois DJ, dès 21h, entrée gratuite.",
+     "resume": "Soirée dansante du Nouvel An avec trois DJ aux platines, bulles et champagne, piste de danse, dès 21 h, entrée gratuite.",
      "publication": 0,
-     "certitude": "moyenne",
+     "certitude": "haute",
      "lien": "https://www.instagram.com/p/Dg9QwIhBa4A/",
      "publie_le": "2026-12-15"
     }
@@ -143,20 +374,18 @@
   "Sacré Fût": {
    "compte": "sacrefutmtl",
    "publications": 10,
-   "affiches_lues": 5,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 6,
    "evenements": []
   },
   "Salon Daomé": {
    "compte": "lesalondaome",
    "publications": 14,
-   "affiches_lues": 2,
-   "note": "affiches ignorées (API 400 : {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"This URL is disallowed by the website's rob)",
+   "affiches_lues": 4,
    "evenements": [
     {
-     "titre": "SAM 19.12 — Cirque Cosmic · Badgalquirit · Donotstealmyname",
+     "titre": "Cirque Cosmic · Badgalquirit · Donotstealmyname",
      "date": "2026-12-19",
-     "heure": null,
+     "heure": "22:30",
      "lieu": "Salon Daomé",
      "artistes": [
       "Cirque Cosmic",
@@ -165,14 +394,14 @@
      ],
      "prix": null,
      "discipline": "musique",
-     "resume": "Soirée musicale au Salon Daomé avec Cirque Cosmic, Badgalquirit et Donotstealmyname, billets sur RA.",
+     "resume": "Soirée musicale au Salon Daomé avec Cirque Cosmic, Badgalquirit et Donotstealmyname, annoncée pour le samedi 19 décembre.",
      "publication": 1,
-     "certitude": "moyenne",
+     "certitude": "haute",
      "lien": "https://www.instagram.com/p/Dg-t6DjjUtM/",
      "publie_le": "2026-12-15"
     },
     {
-     "titre": "Satoshi Tomiie & Lara Bee — long set",
+     "titre": "Satoshi Tomiie (extended set) avec Lara Bee",
      "date": "2026-12-26",
      "heure": "22:30",
      "lieu": "Salon Daomé",
@@ -182,34 +411,68 @@
      ],
      "prix": null,
      "discipline": "musique",
-     "resume": "Long set house de Satoshi Tomiie avec Lara Bee aux platines, de 22 h 30 à 5 h, au lendemain de Noël.",
+     "resume": "Long set house de Satoshi Tomiie avec Lara Bee aux platines, de 22 h 30 à 5 h, le samedi 26 décembre.",
      "publication": 4,
-     "certitude": "moyenne",
+     "certitude": "haute",
      "lien": "https://www.instagram.com/p/Dgfna0cjWvf/",
      "publie_le": "2026-12-03"
     },
     {
-     "titre": "31.12 — Nouvel An au Salon Daomé",
-     "date": "2026-12-31",
+     "titre": "Dahomey T-Dance (Afternoon Special)",
+     "date": "2026-12-27",
      "heure": null,
      "lieu": "Salon Daomé",
      "artistes": [
-      "Magda",
-      "Artphorm",
-      "Dimitry",
-      "Akufen",
-      "Nathan Burns"
+      "Uzi",
+      "Don Barbarino",
+      "Pattes de Velours"
      ],
-     "prix": "Early Bird: 40 $ · Phase 1: 50 $ · Phase 2: 60 $ · Last chance: 70 $",
+     "prix": null,
      "discipline": "musique",
-     "resume": "Soirée du Nouvel An avec décompte à minuit, Magda en tête d'affiche, Artphorm b2b Dimitry en ouverture et Akufen, billets sur RA.",
+     "resume": "Après-midi spécial Dahomey T-Dance au Salon Daomé avec Uzi, Don Barbarino et Pattes de Velours, le 27 décembre.",
+     "publication": 8,
+     "certitude": "haute",
+     "lien": "https://www.instagram.com/p/DgN8DV6GqU4/",
+     "publie_le": "2026-11-26"
+    },
+    {
+     "titre": "The Reunion",
+     "date": "2026-12-27",
+     "heure": "23:00",
+     "lieu": "Salon Daomé",
+     "artistes": [
+      "Jojoflores",
+      "James Di Salvio"
+     ],
+     "prix": null,
+     "discipline": "musique",
+     "resume": "Soirée The Reunion au Salon Daomé avec Jojoflores et James Di Salvio, de 23 h à 3 h, le 27 décembre.",
+     "publication": 8,
+     "certitude": "haute",
+     "lien": "https://www.instagram.com/p/DgN8DV6GqU4/",
+     "publie_le": "2026-11-26"
+    },
+    {
+     "titre": "Nouvel An au Salon Daomé",
+     "date": "2026-12-31",
+     "heure": "22:00",
+     "lieu": "Salon Daomé",
+     "artistes": [
+      "Magda",
+      "Akufen",
+      "Nathan Burns",
+      "Artphorm b2b Dimitry"
+     ],
+     "prix": "Early Bird 40 $ · Phase 1 50 $ · Phase 2 60 $ · Last chance 70 $",
+     "discipline": "musique",
+     "resume": "Soirée du Nouvel An au Salon Daomé avec Magda, Akufen, Nathan Burns et Artphorm b2b Dimitry, avec décompte à minuit, jusqu'au matin.",
      "publication": 7,
      "certitude": "haute",
      "lien": "https://www.instagram.com/p/DgXz03UH6SG/",
      "publie_le": "2026-11-30"
     },
     {
-     "titre": "Mathew Jonson (Live) — Vincent Lemieux en ouverture",
+     "titre": "Mathew Jonson (Live) avec Vincent Lemieux",
      "date": "2027-01-02",
      "heure": null,
      "lieu": "Salon Daomé",
@@ -219,9 +482,9 @@
      ],
      "prix": null,
      "discipline": "musique",
-     "resume": "Live de Mathew Jonson au Salon Daomé, avec un set d'ouverture de Vincent Lemieux, billets sur RA.",
+     "resume": "Live de Mathew Jonson au Salon Daomé, précédé d'un set de Vincent Lemieux, le samedi 2 janvier 2027.",
      "publication": 0,
-     "certitude": "moyenne",
+     "certitude": "haute",
      "lien": "https://www.instagram.com/p/DhBF1SdCGJz/",
      "publie_le": "2026-12-16"
     }
