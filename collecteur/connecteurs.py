@@ -1321,8 +1321,33 @@ def recurrents(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
     return evs, []
 
 
+def instagram(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
+    """(19 déc. 2026) Événements lus dans les publications Instagram des salles par l'API officielle de Meta
+    (outils/ig_lecture.py, workflow « Lecture Instagram »), déjà filtrés par les règles de publication.
+    Lit le fichier écrit par ce workflow ; trop vieux (plus de 3 jours) → rien, pour ne pas garder d'annonces périmées."""
+    import json as _json
+    from pathlib import Path
+    f = Path(__file__).parent / "cache" / "instagram_lecture.json"
+    if not f.exists():
+        return [], []
+    d = _json.loads(f.read_text(encoding="utf-8"))
+    if d.get("date", "") < (debut - timedelta(days=3)).isoformat():
+        DIAG.append(f"lecture Instagram trop ancienne ({d.get('date')})")
+        return [], []
+    evs = []
+    for e in d.get("evenements", []):
+        jour = e.get("date") or ""
+        if not (debut.isoformat() <= jour <= fin.isoformat()):
+            continue
+        heure = e.get("heure") if re.fullmatch(r"\d{2}:\d{2}", str(e.get("heure") or "")) else None
+        evs.append(brut(titre=e.get("titre", ""), date=jour, heure=heure, lieu=e.get("lieu", ""), ville="Montréal",
+                        url=e.get("lien") or "", discipline=e.get("discipline") or "", source=cfg["cle_source"],
+                        description=e.get("resume") or "", prix=e.get("prix") or ""))
+    return evs, []
+
+
 CONNECTEURS = {"recurrents": recurrents, "ville_csv": ville_csv, "ics": ics, "jsonld": jsonld, "gancio": gancio, "page_ia": page_ia,
-               "wix_evenements": wix_evenements,
+               "wix_evenements": wix_evenements, "instagram": instagram,
                "auto": auto, "propositions": propositions}
 
 
