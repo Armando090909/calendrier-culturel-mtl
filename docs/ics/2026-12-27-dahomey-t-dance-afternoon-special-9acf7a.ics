@@ -21,17 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-27-dahomey-t-dance-afternoon-special-d7f762@ccmtl.ca
+UID:2026-12-27-dahomey-t-dance-afternoon-special-9acf7a@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTART;TZID=America/Toronto:20261227T160000
+DTEND;TZID=America/Toronto:20261227T180000
 SUMMARY:Dahomey T-Dance (Afternoon Special)
 LOCATION:Salon Daomé\, Montréal
 URL:https://developers.facebook.com/docs/instagram-platform/instagram-api-w
  ith-facebook-login/business-discovery
-DESCRIPTION:Heure à confirmer. Après-midi spécial Dahomey T-Dance au Sal
- on Daomé avec Uzi\, Don Barbarino et Pattes de Velours.\nDétails : https
- ://developers.facebook.com/docs/instagram-platform/instagram-api-with-face
- book-login/business-discovery\n(ccmtl.ca)
+DESCRIPTION:Après-midi dansant Dahomey T-Dance au Salon Daomé\, avec les 
+ DJ Don Barbarino\, Uzi et Pattes de Velours\, dans une formule de jour.\nD
+ étails : https://developers.facebook.com/docs/instagram-platform/instagra
+ m-api-with-facebook-login/business-discovery\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

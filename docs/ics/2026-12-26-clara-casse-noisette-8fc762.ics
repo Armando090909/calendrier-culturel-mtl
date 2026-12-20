@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-clara-casse-noisette-3943e4@ccmtl.ca
+UID:2026-12-26-clara-casse-noisette-8fc762@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;TZID=America/Toronto:20261226T110000
+DTEND;TZID=America/Toronto:20261226T130000
 SUMMARY:CLARA & CASSE-NOISETTE
 LOCATION:SAT\, Montréal
 URL:https://sat.qc.ca/fr/evenements/clara-casse-noisette-2026-2027
-DESCRIPTION:Heure à confirmer. Film immersif à 360° qui suit une danseus
- e du Northern Ballet au rythme de la musique de Tchaïkovski\, présenté 
- du 26 décembre au 10 janvier.\nDétails : https://sat.qc.ca/fr/evenements
- /clara-casse-noisette-2026-2027\n(ccmtl.ca)
+DESCRIPTION:Film immersif de 35 min sous le dôme de la SAT : une danseuse 
+ du Northern Ballet se prépare au rôle de Clara\, sur la musique de Tcha
+ ïkovski. Séances à 11 h et 13 h.\nDétails : https://sat.qc.ca/fr/evene
+ ments/clara-casse-noisette-2026-2027/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
