@@ -1,23 +1,26 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "statut": "publié",
- "evenements": 2673,
- "expositions": 227,
- "nouvelles_salles": [],
+ "evenements": 2512,
+ "expositions": 207,
+ "nouvelles_salles": [
+  "Club Regent Event Centre",
+  "Scène de l'Assemblée Nationale"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
-   "completees_par_mac": 296,
-   "heures_trouvees": 747,
-   "salles_trouvees": 753
+   "completees_par_mac": 259,
+   "heures_trouvees": 706,
+   "salles_trouvees": 720
   },
   "formulaire": {
    "lignes": 15,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 5,
+   "acceptees_auto": 6,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -49,21 +52,26 @@
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "19/02/2027",
-     "raison": "après le 2027-02-17"
+     "raison": "après le 2027-02-18"
     },
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "05/03/2027",
-     "raison": "après le 2027-02-17"
+     "raison": "après le 2027-02-18"
     },
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "23/04/2027",
-     "raison": "après le 2027-02-17"
+     "raison": "après le 2027-02-18"
     },
     {
      "titre": "Les Fils du Curé en spectacle au Jockey",
      "date saisie": "18/12/2026",
+     "raison": "date passée"
+    },
+    {
+     "titre": "NAUGHTY LIST IV KIKI BALL",
+     "date saisie": "19/12/2026",
      "raison": "date passée"
     }
    ]
@@ -134,30 +142,21 @@
    },
    {
     "titre": "NAUGHTY LIST IV KIKI BALL",
-    "decision": "en attente",
-    "raison": "pas encore jugé",
+    "decision": "publié",
+    "raison": "bal culturel ballroom à Montréal, lieu, date et heure cohérents",
     "message": "",
-    "nouveau": false,
+    "nouveau": true,
     "date": "19/12/2026",
     "lieu": "Ausgang Plaza"
    }
   ],
   "redites_retirees": [
-   "2026-12-19 : « Les frères Lemay – Noël dans le parc » (Parc La Fontaine) = « Les Frères Lemay – Néo-Trad Festi » (Parc La Fontaine)",
-   "2026-12-19 : « Holiday Afternoon with Don Irwin » (Lakeshore Players Theatre) = « A Steinway Holiday with Don Irwin » (Hanifl Performing Arts Centre)",
-   "2026-12-19 : « The Looney Lutherans Present: I'm Dreaming of a Lo » (Hanifl Performing Arts Centre) = « I'm Dreaming of a Looney Christmas » (Lakeshore Players Theatre)",
-   "2026-12-19 : « Swashbuckling – De cape et d'épée » (Théâtre Centaur) = « De cape et d'épée – Swashbuckling » (Théâtre Centaur)",
-   "2026-12-19 : « Grease – La Comédie Musicale » (Théâtre St-Denis) = « New Orleans Blues » (Théâtre St-Denis)",
-   "2026-12-19 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
-   "2026-12-19 : « Saturday Late Night Comedy » (Estrella) = « Saturday Night Comedy » (Deli Planet)",
-   "2026-12-19 : « Emo Night » (27 Club) = « EMO NIGHT FOUFS: SEASONS GRIEVANCES » (Cabaret Fouf)",
    "2026-12-20 : « The Looney Lutherans Present: I'm Dreaming of a Lo » (Hanifl Performing Arts Centre) = « I'm Dreaming of a Looney Christmas » (Lakeshore Players Theatre)",
    "2026-12-20 : « Orchestre Métropolitain – Holiday Melodies » (Maison symphonique) = « Orchestre Métropolitain – Des airs de fêtes » (Maison symphonique)",
    "2026-12-20 : « Béatrice Deer – Noël dans le parc » (Parc La Fontaine) = « Beatrice Deer – Inuit Legend » (Parc La Fontaine)",
    "2026-12-20 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-21 : « MTrenka Productions – Circus and LED Light Show » (Salon B) = « MTrenka Productions – Spectacle de cirque et jeux  » (Aquatic and Community Centre)",
-   "2026-12-22 : « Noël dans le parc » (Parc La Fontaine) = « Quatuor manouche Tzygale – Noëls anciens et tradit » (Parc La Fontaine)",
-   "2026-12-22 : « Quatuor manouche tzygale – Noël dans le parc » (Parc La Fontaine) = « Charles Labrèche – Paruline » (Parc La Fontaine)",
+   "2026-12-22 : « Quatuor manouche tzygale – Noël dans le parc » (Parc La Fontaine) = « Quatuor manouche Tzygale – Noëls anciens et tradit » (Parc La Fontaine)",
    "2026-12-22 : « Open mic » (Le Billy) = « Open Mic à La Cabine » (La Cabine Comédie Club)",
    "2026-12-23 : « Café Gris – Noël dans le parc » (Parc La Fontaine) = « Café Gris – Musique de lendemain de veille » (Parc La Fontaine)",
    "2026-12-25 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
@@ -169,7 +168,7 @@
    "2026-12-29 : « Festival Kaléidoscopes » (Place d'Youville) = « Alice Bro – Festival Kaléidoscopes » (Hôtel de ville)",
    "2026-12-29 : « Open mic » (Le Billy) = « Open Mic à La Cabine » (La Cabine Comédie Club)",
    "2026-12-30 : « NEON – Back to the 80s » (Le Balcon) = « Back to the 80s avec NEON » (Le Balcon)",
-   "2026-12-30 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
+   "2026-12-30 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-31 : « New Year's Eve Early Comedy » (Deli Planet) = « Early New Year's Eve 2026 Comedy Show in Montreal  » (Comedyville)",
    "2026-12-31 : « New Year's Eve Underground » (Estrella) = « New Year's Eve 2026 Underground Comedy in Montreal » (Comedyville)",
    "2026-12-31 : « New Year's Eve Late Comedy » (Deli Planet) = « Late New Year's Eve 2026 Comedy Show in Montreal – » (Comedyville)",
@@ -195,126 +194,25 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
-  "catalogues": [
-   {
-    "nom": "heredisshow"
-   },
-   {
-    "nom": "globalholocaust"
-   },
-   {
-    "nom": "JP Groove",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "jalousemusic"
-   },
-   {
-    "nom": "alex_speechless"
-   },
-   {
-    "nom": "roxymoron17"
-   },
-   {
-    "nom": "djhowdyAL"
-   },
-   {
-    "nom": "Konfusion"
-   },
-   {
-    "nom": "Michael Terzian"
-   },
-   {
-    "nom": "Silktits",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album jackpots groove)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Déplogue"
-   },
-   {
-    "nom": "Ferias",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "El Niño"
-   },
-   {
-    "nom": "Hakim Saldae"
-   },
-   {
-    "nom": "Joe Evil",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
-   "regles": 176,
+   "regles": 68,
    "contreverif": {
-    "date confirmée": 194,
-    "page illisible": 68,
-    "lien mort remplacé": 24,
-    "date absente de la page": 69
+    "non relues (limite)": 245
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 0,
-   "evenements": 2673,
-   "sans_heure": 107,
-   "lieu_a_confirmer": 3,
-   "fiches_ville_pi": 1457,
+   "archives_ajouts": 196,
+   "evenements": 2512,
+   "sans_heure": 114,
+   "lieu_a_confirmer": 15,
+   "fiches_ville_pi": 1461,
    "liens_salle": {
-    "agregateur": 621,
-    "salle introuvable : agrégateur gardé": 319,
-    "page du spectacle chez la salle": 184,
-    "accueil du site de la salle": 118,
-    "pages lues": 409
+    "agregateur": 552,
+    "page du spectacle chez la salle": 153,
+    "salle introuvable : agrégateur gardé": 292,
+    "accueil du site de la salle": 107,
+    "pages lues": 0
    }
   }
  },
@@ -322,10 +220,10 @@
  "sources": [
   {
    "source": "Ville de Montréal – événements publics",
-   "evenements": 1033,
-   "series": 75,
+   "evenements": 1014,
+   "series": 78,
    "erreur": null,
-   "note": "repris du 2026-12-19",
+   "note": "repris du 2026-12-20",
    "diagnostic": [
     "colonnes du fichier : titre, url_fiche, description, date_debut, date_fin, type_evenement, public_cible, emplacement, inscription, cout, arrondissement, titre_adresse, adresse_principale, adresse_secondaire, code_postal, lat, long, X, Y"
    ]
@@ -335,16 +233,15 @@
    "evenements": 13,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
-   "evenements": 360,
+   "evenements": 320,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19",
+   "note": "repris du 2026-12-20",
    "diagnostic": [
-    "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/19/?contexte=tous",
     "IA en échec (réponse sans JSON lisible) : https://sorstu.ca/calendrier-spectacles/decembre-2026/20/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/21/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/22/?contexte=tous",
@@ -355,7 +252,8 @@
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/27/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/28/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/29/?contexte=tous",
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/30/?contexte=tous"
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/30/?contexte=tous",
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/31/?contexte=tous"
    ]
   },
   {
@@ -681,10 +579,10 @@
   },
   {
    "source": "Instagram des salles",
-   "evenements": 258,
+   "evenements": 193,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Place des Arts (programmation complète)",
@@ -994,10 +892,10 @@
   },
   {
    "source": "Montreal Art Center – Film Club",
-   "evenements": 16,
+   "evenements": 14,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Le Cinéclub de Montréal / The Film Society",
@@ -1455,14 +1353,14 @@
    "evenements": 63,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "LESPACEMAKER – formations",
-   "evenements": 64,
+   "evenements": 63,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Cinéma au Cinoche",
@@ -1476,17 +1374,17 @@
    "evenements": 10,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Cinémathèque québécoise – programmation",
    "evenements": 44,
-   "series": 10,
+   "series": 8,
    "erreur": null,
-   "note": "repris du 2026-12-19",
+   "note": "repris du 2026-12-20",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://www.cinematheque.qc.ca/fr/programmation/",
-    "cumul : 0 sorties et 5 séries à venir de la lecture du 2026-12-18 gardées"
+    "cumul : 0 sorties et 3 séries à venir de la lecture du 2026-12-19 gardées"
    ]
   },
   {
@@ -2300,15 +2198,13 @@
   },
   {
    "source": "Robin des Bois (parc La Fontaine)",
-   "evenements": 14,
+   "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19",
+   "note": "repris du 2026-12-20",
    "diagnostic": [
-    "lue dans le navigateur (automatique) : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
-    "page presque vide (93 caractères ; site en JavaScript ?) : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
-    "annonces à venir dans la page : 0 (https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content)",
-    "chute brutale (0 au lieu de 14) : sorties de la lecture du 2026-12-18 conservées"
+    "page longue lue en 3 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
+    "cumul : 4 sorties et 0 séries à venir de la lecture du 2026-12-19 gardées"
    ]
   },
   {
@@ -3265,10 +3161,10 @@
   },
   {
    "source": "Soirées quiz (hebdomadaires)",
-   "evenements": 107,
+   "evenements": 108,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Ligues d'improvisation (hebdomadaires)",
@@ -3282,14 +3178,14 @@
    "evenements": 122,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Ateliers hebdomadaires",
-   "evenements": 8,
+   "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "ma.to – communauté (quiz, trivia)",
@@ -3348,7 +3244,7 @@
    "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Cinéma au Cinoche",

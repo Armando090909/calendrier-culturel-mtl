@@ -2,14 +2,14 @@
  "ouverts": {
   "mince": {
    "depuis": "2026-12-04",
-   "jours": 16,
+   "jours": 17,
    "issue": 34
   }
  },
  "sources_ok": {
-  "Ville de Montréal – événements publics": 1108,
+  "Ville de Montréal – événements publics": 1092,
   "Ask A Punk (DIY, punk, hardcore)": 13,
-  "Sors-tu? (14 prochains jours)": 360,
+  "Sors-tu? (14 prochains jours)": 320,
   "Songkick (concerts, 2 mois)": 38,
   "Espace GO": 2,
   "TNM": 6,
@@ -33,6 +33,8 @@
   "Théâtre Sainte-Catherine": 22,
   "TOHU": 2,
   "Place des Arts": 85,
+  "Instagram des salles": 193,
+  "Place des Arts (programmation complète)": 86,
   "Place des Arts – destination des Fêtes": 323,
   "Orchestre Métropolitain – Des airs de fêtes": 3,
   "Danse Danse": 2,
@@ -51,7 +53,7 @@
   "The Comedy Nest": 66,
   "Comedyville": 42,
   "Cinéma Public": 38,
-  "Montreal Art Center – Film Club": 16,
+  "Montreal Art Center – Film Club": 14,
   "L'Illusion, Théâtre de marionnettes": 3,
   "Studio 303": 53,
   "Théâtre de la LNI": 11,
@@ -76,9 +78,9 @@
   "Théâtre Paradoxe": 7,
   "Salle Joseph-Rouleau (Jeunesses Musicales)": 3,
   "LESPACEMAKER – événements": 63,
-  "LESPACEMAKER – formations": 64,
+  "LESPACEMAKER – formations": 63,
   "Montréal centre-ville – événements": 10,
-  "Cinémathèque québécoise – programmation": 54,
+  "Cinémathèque québécoise – programmation": 52,
   "Planétarium (soirées spéciales)": 1,
   "UPop Montréal (université populaire)": 2,
   "Cœur des sciences UQAM (conférences grand public)": 18,
@@ -127,7 +129,7 @@
   "Club Balattou (musiques du monde)": 17,
   "Cabaret Jazz L'Entracte": 3,
   "Le Balcon": 24,
-  "Robin des Bois (parc La Fontaine)": 14,
+  "Robin des Bois (parc La Fontaine)": 17,
   "Turbo Haüs": 17,
   "Quai des Brumes": 5,
   "Le Ministère": 20,
@@ -182,9 +184,9 @@
   "Le Balattou (billetterie, 2e page)": 5,
   "Le Belmont (billetterie)": 6,
   "Maison culturelle et communautaire de Montréal-Nord (billetterie)": 8,
-  "Soirées quiz (hebdomadaires)": 107,
+  "Soirées quiz (hebdomadaires)": 108,
   "Musique live hebdomadaire (Modavie)": 122,
-  "Ateliers hebdomadaires": 8,
+  "Ateliers hebdomadaires": 9,
   "ma.to – communauté (quiz, trivia)": 2,
   "Wiggle Room (ma.to)": 6,
   "Le Balcon (ma.to)": 10,
@@ -209,7 +211,6 @@
   "Théâtre Maisonneuve (découverte)": 186
  },
  "totaux": {
-  "2026-12-06": 2247,
   "2026-12-07": 2235,
   "2026-12-08": 2308,
   "2026-12-09": 2317,
@@ -222,9 +223,10 @@
   "2026-12-16": 2381,
   "2026-12-17": 2483,
   "2026-12-18": 2599,
-  "2026-12-19": 2576
+  "2026-12-19": 2576,
+  "2026-12-20": 2512
  },
- "dernier_jour": "2026-12-19",
+ "dernier_jour": "2026-12-20",
  "minces_depuis": {
   "Librairie L'Euguélionne": "2026-11-13",
   "Bain Mathieu": "2026-11-13",
@@ -257,45 +259,44 @@
   "Cabaret de Curiosités": "2026-12-18",
   "Upstairs Jazz Bar & Grill": "2026-12-18",
   "Cabaret Jazz L'Entracte": "2026-12-18",
-  "Robin des Bois (parc La Fontaine)": "2026-12-19",
   "Cinéma du Parc": "2026-12-19",
   "Cinéma Beaubien": "2026-12-19",
   "Cinéma du Musée": "2026-12-19"
  },
- "archives_dernier_ajout": "2026-12-19",
+ "archives_dernier_ajout": "2026-12-20",
  "etapes": {
-  "archives_ajouts": 121,
-  "evenements": 2576,
-  "sans_heure": 136,
-  "lieu_a_confirmer": 50,
-  "fiches_ville_pi": 1457,
+  "archives_ajouts": 196,
+  "evenements": 2512,
+  "sans_heure": 114,
+  "lieu_a_confirmer": 15,
+  "fiches_ville_pi": 1461,
   "liens_salle": {
-   "agregateur": 440,
-   "salle introuvable : agrégateur gardé": 243,
-   "page du spectacle chez la salle": 115,
-   "accueil du site de la salle": 82,
+   "agregateur": 552,
+   "page du spectacle chez la salle": 153,
+   "salle introuvable : agrégateur gardé": 292,
+   "accueil du site de la salle": 107,
    "pages lues": 0
   }
  },
  "caches": {
-  "artistes.json": 3503,
+  "artistes.json": 3577,
   "champs_ia.json": 1125,
-  "classes_ia.json": 241,
-  "decouverte.json": 13286,
-  "empreintes.json": 10256,
-  "heures.json": 3228,
+  "classes_ia.json": 258,
+  "decouverte.json": 13562,
+  "empreintes.json": 10158,
+  "heures.json": 3311,
   "heures_billetterie.json": 532,
-  "heures_fiches.json": 492,
-  "horaires.json": 369,
-  "images_salles.json": 130,
-  "lien_officiel.json": 689,
-  "qualite_contreverif.json": 445,
-  "resumes_memoire.json": 2407,
-  "resumes_pages.json": 455,
-  "styles.json": 1846,
-  "traductions_en.json": 1312,
-  "ville_mac.json": 1457,
-  "ville_pages.json": 854
+  "heures_fiches.json": 493,
+  "horaires.json": 371,
+  "images_salles.json": 131,
+  "lien_officiel.json": 789,
+  "qualite_contreverif.json": 470,
+  "resumes_memoire.json": 2486,
+  "resumes_pages.json": 457,
+  "styles.json": 1889,
+  "traductions_en.json": 1437,
+  "ville_mac.json": 1461,
+  "ville_pages.json": 938
  },
  "taux": {
   "2026-12-19": {
@@ -304,6 +305,13 @@
    "heure": 95,
    "lien": 86,
    "recoupees": 7
+  },
+  "2026-12-20": {
+   "sorties": 2512,
+   "resume": 77,
+   "heure": 95,
+   "lien": 86,
+   "recoupees": 9
   }
  }
 }
