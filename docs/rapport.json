@@ -14,10 +14,10 @@
    "salles_trouvees": 732
   },
   "formulaire": {
-   "lignes": 15,
+   "lignes": 16,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 6,
+   "acceptees_auto": 7,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -70,6 +70,11 @@
      "titre": "NAUGHTY LIST IV KIKI BALL",
      "date saisie": "19/12/2026",
      "raison": "date passée"
+    },
+    {
+     "titre": "A Little Night Mischief : musique classique, burlesque et humour",
+     "date saisie": "13/03/2027",
+     "raison": "après le 2027-02-18"
     }
    ]
   },
@@ -145,6 +150,15 @@
     "nouveau": false,
     "date": "19/12/2026",
     "lieu": "Ausgang Plaza"
+   },
+   {
+    "titre": "A Little Night Mischief : musique classique, burlesque et humour",
+    "decision": "publié",
+    "raison": "spectacle culturel plausible à Montréal, titre, date et lieu cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "13/03/2027",
+    "lieu": "Café Cléopâtre"
    }
   ],
   "redites_retirees": [
@@ -191,27 +205,6 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
-  "catalogues": [
-   {
-    "nom": "Ferias",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Sugarface Belfo"
-   },
-   {
-    "nom": "Poussière",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
    "regles": 132,
    "contreverif": {
@@ -222,12 +215,6 @@
    },
    "controle": null
   },
-  "decouverte": [
-   "sans piste : Vino Disco (3 événements dans les agendas)",
-   "sans piste : Bottes & Whiskey (3 événements dans les agendas)",
-   "sans piste : Stock Cabaret (3 événements dans les agendas)",
-   "sans piste : Centre communautaire Gerry-Robertson (3 événements dans les agendas)"
-  ],
   "etapes": {
    "archives_ajouts": 0,
    "evenements": 2474,
@@ -239,7 +226,7 @@
     "page du spectacle chez la salle": 157,
     "salle introuvable : agrégateur gardé": 292,
     "accueil du site de la salle": 103,
-    "pages lues": 89
+    "pages lues": 0
    }
   }
  },
@@ -1394,7 +1381,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Montréal centre-ville – événements",
@@ -3278,7 +3265,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-19"
+   "note": "repris du 2026-12-20"
   },
   {
    "source": "Festival · ELEKTRA",
