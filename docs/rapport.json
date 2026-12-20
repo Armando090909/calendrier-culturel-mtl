@@ -3,18 +3,15 @@
  "statut": "publié",
  "evenements": 2512,
  "expositions": 207,
- "nouvelles_salles": [
-  "Club Regent Event Centre",
-  "Scène de l'Assemblée Nationale"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 21,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 259,
-   "heures_trouvees": 706,
-   "salles_trouvees": 720
+   "heures_trouvees": 727,
+   "salles_trouvees": 732
   },
   "formulaire": {
    "lignes": 15,
@@ -145,7 +142,7 @@
     "decision": "publié",
     "raison": "bal culturel ballroom à Montréal, lieu, date et heure cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "19/12/2026",
     "lieu": "Ausgang Plaza"
    }
@@ -194,25 +191,103 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)"
   ],
+  "catalogues": [
+   {
+    "nom": "Low Key Trio"
+   },
+   {
+    "nom": "skattonclub"
+   },
+   {
+    "nom": "Rachel Dara",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Loche Nisse Monster"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Mohand Larbi Allili"
+   },
+   {
+    "nom": "Muhoza",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Qi Shen",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre classique ≠ monde"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre classique ≠ monde"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 68,
+   "regles": 132,
    "contreverif": {
-    "non relues (limite)": 245
+    "date confirmée": 135,
+    "date absente de la page": 42,
+    "lien mort remplacé": 21,
+    "page illisible": 47
    },
    "controle": null
   },
+  "decouverte": [
+   "sans piste : Aux Angles Ronds (9 événements dans les agendas)",
+   "sans piste : Place d'Youville (9 événements dans les agendas)",
+   "sans piste : Centre culturel et communautaire Henri-Lemieux (6 événements dans les agendas)",
+   "sans piste : Le Billy (5 événements dans les agendas)",
+   "sans piste : Club DD's (5 événements dans les agendas)",
+   "sans piste : Salon Daomé (5 événements dans les agendas)",
+   "sans piste : Rockette Bar - Montreal (4 événements dans les agendas)",
+   "sans piste : Black Gxrl Sesh (3 événements dans les agendas)"
+  ],
   "etapes": {
-   "archives_ajouts": 196,
+   "archives_ajouts": 0,
    "evenements": 2512,
-   "sans_heure": 114,
-   "lieu_a_confirmer": 15,
+   "sans_heure": 91,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1461,
    "liens_salle": {
     "agregateur": 552,
-    "page du spectacle chez la salle": 153,
+    "page du spectacle chez la salle": 157,
     "salle introuvable : agrégateur gardé": 292,
-    "accueil du site de la salle": 107,
-    "pages lues": 0
+    "accueil du site de la salle": 103,
+    "pages lues": 116
    }
   }
  },

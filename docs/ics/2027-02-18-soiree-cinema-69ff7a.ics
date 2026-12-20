@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-18-matinee-multisensorielle-abbf37@ccmtl.ca
+UID:2027-02-18-soiree-cinema-69ff7a@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Matinée multisensorielle
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/matinee-multisensorielle-124067
-DESCRIPTION:Heure à confirmer. Activité gratuite pour enfants à la bibli
- othèque du Boisé.\nPrix : Gratuit\nDétails : https://montreal.ca/evenem
- ents/matinee-multisensorielle-124067\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270218T183000
+DTEND;TZID=America/Toronto:20270218T203000
+SUMMARY:Soirée cinéma
+LOCATION:Bibliothèque de Pierrefonds\, Montréal
+URL:https://montreal.ca/evenements/soiree-cinema-122940
+DESCRIPTION:Vos rendez-vous avec le 7e art à la Bibliothèque de Pierrefon
+ ds.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/soiree-cine
+ ma-122940\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

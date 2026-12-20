@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-18-soiree-cinema-1e8410@ccmtl.ca
+UID:2027-01-31-des-etoiles-plein-la-neige-76ab22@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Soirée cinéma
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/soiree-cinema-122940
-DESCRIPTION:Heure à confirmer. Vos rendez-vous avec le 7e art à la Biblio
- thèque de Pierrefonds.\nPrix : Gratuit\nDétails : https://montreal.ca/ev
- enements/soiree-cinema-122940\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270131T140000
+DTEND;TZID=America/Toronto:20270131T160000
+SUMMARY:Des étoiles plein la neige
+LOCATION:Bibliothèque de Rivière-des-Prairies\, Montréal
+URL:https://montreal.ca/evenements/des-etoiles-plein-la-neige-122639
+DESCRIPTION:Atelier scientifique\, boules de neige\nPrix : Gratuit\nDétail
+ s : https://forms.cloud.microsoft/r/qhMFiw51jJ\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

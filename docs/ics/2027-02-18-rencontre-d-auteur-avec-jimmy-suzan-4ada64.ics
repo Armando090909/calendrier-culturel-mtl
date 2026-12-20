@@ -21,18 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-18-rencontre-d-auteur-avec-jimmy-suzan-e0d8df@ccmtl.ca
+UID:2027-02-18-rencontre-d-auteur-avec-jimmy-suzan-4ada64@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
+DTSTART;TZID=America/Toronto:20270218T183000
+DTEND;TZID=America/Toronto:20270218T203000
 SUMMARY:Rencontre d'auteur avec Jimmy Suzan
 LOCATION:Bibliothèque Henri-Bourassa\, Montréal
 URL:https://montreal.ca/evenements/rencontre-dauteur-avec-jimmy-suzan-12544
  2
-DESCRIPTION:Heure à confirmer. Venez à la rencontre de Jimmy Suzan\, aute
- ur de la bande dessinée Migrasyon. Dans ce récit personnel\, il explore 
- le passé migratoire de ses parents haïtiens.\nPrix : Gratuit\nDétails :
-  https://montreal.ca/evenements/rencontre-dauteur-avec-jimmy-suzan-125442\
- n(ccmtl.ca)
+DESCRIPTION:Venez à la rencontre de Jimmy Suzan\, auteur de la bande dessi
+ née Migrasyon. Dans ce récit personnel\, il explore le passé migratoire
+  de ses parents haïtiens.\nPrix : Gratuit\nDétails : https://lepointdeve
+ nte.com/billets/8zy270218002\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
