@@ -76,53 +76,41 @@
     "discipline": "fete",
     "titre": "Messes de Noël à la Basilique Notre-Dame",
     "lieu": "Basilique Notre-Dame",
-    "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/",
+    "url": "https://basiliquenotredame.ca/en/events/messes-de-noel",
     "complet": false,
     "jeunePublic": false,
     "source": "festival",
-    "resume": "Messe de Noël célébrée dans la plus célèbre église de la ville, réservation via la billetterie.",
+    "resume": "Trois messes de Noël le 24 décembre : messe familiale avec crèche vivante à 19 h, puis 21 h 30 et minuit (réservation requise).",
     "prix": "3 $",
     "billets": "https://feverup.com/m/728541/en",
     "confirmations": 2,
     "affiche": {
-     "url": "https://s3.eu-west-1.amazonaws.com/offloadmedia.feverup.com/montrealsecret.co/wp-content/uploads/2026/06/17094455/12-QM-Festif-2025-.-Dominic-Courchesne.jpg",
-     "credit": "montrealsecret.co",
-     "lien": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
+     "url": "https://assets.fabriquenotredame.ca/production/Basilique/Alain-Regimbald-2016/_1200x630_crop_center-center_82_none/700_7799.jpg?mtime=1712933058",
+     "credit": "Basilique Notre-Dame de Montréal",
+     "lien": "https://basiliquenotredame.ca/en/events/messes-de-noel"
     },
     "resume_en": "Christmas Mass celebrated in the city's most famous church, reservations via the box office.",
     "ics": "2026-12-24-messes-de-noel-a-la-basilique-notre-dame-c78bc7"
    },
-   "accroche": "Vis Noël dans l'église la plus célèbre de la ville : réserve ta place à la billetterie.",
-   "accroche_en": "Join the Messes de Noël in the city's most famous church: book through the billetterie.",
+   "accroche": "Vis la messe familiale de Noël avec crèche vivante dans l'église la plus célèbre de la ville. Messes aussi à 21 h 30 et minuit, sur réservation.",
+   "accroche_en": "Experience the family Christmas Mass with a live nativity scene in the city's most famous church. Masses also at 9:30 p.m. and midnight, by reservation.",
    "mode": "connu"
   },
   {
-   "k": "humour",
+   "k": "voeux",
+   "mode": "connu",
+   "accroche": "Toute l'équipe de ccmtl.ca te souhaite un joyeux Noël. Prends congé de l'agenda : on se retrouve dès demain pour de nouvelles sorties.",
+   "accroche_en": "The whole ccmtl.ca team wishes you a Merry Christmas. Take a break from the calendar: we'll see you tomorrow for more outings.",
    "e": {
+    "titre": "Joyeux Noël !",
     "date": "2026-12-25",
-    "heure": "21:00",
-    "discipline": "humour",
-    "titre": "Friday Night Comedy",
-    "lieu": "Deli Planet",
-    "url": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator",
-    "complet": false,
-    "jeunePublic": false,
-    "source": "salles",
-    "resume": "Spectacle d'humour debout en anglais, première représentation de la soirée du vendredi.",
-    "billets": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator",
-    "confirmations": 1,
-    "affiche": {
-     "credit": "eventbrite.com",
-     "lien": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator",
-     "url": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F826598529%252F261342116066%252F1%252Foriginal.20240814-032003%3Fw%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3Dbfa81b1af947247d2bd8214c9c7cc26d&w=1880&q=75"
-    },
-    "prix": "15 à 25 $",
-    "resume_en": "An English-language stand-up show, the first performance of the Friday evening.",
-    "ics": "2026-12-25-friday-night-comedy-b0fdb7"
-   },
-   "accroche": "Spectacle d'humour debout en anglais, première représentation de la soirée du vendredi.",
-   "accroche_en": "Stand-up comedy show in English, first performance of the Friday evening.",
-   "mode": "connu"
+    "heure": null,
+    "lieu": "De toute l'équipe de ccmtl.ca",
+    "discipline": "fete",
+    "image": "https://ccmtl.ca/affiches/joyeux-noel.jpg",
+    "url": "https://ccmtl.ca",
+    "resume": "Joyeux Noël de toute l'équipe de ccmtl.ca."
+   }
   },
   {
    "k": "musique2",
@@ -318,7 +306,6 @@
     "source": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets"
    }
   },
-  "humour": {},
   "cirque": {
    "artiste": {
     "compte": "placedesarts",
@@ -351,6 +338,9 @@
     "sur": false,
     "source": "https://feverup.com/m/728541/en"
    }
+  },
+  "voeux": {
+   "aucun": true
   }
  },
  "createurs": {
@@ -424,19 +414,6 @@
     }
    ],
    "source": "https://www.placedesarts.com/evenement/casse-noisette-grands-ballets"
-  },
-  "humour": {
-   "liste": [
-    {
-     "nom": "Comedyville Comedy Club",
-     "role": "compagnie organisatrice et productrice du spectacle"
-    },
-    {
-     "nom": "Ali Mohammadi",
-     "role": "animateur (host)"
-    }
-   ],
-   "source": "https://www.comedyville.ca/sktevents/boom-friday-night-comedy/"
   },
   "cirque": {
    "liste": [
