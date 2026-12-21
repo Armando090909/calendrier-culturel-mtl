@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-18-epidermis-circus-62f8a0@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270218T160000
+DTEND;TZID=America/Toronto:20270218T180000
+SUMMARY:Epidermis Circus
+LOCATION:L'Illusion\, Théâtre de marionnettes\, Montréal
+URL:https://illusiontheatre.com/26-27/illusion/epidermis-circus/
+DESCRIPTION:Spectacle de cirque contemporain à voir dès 14 ans\, présent
+ é à l'Illusion Théâtre de marionnettes.\nPrix : 24 à 26 $\nDétails :
+  https://illusiontheatre-scolaire.tuxedobillet.com/26-27/epidermis-circus-
+ scolaire\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

@@ -1,30 +1,17 @@
 {
  "date": "2026-12-21",
  "statut": "publié",
- "evenements": 2628,
+ "evenements": 2638,
  "expositions": 219,
- "nouvelles_salles": [
-  "BFIT Development",
-  "Ballroom 4 Community",
-  "Café JEM",
-  "Cathédrale Marie-Reine-du-Monde",
-  "Cinéma Princesse",
-  "Danse Danse",
-  "Foyer Luce-Guilbeault",
-  "Hors les murs",
-  "La Chapelle Scène contemporaine",
-  "Le 4e Mur",
-  "Stereobar",
-  "studiobizz"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 12,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 240,
-   "heures_trouvees": 713,
-   "salles_trouvees": 719
+   "heures_trouvees": 725,
+   "salles_trouvees": 728
   },
   "formulaire": {
    "lignes": 17,
@@ -173,7 +160,7 @@
     "decision": "publié",
     "raison": "spectacle immersif meurtre et mystère, lieu et date cohérents à Montréal",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "13/02/2027",
     "lieu": "Café JEM"
    }
@@ -195,9 +182,8 @@
    "2026-12-30 : « NEON – Back to the 80s » (Le Balcon) = « Back to the 80s avec NEON » (Le Balcon)",
    "2026-12-30 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-31 : « New Year's Eve Early Comedy » (Deli Planet) = « Montreal Comedy Club – New Year's Eve Early Show » (Estrella)",
-   "2026-12-31 : « Late New Year's Eve 2026 Comedy Show » (Lieu à confirmer) = « Early New Year's Eve 2026 Comedy Show » (Lieu à confirmer)",
    "2026-12-31 : « Jour de l'An avec DJ chenierrr et DJ Tubgirl » (Quai des Brumes) = « Jour de l'an » (Le Bordel Comédie Club)",
-   "2026-12-31 : « NYE 2027 » (Le Red Room) = « NYE 2027 - Lesbo Queer Dance Party » (La Sala Rossa)",
+   "2026-12-31 : « NYE 2027 - Lesbo Queer Dance Party » (La Sala Rossa) = « NYE 2027 » (Le Red Room)",
    "2026-12-31 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2027-01-01 : « Salute to Vienna – New Year's Concert » (Salle Wilfrid-Pelletier) = « Hommage à Vienne – Le concert du Nouvel An » (Salle Wilfrid-Pelletier)",
    "2027-01-01 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
@@ -232,25 +218,137 @@
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)",
    "2027-02-19 : « Faculté de musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne) = « Faculté de musique de l'UdeM – Big Band de l'UdeM, » (Maison de la culture de Côte-des-Neiges)"
   ],
+  "catalogues": [
+   {
+    "nom": "Les Dames D'abord"
+   },
+   {
+    "nom": "judycarie"
+   },
+   {
+    "nom": "pataugeoire_fun"
+   },
+   {
+    "nom": "Gabriel Girouard"
+   },
+   {
+    "nom": "gruuvetherapy"
+   },
+   {
+    "nom": "romacarnivale"
+   },
+   {
+    "nom": "Ferias",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Re:start"
+   },
+   {
+    "nom": "Yves Turgeon"
+   },
+   {
+    "nom": "Vasimolo"
+   },
+   {
+    "nom": "Queenie Jr",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album frogman)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "John Hubcap",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Les Petits Ménestrels",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "KNEESPLİNT"
+   },
+   {
+    "nom": "Fred Savard"
+   },
+   {
+    "nom": "Dimitry"
+   },
+   {
+    "nom": "Hysteria"
+   }
+  ],
   "qualite": {
-   "regles": 85,
+   "regles": 141,
    "contreverif": {
-    "non relues (limite)": 188
+    "date absente de la page": 34,
+    "date confirmée": 101,
+    "lien mort remplacé": 17,
+    "page illisible": 41
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 95,
-   "evenements": 2628,
-   "sans_heure": 139,
-   "lieu_a_confirmer": 14,
+   "archives_ajouts": 0,
+   "evenements": 2638,
+   "sans_heure": 97,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1462,
    "liens_salle": {
-    "agregateur": 620,
-    "salle introuvable : agrégateur gardé": 337,
-    "page du spectacle chez la salle": 140,
-    "accueil du site de la salle": 143,
-    "pages lues": 0
+    "agregateur": 612,
+    "salle introuvable : agrégateur gardé": 339,
+    "page du spectacle chez la salle": 157,
+    "accueil du site de la salle": 116,
+    "pages lues": 257
    }
   }
  },

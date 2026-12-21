@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-15-avec-tendresse-et-amour-86cf8d@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270115T183000
+DTEND;TZID=America/Toronto:20270115T203000
+SUMMARY:Avec tendresse et amour
+LOCATION:Cinémathèque québécoise\, Montréal
+URL:https://www.cinematheque.qc.ca/fr/cinema/avec-tendresse-et-amour/
+DESCRIPTION:Après une rupture sentimentale Amy retourne vivre chez Rosie s
+ a meilleure amie. Elles sont toutes les deux assistantes sociales. L’une
+  se consacre aux mineurs l’autre aux personnes âgées. Chaque jour…\n
+ Détails : https://www.cinematheque.qc.ca/fr/cinema/avec-tendresse-et-amou
+ r/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
