@@ -395,7 +395,7 @@ def choisir(data, debut, etat):
 import base64 as _b64
 
 COUL2 = {"theatre": "#E22028", "musique": "#3A75F0", "danse": "#9DCCD1", "humour": "#E04E25", "cinema": "#2DAA55",
-         "jeune": "#FBBA16", "poesie": "#B8A5E3", "lettres": "#E2B2B4", "quiz": "#8FA3B5", "social": "#C49A6C", "musique2": "#3A75F0", "voeux": "#0E3B2E",
+         "jeune": "#FBBA16", "poesie": "#B8A5E3", "lettres": "#E2B2B4", "quiz": "#8FA3B5", "social": "#C49A6C", "musique2": "#3A75F0", "voeux": "#E22028",  # rouge de Noël : texte noir lisible (21 déc. 2026)
          "fete": "#E04F9C", "conference": "#1FA3A3", "atelier": "#B8B23A", "expo": "#F6E08A", "cirque": "#F2A65A"}
 AUTRE = "#CFC8BA"
 _ANCIENNES = {c.lower(): COUL2.get(k, AUTRE) for k, _, c in v.DISC}  # sélections enregistrées avec l'ancienne palette
