@@ -1,0 +1,40 @@
+# Découverte de nouvelles salles (outils/ig_decouverte.py) : mentions Instagram, OpenStreetMap, lieux des agendas.
+# Une fois par semaine au plus (garde dans outils/instagram/decouverte.json), après la lecture Instagram
+# (le cron de GitHub n'est pas fiable), ou à la main. Rapport : outils/instagram/decouverte.md
+name: Découverte de salles
+on:
+  workflow_run:
+    workflows: ["Lecture Instagram"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: "Relancer même si déjà faite cette semaine (1)"
+        default: "0"
+concurrency:
+  group: ig-comptes
+  cancel-in-progress: false
+jobs:
+  decouverte:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r collecteur/requirements.txt
+      - run: |
+          git config user.name "collecte-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          python outils/ig_decouverte.py
+          git add outils/instagram/
+          git commit -m "Découverte de salles" && { git pull --rebase -X theirs origin main; git push; } || true
+        env:
+          FORCER: ${{ inputs.forcer }}
+          IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}

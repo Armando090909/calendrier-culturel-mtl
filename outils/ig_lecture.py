@@ -40,13 +40,15 @@ Règles :
 - Une soirée récurrente (« tous les mardis ») : seulement les dates explicitement annoncées, sinon les 4 prochaines.
 - N'invente rien : heure, prix, artistes seulement s'ils sont écrits. Sinon null.
 - Lieu : « {nom} » sauf si la publication annonce un autre lieu (alors donne ce lieu).
+- « ville » : la ville de l'événement. Seulement les événements sur l'île de Montréal (Montréal, Verdun, Lachine,
+  LaSalle, Westmount, Pointe-Claire, etc.) ; ignore ceux ailleurs (Laval, Longueuil, Québec, Toronto, tournée…).
 - « publication » : le numéro de la publication d'où vient l'information.
 - « certitude » : « haute » si date, lieu et titre sont écrits tels quels ; « moyenne » si une déduction a été nécessaire.
 - « deduction » : « aucune » ; « date_relative » (ce soir, demain, samedi, calculé depuis la date de publication) ;
   « recurrence » (date tirée d'une soirée récurrente, ex. « tous les mardis ») ; « devine » (mois ou année supposés).
 
 Réponds uniquement en JSON :
-{{"evenements": [{{"titre": "...", "date": "AAAA-MM-JJ", "heure": "HH:MM" ou null, "lieu": "...",
+{{"evenements": [{{"titre": "...", "date": "AAAA-MM-JJ", "heure": "HH:MM" ou null, "lieu": "...", "ville": "...",
 "artistes": ["..."], "prix": "..." ou null,
 "discipline": "musique|humour|theatre|danse|cinema|expo|lettres|poesie|cirque|atelier|jeune|fete|autre",
 "resume": "une phrase factuelle", "publication": 0, "certitude": "haute|moyenne",
@@ -116,8 +118,11 @@ def main():
     auj = date.today()
     fin = auj + timedelta(days=FENETRE)
     sortie = {"date": auj.isoformat(), "salles": {}}
+    f_mentions = DOSSIER / "mentions.json"
+    mentions = json.loads(f_mentions.read_text()) if f_mentions.exists() else {}
     for nom in noms:
         compte = (comptes.get(nom) or {}).get("instagram")
+        affiche_nom = (comptes.get(nom) or {}).get("nom_ig") or nom.lstrip("@") if nom.startswith("@") else nom
         fiche = {"compte": compte}
         if not compte:
             sortie["salles"][nom] = dict(fiche, erreur="compte inconnu")
@@ -129,7 +134,7 @@ def main():
             continue
         limite = datetime.now().astimezone() - timedelta(days=JOURS_PUBS)
         pubs = [m for m in pubs if datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") >= limite]
-        contenu = [{"type": "text", "text": CONSIGNE.format(nom=nom, compte=compte, auj=auj, fin=fin)}]
+        contenu = [{"type": "text", "text": CONSIGNE.format(nom=affiche_nom, compte=compte, auj=auj, fin=fin)}]
         images = 0
         for i, m in enumerate(pubs):
             texte = (m.get("caption") or "").strip()
@@ -143,6 +148,14 @@ def main():
                     contenu.append({"type": "image", "source": {"type": "base64", "media_type": donnees[0], "data": donnees[1]}})
                     images += 1
         fiche.update(publications=len(pubs), affiches_lues=images)
+        for m in pubs:
+            for h in re.findall(r"@([A-Za-z0-9_.]{2,30})", m.get("caption") or ""):
+                h = h.rstrip(".").lower()
+                if h != compte.lower():
+                    mentions.setdefault(h, {"n": 0, "par": []})
+                    mentions[h]["n"] += 1
+                    if nom not in mentions[h]["par"]:
+                        mentions[h]["par"] = (mentions[h]["par"] + [nom])[-5:]
         if not pubs:
             sortie["salles"][nom] = dict(fiche, evenements=[])
             continue
@@ -168,14 +181,16 @@ def main():
         print(f"{nom} (@{compte}) : {len(pubs)} publications, {images} affiches, {len(evs)} événements")
         time.sleep(15)  # limite Meta (~200 appels/heure)
     (DOSSIER / "essai_lecture.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
+    f_mentions.write_text(json.dumps(mentions, ensure_ascii=False, indent=0, sort_keys=True))
     # Pour la collecte (source « Instagram des salles », collecteur/connecteurs.py:instagram) : événements publiables
     pour_collecte = []
     for nom, f in sortie["salles"].items():
         for e in f.get("evenements", []):
             if publiable(e, auj):
-                lieu = e.get("lieu") or nom
-                if nom.lower() in lieu.lower():  # « Le Billy – 4019, rue Wellington » → « Le Billy »
-                    lieu = nom
+                nom_aff = (comptes.get(nom) or {}).get("nom_ig") or nom.lstrip("@") if nom.startswith("@") else nom
+                lieu = e.get("lieu") or nom_aff
+                if nom_aff.lower() in lieu.lower():  # « Le Billy – 4019, rue Wellington » → « Le Billy »
+                    lieu = nom_aff
                 pour_collecte.append(dict(e, lieu=lieu, compte=f.get("compte"), salle=nom))
     (RACINE / "collecteur/cache/instagram_lecture.json").write_text(json.dumps(
         {"date": auj.isoformat(), "evenements": pour_collecte}, ensure_ascii=False, indent=1))

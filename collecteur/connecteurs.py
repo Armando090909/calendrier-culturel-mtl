@@ -1340,7 +1340,8 @@ def instagram(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
         if not (debut.isoformat() <= jour <= fin.isoformat()):
             continue
         heure = e.get("heure") if re.fullmatch(r"\d{2}:\d{2}", str(e.get("heure") or "")) else None
-        evs.append(brut(titre=e.get("titre", ""), date=jour, heure=heure, lieu=e.get("lieu", ""), ville="Montréal",
+        evs.append(brut(titre=e.get("titre", ""), date=jour, heure=heure, lieu=e.get("lieu", ""),
+                        ville=e.get("ville") or "Montréal",
                         url=e.get("lien") or "", discipline=e.get("discipline") or "", source=cfg["cle_source"],
                         description=e.get("resume") or "", prix=e.get("prix") or ""))
     return evs, []
