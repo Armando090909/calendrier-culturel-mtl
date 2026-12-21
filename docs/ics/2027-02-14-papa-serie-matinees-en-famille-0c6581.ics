@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-14-papa-serie-matinees-en-famille-0c6581@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270214T110000
+DTEND;TZID=America/Toronto:20270214T130000
+SUMMARY:Papa | Série Matinées en famille
+LOCATION:Centre culturel Peter B. Yeomans\, Montréal
+URL:https://www.ville.dorval.qc.ca/fr/evenements/arts-et-culture/papa-serie
+ -matinees-en-famille
+DESCRIPTION:Matinée familiale au centre culturel Peter B. Yeomans\, dans l
+ a série Matinées en famille de la Ville de Dorval.\nDétails : https://w
+ ww.ville.dorval.qc.ca/fr/evenements/arts-et-culture/papa-serie-matinees-en
+ -famille\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
