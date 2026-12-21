@@ -1342,7 +1342,7 @@ def instagram(cfg: dict, debut: date, fin: date, **_) -> tuple[list, list]:
         heure = e.get("heure") if re.fullmatch(r"\d{2}:\d{2}", str(e.get("heure") or "")) else None
         evs.append(brut(titre=e.get("titre", ""), date=jour, heure=heure, lieu=e.get("lieu", ""),
                         ville=e.get("ville") or "Montréal",
-                        url=e.get("lien") or "", discipline=e.get("discipline") or "", source=cfg["cle_source"],
+                        url=e.get("lien") or (f"https://www.instagram.com/{e['compte']}/" if e.get("compte") else ""), discipline=e.get("discipline") or "", source=cfg["cle_source"],
                         description=e.get("resume") or "", prix=e.get("prix") or ""))
     return evs, []
 
@@ -1391,7 +1391,10 @@ def details_ville(html: str, jour: str) -> dict:
             p = str(off["price"]).replace(",", ".")
             try:
                 v = float(p)
-                out["prix"] = "Gratuit" if v == 0 else (f"{v:.0f}" if v.is_integer() else f"{v:.2f}").replace(".", ",") + " $"
+                # (21 déc. 2026, triangulation) un prix 0 dans les données structurées veut souvent dire « non
+                # renseigné » (Place des Arts : Parapapam « Gratuit » à 96,50 $) : pas de prix plutôt qu'un faux « Gratuit »
+                if v > 0:
+                    out["prix"] = (f"{v:.0f}" if v.is_integer() else f"{v:.2f}").replace(".", ",") + " $"
             except ValueError:
                 pass
         img = o.get("image") or ""

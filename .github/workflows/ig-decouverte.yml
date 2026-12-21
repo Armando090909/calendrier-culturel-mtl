@@ -12,7 +12,7 @@ on:
         description: "Relancer même si déjà faite cette semaine (1)"
         default: "0"
 concurrency:
-  group: ig-comptes
+  group: api-meta
   cancel-in-progress: false
 jobs:
   decouverte:

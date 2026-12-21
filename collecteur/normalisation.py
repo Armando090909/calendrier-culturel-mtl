@@ -50,6 +50,7 @@ NON_CULTUREL = [
     # 20 nov. 2026 (équipe) : événements marchands, hors de notre mission (marchés, salons de vente, concours d'entreprise)
     "marche de noel", "marche des fetes", "marche hivernal", "marche d hiver", "marche artisanal", "marche d artisans",
     "marche des createurs", "marche de createurs", "marche aux puces", "marche public", "marche du temps des fetes",
+    "passeport decouvertes",  # 21 déc. 2026 : forfait de 3 spectacles (Lion d'Or), pas une représentation
     "flea market", "holiday market", "christmas market", "winter market", "pop up market", "puces",  # 14 déc. 2026 (montrealsecret)
     "salon des artisans", "salon d artisans", "salon des metiers d art", "expo vente", "exposition vente", "vente de garage",
     "vente de livres usages", "bazar", "braderie", "foire commerciale", "black friday", "concours mon entreprise",
@@ -183,6 +184,10 @@ SPECTACLE_DANSE = re.compile(r"\b(spectacle|choregraph|compagnie|cie|ballet|dans
                              r"cours|atelier|initiation|milonga|practica|tango|swing|salsa|bachata|flamenco|contact improvisation)\b")
 
 
+CONCERT = re.compile(r" (concert|concerts|orchestre|orchestra|choeur|chorale|choir|symphoni\w*|maison symphonique|salle bourgie|"
+                     r"pierre mercure|cantiques|recital|quatuor|philharmoni\w*|musique de chambre) ")
+
+
 def ajuster_discipline(disc: str, titre: str, resume: str = "", lieu: str = "") -> str:
     """Règles de l'équipe (18 nov. 2026) : « Fête » seulement pour une fête du calendrier ou un congé (une soirée DJ de
     Noël y va) ; une soirée dansante ou un DJ sans fête va en « Musique », pas en « Danse » ni en « Fête »."""
@@ -194,6 +199,14 @@ def ajuster_discipline(disc: str, titre: str, resume: str = "", lieu: str = "") 
     # billetterie les dit « Théâtre » ou « Jeune public » (Le Magicien d'Oz) ; le drapeau jeune public reste à part
     if plat(lieu or "") in ("tohu", "la tohu") and disc in ("theatre", "jeune", "autre", "danse"):
         return "cirque"
+    # (21 déc. 2026, triangulation du 20) concerts des Fêtes classés « social » ou « fête » (Décembre, Parapapam)
+    if disc in ("fete", "social") and CONCERT.search(t):
+        return "musique"
+    # exposition classée « conférence » (Curiosa, UdeM) ; film du dôme de la SAT classé « danse »
+    if disc == "conference" and re.search(r" (exposition|expo|vernissage) ", t):
+        return "expo"
+    if disc in ("danse", "autre", "theatre") and re.search(r" (satosphere|film immersif|experience immersive) ", t):
+        return "cinema"
     if disc == "fete" and not FERIES.search(t):
         return "musique" if SOIREE_MUSIQUE.search(t) else "social"
     if disc == "danse" and SOIREE_MUSIQUE.search(t) and not SPECTACLE_DANSE.search(t):
