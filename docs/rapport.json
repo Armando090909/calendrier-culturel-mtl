@@ -3,10 +3,7 @@
  "statut": "publié",
  "evenements": 2627,
  "expositions": 219,
- "nouvelles_salles": [
-  "Fine Fine Fine Café",
-  "Studio Libres"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -172,7 +169,7 @@
     "decision": "publié",
     "raison": "atelier de danse libre à Montréal, date, lieu et billetterie cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "09/01/2027",
     "lieu": "Studio Libres"
    },
@@ -181,7 +178,7 @@
     "decision": "publié",
     "raison": "spectacle d'humour à Montréal, date, heure et billetterie cohérentes",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "28/01/2027",
     "lieu": "Fine Fine Fine Café"
    },
@@ -190,7 +187,7 @@
     "decision": "publié",
     "raison": "spectacle d'humour à Montréal, date, heure et billetterie cohérentes",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "28/01/2027",
     "lieu": "Fine Fine Fine Café"
    }
@@ -247,14 +244,44 @@
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)",
    "2027-02-19 : « Faculté de musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne) = « Faculté de musique de l'UdeM – Big Band de l'UdeM, » (Maison de la culture de Côte-des-Neiges)"
   ],
+  "catalogues": [
+   {
+    "nom": "Marie Zol"
+   },
+   {
+    "nom": "Ferias",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Rachel Dara",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
    "regles": 134,
    "contreverif": {
     "date absente de la page": 28,
-    "date confirmée": 99,
+    "date confirmée": 100,
     "lien mort remplacé": 15,
-    "page illisible": 41,
-    "non relues (limite)": 1
+    "page illisible": 41
    },
    "controle": null
   },
@@ -269,7 +296,7 @@
     "salle introuvable : agrégateur gardé": 263,
     "page du spectacle chez la salle": 145,
     "accueil du site de la salle": 114,
-    "pages lues": 0
+    "pages lues": 80
    }
   }
  },
