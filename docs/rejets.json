@@ -1,19 +1,19 @@
 {
  "date": "2026-12-21",
  "regles": {
-  "pas une sortie culturelle": 330,
-  "hors de l'île": 183,
-  "retirée à la main (corrections.json)": 54,
+  "pas une sortie culturelle": 339,
+  "hors de l'île": 219,
   "série mise de côté : trop peu d'information (salle inconnue)": 43,
-  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 22,
+  "retirée à la main (corrections.json)": 27,
   "série : hors de l'île": 21,
+  "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 19,
   "série remplacée par ses dates précises": 16,
   "série : les représentations datées à l'heure suffisent": 11,
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 8,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 6,
   "série : pas culturelle ou sans titre": 5,
   "série de film : les séances datées suffisent": 4,
-  "Sors-tu sans salle (peut-être hors de Montréal)": 3,
+  "Sors-tu sans salle (peut-être hors de Montréal)": 2,
   "annulé selon la source": 2,
   "séance sorstu à une heure que la salle ne donne pas": 2,
   "série déjà au calendrier par ses représentations": 2,
@@ -31,6 +31,7 @@
    "avis de fermeture de la salle": 17,
    "catégorie « langues »": 10,
    "mot « cardio » dans le titre": 8,
+   "mot « canadiens de montreal c » dans le titre": 7,
    "mot « entraide aux devoirs » dans le titre": 6,
    "mot « cours de » dans le titre": 6,
    "mot « robotique » dans le titre": 5,
@@ -43,6 +44,7 @@
    "mot « bingo » dans le titre": 2,
    "mot « impression 3d » dans le titre": 2,
    "mot « zumba » dans le titre": 2,
+   "mot « passeport decouvertes » dans le titre": 2,
    "mot « marche de noel » dans le titre": 2,
    "mot « ipad » dans le titre": 1,
    "mot « soutien technique » dans le titre": 1,
@@ -61,17 +63,21 @@
   "hors de l'île": {
    "Séminaire Saint-Joseph · Trois-Rivières": 18,
    "BAM · Bois-des-Filion": 18,
+   "festival d'une autre ville : Jardins de l'Hôtel-de-Ville": 15,
+   "festival d'une autre ville : Place d'Youville": 10,
    "Theatre Manuvie · Montréal · Montréal": 10,
    "Collège St-Maurice · Saint-Hyacinthe": 9,
    "Salle Jean-Roger (auditorium) du Collège Saint-Sacrement · Terrebonne": 9,
    "Place Bell · Laval": 9,
    "CÉGEP DE LIMOILOU · Québec": 8,
    "Le Club Square Dix30 · 9200 Boulevard Leduc Brossard · Brossard": 6,
+   "festival d'une autre ville : Place de l'Hôtel-de-Ville": 5,
    "Le Club Dix30 · Montréal · Montréal": 5,
    "Théâtre Manuvie · Montréal": 4,
    "Théâtre Capitole · Québec": 3,
    "Théâtre Capitole": 3,
    "Southam Hall · Ottawa": 3,
+   "festival d'une autre ville : Scène de l'Assemblée Nationale": 3,
    "Grizzly Fuzz · Québec": 3,
    "Théâtre de la Bordée · Québec": 2,
    "Le Minotaure · Montréal": 2,
@@ -79,6 +85,7 @@
    "Le Zénith Promutuel Assurances · Québec": 2,
    "Salle Albert-Rousseau": 2,
    "Théâtre Hector-Charland · L'Assomption": 2,
+   "festival d'une autre ville : Place Georges-V": 2,
    "Meridian Hall": 2,
    "OLG Stage at Fallsview Casino · Niagara Falls": 2,
    "Scotiabank Centre · Halifax": 2,
@@ -98,6 +105,7 @@
    "Le Club Square Dix30 · Brossard": 1,
    "Théâtre Capitole · Montréal": 1,
    "Meridian Hall · Montréal": 1,
+   "festival d'une autre ville : ": 1,
    "Théâtre Manuvie": 1,
    "Théâtre Hector-Charland · Montréal": 1,
    "History": 1,
@@ -112,13 +120,7 @@
    "Place Bell · 1950 Rue Claude-Gagne Laval · Laval": 1,
    "Cabaret Théâtre du vieux St-Jean · 190 Rue Laurier Saint-Jean-sur-richelieu · Saint-Jean-sur-richelieu": 1,
    "Le Moulinet · 950, Île-des-Moulins Terrebonne · Terrebonne": 1,
-   "Cabaret BMO Sainte-Thérèse · 57-59, rue Turgeon Sainte-Thérèse · Sainte-Thérèse": 1,
-   "Théâtre Lionel-Groulx · 100, rue Duquet Sainte-Thérèse · Sainte-Thérèse": 1,
-   "Théâtre Alphonse-Desjardins · None Repentigny · Repentigny": 1,
-   "Cabaret André-H.-Gagnon · Saint-Hyacinthe": 1,
-   "L'Opale · Saint-Lin": 1,
-   "Centre culturel Desjardins à Joliette · Joliette": 1,
-   "Théâtre Belcourt · Baie-du-Febvre": 1
+   "Cabaret BMO Sainte-Thérèse · 57-59, rue Turgeon Sainte-Thérèse · Sainte-Thérèse": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
    "https://ma.to/events/montreal/anytime/live-music": 8
@@ -169,7 +171,6 @@
   },
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": {
    "Under the Big Top Killeen Civic Center": 12,
-   "Scène de l'Assemblée Nationale": 3,
    "Southam Hall": 2,
    "Club Aléa": 1,
    "Igloofest": 1,
@@ -506,7 +507,7 @@
     "titre": "La Librairie",
     "date": "2026-12-21",
     "lieu": "Théâtre de la Bordée",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu",
     "detail": "Théâtre de la Bordée · Québec"
    },
@@ -514,7 +515,7 @@
     "titre": "Lundi Jazz",
     "date": "2026-12-21",
     "lieu": "Le Minotaure",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu",
     "detail": "Le Minotaure · Montréal"
    },
@@ -522,7 +523,7 @@
     "titre": "José Gaudet – Spectacle d'humour",
     "date": "2026-12-21",
     "lieu": "Théâtre Manuvie",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu",
     "detail": "Théâtre Manuvie · Montréal"
    },
@@ -530,7 +531,7 @@
     "titre": "La Librairie",
     "date": "2026-12-21",
     "lieu": "Théâtre de la Bordée",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu",
     "detail": "Théâtre de la Bordée · Québec"
    },
@@ -583,6 +584,54 @@
     "detail": "Salle Louis-Fréchette · Lévis"
    },
    {
+    "titre": "Ensemble Klezmer de Sainte-Nigoune",
+    "date": "2026-12-27",
+    "lieu": "Place de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Erika Hagen",
+    "date": "2026-12-27",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/erika-hagen/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Réveillons",
+    "date": "2026-12-27",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/artiste/reveillons/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
+   },
+   {
+    "titre": "Malaimé Soleil",
+    "date": "2026-12-27",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/malaime-soleil/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Carotté",
+    "date": "2026-12-27",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/artiste/carotte/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
+   },
+   {
+    "titre": "VioleTT Pi",
+    "date": "2026-12-27",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/violett-pi/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
     "titre": "Bee Gees Celebration",
     "date": "2026-12-28",
     "lieu": "Théâtre Capitole",
@@ -607,6 +656,14 @@
     "detail": "Impérial Bell · Montréal"
    },
    {
+    "titre": "Ensemble Klezmer de Sainte-Nigoune",
+    "date": "2026-12-28",
+    "lieu": "Place de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place de l'Hôtel-de-Ville"
+   },
+   {
     "titre": "Luc Langevin – L'illusionniste",
     "date": "2026-12-28",
     "lieu": "Salle André-Mathieu",
@@ -615,12 +672,52 @@
     "detail": "Salle André-Mathieu · Montréal"
    },
    {
+    "titre": "Les New Cackle Sisters",
+    "date": "2026-12-28",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/artiste/les-new-cackle-sisters/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
+   },
+   {
+    "titre": "Pèlerins des dunes",
+    "date": "2026-12-28",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/pelerins-des-dunes/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Alix Fernz",
+    "date": "2026-12-28",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/alix-fernz/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Denis Maheux & Cotillon",
+    "date": "2026-12-28",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/artiste/denis-maheux-cotillon/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
+   },
+   {
     "titre": "Lundi Jazz",
     "date": "2026-12-28",
     "lieu": "Le Minotaure",
     "url": "https://sorstu.ca/artiste/lundi-jazz/",
     "source": "sorstu",
     "detail": "Le Minotaure · Montréal"
+   },
+   {
+    "titre": "Teke::Teke",
+    "date": "2026-12-28",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/teketeke/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
    },
    {
     "titre": "La Bottine Souriante",
@@ -639,6 +736,14 @@
     "detail": "Le Zénith Promutuel Assurances · Québec"
    },
    {
+    "titre": "Alice Bro – Festival Kaléidoscopes",
+    "date": "2026-12-29",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/alice-bro/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
     "titre": "Bee Gees Celebration",
     "date": "2026-12-29",
     "lieu": "Théâtre Capitole",
@@ -655,12 +760,44 @@
     "detail": "Salle Albert-Rousseau"
    },
    {
+    "titre": "Ensemble Klezmer de Sainte-Nigoune – Festival Kaléidoscopes",
+    "date": "2026-12-29",
+    "lieu": "Place de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place de l'Hôtel-de-Ville"
+   },
+   {
     "titre": "Luc Langevin – L'illusionniste",
     "date": "2026-12-29",
     "lieu": "Salle André-Mathieu",
     "url": "https://sorstu.ca/artiste/luc-langevin/",
     "source": "sorstu",
     "detail": "Salle André-Mathieu · Île-Perrot"
+   },
+   {
+    "titre": "Festival Kaléidoscopes",
+    "date": "2026-12-29",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
+   },
+   {
+    "titre": "adieu narcisse",
+    "date": "2026-12-29",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/adieu-narcisse/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
+   },
+   {
+    "titre": "Les Chauffeurs à Pieds",
+    "date": "2026-12-29",
+    "lieu": "Place d'Youville",
+    "url": "https://sorstu.ca/artiste/les-chauffeurs-a-pieds/",
+    "source": "sorstu",
+    "detail": "festival d'une autre ville : Place d'Youville"
    },
    {
     "titre": "Loud Luxury",
@@ -679,148 +816,12 @@
     "detail": "Southam Hall · Ottawa"
    },
    {
-    "titre": "Boogie Wonder Band",
+    "titre": "Velours Velours",
     "date": "2026-12-29",
-    "lieu": "Le Club Square Dix30",
-    "url": "https://sorstu.ca/artiste/boogie-wonder-band/",
+    "lieu": "Jardins de l'Hôtel-de-Ville",
+    "url": "https://sorstu.ca/artiste/velours-velours/",
     "source": "sorstu",
-    "detail": "Le Club Square Dix30 · Brossard"
-   },
-   {
-    "titre": "La Bottine Souriante",
-    "date": "2026-12-29",
-    "lieu": "Théâtre Hector-Charland",
-    "url": "https://sorstu.ca/artiste/la-bottine-souriante/",
-    "source": "sorstu",
-    "detail": "Théâtre Hector-Charland · L'Assomption"
-   },
-   {
-    "titre": "Bee Gees Celebration",
-    "date": "2026-12-30",
-    "lieu": "Théâtre Capitole",
-    "url": "https://sorstu.ca/artiste/bee-gees-celebration/",
-    "source": "sorstu",
-    "detail": "Théâtre Capitole · Québec"
-   },
-   {
-    "titre": "Bee Gees Celebration",
-    "date": "2026-12-31",
-    "lieu": "Théâtre Capitole",
-    "url": "https://sorstu.ca/artiste/bee-gees-celebration/",
-    "source": "sorstu",
-    "detail": "Théâtre Capitole · Montréal"
-   },
-   {
-    "titre": "Cirque du Soleil – 'twas The Night Before...",
-    "date": "2026-12-31",
-    "lieu": "Meridian Hall",
-    "url": "https://sorstu.ca/artiste/cirque-du-soleil-twas-the-night-before/",
-    "source": "sorstu",
-    "detail": "Meridian Hall · Montréal"
-   },
-   {
-    "titre": "Bee Gees Celebration",
-    "date": "2027-01-02",
-    "lieu": "Théâtre Capitole",
-    "url": "https://sorstu.ca/artiste/bee-gees-celebration/",
-    "source": "sorstu",
-    "detail": "Théâtre Capitole"
-   },
-   {
-    "titre": "Alexandre Barrette",
-    "date": "2027-01-02",
-    "lieu": "Salle Albert-Rousseau",
-    "url": "https://sorstu.ca/artiste/alexandre-barrette/",
-    "source": "sorstu",
-    "detail": "Salle Albert-Rousseau"
-   },
-   {
-    "titre": "Luc Langevin",
-    "date": "2027-01-02",
-    "lieu": "Théâtre Manuvie",
-    "url": "https://sorstu.ca/artiste/luc-langevin/",
-    "source": "sorstu",
-    "detail": "Théâtre Manuvie"
-   },
-   {
-    "titre": "Cirque du Soleil – 'twas The Night Before...",
-    "date": "2027-01-02",
-    "lieu": "Meridian Hall",
-    "url": "https://sorstu.ca/artiste/cirque-du-soleil-twas-the-night-before/",
-    "source": "sorstu",
-    "detail": "Meridian Hall"
-   },
-   {
-    "titre": "Luc Langevin – Magie",
-    "date": "2027-01-03",
-    "lieu": "Théâtre Manuvie",
-    "url": "https://sorstu.ca/artiste/luc-langevin/",
-    "source": "sorstu",
-    "detail": "Théâtre Manuvie · Montréal"
-   },
-   {
-    "titre": "Ladies night",
-    "date": "2026-12-26",
-    "lieu": "Théâtre Hector-Charland",
-    "url": "https://sorstu.ca/artiste/ladies-night/",
-    "source": "sorstu",
-    "detail": "Théâtre Hector-Charland · Montréal"
-   },
-   {
-    "titre": "Cirque du Soleil – 'twas The Night Before...",
-    "date": "2026-12-30",
-    "lieu": "Meridian Hall",
-    "url": "https://sorstu.ca/artiste/cirque-du-soleil-twas-the-night-before/",
-    "source": "sorstu",
-    "detail": "Meridian Hall"
-   },
-   {
-    "titre": "Odd Mob",
-    "date": "2026-12-30",
-    "lieu": "History",
-    "url": "https://sorstu.ca/artiste/odd-mob/",
-    "source": "sorstu",
-    "detail": "History"
-   },
-   {
-    "titre": "The Sound Of Music",
-    "date": "2027-01-02",
-    "lieu": "Southam Hall",
-    "url": "https://sorstu.ca/artiste/the-sound-of-music/",
-    "source": "sorstu",
-    "detail": "Southam Hall · Ottawa"
-   },
-   {
-    "titre": "Thievery Corporation",
-    "date": "2027-01-02",
-    "lieu": "Commodore Ballroom",
-    "url": "https://sorstu.ca/artiste/thievery-corporation/",
-    "source": "sorstu",
-    "detail": "Commodore Ballroom · Vancouver"
-   },
-   {
-    "titre": "The Sound Of Music",
-    "date": "2027-01-02",
-    "lieu": "Southam Hall",
-    "url": "https://sorstu.ca/artiste/the-sound-of-music/",
-    "source": "sorstu",
-    "detail": "Southam Hall · Ottawa"
-   },
-   {
-    "titre": "Toque",
-    "date": "2027-01-02",
-    "lieu": "Club Regent Event Centre",
-    "url": "https://sorstu.ca/artiste/toque/",
-    "source": "sorstu",
-    "detail": "Club Regent Event Centre · Winnipeg"
-   },
-   {
-    "titre": "Walk Off The Earth",
-    "date": "2027-01-02",
-    "lieu": "OLG Stage at Fallsview Casino",
-    "url": "https://sorstu.ca/artiste/walk-off-the-earth/",
-    "source": "sorstu",
-    "detail": "OLG Stage at Fallsview Casino · Niagara Falls"
+    "detail": "festival d'une autre ville : Jardins de l'Hôtel-de-Ville"
    }
   ],
   "Sors-tu sans salle (peut-être hors de Montréal)": [
@@ -836,13 +837,6 @@
     "date": "2026-12-27",
     "lieu": "",
     "url": "https://sorstu.ca/artiste/baobab/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Interdit les chiens",
-    "date": "2026-12-31",
-    "lieu": "",
-    "url": "https://sorstu.ca/artiste/interdit-les-chiens/",
     "source": "sorstu"
    }
   ],
@@ -1749,14 +1743,14 @@
     "titre": "Quatuor manouche tzygale – Noël dans le parc",
     "date": "2026-12-22",
     "lieu": "Parc La Fontaine",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu"
    },
    {
     "titre": "Quatuor manouche tzygale – Noël dans le parc",
     "date": "2026-12-22",
     "lieu": "Parc La Fontaine",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
+    "url": "",
     "source": "sorstu"
    }
   ],
@@ -1839,13 +1833,6 @@
     "source": "salles"
    },
    {
-    "titre": "PASSEPORT DÉCOUVERTES 2027",
-    "date": "2026-12-25",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/passeport-decouvertes-2027/?id=3680",
-    "source": "salles"
-   },
-   {
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
     "date": "2026-12-26",
     "lieu": "Studio 303",
@@ -1874,20 +1861,6 @@
     "source": "salles"
    },
    {
-    "titre": "PASSEPORT DÉCOUVERTES 2027",
-    "date": "2026-12-27",
-    "lieu": "Cabaret Lion d'Or",
-    "url": "https://cabaretliondor.com/evenement/passeport-decouvertes-2027/?id=3682",
-    "source": "salles"
-   },
-   {
-    "titre": "Ensemble Klezmer de Sainte-Nigoune",
-    "date": "2026-12-27",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
-    "source": "sorstu"
-   },
-   {
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-27",
     "lieu": "Studio 303",
@@ -1899,41 +1872,6 @@
     "date": "2026-12-27",
     "lieu": "Théâtre La Comédie de Montréal",
     "url": "https://www.lacomedie.ca/spectacle/chicanedefamillelamere/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Erika Hagen",
-    "date": "2026-12-27",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/erika-hagen/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Festival Kaléidoscopes",
-    "date": "2026-12-27",
-    "lieu": "Place d'Youville",
-    "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Malaimé Soleil",
-    "date": "2026-12-27",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/malaime-soleil/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Carotté",
-    "date": "2026-12-27",
-    "lieu": "Place d'Youville",
-    "url": "https://sorstu.ca/artiste/carotte/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "VioleTT Pi",
-    "date": "2026-12-27",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/violett-pi/",
     "source": "sorstu"
    },
    {
@@ -1951,53 +1889,11 @@
     "source": "salles"
    },
    {
-    "titre": "Ensemble Klezmer de Sainte-Nigoune",
-    "date": "2026-12-28",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
-    "source": "sorstu"
-   },
-   {
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-28",
     "lieu": "Studio 303",
     "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
     "source": "salles"
-   },
-   {
-    "titre": "Les New Cackle Sisters",
-    "date": "2026-12-28",
-    "lieu": "Place d'Youville",
-    "url": "https://sorstu.ca/artiste/les-new-cackle-sisters/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Pèlerins des dunes",
-    "date": "2026-12-28",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/pelerins-des-dunes/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Alix Fernz",
-    "date": "2026-12-28",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/alix-fernz/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Denis Maheux & Cotillon",
-    "date": "2026-12-28",
-    "lieu": "Place d'Youville",
-    "url": "https://sorstu.ca/artiste/denis-maheux-cotillon/",
-    "source": "sorstu"
-   },
-   {
-    "titre": "Teke::Teke",
-    "date": "2026-12-28",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/teketeke/",
-    "source": "sorstu"
    },
    {
     "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
@@ -2014,13 +1910,6 @@
     "source": "salles"
    },
    {
-    "titre": "Ensemble Klezmer de Sainte-Nigoune – Festival Kaléidoscopes",
-    "date": "2026-12-29",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/ensemble-klezmer-de-sainte-nigoune/",
-    "source": "sorstu"
-   },
-   {
     "titre": "Michael Toppings – Rehearsals for dying in colour",
     "date": "2026-12-29",
     "lieu": "Studio 303",
@@ -2028,18 +1917,32 @@
     "source": "salles"
    },
    {
-    "titre": "Alice Bro – Festival Kaléidoscopes",
-    "date": "2026-12-29",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/alice-bro/",
-    "source": "sorstu"
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles"
    },
    {
-    "titre": "adieu narcisse",
-    "date": "2026-12-29",
-    "lieu": "Hôtel de ville",
-    "url": "https://sorstu.ca/artiste/adieu-narcisse/",
-    "source": "sorstu"
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-30",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles"
+   },
+   {
+    "titre": "Chanel Cheiban & Rayanne Fawaz – Buzur",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/chanel-cheiban-rayanne-fawaz-buzur-26-27-fr-2/",
+    "source": "salles"
+   },
+   {
+    "titre": "Michael Toppings – Rehearsals for dying in colour",
+    "date": "2026-12-31",
+    "lieu": "Studio 303",
+    "url": "https://www.studio303.ca/programmation/michael-toppings-rehearsals-for-dying-in-colour-26-27-fr-2/",
+    "source": "salles"
    }
   ],
   "page anglaise de la Place des Arts (la page française est lue)": [
@@ -2176,14 +2079,6 @@
     "detail": "Southam Hall"
    },
    {
-    "titre": "Daovee",
-    "date": "2026-12-31",
-    "lieu": "Scène de l'Assemblée Nationale",
-    "url": "https://sorstu.ca/artiste/daovee/",
-    "source": "sorstu",
-    "detail": "Scène de l'Assemblée Nationale"
-   },
-   {
     "titre": "Matt Minglewood Band",
     "date": "2026-12-31",
     "lieu": "Casino Nova Scotia - The Bruce Guthro Theatre",
@@ -2198,22 +2093,6 @@
     "url": "https://sorstu.ca/artiste/streetheart/",
     "source": "sorstu",
     "detail": "Club Regent Event Centre"
-   },
-   {
-    "titre": "Millimetrik – avec Olivier Soucy",
-    "date": "2026-12-31",
-    "lieu": "Scène de l'Assemblée Nationale",
-    "url": "https://sorstu.ca/artiste/millimetrik/",
-    "source": "sorstu",
-    "detail": "Scène de l'Assemblée Nationale"
-   },
-   {
-    "titre": "Monsieur PY",
-    "date": "2026-12-31",
-    "lieu": "Scène de l'Assemblée Nationale",
-    "url": "https://sorstu.ca/artiste/monsieur-py/",
-    "source": "sorstu",
-    "detail": "Scène de l'Assemblée Nationale"
    },
    {
     "titre": "The Great Benjamin Circus",
@@ -2250,7 +2129,7 @@
   ]
  },
  "disparues": {
-  "total": 173,
+  "total": 178,
   "liste": [
    {
     "titre": "MTrenka Productions – Spectacle de cirque et jeux de lumières LED",
@@ -2414,6 +2293,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "Canadiens de Montréal c. Toronto Maple Leafs",
+    "date": "2026-12-26",
+    "lieu": "Centre Bell",
+    "url": "https://evenko.ca/fr/evenements/centre-bell/canadiens-26-27?code=e008853",
+    "raison": "pas une sortie culturelle"
+   },
+   {
     "titre": "BRMX – MARTABA Tour",
     "date": "2026-12-26",
     "lieu": "Place des Arts",
@@ -2433,6 +2319,13 @@
     "lieu": "Ausgang Plaza",
     "url": "https://www.ausgangplaza.com/evenements/2026-le-dbrief-18h00",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Canadiens de Montréal c. Dallas Stars",
+    "date": "2026-12-27",
+    "lieu": "Centre Bell",
+    "url": "https://evenko.ca/fr/evenements/centre-bell/canadiens-26-27?code=e008854",
+    "raison": "pas une sortie culturelle"
    },
    {
     "titre": "Hommage à Joni Mitchell avec Coral Egan",
@@ -2475,6 +2368,13 @@
     "lieu": "Le Billy",
     "url": "https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/business-discovery",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Canadiens de Montréal c. Columbus Blue Jackets",
+    "date": "2026-12-29",
+    "lieu": "Centre Bell",
+    "url": "https://evenko.ca/fr/evenements/centre-bell/canadiens-26-27?code=e008857",
+    "raison": "pas une sortie culturelle"
    },
    {
     "titre": "Alasdair Tremblay-Birchall – Newbie Tuesday",
@@ -2526,6 +2426,13 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
+    "titre": "La Famille Aucoin",
+    "date": "2026-12-31",
+    "lieu": "Place Georges-V",
+    "url": "https://sorstu.ca/artiste/la-famille-aucoin/",
+    "raison": "hors de l'île"
+   },
+   {
     "titre": "Drag show bimensuel",
     "date": "2026-12-31",
     "lieu": "Bar Coop Milton-Parc",
@@ -2559,6 +2466,13 @@
     "lieu": "Quai des Brumes",
     "url": "https://quaidesbrumes.ca/",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Machine De Cirque",
+    "date": "2026-12-31",
+    "lieu": "Place Georges-V",
+    "url": "https://sorstu.ca/artiste/machine-de-cirque/",
+    "raison": "hors de l'île"
    },
    {
     "titre": "NYE 2027 - Lesbo Queer Dance Party",

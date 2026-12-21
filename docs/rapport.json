@@ -1,12 +1,15 @@
 {
  "date": "2026-12-21",
  "statut": "publié",
- "evenements": 2638,
+ "evenements": 2627,
  "expositions": 219,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Fine Fine Fine Café",
+  "Studio Libres"
+ ],
  "notes": {
   "fiches_ville": {
-   "lues": 12,
+   "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 240,
@@ -14,10 +17,10 @@
    "salles_trouvees": 728
   },
   "formulaire": {
-   "lignes": 17,
+   "lignes": 20,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 8,
+   "acceptees_auto": 11,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -163,6 +166,33 @@
     "nouveau": false,
     "date": "13/02/2027",
     "lieu": "Café JEM"
+   },
+   {
+    "titre": "Libres : atelier de danse libre pour femmes de 45 ans et plus",
+    "decision": "publié",
+    "raison": "atelier de danse libre à Montréal, date, lieu et billetterie cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "09/01/2027",
+    "lieu": "Studio Libres"
+   },
+   {
+    "titre": "Gay Dad avec Jesse Daniel (20 h)",
+    "decision": "publié",
+    "raison": "spectacle d'humour à Montréal, date, heure et billetterie cohérentes",
+    "message": "",
+    "nouveau": true,
+    "date": "28/01/2027",
+    "lieu": "Fine Fine Fine Café"
+   },
+   {
+    "titre": "Gay Dad avec Jesse Daniel (22 h)",
+    "decision": "publié",
+    "raison": "spectacle d'humour à Montréal, date, heure et billetterie cohérentes",
+    "message": "",
+    "nouveau": true,
+    "date": "28/01/2027",
+    "lieu": "Fine Fine Fine Café"
    }
   ],
   "redites_retirees": [
@@ -176,7 +206,6 @@
    "2026-12-27 : « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts) = « Nicolas Noël – Entre deux mondes » (Duceppe)",
    "2026-12-27 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-28 : « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts) = « Nicolas Noël – Entre deux mondes » (Duceppe)",
-   "2026-12-29 : « Festival Kaléidoscopes » (Place d'Youville) = « Alice Bro – Festival Kaléidoscopes » (Hôtel de ville)",
    "2026-12-29 : « Open mic » (Le Billy) = « Open Mic à La Cabine » (La Cabine Comédie Club)",
    "2026-12-29 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-30 : « NEON – Back to the 80s » (Le Balcon) = « Back to the 80s avec NEON » (Le Balcon)",
@@ -218,137 +247,29 @@
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)",
    "2027-02-19 : « Faculté de musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne) = « Faculté de musique de l'UdeM – Big Band de l'UdeM, » (Maison de la culture de Côte-des-Neiges)"
   ],
-  "catalogues": [
-   {
-    "nom": "Les Dames D'abord"
-   },
-   {
-    "nom": "judycarie"
-   },
-   {
-    "nom": "pataugeoire_fun"
-   },
-   {
-    "nom": "Gabriel Girouard"
-   },
-   {
-    "nom": "gruuvetherapy"
-   },
-   {
-    "nom": "romacarnivale"
-   },
-   {
-    "nom": "Ferias",
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Re:start"
-   },
-   {
-    "nom": "Yves Turgeon"
-   },
-   {
-    "nom": "Vasimolo"
-   },
-   {
-    "nom": "Queenie Jr",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : electro"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album frogman)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "John Hubcap",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Les Petits Ménestrels",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "KNEESPLİNT"
-   },
-   {
-    "nom": "Fred Savard"
-   },
-   {
-    "nom": "Dimitry"
-   },
-   {
-    "nom": "Hysteria"
-   }
-  ],
   "qualite": {
-   "regles": 141,
+   "regles": 134,
    "contreverif": {
-    "date absente de la page": 34,
-    "date confirmée": 101,
-    "lien mort remplacé": 17,
-    "page illisible": 41
+    "date absente de la page": 28,
+    "date confirmée": 99,
+    "lien mort remplacé": 15,
+    "page illisible": 41,
+    "non relues (limite)": 1
    },
    "controle": null
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2638,
+   "evenements": 2627,
    "sans_heure": 97,
    "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1462,
    "liens_salle": {
-    "agregateur": 612,
-    "salle introuvable : agrégateur gardé": 339,
-    "page du spectacle chez la salle": 157,
-    "accueil du site de la salle": 116,
-    "pages lues": 257
+    "agregateur": 522,
+    "salle introuvable : agrégateur gardé": 263,
+    "page du spectacle chez la salle": 145,
+    "accueil du site de la salle": 114,
+    "pages lues": 0
    }
   }
  },
@@ -3418,7 +3339,7 @@
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 8,
+   "evenements": 11,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-21"

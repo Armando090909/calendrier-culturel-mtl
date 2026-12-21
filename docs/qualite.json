@@ -3,9 +3,9 @@
  "regles": {
   "titre mal encodé": 21,
   "heure improbable": 3,
-  "date absente de la page officielle": 34,
-  "page de la sortie disparue": 17,
-  "heures différentes selon les sources": 66
+  "date absente de la page officielle": 28,
+  "page de la sortie disparue": 15,
+  "heures différentes selon les sources": 67
  },
  "journal": [
   {
@@ -326,24 +326,6 @@
   {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
-   "titre": "Le Noël de Charlie Brown",
-   "date": "2026-12-21",
-   "lieu": "Basilique Notre-Dame",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Le Noël de Charlie Brown",
-   "date": "2026-12-21",
-   "lieu": "Basilique Notre-Dame",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/calendrier-spectacles/{mois_fr}-{annee}/{jour}/?contexte=tous"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
    "titre": "NAZA — séance",
    "date": "2026-12-21",
    "lieu": "Cinéma Public",
@@ -495,24 +477,6 @@
    "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-22-1400"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Gabriel Girouard – Noël dans le parc",
-   "date": "2026-12-22",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Gabriel Girouard – Noël dans le parc",
-   "date": "2026-12-22",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://noeldansleparc.com/parc-lafontaine/"
-  },
-  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "Nuisance Bear — séance",
@@ -614,38 +578,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Bonfire – La Bolduc, les chants de Noël et les classiques des Fêtes",
-   "date": "2026-12-23",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Bonfire – Hommage aux Beatles, à Oasis et à bien d'autres",
-   "date": "2026-12-23",
-   "lieu": "La Chapelle Scènes contemporaines",
-   "source": "sorstu",
-   "url": "https://www.lachapelle.org/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "Voix de Ville",
    "date": "2026-12-23",
    "lieu": "Wiggle Room",
    "source": "salles",
    "url": "https://www.wiggleroom.ca/fr/shows"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Marie Zol – Noël dans le parc",
-   "date": "2026-12-23",
-   "lieu": "Parc La Fontaine",
-   "source": "sorstu",
-   "url": "https://noeldansleparc.com/events/13h-14h30-agence-artistique-marie-prose/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -664,15 +601,6 @@
    "lieu": "Livart",
    "source": "salles",
    "url": "https://lelivart.com/produit/atelier-de-modele-vivant-les-jeudis-18h30-a-20h30/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Messes de Noël à la Basilique Notre-Dame",
-   "date": "2026-12-24",
-   "lieu": "Basilique Notre-Dame",
-   "source": "festival",
-   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -709,6 +637,15 @@
    "lieu": "Bibliothèque de Pierrefonds",
    "source": "ville",
    "url": "https://montreal.ca/evenements/lis-avec-poilu-groupe-1-122946"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "14:30 gardée (sorstu.ca), 16:00 écartée (sorstu)",
+   "titre": "Café Gris – Noël dans le parc",
+   "date": "2026-12-23",
+   "lieu": "Parc La Fontaine",
+   "source": "sorstu",
+   "url": "https://sorstu.ca/artiste/cafe-gris/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -793,7 +730,7 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (spectaculos.ca), 18:00 écartée (sorstu.ca)",
+   "action": "20:00 gardée (spectaculos.ca), 18:00 écartée (sorstu)",
    "titre": "Anas Hassouna à l'Olympia",
    "date": "2026-12-25",
    "lieu": "L'Olympia",
@@ -1144,7 +1081,7 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "19:00 gardée (orchestremetropolitain.com), 19:30 écartée (panm360.com)",
+   "action": "19:00 gardée (orchestremetropolitain.com), 19:30 écartée (salles)",
    "titre": "Orchestre Métropolitain – Le Chevalier à la rose (Der Rosenkavalier)",
    "date": "2027-01-28",
    "lieu": "Maison symphonique",
@@ -1153,16 +1090,16 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (panm360.com), 19:30 écartée (montreal.ca)",
+   "action": "20:00 gardée (salles), 19:30 écartée (montreal.ca)",
    "titre": "Orchestre national de jazz de Montréal : Marianne Trudel présente – Sources",
    "date": "2027-01-30",
    "lieu": "Salle Émile-Legault",
    "source": "salles",
-   "url": "https://panm360.com/en/agenda-360/page/{page}/"
+   "url": ""
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "13:35 gardée (noeldansleparc.com), 15:00 écartée (sorstu.ca)",
+   "action": "13:35 gardée (noeldansleparc.com), 15:00 écartée (sorstu)",
    "titre": "Jérôme Charlebois et Annie Roy – Un monde pour Noël",
    "date": "2026-12-21",
    "lieu": "Parc La Fontaine",
@@ -1279,10 +1216,11 @@
   }
  ],
  "contreverif": {
-  "date absente de la page": 34,
-  "date confirmée": 101,
-  "lien mort remplacé": 17,
-  "page illisible": 41
+  "date absente de la page": 28,
+  "date confirmée": 99,
+  "lien mort remplacé": 15,
+  "page illisible": 41,
+  "non relues (limite)": 1
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1390,8 +1328,8 @@
   },
   {
    "source": "sorstu.ca",
-   "erreurs": 142,
-   "sorties": 1478,
+   "erreurs": 141,
+   "sorties": 1465,
    "taux": 9.6
   },
   {
@@ -1427,8 +1365,8 @@
   {
    "source": "noeldansleparc.com",
    "erreurs": 125,
-   "sorties": 1481,
-   "taux": 8.4
+   "sorties": 1476,
+   "taux": 8.5
   },
   {
    "source": "centredesmusiciensdumonde.com",
@@ -1450,7 +1388,7 @@
   }
  ],
  "recoupees": {
-  "total": 2638,
-  "deux_sources_ou_plus": 245
+  "total": 2627,
+  "deux_sources_ou_plus": 246
  }
 }
