@@ -612,6 +612,9 @@ SALLES_HORS_ILE = re.compile(r"\b(fonderie 1901|salle albert rousseau|"
                              r"theatre le patriote|studio azrieli|zenith de saint eustache|le zenith)\b")
 
 
+FESTIVALS_HORS_ILE = re.compile(r"\b(kaleidoscopes|quebec cite|sortirauquebec)\b")
+
+
 def sans_heures_sorstu(events: list, rejeter=lambda *a: None) -> list:
     autres = {(plat(e["titre"])[:25], e["lieu"], e["date"]) for e in events if e.get("source") != "sorstu"}
     heures = {(plat(e["titre"])[:25], e["lieu"], e["date"], e.get("heure")) for e in events if e.get("source") != "sorstu"}
@@ -1005,6 +1008,13 @@ def main() -> int:
         if TITRE_ABSENT.search(b["titre"]):
             rejeter("titre absent", b)
             continue
+        # (21 déc. 2026, triangulation du 20) sorstu place à Montréal le festival Kaléidoscopes du Vieux-Québec
+        if FESTIVALS_HORS_ILE.search(plat(b["titre"] + " " + (b.get("description") or "")[:500] + " " + (b.get("url") or ""))):
+            rejeter("hors de l'île", b, "festival d'une autre ville : " + b["lieu"])
+            continue
+        # adresse de fiche non remplie par la source (« …/{mois_fr}-{annee}/{jour} ») : pas de lien
+        if "{" in (b.get("url") or ""):
+            b["url"] = ""
         lieu = lieu_canon(b["lieu"], b["adresse"], b["ville"])
         if lieu is None and b["source"] == "formulaire" and b["lieu"]:
             # Proposition déjà jugée (vous ou le tri automatique) : une adresse imprécise ne la fait pas disparaître

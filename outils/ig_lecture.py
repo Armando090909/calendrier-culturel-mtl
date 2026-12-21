@@ -191,6 +191,8 @@ def main():
                 continue
         for ev in evs:
             i = ev.get("publication")
+            if isinstance(i, str) and i.strip().isdigit():
+                i = int(i.strip())  # (21 déc. 2026) « "3" » : sinon la fiche n'avait pas de lien
             if isinstance(i, int) and 0 <= i < len(pubs):
                 ev["lien"] = pubs[i].get("permalink")
                 ev["publie_le"] = pubs[i]["timestamp"][:10]
