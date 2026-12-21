@@ -73,9 +73,26 @@ def appel_ia(contenu: list) -> str:
 def publications(jeton, ig, compte):
     champs = (f"business_discovery.username({compte}){{name,media.limit(15){{caption,timestamp,permalink,media_type,"
               f"media_url,thumbnail_url,children{{media_url,media_type}}}}}}")
-    r = requests.get(f"{BASE}/{ig}", params={"fields": champs, "access_token": jeton}, timeout=30)
+    # (21 déc. 2026) 58 comptes sur 132 refusés (403) : limite d'appels de Meta atteinte. On respecte l'usage
+    # annoncé par Meta (x-app-usage) et, en cas de refus pour limite, on attend puis on réessaie une fois.
+    for essai in range(2):
+        r = requests.get(f"{BASE}/{ig}", params={"fields": champs, "access_token": jeton}, timeout=30)
+        try:
+            pct = max(json.loads(r.headers.get("x-app-usage") or "{}").values() or [0])
+        except Exception:
+            pct = 0
+        code = (r.json().get("error") or {}).get("code") if r.status_code >= 400 else None
+        if r.status_code >= 400 and code in (4, 17, 32, 613) and essai == 0:
+            print(f"Limite Meta atteinte ({code}) : pause de 20 min.")
+            time.sleep(1200)
+            continue
+        if pct >= 70:
+            print(f"Usage Meta à {pct} % : pause de 15 min.")
+            time.sleep(900)
+        r.raise_for_status()
+        return r.json().get("business_discovery", {}).get("media", {}).get("data", [])
     r.raise_for_status()
-    return r.json().get("business_discovery", {}).get("media", {}).get("data", [])
+    return []
 
 
 def image_base64(url):
@@ -149,9 +166,10 @@ def main():
                     images += 1
         fiche.update(publications=len(pubs), affiches_lues=images)
         for m in pubs:
-            for h in re.findall(r"@([A-Za-z0-9_.]{2,30})", m.get("caption") or ""):
+            # pas les courriels (info@salle.com) ni les noms coupés par un tiret (@circuit-est)
+            for h in re.findall(r"(?<![\w.])@([A-Za-z0-9_.]{2,30})(?![\w-])", m.get("caption") or ""):
                 h = h.rstrip(".").lower()
-                if h != compte.lower():
+                if h != compte.lower() and not re.search(r"\.(com|ca|org|net|qc|io|fr)$", h):
                     mentions.setdefault(h, {"n": 0, "par": []})
                     mentions[h]["n"] += 1
                     if nom not in mentions[h]["par"]:

@@ -87,9 +87,18 @@ area["name"="Île de Montréal"]["place"="island"]->.ile;
   nwr["amenity"~"^(bar|pub|cafe|restaurant|biergarten)$"]["live_music"~"^(yes|regular)$"](area.ile);
 );
 out center tags;"""
-    r = requests.post(OVERPASS, data={"data": requete}, timeout=240,
-                      headers={"User-Agent": "ccmtl.ca calendrier culturel (info@ccmtl.ca)"})
-    r.raise_for_status()
+    erreur = None
+    for serveur in (OVERPASS, "https://overpass.kumi.systems/api/interpreter",
+                    "https://overpass.private.coffee/api/interpreter"):  # serveurs publics d'Overpass (21 déc. : le 1er injoignable)
+        try:
+            r = requests.post(serveur, data={"data": requete}, timeout=240,
+                              headers={"User-Agent": "ccmtl.ca calendrier culturel (info@ccmtl.ca)"})
+            r.raise_for_status()
+            break
+        except Exception as e:
+            erreur = e
+    else:
+        raise erreur
     out = []
     for el in r.json().get("elements", []):
         t = el.get("tags", {})

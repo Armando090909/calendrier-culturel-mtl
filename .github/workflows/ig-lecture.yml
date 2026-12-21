@@ -12,7 +12,7 @@ on:
     paths: ["outils/instagram/lecture.txt"]
   workflow_dispatch:
 concurrency:
-  group: ig-lecture
+  group: api-meta
   cancel-in-progress: false
 jobs:
   lecture:

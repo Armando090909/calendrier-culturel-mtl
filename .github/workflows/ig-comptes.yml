@@ -7,7 +7,7 @@ on:
     paths: ["outils/instagram/demande.txt"]
   workflow_dispatch:
 concurrency:
-  group: ig-comptes
+  group: api-meta
   cancel-in-progress: false
 jobs:
   recensement:
