@@ -1875,9 +1875,11 @@ def main() -> int:
                     e.pop("resume_en", None)
                     if c.get("resume_en"):
                         e["resume_en"] = c["resume_en"]
-                for k in ("prix", "billets"):
+                for k in ("prix", "billets", "url"):  # (21 déc. 2026) url : page officielle à la place d'un article sans rapport
                     if c.get(k):
                         e[k] = c[k]
+                if c.get("affiche"):  # (21 déc. 2026) image officielle choisie à la main : {"url": …, "credit": …}
+                    e["affiche"] = c["affiche"]
                 if c.get("nouveau_lieu"):  # (20 nov. 2026) salle confirmée à la main (fiche de la salle, billetterie)
                     e["lieu"] = lieu_canon(c["nouveau_lieu"], c.get("adresse", ""), "Montréal") or c["nouveau_lieu"]
                 if c.get("nouvelle_date"):

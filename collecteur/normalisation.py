@@ -50,7 +50,8 @@ NON_CULTUREL = [
     # 20 nov. 2026 (équipe) : événements marchands, hors de notre mission (marchés, salons de vente, concours d'entreprise)
     "marche de noel", "marche des fetes", "marche hivernal", "marche d hiver", "marche artisanal", "marche d artisans",
     "marche des createurs", "marche de createurs", "marche aux puces", "marche public", "marche du temps des fetes",
-    "passeport decouvertes",  # 21 déc. 2026 : forfait de 3 spectacles (Lion d'Or), pas une représentation
+    "passeport decouvertes",
+    "canadiens de montreal c", "maple leafs", "match des canadiens",  # 21 déc. 2026 : match de hockey classé « musique »  # 21 déc. 2026 : forfait de 3 spectacles (Lion d'Or), pas une représentation
     "flea market", "holiday market", "christmas market", "winter market", "pop up market", "puces",  # 14 déc. 2026 (montrealsecret)
     "salon des artisans", "salon d artisans", "salon des metiers d art", "expo vente", "exposition vente", "vente de garage",
     "vente de livres usages", "bazar", "braderie", "foire commerciale", "black friday", "concours mon entreprise",
