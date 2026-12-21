@@ -187,7 +187,8 @@ def main():
     etat = json.loads(SORTIE.read_text()) if SORTIE.exists() else {}
     auj = date.today()
     faits = 0
-    for c in candidats():
+    # jamais vérifiés d'abord (la limite de Meta ne doit pas les faire attendre derrière les revérifications)
+    for c in sorted(candidats(), key=lambda c: c["nom"] in etat):
         cle = c["nom"]
         anc = etat.get(cle, {})
         if anc.get("verifie") and date.fromisoformat(anc["verifie"]) > auj - timedelta(days=14):

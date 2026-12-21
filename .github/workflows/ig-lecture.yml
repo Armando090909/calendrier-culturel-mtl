@@ -37,5 +37,5 @@ jobs:
       - run: |
           git config user.name "collecte-automatique"
           git config user.email "actions@users.noreply.github.com"
-          git add outils/instagram/essai_lecture.json outils/instagram/essai_lecture.md collecteur/cache/instagram_lecture.json
+          git add outils/instagram/essai_lecture.json outils/instagram/essai_lecture.md outils/instagram/mentions.json collecteur/cache/instagram_lecture.json
           git commit -m "Lecture Instagram des salles" && { git pull --rebase -X theirs origin main; git push; } || true
