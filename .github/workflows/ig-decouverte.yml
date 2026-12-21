@@ -38,3 +38,4 @@ jobs:
           FORCER: ${{ inputs.forcer }}
           IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          IG_MAX_APPELS: "250"  # ~1 h 30 : finir avant la lecture Instagram quotidienne (même limite Meta)
