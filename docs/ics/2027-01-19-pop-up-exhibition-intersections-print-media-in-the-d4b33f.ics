@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-19-pop-up-exhibition-intersections-print-media-in-the-d4b33f@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270119T100000
+DTEND;TZID=America/Toronto:20270119T120000
+SUMMARY:POP UP EXHIBITION – Intersections: Print Media in the Expanded Fi
+ eld
+LOCATION:J.W. McConnell Building\, Montréal
+URL:https://www.concordia.ca/cuevents/finearts/studio-arts/2027/01/19/pop-u
+ p-exhibition-intersections-print-media-in-the-expanded-field.html
+DESCRIPTION:Exposition d'une journée d'œuvres d'estampe élargie réalis
+ ées par des étudiants\, professeurs et techniciens de Concordia.\nPrix :
+  Gratuit\nDétails : https://www.concordia.ca/cuevents/finearts/studio-art
+ s/2027/01/19/pop-up-exhibition-intersections-print-media-in-the-expanded-f
+ ield.html\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

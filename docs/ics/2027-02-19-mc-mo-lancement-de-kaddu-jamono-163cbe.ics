@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-19-mc-mo-lancement-de-kaddu-jamono-163cbe@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270219T200000
+DTEND;TZID=America/Toronto:20270219T220000
+SUMMARY:MC MO – Lancement de Kaddu Jamono
+LOCATION:DOUBLE H\, Montréal
+URL:https://www.eventbrite.com/e/billets-mc-mo-a-montreal-lancement-de-kadd
+ u-jamono-double-h-2007430969067?aff=ebdsshcopyurl&utm-campaign=social&utm-
+ content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-c
+DESCRIPTION:Lancement de Kaddu Jamono\, nouvel album du rappeur MC MO\, pr
+ ésenté à Montréal.\nDétails : https://www.eventbrite.com/e/billets-mc
+ -mo-a-montreal-lancement-de-kaddu-jamono-double-h-2007430969067?aff=ebdssh
+ copyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery
+ &utm-term=es1-listing-c\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
