@@ -1,5 +1,5 @@
 # Découverte de nouvelles salles (outils/ig_decouverte.py) : mentions Instagram, OpenStreetMap, lieux des agendas.
-# Une fois par semaine au plus (garde dans outils/instagram/decouverte.json), après la lecture Instagram
+# Deux fois par semaine au plus (garde dans outils/instagram/decouverte.json), après la lecture Instagram
 # (le cron de GitHub n'est pas fiable), ou à la main. Rapport : outils/instagram/decouverte.md
 name: Découverte de salles
 on:
@@ -38,4 +38,4 @@ jobs:
           FORCER: ${{ inputs.forcer }}
           IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
-          IG_MAX_APPELS: "250"  # ~1 h 30 : finir avant la lecture Instagram quotidienne (même limite Meta)
+          IG_MAX_APPELS: "400"  # ~2 h 30 (21 déc. : effort doublé) : finir avant la lecture Instagram quotidienne (même limite Meta)

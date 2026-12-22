@@ -30,7 +30,8 @@ from normalisation import hors_ile  # noqa: E402
 
 DOSSIER = RACINE / "outils/instagram"
 ETAT = DOSSIER / "decouverte.json"
-AJOUTS_MAX = int(os.environ.get("AJOUTS_MAX", "30"))
+AJOUTS_MAX = int(os.environ.get("AJOUTS_MAX", "60"))  # (21 déc. 2026, Alexandre : « doubler l'effort »)
+JOURS_ENTRE = int(os.environ.get("JOURS_ENTRE", "3"))  # deux passages par semaine
 OVERPASS = "https://overpass-api.de/api/interpreter"
 CENTRE = re.compile(r"ville-marie|centre-ville|downtown|plateau|mile.?end|quartier latin|village|vieux-montr|"
                     r"quartier des spectacles|old montreal|milton.?parc", re.I)
@@ -149,11 +150,13 @@ def des_agendas(ensembles) -> list[dict]:
         if lieu and lieu != "Lieu à confirmer" and not deja(lieu, ensembles):
             compte[lieu] = compte.get(lieu, 0) + 1
     out = []
-    for lieu, n in sorted(compte.items(), key=lambda x: -x[1]):
+    # hors du centre d'abord (quartiers moins desservis), puis par nombre d'événements
+    quartier = {e.get("lieu"): " ".join(str(e.get(k) or "") for k in ("adresse", "quartier", "lieu")) for e in d.get("events", [])}
+    for lieu, n in sorted(compte.items(), key=lambda x: (0 if PERIPHERIE.search(quartier.get(x[0], "")) else 1, -x[1])):
         if n >= 2:
             out.append({"nom": lieu, "chercher": True, "reference": f"agendas du site ({n} événements)"})
             ensembles.append(mots(lieu))
-    return out[:40]
+    return out[:60]
 
 
 def promouvoir(auj: date) -> list[tuple]:
@@ -181,7 +184,7 @@ def promouvoir(auj: date) -> list[tuple]:
 def main():
     auj = date.today()
     etat = json.loads(ETAT.read_text()) if ETAT.exists() else {}
-    if os.environ.get("FORCER") != "1" and etat.get("derniere", "") > (auj - timedelta(days=7)).isoformat():
+    if os.environ.get("FORCER") != "1" and etat.get("derniere", "") > (auj - timedelta(days=JOURS_ENTRE)).isoformat():
         print("Découverte déjà faite cette semaine.")
         return
     ensembles, comptes_connus = connus()
