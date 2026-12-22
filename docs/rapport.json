@@ -1,23 +1,27 @@
 {
  "date": "2026-12-22",
  "statut": "publié",
- "evenements": 2715,
+ "evenements": 2711,
  "expositions": 221,
  "nouvelles_salles": [
-  "3607 Rue Saint-Denis",
-  "Bibliothèque Westmount Library",
-  "DOUBLE H",
-  "EV 10.625",
-  "Spartacus Books"
+  "Chalet Héritage du parc-nature de la Pointe-aux-Prairies",
+  "Chalet d'accueil des Champs du parc-nature du Bois-de-Liesse",
+  "Chalet d'accueil du Bois-de-l'Île-Bizard",
+  "Chalet d'accueil du Cap-Saint-Jacques",
+  "Chalet d'accueil du parc-nature de l'Île-de-la-Visitation",
+  "Grand parc de l’Ouest - Bois-de-l'Île-Bizard",
+  "Montreal Neurological Institute",
+  "Parc Gohier",
+  "Plages du Cap-Saint-Jacques"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 86,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 240,
-   "heures_trouvees": 734,
-   "salles_trouvees": 755
+   "heures_trouvees": 820,
+   "salles_trouvees": 822
   },
   "formulaire": {
    "lignes": 20,
@@ -251,25 +255,80 @@
    "2027-02-13 : « Dear Evangeline + Computer Science + UZU + Cheap ( » (La Toscadura) = « Computer Science, Dear Evangeline, UZU, Cheap » (Casa + Sala + Sott)",
    "2027-02-19 : « Faculté de musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne) = « Faculté de musique de l'UdeM – Big Band de l'UdeM, » (Maison de la culture de Côte-des-Neiges)"
   ],
+  "catalogues": [
+   {
+    "nom": "Konfusion"
+   },
+   {
+    "nom": "Alex Paquette",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : reggae nordique",
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : reggae nordique",
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : reggae nordique"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Asha como se"
+   },
+   {
+    "nom": "Bass of Bengal"
+   },
+   {
+    "nom": "Spexialkxy"
+   },
+   {
+    "nom": "Hakim Saldae"
+   },
+   {
+    "nom": "Dômesicle"
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Jamvp Choir"
+   }
+  ],
   "qualite": {
-   "regles": 97,
+   "regles": 133,
    "contreverif": {
-    "non relues (limite)": 135
+    "date confirmée": 76,
+    "lien mort remplacé": 10,
+    "date absente de la page": 21,
+    "page illisible": 28
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 65,
-   "evenements": 2715,
-   "sans_heure": 181,
-   "lieu_a_confirmer": 80,
+   "archives_ajouts": 0,
+   "evenements": 2711,
+   "sans_heure": 94,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1462,
    "liens_salle": {
     "agregateur": 505,
     "salle introuvable : agrégateur gardé": 257,
     "page du spectacle chez la salle": 139,
     "accueil du site de la salle": 109,
-    "pages lues": 0
+    "pages lues": 101
    }
   }
  },

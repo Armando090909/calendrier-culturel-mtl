@@ -3,7 +3,9 @@
  "regles": {
   "titre mal encodé": 22,
   "heure improbable": 3,
-  "heures différentes selon les sources": 72
+  "page de la sortie disparue": 10,
+  "date absente de la page officielle": 21,
+  "heures différentes selon les sources": 77
  },
  "journal": [
   {
@@ -232,6 +234,285 @@
    "url": "https://electriques.ca/filles/fr/evenement/48959-25-ans-de-fantaisie-et-d-indiscipline-25-ans-lfe-exposition"
   },
   {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Autofiction — séance",
+   "date": "2026-12-22",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/autofiction-2026-12-22-1130"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Gabriel Girouard – Trad tapeux",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Quatuor manouche Tzygale – Noëls anciens et traditionnels",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Charles Labrèche – Paruline",
+   "date": "2026-12-22",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Café Gris – Musique de lendemain de veille",
+   "date": "2026-12-23",
+   "lieu": "Parc La Fontaine",
+   "source": "festival",
+   "url": "https://noeldansleparc.com"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "La bola negra — séance",
+   "date": "2026-12-22",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-bola-negra-2026-12-22-1400"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Nuisance Bear — séance",
+   "date": "2026-12-22",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/nuisance-bear-2026-12-22-1830"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Holiday Episode",
+   "date": "2026-12-22",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "A Holiday Episode",
+   "date": "2026-12-23",
+   "lieu": "Théâtre La Comédie de Montréal",
+   "source": "salles",
+   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-22",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open Mic à La Cabine",
+   "date": "2026-12-23",
+   "lieu": "La Cabine Comédie Club",
+   "source": "salles",
+   "url": "https://lacabinecomedie.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Jacob Ospian",
+   "date": "2026-12-22",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Open-Mic",
+   "date": "2026-12-22",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Rachid Badouri – Spectacle en anglais",
+   "date": "2026-12-23",
+   "lieu": "Le Bordel Comédie Club",
+   "source": "salles",
+   "url": "https://www.lebordel.ca/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Holiday Sing-a-long with Dan Chouinard",
+   "date": "2026-12-22",
+   "lieu": "Hanifl Performing Arts Centre",
+   "source": "salles",
+   "url": "https://lakeshoreplayers.app.getcuebox.com/o/WPCPY64Y/shows/G0JV4K49"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "La Bottine Souriante – 50e anniversaire",
+   "date": "2026-12-22",
+   "lieu": "Cabaret du Casino de Montréal",
+   "source": "salles",
+   "url": "https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino/la-bottine-souriante-50e-anniversaire"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Le quiz des Simpsons",
+   "date": "2026-12-22",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/22/le-quiz-des-simpsons"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Mysterious Skin — séance",
+   "date": "2026-12-22",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/mysterious-skin-2026-12-22-2030"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Ken Russell's The Devils (VOA)",
+   "date": "2026-12-22",
+   "lieu": "Cinéma Moderne",
+   "source": "salles",
+   "url": "https://www.cinemamoderne.com/films/details/ken-russells-the-devils/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Les Mardis Rétro du Café Campus",
+   "date": "2026-12-22",
+   "lieu": "Café Campus",
+   "source": "salles",
+   "url": "https://www.cafecampus.com/soiree/mardis-retro"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Le Noël d’Ernest et Célestine — séance",
+   "date": "2026-12-23",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-23-1100"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Le voyage de Chihiro — séance",
+   "date": "2026-12-23",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-voyage-de-chihiro-2026-12-23-1300"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "F for Fake — séance",
+   "date": "2026-12-23",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/f-for-fake-2026-12-23-1530"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Ikiru — séance",
+   "date": "2026-12-23",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/ikiru-2026-12-23-1730"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Voix de Ville",
+   "date": "2026-12-23",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.wiggleroom.ca/fr/shows"
+  },
+  {
+   "regle": "page de la sortie disparue",
+   "action": "lien remplacé par l'accueil du site",
+   "titre": "Josephine — séance",
+   "date": "2026-12-23",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/josephine-2026-12-23-2030"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Atelier Modèle Vivant",
+   "date": "2026-12-24",
+   "lieu": "Livart",
+   "source": "salles",
+   "url": "https://lelivart.com/produit/atelier-de-modele-vivant-les-jeudis-18h30-a-20h30/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Thursday Night Comedy",
+   "date": "2026-12-24",
+   "lieu": "Deli Planet",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/comedy-montreal-comedy-show-montreal-at-comedy-club-montreal-830-tickets-158294327595?aff=oddtdtcreator"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Hohohaus",
+   "date": "2026-12-25",
+   "lieu": "Turbo Haüs",
+   "source": "salles",
+   "url": "https://turbohaus.ca/calendrier/2026/12/25/hohohaus"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Blaise Labamba",
+   "date": "2026-12-25",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://www.balattou.com/event-details/ketsmy-athenea-y-su-candela-blaise-labamba-et-kotakoli-gratuit"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Friday Night Comedy",
+   "date": "2026-12-25",
+   "lieu": "Deli Planet",
+   "source": "salles",
+   "url": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "10:00 gardée (montreal.ca), 11:00 écartée (montreal.ca)",
    "titre": "Zeph, ode aux vents - Tigouli",
@@ -239,6 +520,51 @@
    "lieu": "Benny Fab",
    "source": "ville",
    "url": "https://montreal.ca/evenements/zeph-ode-aux-vents-tigouli-122596"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "10:15 gardée (montreal.ca), 11:15 écartée (montreal.ca)",
+   "titre": "Éveil musical (0 à 24 mois)",
+   "date": "2027-01-22",
+   "lieu": "Centre Sanaaq",
+   "source": "ville",
+   "url": "https://montreal.ca/evenements/eveil-musical-0-24-mois-124776"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "10:15 gardée (montreal.ca), 11:15 écartée (montreal.ca)",
+   "titre": "Éveil musical (0 à 24 mois)",
+   "date": "2027-01-29",
+   "lieu": "Centre Sanaaq",
+   "source": "ville",
+   "url": "https://montreal.ca/evenements/eveil-musical-0-24-mois-124779"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "10:15 gardée (montreal.ca), 11:15 écartée (montreal.ca)",
+   "titre": "Éveil musical (0 à 24 mois)",
+   "date": "2027-02-05",
+   "lieu": "Centre Sanaaq",
+   "source": "ville",
+   "url": "https://montreal.ca/evenements/eveil-musical-0-24-mois-124780"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "10:15 gardée (montreal.ca), 11:15 écartée (montreal.ca)",
+   "titre": "Éveil musical (0 à 24 mois)",
+   "date": "2027-02-12",
+   "lieu": "Centre Sanaaq",
+   "source": "ville",
+   "url": "https://montreal.ca/evenements/eveil-musical-0-24-mois-124782"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "10:15 gardée (montreal.ca), 11:15 écartée (montreal.ca)",
+   "titre": "Éveil musical (0 à 24 mois)",
+   "date": "2027-02-19",
+   "lieu": "Centre Sanaaq",
+   "source": "ville",
+   "url": "https://montreal.ca/evenements/eveil-musical-0-24-mois-124783"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -881,7 +1207,10 @@
   }
  ],
  "contreverif": {
-  "non relues (limite)": 135
+  "date confirmée": 76,
+  "lien mort remplacé": 10,
+  "date absente de la page": 21,
+  "page illisible": 28
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -905,9 +1234,9 @@
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 584,
+   "erreurs": 593,
    "sorties": 1081,
-   "taux": 54.0
+   "taux": 54.9
   },
   {
    "source": "lesfoutoukours.com",
@@ -1049,7 +1378,7 @@
   }
  ],
  "recoupees": {
-  "total": 2715,
+  "total": 2711,
   "deux_sources_ou_plus": 239
  }
 }
