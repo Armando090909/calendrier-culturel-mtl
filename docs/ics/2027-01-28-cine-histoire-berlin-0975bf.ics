@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-28-cine-histoire-berlin-0975bf@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Ciné-histoire : BERLIN
+LOCATION:Cinéma du Musée\, Montréal
+URL:https://cinemadumusee.com/
+DESCRIPTION:Heure à confirmer. 13e programmation du Ciné-histoire\, cinq 
+ films sur Berlin sous quatre régimes politiques\, chacun suivi d'une disc
+ ussion avec un historien ou une historienne\, du 28 janvier au 27 mai 2027
+ .\nDétails : https://cinemadumusee.com/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

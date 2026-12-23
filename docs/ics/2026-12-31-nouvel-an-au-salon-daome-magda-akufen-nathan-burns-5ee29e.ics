@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-nouvel-an-au-salon-daome-magda-akufen-nathan-burns-5ee29e@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261231T220000
+DTEND;TZID=America/Toronto:20270101T000000
+SUMMARY:Nouvel An au Salon Daomé — Magda\, Akufen\, Nathan Burns\, Artph
+ orm b2b Dimitry
+LOCATION:Salon Daomé\, Montréal
+URL:https://www.instagram.com/p/DgXz03UH6SG/
+DESCRIPTION:Soirée du Nouvel An au Salon Daomé\, avec décompte à minuit
+  et musique jusqu'au matin\, avec Magda\, Akufen\, Nathan Burns et Artphor
+ m b2b Dimitry.\nPrix : Early Bird: 40 $ · Phase 1: 50 $ ·…\nDétails :
+  https://www.instagram.com/p/DgXz03UH6SG/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
