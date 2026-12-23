@@ -1,19 +1,17 @@
 {
  "date": "2026-12-23",
  "statut": "publié",
- "evenements": 2730,
+ "evenements": 2734,
  "expositions": 218,
- "nouvelles_salles": [
-  "Salle Fred-Barry"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 53,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 238,
-   "heures_trouvees": 808,
-   "salles_trouvees": 836
+   "heures_trouvees": 861,
+   "salles_trouvees": 862
   },
   "formulaire": {
    "lignes": 20,
@@ -196,6 +194,8 @@
   ],
   "redites_retirees": [
    "2026-12-23 : « Café Gris – Noël dans le parc » (Parc La Fontaine) = « Café Gris – Musique de lendemain de veille » (Parc La Fontaine)",
+   "2026-12-24 : « Midnight Mass of Christmas » (Cathédrale Marie-Reine-du-Monde) = « 9 p.m. Christmas Eve Mass » (Oratoire Saint-Joseph)",
+   "2026-12-24 : « Solemn Christmas Eve Mass » (Cathédrale Marie-Reine-du-Monde) = « 9 p.m. Christmas Eve Mass » (Oratoire Saint-Joseph)",
    "2026-12-25 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
    "2026-12-26 : « Saturday Night Comedy » (Deli Planet) = « Saturday After Dusk Comedy » (Estrella)",
    "2026-12-26 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
@@ -242,25 +242,176 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-19 : « Faculté de musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne) = « Faculté de musique de l'UdeM – Big Band de l'UdeM, » (Maison de la culture de Côte-des-Neiges)"
   ],
+  "catalogues": [
+   {
+    "nom": "Ghost Town Trips"
+   },
+   {
+    "nom": "Cinema Star",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : rock"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : rock"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album mannequin)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "6ODEM3",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Vasimolo"
+   },
+   {
+    "nom": "Rubber Stamp Ensemble",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Asha como se"
+   },
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "Le Beatles Story Band"
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "The Jamm",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ hiphop"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Olivier Bergeron",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre folk/pop ≠ classique"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Julie Babaz"
+   },
+   {
+    "nom": "Airport 77",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ electro"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ electro"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 103,
+   "regles": 134,
    "contreverif": {
-    "non relues (limite)": 130
+    "date confirmée": 80,
+    "lien mort remplacé": 10,
+    "date absente de la page": 26,
+    "page illisible": 20
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 62,
-   "evenements": 2730,
-   "sans_heure": 146,
-   "lieu_a_confirmer": 30,
+   "archives_ajouts": 0,
+   "evenements": 2734,
+   "sans_heure": 82,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1464,
    "liens_salle": {
-    "agregateur": 462,
-    "salle introuvable : agrégateur gardé": 232,
-    "page du spectacle chez la salle": 123,
-    "accueil du site de la salle": 107,
-    "pages lues": 0
+    "agregateur": 468,
+    "salle introuvable : agrégateur gardé": 236,
+    "page du spectacle chez la salle": 133,
+    "accueil du site de la salle": 99,
+    "pages lues": 224
    }
   }
  },
