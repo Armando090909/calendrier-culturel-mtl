@@ -1,23 +1,17 @@
 {
  "date": "2026-12-24",
  "statut": "publié",
- "evenements": 2827,
+ "evenements": 2828,
  "expositions": 216,
- "nouvelles_salles": [
-  "@cafecleo",
-  "Centre Communautaire Wilson",
-  "Circuit-Est centre chorégraphique",
-  "La Rocambolesque",
-  "Pangea Restaurant & Bar"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 65,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 233,
-   "heures_trouvees": 857,
-   "salles_trouvees": 897
+   "heures_trouvees": 922,
+   "salles_trouvees": 923
   },
   "formulaire": {
    "lignes": 20,
@@ -199,6 +193,7 @@
    }
   ],
   "redites_retirees": [
+   "2026-12-24 : « Family Christmas Eve Mass » (Cathédrale Marie-Reine-du-Monde) = « 9 p.m. Christmas Eve Mass » (Oratoire Saint-Joseph)",
    "2026-12-24 : « Midnight Mass of Christmas » (Cathédrale Marie-Reine-du-Monde) = « 9 p.m. Christmas Eve Mass » (Oratoire Saint-Joseph)",
    "2026-12-24 : « Solemn Christmas Eve Mass » (Cathédrale Marie-Reine-du-Monde) = « 9 p.m. Christmas Eve Mass » (Oratoire Saint-Joseph)",
    "2026-12-25 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
@@ -224,8 +219,12 @@
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
    "2027-01-09 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-01-09 : « Saturday Night Comedy » (Deli Planet) = « Saturday After Dusk Comedy » (Estrella)",
+   "2027-01-12 : « Renée Fleming – Voice of Nature » (Maison symphonique) = « Renée Fleming – La voix de la nature » (Maison symphonique)",
    "2027-01-13 : « Lesley Green – Towards a science for habitable fut » (EV 10.625) = « Lesley Green – Towards a Science for Habitable Fut » (Engineering, Computer Science and Visual Arts Integrated Complex)",
+   "2027-01-13 : « Renée Fleming – Voice of Nature » (Maison symphonique) = « Renée Fleming – La voix de la nature » (Maison symphonique)",
+   "2027-01-15 : « Hallelujah – Timeless melodies for the soul » (Maison symphonique) = « Hallelujah – Mélodies intemporelles pour l'âme » (Maison symphonique)",
    "2027-01-15 : « domlebo – chanson francophone » (La Brassée) = « domlebo – SUPER KARAOKÉ 100% FRANCO » (La Brassée)",
+   "2027-01-16 : « Orchestre symphonique de Montréal – Lalo and Debus » (Maison symphonique) = « OSM – Lalo et Debussy : éclats ibériques » (Maison symphonique)",
    "2027-01-18 : « @ @ La Sala Rossa » (La Sala Rossa) = « good shows presents: @ avec Wendy Eisenberg » (La Sala Rossa)",
    "2027-01-19 : « Isabel van Gelder @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « Isabel van Gelder » (Petit Campus)",
    "2027-01-19 : « Metropolis in Cine-Concert » (Maison symphonique) = « Orchestre symphonique de Montréal – Metropolis en  » (Maison symphonique)",
@@ -242,30 +241,243 @@
    "2027-01-30 : « Ilesoniq @ MTELUS » (MTELUS) = « ATLiens » (MTELUS)",
    "2027-01-31 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Richard Strauss – Le Chevalier à la rose » (Maison symphonique)",
    "2027-02-03 : « Théâtre du futur – Les robots se cachent pour mour » (Théâtre de Quat'Sous) = « Théâtre du futur – Les discussions (après la repré » (Théâtre de Quat'Sous)",
-   "2027-02-04 : « Jeudis du MAC – Le 5 à 7 créatif du centre-ville » (MAC à Place Ville Marie) = « Jeudis du MAC – Fragments de paysages » (MAC à Place Ville Marie)",
    "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Tangente)",
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Sydney Sarayeva",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album caught in a crush)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Lara Bee"
+   },
+   {
+    "nom": "6ODEM3",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Joseph Lorange",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Bass Warfare"
+   },
+   {
+    "nom": "Paul Celebi",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ classique"
+     ]
+    }
+   },
+   {
+    "nom": "Asha como se"
+   },
+   {
+    "nom": "Metizo",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album stars will fall)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Fabrizzio Vargas Saavedra"
+   },
+   {
+    "nom": "Rachel Dara",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Loche Nisse Monster"
+   },
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "KNEESPLİNT"
+   },
+   {
+    "nom": "Cigarette After School",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album cocaine)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : metal"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album cocaine)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Esther Côté"
+   },
+   {
+    "nom": "VERIFY",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : metal"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dimitry"
+   },
+   {
+    "nom": "DJ Mini",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album bat duyen)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : electro"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Big Band de l'UdeM"
+   },
+   {
+    "nom": "Voix jazz"
+   }
+  ],
   "qualite": {
-   "regles": 95,
+   "regles": 129,
    "contreverif": {
-    "non relues (limite)": 146
+    "page illisible": 30,
+    "date confirmée": 82,
+    "date absente de la page": 22,
+    "lien mort remplacé": 11
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 53,
-   "evenements": 2827,
-   "sans_heure": 158,
-   "lieu_a_confirmer": 31,
+   "archives_ajouts": 0,
+   "evenements": 2828,
+   "sans_heure": 87,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1464,
    "liens_salle": {
-    "agregateur": 500,
-    "page du spectacle chez la salle": 128,
-    "accueil du site de la salle": 124,
-    "salle introuvable : agrégateur gardé": 248,
-    "pages lues": 0
+    "agregateur": 495,
+    "page du spectacle chez la salle": 155,
+    "accueil du site de la salle": 100,
+    "salle introuvable : agrégateur gardé": 240,
+    "pages lues": 224
    }
   }
  },
