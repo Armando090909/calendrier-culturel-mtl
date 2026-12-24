@@ -838,8 +838,13 @@ def main() -> int:
                 try:
                     c = json.loads(fichier_cache.read_text(encoding="utf-8"))
                     if c.get("date", "") >= (aujourd - timedelta(days=21)).isoformat():
-                        e, n_e = cumuler(e, c.get("evenements", []), aujourd.isoformat())
-                        sr, n_s = cumuler(sr, c.get("series", []), aujourd.isoformat(), cle_date="debut")
+                        # (24 déc. 2026) Instagram : une soirée que la salle n'annonce plus disparaît vite (règle du
+                        # 19 déc. : renouvelée à chaque lecture) ; et jamais de lien vers la doc de Meta (ancienne adresse)
+                        jm = int(s.get("cumuler_jours", 14))
+                        anciens = [dict(x, url="") if "developers.facebook.com" in (x.get("url") or "") else x
+                                   for x in c.get("evenements", [])]
+                        e, n_e = cumuler(e, anciens, aujourd.isoformat(), jours_max=jm)
+                        sr, n_s = cumuler(sr, c.get("series", []), aujourd.isoformat(), cle_date="debut", jours_max=jm)
                         if n_e or n_s:
                             connecteurs.DIAG.append(f"cumul : {n_e} sorties et {n_s} séries à venir de la lecture du "
                                                     f"{c['date']} gardées")
