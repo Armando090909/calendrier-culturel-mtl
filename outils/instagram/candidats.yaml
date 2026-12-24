@@ -277,3 +277,109 @@
 - {nom: "Musicopratik", quartier: "Verdun", chercher: true, reference: "Google Maps, balayage des arrondissements hors centre (21 déc. 2026)"}
 - {nom: "Taverne Cobra", quartier: "Montréal", chercher: true, reference: "Google Maps, balayage des arrondissements hors centre (21 déc. 2026)"}
 - {nom: "Palazo", quartier: "Montréal", chercher: true, reference: "Google Maps, balayage des arrondissements hors centre (21 déc. 2026)"}
+# --- Découverte automatique du 2026-12-24 (outils/ig_decouverte.py)
+- {"nom": "Cinéma Banque Scotia Montréal", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/theatre/cinema-banque-scotia-montreal"}
+- {"nom": "Guzzo Mega-Plex Spheretech 14", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "chercher": true}
+- {"nom": "Ciné Starz", "quartier": "Dollard-des-Ormeaux", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cinestarz.ca/movie-theater/deluxesources"}
+- {"nom": "Pollack Hall", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Redpath Hall", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Tanna Schulich Hall", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://www.mcgill.ca/music/about-us/halls/tanna-schulich-hall"}
+- {"nom": "Salle de cinéma J.A. DeSève", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.concordia.ca/it/services/cinemas.html"}
+- {"nom": "FOFA Gallery", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://fofagallery.concordia.ca/"}
+- {"nom": "VAV Gallery", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://vavgallery.concordia.ca/"}
+- {"nom": "la maudite Boîte", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "chercher": true}
+- {"nom": "Cinéma Famous Players Carrefour Angrignon", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/Theatre/cinema-famous-players-carrefour-angrignon"}
+- {"nom": "Club Academie", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Centre PHI", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://phi-centre.com/"}
+- {"nom": "Complexe Sky", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Club Unity", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Le Stud", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "DHC/ART", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://dhc-art.org/"}
+- {"nom": "Artexte", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://artexte.ca/"}
+- {"nom": "Vox", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "http://centrevox.ca/"}
+- {"nom": "Crystal Salle De Reception", "quartier": "Saint-Laurent", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://www.lecrystal.com/"}
+- {"nom": "salle de spectacle de l’Entrepôt", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://montreal.ca/lieux/lentrepot-complexe-culturel-guy-descary"}
+- {"nom": "Audiotopie", "quartier": "Rosemont-Petite-Patrie", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://www.audiotopie.com/"}
+- {"nom": "Cineplex Forum & VIP", "quartier": "Montreal", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/Theatre/cinema-cineplex-forum"}
+- {"nom": "Boite a Karaoke (La)", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Impro Montréal", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://www.impromontreal.com/"}
+- {"nom": "Lamouche", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Gallerie d'art Viva Vida", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://www.vivavidaartgallery.com/"}
+- {"nom": "Dollar Cinema", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "chercher": true}
+- {"nom": "Cinéma Cineplex Odeon Cavendish Mall", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/Theatre/cinema-cineplex-odeon-cavendish-mall"}
+- {"nom": "Chez Paree", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Copacabana", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Club Wanda's", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Clara Lichtenstein Hall", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "NPC", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "chercher": true}
+- {"nom": "Théâtre Fairmont", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "http://theatrefairmount.ca"}
+- {"nom": "Darling Foundry", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://fonderiedarling.org/"}
+- {"nom": "La Scena", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://scena.ca/en/"}
+- {"nom": "Théâtre de l'Oeil", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Dynamo Théâtre", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Casteliers", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "La Guilde", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Maison de la culture Janine-Sutto", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://montreal.ca/lieux/maison-de-la-culture-janine-sutto"}
+- {"nom": "Compagnie de Théâtre les 2 mondes", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://lesdeuxmondes.com/"}
+- {"nom": "La Bronzette", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "chercher": true}
+- {"nom": "PINK Espace", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://pinkespaceart.tumblr.com"}
+- {"nom": "Cinéstarz", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cinestarz.ca/movie-theater/lacordaire"}
+- {"nom": "Espace Thomas", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://espacethomas.ca/"}
+- {"nom": "WIP", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Le Centre d'Apprentissage Parallèle", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Articule", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "L'Original", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Vallée art contemporain", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Mael Gallery", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "S16", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Roma Receptions", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "chercher": true}
+- {"nom": "Leacock Amphitheater", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Le Madison", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://groupemadison.com/azusq/le-madison/"}
+- {"nom": "Salle Dorothée Sauras", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "chercher": true}
+- {"nom": "Cinéma Cineplex Kirkland", "quartier": "Kirkland", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "http://www.cineplex.com/Theatre/cinema-cineplex-kirkland"}
+- {"nom": "The Visual Arts Centre", "quartier": "Westmount", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://www.visualartscentre.ca/"}
+- {"nom": "Mardenart", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Brasserie Beaubien", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "bar", "url": "https://www.brasseriebeaubien.com/"}
+- {"nom": "Never Was Average", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "chercher": true}
+- {"nom": "Beaux Arts des Amériques", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Atelier Chantal Fontaine Hébert", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://chantalfontainehebert.com/"}
+- {"nom": "Pub les Sportifs", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "bar", "chercher": true}
+- {"nom": "Corvo x Beauchamp", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Carre d'artistes", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Mogli", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Gallerie Roussil", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Salon Richmond 1861", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://lesalon1861.com/"}
+- {"nom": "Salle Claude-Léveillée", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://www.placedesarts.com/salle/salle-claude-leveillee"}
+- {"nom": "SBC Gallery of Contemporary Art", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://www.sbcgallery.ca"}
+- {"nom": "Espace culturel Georges-Émile-Lapalme", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://www.placedesarts.com/salle/espace-culturel-georges-emile-lapalme"}
+- {"nom": "Valance Art Expo", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Marché des Éclusiers", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://www.marchedeseclusiers.com/"}
+- {"nom": "La Vitrine", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "url": "https://topo.art/a-propos/la-vitrine/"}
+- {"nom": "Installation Art Sur Wellington", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Palais des congrès de Montréal", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://congresmtl.com/"}
+- {"nom": "Sainte-Hilda, espace sonore", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "url": "https://levivier.ca/fr/reservation-salle-st-hilda"}
+- {"nom": "Cinquième Salle", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://www.placedesarts.com/salle/cinquieme-salle"}
+- {"nom": "Théâtre Colas", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Buvette Crave", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "events_venue", "chercher": true}
+- {"nom": "Jet Montréal", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "nightclub", "url": "https://jetnightclub.com/"}
+- {"nom": "Atelier Circulaire", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://ateliercirculaire.org/"}
+- {"nom": "Centre des Textiles Contemporains de Montréal", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "instagram": "ctcm_centredestextiles.mtl", "source_instagram": "OpenStreetMap (étiquette contact:instagram)"}
+- {"nom": "Cinéma Starcité Montréal", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/theatre/cinema-starcite-montreal"}
+- {"nom": "Cinéma Cineplex Odeon Quartier Latin", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/Theatre/cinema-cineplex-odeon-quartier-latin"}
+- {"nom": "Jeunesses Musicales Canada", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "url": "https://www.jmcanada.ca"}
+- {"nom": "École Des Petits Chanteurs Du Mont Royal", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "chercher": true}
+- {"nom": "Cinéma Cineplex Odeon Place La Salle", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "cinema", "url": "https://www.cineplex.com/Theatre/cinema-cineplex-odeon-place-la-salle"}
+- {"nom": "Oscar Peterson Concert Hall (PT)", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "http://www.concordia.ca/arts/venues/oscar-peterson.html"}
+- {"nom": "Cité des arts du cirque", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "chercher": true}
+- {"nom": "CHUM - Pavillon A", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "chercher": true}
+- {"nom": "Scène culturelle du parc Wilfrid-Bastien", "quartier": "", "reference": "OpenStreetMap (ODbL)", "type_osm": "theatre", "url": "https://montreal.ca/lieux/scene-culturelle-du-parc-wilfrid-bastien"}
+- {"nom": "new city gass", "quartier": "centre", "reference": "OpenStreetMap (ODbL)", "type_osm": "gallery", "chercher": true}
+- {"nom": "Pôle de Gaspé", "quartier": "Montréal", "reference": "OpenStreetMap (ODbL)", "type_osm": "arts_centre", "chercher": true}
+- {"nom": "L'Entrepôt – maison de la culture de Lachine", "chercher": true, "reference": "agendas du site (2 événements)"}
+- {"nom": "Igloofest", "chercher": true, "reference": "agendas du site (8 événements)"}
+- {"nom": "Grand Chapiteau, Quays of the Old Port of Montreal", "chercher": true, "reference": "agendas du site (6 événements)"}
+- {"nom": "Salon urbain", "chercher": true, "reference": "agendas du site (6 événements)"}
+- {"nom": "studiobizz", "chercher": true, "reference": "agendas du site (2 événements)"}
+- {"nom": "Complexe des sciences", "chercher": true, "reference": "agendas du site (2 événements)"}
+- {"nom": "Le Calypso", "chercher": true, "reference": "agendas du site (2 événements)"}
+- {"nom": "Centre Pierre-Peladeau", "chercher": true, "reference": "agendas du site (2 événements)"}

@@ -1,59 +1,148 @@
-# Découverte de nouvelles salles — 2026-12-21
+# Découverte de nouvelles salles — 2026-12-24
 
-Pistes : mentions Instagram : 8 ; OpenStreetMap en échec : HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError("HTTPSConnection( ; lieux des agendas : 40
+Pistes : mentions Instagram : 0 ; OpenStreetMap : 97 ; lieux des agendas : 8
 
-## Ajoutés à la lecture quotidienne (2)
+## Ajoutés à la lecture quotidienne (34)
 
+- Cinéma Cineplex Kirkland (@cineplexmovies) — Kirkland — hors centre
 - Cégep Marie-Victorin – Salle Désilets  (@cegepmarievictorin) — Rivière-des-Prairies–Pointe-aux-Trembles — hors centre
+- Gallerie d'art Viva Vida (@vivavidagallery) — quartier inconnu — hors centre
 - Centre culturel et communautaire Henri-Lemieux  (@henrilemieux_) — LaSalle — hors centre
+- salle de spectacle de l’Entrepôt (@lentrepotdelachine) — quartier inconnu — hors centre
+- Espace Thomas (@espacethomas) — centre — hors centre
+- Centre PHI (@phi.officiel) — Montréal
+- Cineplex Forum & VIP (@cineplexmovies) — Montreal
+- Ciné Starz (@cinestarzcinemasfr) — Dollard-des-Ormeaux
+- Cinéma Banque Scotia Montréal (@cineplexmovies) — centre
+- Cinéma Cineplex Odeon Cavendish Mall (@cineplexmovies) — quartier inconnu
+- Cinéma Cineplex Odeon Place La Salle (@cineplexmovies) — quartier inconnu
+- Cinéma Cineplex Odeon Quartier Latin (@cineplexmovies) — Montréal
+- Cinéma Famous Players Carrefour Angrignon (@cineplexmovies) — quartier inconnu
+- Cinéma Starcité Montréal (@cineplexmovies) — Montréal
+- Cinéstarz (@cinestarzcinemasfr) — quartier inconnu
+- New City Gas (@newcitygas) — quartier inconnu
+- Tanna Schulich Hall (@schulichmusic) — Montréal
+- The Visual Arts Centre (@centre_des_arts_visuels) — Westmount
+- Palais des congrès de Montréal (@palais_montreal) — centre
+- Sainte-Hilda, espace sonore (@groupelevivier) — Montréal
+- Centre des Textiles Contemporains de Montréal (@ctcm_centredestextiles.mtl) — centre
+- Burgundy Lion (@burgundylion) — quartier inconnu
+- Maison de la culture Janine-Sutto (@maisondelaculture_janinesutto) — Montréal
+- Théâtre Fairmont (@lefairmount) — Montréal
+- Artexte (@artexte) — Montréal
+- Café Social B Hive (@cafesocialbhive) — quartier inconnu
+- Stock Cabaret (@stock_cabaret) — quartier inconnu
+- Vox (@centre_vox) — Montréal
+- Darling Foundry (@fonderiedarling) — Montréal
+- Le Madison (@groupemadison) — quartier inconnu
+- SBC Gallery of Contemporary Art (@micamontreal) — Montréal
+- studiobizz (@studiobizz) — quartier inconnu
+- Atelier Circulaire (@acirculaire) — centre
 
-## Nouvelles pistes (48)
+## Nouvelles pistes (105)
 
-- @ausgangplaza.com — mentionné par Ausgang Plaza
-- @gmail.com — mentionné par Ballroom 4 Community, Festival / Maison de la poésie de Montréal
-- @wearewia.com — mentionné par Le Cinéclub de Montréal / The Film Society
-- @galerienicolasrobert.com — mentionné par Galerie Nicolas Robert
-- @batiment7.org — mentionné par Bâtiment 7
-- @cinemacinema.ca — mentionné par Cinéma du Musée
-- @circuit — mentionné par Circuit-Est centre chorégraphique
-- @uqam.ca — mentionné par Cœur des sciences UQAM (conférences grand public)
-- Maison symphonique — agendas du site (35 événements)
-- Salle Wilfrid-Pelletier — agendas du site (32 événements)
-- Basilique Notre-Dame — agendas du site (16 événements)
-- Salle Pierre-Mercure — agendas du site (16 événements)
-- L'Olympia — agendas du site (13 événements)
-- Les Sœurs Grises Vieux-Rosemont — agendas du site (10 événements)
-- Salle Bourgie — agendas du site (10 événements)
-- Pub Bishop & Bagg — agendas du site (9 événements)
-- Typhoon Lounge — agendas du site (9 événements)
-- Microbrasserie 4 Origines — agendas du site (9 événements)
-- Bar Nestor — agendas du site (9 événements)
-- Burgundy Lion — agendas du site (9 événements)
-- Aux Angles Ronds — agendas du site (9 événements)
-- Origine Brass — agendas du site (9 événements)
-- L'Adversaire – Pub et boutique ludiques — agendas du site (9 événements)
-- Madame Smith — agendas du site (9 événements)
-- Salle Claude-Champagne — agendas du site (8 événements)
-- Lord William Pub — agendas du site (7 événements)
-- Deli Planet — agendas du site (7 événements)
-- Estrella — agendas du site (6 événements)
-- Schulich School of Music — agendas du site (6 événements)
-- Hanifl Performing Arts Centre — agendas du site (5 événements)
-- Memento! - Brasserie Artisanale — agendas du site (4 événements)
-- MAC à Place Ville Marie — agendas du site (4 événements)
-- Centre Bell — agendas du site (3 événements)
-- New City Gas — agendas du site (3 événements)
-- Stock Cabaret — agendas du site (3 événements)
-- Café Social B Hive — agendas du site (3 événements)
-- Pavillon de la Faculté de l'aménagement — agendas du site (3 événements)
-- Casa + Sala + Sott — agendas du site (3 événements)
-- J.W. McConnell Building — agendas du site (3 événements)
-- Conservatoire de Musique De Montreal — agendas du site (3 événements)
-- UQAM - Pavillon Sherbrooke — agendas du site (3 événements)
-- Centre communautaire Gerry-Robertson — agendas du site (3 événements)
-- Brass Door — agendas du site (2 événements)
-- Aquatic and Community Centre — agendas du site (2 événements)
-- Salle Serge-Garant — agendas du site (2 événements)
-- café de la ligne verte — agendas du site (2 événements)
-- Savoir Faire — agendas du site (2 événements)
-- Espace Sans Luxe — agendas du site (2 événements)
+- Cinéma Banque Scotia Montréal — OpenStreetMap (ODbL)
+- Guzzo Mega-Plex Spheretech 14 — OpenStreetMap (ODbL)
+- Ciné Starz — OpenStreetMap (ODbL)
+- Pollack Hall — OpenStreetMap (ODbL)
+- Redpath Hall — OpenStreetMap (ODbL)
+- Tanna Schulich Hall — OpenStreetMap (ODbL)
+- Salle de cinéma J.A. DeSève — OpenStreetMap (ODbL)
+- FOFA Gallery — OpenStreetMap (ODbL)
+- VAV Gallery — OpenStreetMap (ODbL)
+- la maudite Boîte — OpenStreetMap (ODbL)
+- Cinéma Famous Players Carrefour Angrignon — OpenStreetMap (ODbL)
+- Club Academie — OpenStreetMap (ODbL)
+- Centre PHI — OpenStreetMap (ODbL)
+- Complexe Sky — OpenStreetMap (ODbL)
+- Club Unity — OpenStreetMap (ODbL)
+- Le Stud — OpenStreetMap (ODbL)
+- DHC/ART — OpenStreetMap (ODbL)
+- Artexte — OpenStreetMap (ODbL)
+- Vox — OpenStreetMap (ODbL)
+- Crystal Salle De Reception — OpenStreetMap (ODbL)
+- salle de spectacle de l’Entrepôt — OpenStreetMap (ODbL)
+- Audiotopie — OpenStreetMap (ODbL)
+- Cineplex Forum & VIP — OpenStreetMap (ODbL)
+- Boite a Karaoke (La) — OpenStreetMap (ODbL)
+- Impro Montréal — OpenStreetMap (ODbL)
+- Lamouche — OpenStreetMap (ODbL)
+- Gallerie d'art Viva Vida — OpenStreetMap (ODbL)
+- Dollar Cinema — OpenStreetMap (ODbL)
+- Cinéma Cineplex Odeon Cavendish Mall — OpenStreetMap (ODbL)
+- Chez Paree — OpenStreetMap (ODbL)
+- Copacabana — OpenStreetMap (ODbL)
+- Club Wanda's — OpenStreetMap (ODbL)
+- Clara Lichtenstein Hall — OpenStreetMap (ODbL)
+- NPC — OpenStreetMap (ODbL)
+- Théâtre Fairmont — OpenStreetMap (ODbL)
+- Darling Foundry — OpenStreetMap (ODbL)
+- La Scena — OpenStreetMap (ODbL)
+- Théâtre de l'Oeil — OpenStreetMap (ODbL)
+- Dynamo Théâtre — OpenStreetMap (ODbL)
+- Casteliers — OpenStreetMap (ODbL)
+- La Guilde — OpenStreetMap (ODbL)
+- Maison de la culture Janine-Sutto — OpenStreetMap (ODbL)
+- Compagnie de Théâtre les 2 mondes — OpenStreetMap (ODbL)
+- La Bronzette — OpenStreetMap (ODbL)
+- PINK Espace — OpenStreetMap (ODbL)
+- Cinéstarz — OpenStreetMap (ODbL)
+- Espace Thomas — OpenStreetMap (ODbL)
+- WIP — OpenStreetMap (ODbL)
+- Le Centre d'Apprentissage Parallèle — OpenStreetMap (ODbL)
+- Articule — OpenStreetMap (ODbL)
+- L'Original — OpenStreetMap (ODbL)
+- Vallée art contemporain — OpenStreetMap (ODbL)
+- Mael Gallery — OpenStreetMap (ODbL)
+- S16 — OpenStreetMap (ODbL)
+- Roma Receptions — OpenStreetMap (ODbL)
+- Leacock Amphitheater — OpenStreetMap (ODbL)
+- Le Madison — OpenStreetMap (ODbL)
+- Salle Dorothée Sauras — OpenStreetMap (ODbL)
+- Cinéma Cineplex Kirkland — OpenStreetMap (ODbL)
+- The Visual Arts Centre — OpenStreetMap (ODbL)
+- Mardenart — OpenStreetMap (ODbL)
+- Brasserie Beaubien — OpenStreetMap (ODbL)
+- Never Was Average — OpenStreetMap (ODbL)
+- Beaux Arts des Amériques — OpenStreetMap (ODbL)
+- Atelier Chantal Fontaine Hébert — OpenStreetMap (ODbL)
+- Pub les Sportifs — OpenStreetMap (ODbL)
+- Corvo x Beauchamp — OpenStreetMap (ODbL)
+- Carre d'artistes — OpenStreetMap (ODbL)
+- Mogli — OpenStreetMap (ODbL)
+- Gallerie Roussil — OpenStreetMap (ODbL)
+- Salon Richmond 1861 — OpenStreetMap (ODbL)
+- Salle Claude-Léveillée — OpenStreetMap (ODbL)
+- SBC Gallery of Contemporary Art — OpenStreetMap (ODbL)
+- Espace culturel Georges-Émile-Lapalme — OpenStreetMap (ODbL)
+- Valance Art Expo — OpenStreetMap (ODbL)
+- Marché des Éclusiers — OpenStreetMap (ODbL)
+- La Vitrine — OpenStreetMap (ODbL)
+- Installation Art Sur Wellington — OpenStreetMap (ODbL)
+- Palais des congrès de Montréal — OpenStreetMap (ODbL)
+- Sainte-Hilda, espace sonore — OpenStreetMap (ODbL)
+- Cinquième Salle — OpenStreetMap (ODbL)
+- Théâtre Colas — OpenStreetMap (ODbL)
+- Buvette Crave — OpenStreetMap (ODbL)
+- Jet Montréal — OpenStreetMap (ODbL)
+- Atelier Circulaire — OpenStreetMap (ODbL)
+- Centre des Textiles Contemporains de Montréal — OpenStreetMap (ODbL)
+- Cinéma Starcité Montréal — OpenStreetMap (ODbL)
+- Cinéma Cineplex Odeon Quartier Latin — OpenStreetMap (ODbL)
+- Jeunesses Musicales Canada — OpenStreetMap (ODbL)
+- École Des Petits Chanteurs Du Mont Royal — OpenStreetMap (ODbL)
+- Cinéma Cineplex Odeon Place La Salle — OpenStreetMap (ODbL)
+- Oscar Peterson Concert Hall (PT) — OpenStreetMap (ODbL)
+- Cité des arts du cirque — OpenStreetMap (ODbL)
+- CHUM - Pavillon A — OpenStreetMap (ODbL)
+- Scène culturelle du parc Wilfrid-Bastien — OpenStreetMap (ODbL)
+- new city gass — OpenStreetMap (ODbL)
+- Pôle de Gaspé — OpenStreetMap (ODbL)
+- L'Entrepôt – maison de la culture de Lachine — agendas du site (2 événements)
+- Igloofest — agendas du site (8 événements)
+- Grand Chapiteau, Quays of the Old Port of Montreal — agendas du site (6 événements)
+- Salon urbain — agendas du site (6 événements)
+- studiobizz — agendas du site (2 événements)
+- Complexe des sciences — agendas du site (2 événements)
+- Le Calypso — agendas du site (2 événements)
+- Centre Pierre-Peladeau — agendas du site (2 événements)
