@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-21-wigglin-in-3-0-92ade4@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Wigglin In 3.0
+LOCATION:Wiggle Room\, Montréal
+URL:https://www.wiggleroom.ca/
+DESCRIPTION:Heure à confirmer. Compétition de burlesque pour artistes dé
+ butant·e·s (moins de 2 ans d'expérience)\, le public désigne le gagnan
+ t ou la gagnante\, premier prix de 100 $ et 2 billets.\nDétails : https:/
+ /www.wiggleroom.ca/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
