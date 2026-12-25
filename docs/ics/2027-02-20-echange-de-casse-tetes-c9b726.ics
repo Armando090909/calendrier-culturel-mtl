@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-initiation-au-piano-numerique-jeunes-d53140@ccmtl.ca
+UID:2027-02-20-echange-de-casse-tetes-c9b726@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Initiation au piano numérique - Jeunes
-LOCATION:Benny Fab\, Montréal
-URL:https://montreal.ca/evenements/initiation-au-piano-numerique-jeunes-126
- 395
-DESCRIPTION:Heure à confirmer. Viens apprendre à jouer de belles mélodie
- s!\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/initiation-a
- u-piano-numerique-jeunes-126395\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270220T143000
+DTEND;TZID=America/Toronto:20270220T163000
+SUMMARY:Échange de casse-têtes
+LOCATION:Médialab Maisonneuve\, Montréal
+URL:https://montreal.ca/evenements/echange-de-casse-tetes-126452
+DESCRIPTION:bibliothèque maisonneuve puzzles casse-tête échange\nPrix : 
+ Gratuit\nDétails : https://montreal.ca/evenements/echange-de-casse-tetes-
+ 126452\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-ateliers-de-jeu-d-echecs-587df4@ccmtl.ca
+UID:2027-02-23-ateliers-de-conversation-en-francais-974db7@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Ateliers de jeu d'échecs
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/ateliers-de-jeu-dechecs-122992
-DESCRIPTION:Heure à confirmer. Participez à cet atelier donné à la bibl
- iothèque de Pierrefonds pour améliorer votre jeu.\nPrix : Gratuit\nDéta
- ils : https://montreal.ca/evenements/ateliers-de-jeu-dechecs-122992\n(ccmt
- l.ca)
+DTSTART;TZID=America/Toronto:20270223T103000
+DTEND;TZID=America/Toronto:20270223T123000
+SUMMARY:Ateliers de conversation en français
+LOCATION:Bibliothèque du Boisé\, Montréal
+URL:https://montreal.ca/evenements/ateliers-de-conversation-en-francais-122
+ 897
+DESCRIPTION:Activité gratuite pour adulte.\nPrix : Gratuit\nDétails : htt
+ ps://forms.cloud.microsoft/r/V7favcih0i\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -1,21 +1,17 @@
 {
  "date": "2026-12-25",
  "statut": "publié",
- "evenements": 2865,
+ "evenements": 2866,
  "expositions": 220,
- "nouvelles_salles": [
-  "Bibliothèque J.W. McConnell (LB-2), campus Sir George Williams",
-  "Dôme de la SAT",
-  "Sir George Williams Campus"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 16,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 230,
-   "heures_trouvees": 918,
-   "salles_trouvees": 926
+   "heures_trouvees": 934,
+   "salles_trouvees": 935
   },
   "formulaire": {
    "lignes": 20,
@@ -246,25 +242,132 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Richardson Zéphir"
+   },
+   {
+    "nom": "Jacob Savransky"
+   },
+   {
+    "nom": "Rachel Dara",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Spexialkxy"
+   },
+   {
+    "nom": "Dômesicle"
+   },
+   {
+    "nom": "CHARLES PELLERIN",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "Joe Evil",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Vincent Peake",
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : metal"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Les jeunes lions"
+   },
+   {
+    "nom": "Marie-Chantal Leclair"
+   },
+   {
+    "nom": "Quinteto Nuevo",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album astor piazzolla tangos autenticos)"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : monde"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur apple (album astor piazzolla tangos autenticos)"
+     ],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 101,
+   "regles": 151,
    "contreverif": {
-    "non relues (limite)": 172
+    "date confirmée": 72,
+    "date absente de la page": 49,
+    "page illisible": 44,
+    "non relues (limite)": 9
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 20,
-   "evenements": 2865,
-   "sans_heure": 102,
-   "lieu_a_confirmer": 18,
+   "archives_ajouts": 0,
+   "evenements": 2866,
+   "sans_heure": 84,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1464,
    "liens_salle": {
-    "agregateur": 498,
-    "salle introuvable : agrégateur gardé": 235,
-    "accueil du site de la salle": 108,
-    "page du spectacle chez la salle": 155,
-    "pages lues": 0
+    "agregateur": 499,
+    "salle introuvable : agrégateur gardé": 236,
+    "accueil du site de la salle": 99,
+    "page du spectacle chez la salle": 164,
+    "pages lues": 204
    }
   }
  },

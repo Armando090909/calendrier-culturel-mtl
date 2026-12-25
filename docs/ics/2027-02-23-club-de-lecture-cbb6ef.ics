@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-ateliers-de-conversation-en-francais-555544@ccmtl.ca
+UID:2027-02-23-club-de-lecture-cbb6ef@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Ateliers de conversation en français
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/ateliers-de-conversation-en-francais-122
- 897
-DESCRIPTION:Heure à confirmer. Activité gratuite pour adulte.\nPrix : Gra
- tuit\nDétails : https://montreal.ca/evenements/ateliers-de-conversation-e
- n-francais-122897\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270223T183000
+DTEND;TZID=America/Toronto:20270223T203000
+SUMMARY:Club de lecture
+LOCATION:Centre Sanaaq\, Montréal
+URL:https://montreal.ca/evenements/club-de-lecture-125826
+DESCRIPTION:Rejoignez notre club de lecture pour partager vos livres préf
+ érés et découvrir de nouvelles pépites littéraires.\nPrix : Gratuit\n
+ Détails : https://lepointdevente.com/billets/ut9270223001?lang=fr\n(ccmtl
+ .ca)
 END:VEVENT
 END:VCALENDAR

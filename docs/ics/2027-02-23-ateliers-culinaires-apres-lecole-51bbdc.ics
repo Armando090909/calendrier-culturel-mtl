@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-ateliers-culinaires-apres-lecole-3d198e@ccmtl.ca
+UID:2027-02-23-ateliers-culinaires-apres-lecole-51bbdc@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTSTART;TZID=America/Toronto:20270223T163000
+DTEND;TZID=America/Toronto:20270223T183000
 SUMMARY:Ateliers culinaires après l’école
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque L'Octogone\, Montréal
 URL:https://montreal.ca/evenements/ateliers-culinaires-apres-lecole-123483
-DESCRIPTION:Heure à confirmer. Informez-vous sur cet atelier pour ados off
- ert par la bibliothèque L'Octogone!\nPrix : Gratuit\nDétails : https://m
- ontreal.ca/evenements/ateliers-culinaires-apres-lecole-123483\n(ccmtl.ca)
+DESCRIPTION:Informez-vous sur cet atelier pour ados offert par la biblioth
+ èque L'Octogone!\nPrix : Gratuit\nDétails : https://montreal.ca/evenemen
+ ts/ateliers-culinaires-apres-lecole-123483\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

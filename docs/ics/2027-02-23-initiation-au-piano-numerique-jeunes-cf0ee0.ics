@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-club-de-lecture-adulte-6fe4dd@ccmtl.ca
+UID:2027-02-23-initiation-au-piano-numerique-jeunes-cf0ee0@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Club de lecture adulte
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/club-de-lecture-adulte-125538
-DESCRIPTION:Heure à confirmer. Série de rencontres conviviales autour de 
- la lecture. Discussions\, découvertes et partages au rendez-vous!\nPrix :
-  Gratuit\nDétails : https://montreal.ca/evenements/club-de-lecture-adulte
- -125538\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270223T163000
+DTEND;TZID=America/Toronto:20270223T183000
+SUMMARY:Initiation au piano numérique - Jeunes
+LOCATION:Benny Fab\, Montréal
+URL:https://montreal.ca/evenements/initiation-au-piano-numerique-jeunes-126
+ 395
+DESCRIPTION:Viens apprendre à jouer de belles mélodies!\nPrix : Gratuit\n
+ Détails : https://loisirs.montreal.ca/IC3/#/U5200/view/193006\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

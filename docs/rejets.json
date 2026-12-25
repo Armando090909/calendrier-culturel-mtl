@@ -8,15 +8,15 @@
   "série remplacée par ses dates précises": 22,
   "série : hors de l'île": 20,
   "retirée à la main (corrections.json)": 17,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 11,
   "série : les représentations datées à l'heure suffisent": 11,
+  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 10,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 6,
   "série : pas culturelle ou sans titre": 4,
   "série de film : les séances datées suffisent": 2,
-  "page anglaise de la Place des Arts (la page française est lue)": 2,
   "Sors-tu sans salle (peut-être hors de Montréal)": 1,
   "annulé selon la source": 1,
   "série de festival (les séances datées suffisent)": 1,
+  "page anglaise de la Place des Arts (la page française est lue)": 1,
   "série déjà au calendrier par ses représentations": 1
  },
  "par_motif": {
@@ -120,7 +120,7 @@
    "Place Bell · 1950 Rue Claude-Gagne Laval · Laval": 1
   },
   "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 11
+   "https://ma.to/events/montreal/anytime/live-music": 10
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "31 DÉCEMBRE 2026 — Bar le Ritz PDB": 1,
@@ -160,7 +160,6 @@
    "mot « marche de noel » dans le titre": 1
   },
   "page anglaise de la Place des Arts (la page française est lue)": {
-   "https://www.placedesarts.com/en/event/martaba-tour-canada": 1,
    "https://www.placedesarts.com/en/event/mossbed": 1
   },
   "série déjà au calendrier par ses représentations": {
@@ -877,14 +876,6 @@
     "titre": "Ghost Town Trips – lancement Vancouver",
     "date": "2026-12-26",
     "lieu": "Spartacus Books",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "Oud Night at Mosaic Resto Lounge",
-    "date": "2026-12-26",
-    "lieu": "Mosaic Resto Lounge",
     "url": "https://ma.to/events/montreal/anytime/live-music",
     "source": "salles",
     "detail": "https://ma.to/events/montreal/anytime/live-music"
@@ -1825,14 +1816,6 @@
   ],
   "page anglaise de la Place des Arts (la page française est lue)": [
    {
-    "titre": "BRMX – MARTABA Tour",
-    "date": "2026-12-26",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/en/event/martaba-tour-canada",
-    "source": "salles",
-    "detail": "https://www.placedesarts.com/en/event/martaba-tour-canada"
-   },
-   {
     "titre": "Mossbed",
     "date": "2026-10-16 → 2027-02-21",
     "lieu": "Place des Arts",
@@ -2063,17 +2046,17 @@
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {
-    "titre": "BRMX – MARTABA Tour",
-    "date": "2026-12-26",
-    "lieu": "Place des Arts",
-    "url": "https://www.placedesarts.com/en/event/martaba-tour-canada",
-    "raison": "page anglaise de la Place des Arts (la page française est lue)"
-   },
-   {
     "titre": "DATCHA NONSTOP : Latex Destiny, Abel, Terre, newfriend",
     "date": "2026-12-26",
     "lieu": "DATCHA",
     "url": "https://bardatcha.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Party du temps des fêtes du 2Pierrots",
+    "date": "2026-12-26",
+    "lieu": "Club Soda",
+    "url": "https://clubsoda.ca/fr/evenements/party-du-temps-des-fetes-du-2pierrots-2026",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {

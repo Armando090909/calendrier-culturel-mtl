@@ -21,18 +21,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-23-les-plantes-a-l-epreuve-des-changements-climatique-119d17@cc
+UID:2027-02-23-les-plantes-a-l-epreuve-des-changements-climatique-10ed4c@cc
  mtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTSTART;TZID=America/Toronto:20270223T190000
+DTEND;TZID=America/Toronto:20270223T210000
 SUMMARY:Les plantes à l'épreuve des changements climatiques
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque L'Octogone\, Montréal
 URL:https://montreal.ca/evenements/les-plantes-lepreuve-des-changements-cli
  matiques-123789
-DESCRIPTION:Heure à confirmer. Participez à cette activité offerte par l
- a bibliothèque L'Octogone.\nPrix : Gratuit\nDétails : https://montreal.c
- a/evenements/les-plantes-lepreuve-des-changements-climatiques-123789\n(ccm
- tl.ca)
+DESCRIPTION:Participez à cette activité offerte par la bibliothèque L'Oc
+ togone.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/les-pla
+ ntes-lepreuve-des-changements-climatiques-123789\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
