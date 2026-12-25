@@ -129,7 +129,7 @@ def main():
     jeton, page = os.environ["IG_LECTURE_JETON"], os.environ["FACEBOOK_PAGE_ID"]
     ig = requests.get(f"{BASE}/{page}", params={"fields": "instagram_business_account{id}", "access_token": jeton},
                       timeout=30).json()["instagram_business_account"]["id"]
-    comptes = json.loads((DOSSIER / "comptes.json").read_text())
+    comptes = {n.strip(): v for n, v in json.loads((DOSSIER / "comptes.json").read_text()).items()}  # (25 déc.) noms à espace final
     liste = DOSSIER / ("lecture.txt" if (DOSSIER / "lecture.txt").exists() else "essai_lecture.txt")
     noms = [l.strip() for l in liste.read_text().splitlines() if l.strip() and not l.startswith("#")]
     auj = date.today()

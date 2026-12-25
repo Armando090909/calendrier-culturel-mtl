@@ -12,6 +12,7 @@ leur compte par l'API officielle. Les comptes actifs qui publient des dates sont
 Rapport : outils/instagram/decouverte.md.
 """
 import json
+from collections import Counter
 import os
 import re
 import sys
@@ -165,15 +166,23 @@ def promouvoir(auj: date) -> list[tuple]:
     lignes = f.read_text().splitlines()
     lus = {l.strip() for l in lignes}
     lim = (auj - timedelta(days=30)).isoformat()
+    # (25 déc.) un même compte pour plusieurs lieux = chaîne ou réseau (ex. @cineplexmovies pour 7 cinémas) :
+    # jamais promu ; un compte déjà lu sous un autre nom n'est pas ajouté deux fois
+    nb = Counter(v.get("instagram") for v in comptes.values() if v.get("instagram"))
+    deja = {v.get("instagram") for n, v in comptes.items() if n.strip() in lus}
     bons = []
     for nom, v in comptes.items():
-        if nom in lus or v.get("etat") != "ok" or (v.get("derniere_pub") or "") < lim or (v.get("score_dates") or 0) < 0.5:
+        h = v.get("instagram")
+        if h in deja or nb[h] >= 3:
+            continue
+        if nom.strip() in lus or v.get("etat") != "ok" or (v.get("derniere_pub") or "") < lim or (v.get("score_dates") or 0) < 0.5:
             continue
         texte = " ".join(str(v.get(k) or "") for k in ("quartier", "bio", "nom_ig"))
         if nom.startswith("@") and not ig_comptes.RE_LOCAL.search(texte):
             continue  # compte mentionné : seulement s'il se dit à Montréal
         rang = 0 if PERIPHERIE.search(texte) else (2 if CENTRE.search(texte) else 1)
         bons.append((rang, -(v.get("pubs_30j") or 0), nom, v.get("instagram"), v.get("quartier") or ""))
+        deja.add(h)
     bons.sort()
     choisis = bons[:AJOUTS_MAX]
     if choisis:
