@@ -207,6 +207,12 @@ def main():
             f.write(f"# --- Découverte automatique du {auj} (outils/ig_decouverte.py)\n")
             for c in nouveaux:
                 f.write("- " + json.dumps(c, ensure_ascii=False) + "\n")
+    try:  # (24 déc.) site officiel des lieux au compte introuvable, par recherche web
+        import ig_sites
+        ig_sites.main()
+        notes.append("recherche du site officiel des lieux au compte introuvable : faite")
+    except Exception as e:
+        notes.append(f"recherche des sites officiels en échec : {str(e)[:150]}")
     ig_comptes.main()  # trouve et vérifie les comptes (nouveaux d'abord vérifiés, anciens revus tous les 14 jours)
     choisis = promouvoir(auj)
     etat["derniere"] = auj.isoformat()

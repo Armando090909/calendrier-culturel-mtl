@@ -24,7 +24,11 @@ jobs:
       - run: |
           git config user.name "collecte-automatique"
           git config user.email "actions@users.noreply.github.com"
+          python outils/ig_sites.py  # (24 déc.) site officiel des lieux au compte introuvable (recherche web)
           python outils/ig_comptes.py
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          IG_MAX_SITES: "100"
           IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}

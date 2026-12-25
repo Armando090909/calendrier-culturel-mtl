@@ -36,6 +36,8 @@ jobs:
           git commit -m "Découverte de salles" && { git pull --rebase -X theirs origin main; git push; } || true
         env:
           FORCER: ${{ inputs.forcer }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           IG_LECTURE_JETON: ${{ secrets.IG_LECTURE_JETON }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           IG_MAX_APPELS: "400"  # ~2 h 30 (21 déc. : effort doublé) : finir avant la lecture Instagram quotidienne (même limite Meta)

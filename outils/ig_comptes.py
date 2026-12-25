@@ -33,6 +33,7 @@ import connecteurs  # noqa: E402  (telecharger : sites interdits exclus, robots.
 BASE = "https://graph.facebook.com/v26.0"
 SORTIE = RACINE / "outils/instagram/comptes.json"
 CANDIDATS = RACINE / "outils/instagram/candidats.yaml"
+SITES = RACINE / "outils/instagram/sites.json"
 PAUSE = float(os.environ.get("IG_PAUSE", "20"))
 MAX_APPELS = int(os.environ.get("IG_MAX_APPELS", "600"))
 CHEMINS_EXCLUS = {"p", "reel", "reels", "explore", "stories", "accounts", "tv", "about", "legal", "direct",
@@ -65,6 +66,14 @@ def candidats() -> list[dict]:
     if CANDIDATS.exists():
         for c in yaml.safe_load(open(CANDIDATS)) or []:
             out.append(dict(c, source=c.get("source", "recherche")))
+    # (24 déc. 2026) site officiel trouvé par recherche web (ig_sites.py) pour les lieux au compte introuvable
+    sites = json.loads(SITES.read_text()) if SITES.exists() else {}
+    for c in out:
+        w = sites.get(c["nom"])
+        if w and not c.get("url") and not c.get("instagram"):
+            if w.get("ferme") or w.get("hors_ile"):
+                c["exclu"] = "fermé" if w.get("ferme") else "hors de l'île"
+            c.update(url=w.get("site") or "", instagram_web=w.get("instagram") or "", site_trouve=w.get("cherche"))
     return out
 
 
@@ -176,7 +185,7 @@ def sauver(etat):
 
 def pousser(msg):
     if os.environ.get("GITHUB_ACTIONS"):
-        subprocess.run(f'git add {SORTIE} && git commit -qm "{msg}" && git pull -q --rebase -X theirs origin main && git push -q',
+        subprocess.run(f'git add {SORTIE} {SITES} && git commit -qm "{msg}" && git pull -q --rebase -X theirs origin main && git push -q',
                        shell=True)
 
 
@@ -191,9 +200,38 @@ def main():
     for c in sorted(candidats(), key=lambda c: c["nom"] in etat):
         cle = c["nom"]
         anc = etat.get(cle, {})
-        if anc.get("verifie") and date.fromisoformat(anc["verifie"]) > auj - timedelta(days=14):
+        neuf_site = c.get("site_trouve") and c["site_trouve"] >= anc.get("verifie", "")
+        if anc.get("verifie") and date.fromisoformat(anc["verifie"]) > auj - timedelta(days=14) and not neuf_site:
             continue
         fiche = {k: c.get(k) for k in ("source", "url", "quartier") if c.get(k)}
+        if c.get("exclu"):
+            etat[cle] = dict(fiche, etat=f"exclu : {c['exclu']} (recherche web)", verifie=auj.isoformat())
+            continue
+        if c.get("site_trouve"):
+            # site officiel trouvé par recherche web : son lien Instagram d'abord ; sinon le compte vu dans les
+            # résultats, retenu seulement si l'API confirme (nom proche du lieu + Montréal)
+            proposes = handles_du_site(c["url"], cle) if c.get("url") else []
+            try:
+                if proposes:
+                    proposes.sort(key=lambda h: -proche(cle, h))
+                    res, h, origine = api.compte(proposes[0]), proposes[0], "site officiel (trouvé par recherche web)"
+                elif c.get("instagram_web"):
+                    h = c["instagram_web"]
+                    res, origine = api.compte(h), "recherche web, vérifié par l'API (nom + Montréal)"
+                    texte = " ".join(str(res.get(k) or "") for k in ("bio", "site_ig", "nom_ig"))
+                    if res.get("etat") == "ok" and not ((proche(cle, h) or correspond(cle, res))
+                                                        and RE_LOCAL.search(texte)):
+                        res = {"etat": "compte de la recherche web écarté (nom ou ville ne correspond pas)"}
+                else:
+                    etat[cle] = dict(fiche, etat="site trouvé, sans lien Instagram", verifie=auj.isoformat())
+                    continue
+            except RuntimeError as e:
+                print("arrêt :", e)
+                break
+            etat[cle] = dict(fiche, instagram=h, origine=origine, verifie=auj.isoformat(), **res)
+            faits += 1
+            print(f"{cle} → @{h} ({origine}) : {res.get('etat')}")
+            continue
         if c.get("instagram"):
             proposes, origine = [c["instagram"].lstrip("@").lower()], c.get("source_instagram", c["source"])
         elif c.get("url"):
