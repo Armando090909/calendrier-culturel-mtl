@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 25,
   "heure improbable": 3,
-  "date absente de la page officielle": 49,
+  "date absente de la page officielle": 51,
   "heures différentes selon les sources": 74
  },
  "journal": [
@@ -701,6 +701,24 @@
    "url": "http://www.theatreoutremont.ca/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Lundi quiz",
+   "date": "2026-12-28",
+   "lieu": "Les Sœurs Grises Vieux-Rosemont",
+   "source": "recurrents",
+   "url": "https://ma.to/event/lundi-quiz-sugar-10-aug-2026"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "House of Louboutin Open Practices",
+   "date": "2026-12-28",
+   "lieu": "Espace Libre",
+   "source": "salles",
+   "url": "http://espacelibre.qc.ca/"
+  },
+  {
    "regle": "heures différentes selon les sources",
    "action": "14:00 gardée (montreal.ca), 15:00 écartée (montreal.ca)",
    "titre": "Lis avec Poilu",
@@ -1368,10 +1386,9 @@
   }
  ],
  "contreverif": {
-  "date confirmée": 72,
-  "date absente de la page": 49,
-  "page illisible": 44,
-  "non relues (limite)": 9
+  "date confirmée": 77,
+  "date absente de la page": 51,
+  "page illisible": 46
  },
  "controle": null,
  "sources_a_surveiller": [
