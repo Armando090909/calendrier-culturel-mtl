@@ -190,6 +190,36 @@ def promouvoir(auj: date) -> list[tuple]:
     return choisis
 
 
+
+def veille_lecture(auj: date) -> list[str]:
+    """(25 déc. 2026, règle d'Alexandre) Un compte de la lecture quotidienne sans publication depuis 60 jours sort de
+    la lecture et va dans outils/instagram/en_veille.md (liste gardée). Le recensement le revoit chaque mois ; s'il
+    publie de nouveau, promouvoir() le remet dans la lecture. Après un an sans rien : éliminé (ig_comptes.inactifs)."""
+    comptes = {n.strip(): v for n, v in json.loads((DOSSIER / "comptes.json").read_text()).items()}
+    f = DOSSIER / "lecture.txt"
+    lignes = f.read_text().splitlines()
+    lim = (auj - timedelta(days=60)).isoformat()
+    sortis = []
+    garde = []
+    for l in lignes:
+        v = comptes.get(l.strip())
+        if v and v.get("etat") == "ok" and v.get("derniere_pub") and v["derniere_pub"] < lim:
+            sortis.append(l.strip())
+            continue
+        garde.append(l)
+    if sortis:
+        f.write_text("\n".join(garde) + "\n")
+    lignes_md = ["# Comptes Instagram en veille (aucune publication récente)", "",
+                 "Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ; "
+                 "éliminés après un an sans publication.", "",
+                 "| Lieu | Compte | Dernière publication | Inactif depuis | État |", "|---|---|---|---|---|"]
+    for n, v in sorted(comptes.items(), key=lambda x: x[1].get("derniere_pub") or ""):
+        if v.get("inactif_depuis") or str(v.get("etat", "")).startswith("éliminé"):
+            lignes_md.append(f"| {n} | @{v.get('instagram')} | {v.get('derniere_pub') or '—'} | "
+                             f"{v.get('inactif_depuis', '—')} | {v.get('etat')} |")
+    (DOSSIER / "en_veille.md").write_text("\n".join(lignes_md) + "\n")
+    return sortis
+
 def main():
     auj = date.today()
     etat = json.loads(ETAT.read_text()) if ETAT.exists() else {}
@@ -224,12 +254,15 @@ def main():
         notes.append(f"recherche des sites officiels en échec : {str(e)[:150]}")
     ig_comptes.main()  # trouve et vérifie les comptes (nouveaux d'abord vérifiés, anciens revus tous les 14 jours)
     choisis = promouvoir(auj)
+    mis_en_veille = veille_lecture(auj)
     etat["derniere"] = auj.isoformat()
     ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=1))
     lignes = [f"# Découverte de nouvelles salles — {auj}", "", "Pistes : " + " ; ".join(notes), "",
               f"## Ajoutés à la lecture quotidienne ({len(choisis)})", ""]
     lignes += [f"- {nom} (@{h}) — {q or 'quartier inconnu'}" + (" — hors centre" if r == 0 else "")
                for r, _, nom, h, q in choisis]
+    lignes += ["", f"## Sortis de la lecture, mis en veille ({len(mis_en_veille)}) — liste complète : en_veille.md", ""]
+    lignes += [f"- {n}" for n in mis_en_veille]
     lignes += ["", f"## Nouvelles pistes ({len(nouveaux)})", ""] + [f"- {c['nom']} — {c.get('reference') or c.get('source_instagram')}" for c in nouveaux]
     (DOSSIER / "decouverte.md").write_text("\n".join(lignes) + "\n")
     print("\n".join(lignes[:40]))

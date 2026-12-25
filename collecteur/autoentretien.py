@@ -29,6 +29,7 @@ from normalisation import plat
 CACHE = Path(__file__).parent / "cache"
 F_REP = CACHE / "reparations.json"
 F_AUTO = CACHE / "sources_auto.json"
+F_VEILLE = CACHE / "en_veille.json"  # (25 déc. 2026) sources mises de côté faute d'événements
 
 MOTS = re.compile(r"(?i)programm|calendri|agenda|[ée]v[ée]nement|events?\b|spectacles?|shows?\b|concerts?|billett|"
                   r"tickets?|saison|season|whats-on|a-l-affiche|à l.affiche|expositions?|activit|conf[ée]rences?|horaire|lineup")
@@ -226,22 +227,62 @@ def _couverte(lieu: str, couvertes: list[set[str]], sigles: set[str]) -> bool:
     return any(c and (m <= c or c <= m or len(m & c) / len(m | c) >= 0.5) for c in couvertes)
 
 
+
+def veille(auto: dict, par_nom: dict, aujourd: date) -> list[str]:
+    journal = []
+    v = _lire(F_VEILLE)
+    v.setdefault("sources", {})
+    v.setdefault("elimines", [])
+    auj, mois = aujourd.isoformat(), (aujourd - timedelta(days=28)).isoformat()
+    for nom, cfg in list(auto.items()):
+        if nom.startswith("_"):
+            continue
+        r = par_nom.get(nom) or {}
+        if (r.get("evenements") or 0) + (r.get("series") or 0):
+            cfg["dernier_ok"] = auj
+        essai = cfg.get("essai_veille")
+        if essai:  # relue à l'essai depuis la veille
+            if cfg.get("dernier_ok", "") >= essai:
+                cfg.pop("essai_veille")
+                v["sources"].pop(nom, None)
+                journal.append(f"revenue de la veille (de nouveau des événements) : {nom}")
+            elif essai <= (aujourd - timedelta(days=6)).isoformat():
+                del auto[nom]
+                cfg.pop("essai_veille")
+                v["sources"].setdefault(nom, {"depuis": cfg.get("dernier_ok", cfg.get("ajoute", "")),
+                                              "raison": "aucun événement depuis 4 semaines"})
+                v["sources"][nom].update(cfg=cfg, verifie=auj)
+                journal.append(f"toujours muette, retour en veille : {nom}")
+        elif cfg.get("dernier_ok", cfg.get("ajoute", "")) < mois:
+            del auto[nom]
+            v["sources"][nom] = {"cfg": cfg, "depuis": cfg.get("dernier_ok", cfg.get("ajoute", "")),
+                                 "raison": "aucun événement depuis 4 semaines", "verifie": auj}
+            journal.append(f"mise en veille (muette 4 semaines) : {nom}")
+    for nom, w in list(v["sources"].items()):
+        if nom in auto:
+            continue
+        if w.get("depuis", "") < (aujourd - timedelta(days=365)).isoformat():
+            v["elimines"].append({"nom": nom, "url": w["cfg"].get("url"), "depuis": w.get("depuis"), "elimine": auj})
+            del v["sources"][nom]
+            journal.append(f"éliminée pour de bon (rien depuis un an) : {nom}")
+        elif w.get("verifie", "") < mois:  # vérification mensuelle : une semaine de lecture à l'essai
+            auto[nom] = dict(w["cfg"], essai_veille=auj)
+            w["verifie"] = auj
+            journal.append(f"vérification mensuelle (lue une semaine à l'essai) : {nom}")
+    F_VEILLE.write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
+    return journal
+
 def decouvrir(events: list[dict], sources: list[dict], rapport: list[dict], page_ia, telecharger, aujourd: date,
               fin: date) -> list[str]:
     """Nouvelles sources : salles fréquentes dans les agendas, sans source propre. Une fois par semaine."""
     auto = _lire(F_AUTO)
     journal: list[str] = []
     par_nom = {r["source"]: r for r in rapport}
-    # 1. Ménage : une source découverte qui ne donne plus rien depuis 4 semaines est retirée
-    for nom, cfg in list(auto.items()):
-        if nom.startswith("_"):
-            continue
-        r = par_nom.get(nom) or {}
-        if (r.get("evenements") or 0) + (r.get("series") or 0):
-            cfg["dernier_ok"] = aujourd.isoformat()
-        elif cfg.get("dernier_ok", cfg.get("ajoute", "")) < (aujourd - timedelta(days=28)).isoformat():
-            del auto[nom]
-            journal.append(f"retirée (muette 4 semaines) : {nom}")
+    # 1. Ménage (25 déc. 2026, règle d'Alexandre) : une source découverte muette depuis 4 semaines est mise EN VEILLE
+    #    (cache/en_veille.json), pas effacée. Une fois par mois, elle est relue une semaine à l'essai : si elle donne
+    #    des événements, elle revient ; sinon elle retourne en veille. Après un an sans rien : éliminée pour de bon
+    #    (gardée dans la liste « elimines » pour mémoire). Testé : tests/test_veille.py.
+    journal += veille(auto, par_nom, aujourd)
     # 2. Salles couvertes : une source les nomme, ou leurs événements viennent déjà de leur propre site
     noms = [s.get("lieu", "") for s in sources] + [re.sub(r"\(.*?\)|[–-].*", "", s["nom"]) for s in sources]
     noms += [e["lieu"] for e in events if not _agregateur(e.get("url", ""))] + [c.get("lieu", "") for c in auto.values()]

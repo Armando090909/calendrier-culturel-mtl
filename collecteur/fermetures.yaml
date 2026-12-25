@@ -1,0 +1,24 @@
+# Fermetures de lieux vérifiées à la main (25 déc. 2026, demande d'Alexandre) : on n'efface rien, on écrit
+# « Fermé (dates) » sur les expositions et sorties du lieu. Une entrée seulement avec une source officielle ou
+# un média fiable ; jamais de date supposée (« on évite les erreurs »).
+#   lieu   : expression cherchée dans le nom du lieu (sans accents, minuscules, tirets → espaces)
+#   dates  : jours fermés précis ; ou depuis / jusqua (jusqua vide = jusqu'à nouvel ordre)
+#   motif  : court, affiché ; source : page qui le confirme
+- lieu: "musee des beaux arts de montreal"
+  dates: [2026-12-25, 2027-01-01]
+  motif: "jours fériés"
+  source: "https://www.mbam.qc.ca/en/news/holiday-season-at-the-museum/"
+- lieu: "pointe a calliere"
+  dates: [2026-12-25, 2027-01-01]
+  motif: "jours fériés"
+  source: "https://pacmusee.qc.ca/en/plan-your-visit/hours-and-rates/"
+- lieu: "biodome|insectarium|jardin botanique|planetarium|biosphere|espace pour la vie"
+  dates: [2026-12-24, 2026-12-25]
+  motif: "jours fériés"
+  source: "https://espacepourlavie.ca/horaires/2026-W52"
+- lieu: "centre des sciences|science centre|imax telus"
+  depuis: 2026-11-22
+  jusqua:
+  motif: "conflit de travail, réouverture non annoncée"
+  motif_en: "labour dispute, no reopening date announced"
+  source: "https://www.noovomoi.ca/voyages-sorties/sortir/article/le-centre-des-sciences-de-montreal-est-ferme-pour-une-duree-indeterminee/"

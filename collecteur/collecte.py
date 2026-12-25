@@ -654,6 +654,55 @@ def pages_du_pi(sources: list) -> set:
     return {s["url"] for s in sources if s.get("par_le_pi") and "{" not in s.get("url", "")}
 
 
+
+MOIS_FR = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+MOIS_EN = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "Jun.", "Jul.", "Aug.", "Sep.", "Oct.", "Nov.", "Dec."]
+
+
+def marquer_fermetures(events: list, expos: list, auj) -> int:
+    """(25 déc. 2026) Fermetures vérifiées (collecteur/fermetures.yaml) : champ « ferme » {txt, en, dates, depuis,
+    jusqua} sur les expositions et sorties du lieu. Rien n'est retiré. Testé : tests/test_fermetures.py."""
+    f = Path(__file__).parent / "fermetures.yaml"
+    if not f.exists():
+        return 0
+    regles = yaml.safe_load(f.read_text(encoding="utf-8")) or []
+    n = 0
+    def jour(d, en=False):
+        d = date.fromisoformat(str(d))
+        if en:
+            return f"{MOIS_EN[d.month - 1]} {d.day}"
+        return f"{'1er' if d.day == 1 else d.day} {MOIS_FR[d.month - 1]}"
+    for r in regles:
+        motif = re.compile(r["lieu"], re.I)
+        dates = sorted(str(d) for d in r.get("dates") or [] if str(d) >= auj.isoformat())
+        depuis, jusqua = r.get("depuis"), r.get("jusqua")
+        if not dates and not depuis:
+            continue
+        if jusqua and str(jusqua) < auj.isoformat():
+            continue
+        for x in events + expos:
+            if not motif.search(plat(x.get("lieu", ""))):
+                continue
+            debut, fin = x.get("debut", x.get("date")), x.get("fin", x.get("date"))
+            if dates:
+                touche = [d for d in dates if debut <= d <= fin]
+                if not touche:
+                    continue
+                txt = "Fermé le " + " et le ".join(jour(d) for d in touche) + f" ({r['motif']})"
+                en = "Closed " + " and ".join(jour(d, True) for d in touche)
+                x["ferme"] = {"txt": txt, "en": en, "dates": touche}
+            else:
+                if fin < str(depuis):
+                    continue
+                txt = f"Fermé depuis le {jour(depuis)}" + (f" jusqu'au {jour(jusqua)}" if jusqua else "") + f" ({r['motif']})"
+                en = f"Closed since {jour(depuis, True)}" + (f" until {jour(jusqua, True)}" if jusqua else "") + (
+                    f" ({r['motif_en']})" if r.get("motif_en") else "")
+                x["ferme"] = {"txt": txt, "en": en, "depuis": str(depuis), "jusqua": str(jusqua or "")}
+            n += 1
+    if n:
+        connecteurs.DIAG.append(f"fermetures : {n} expositions ou sorties marquées « Fermé »")
+    return n
+
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     reglages = conf.get("reglages", {})
@@ -2204,6 +2253,7 @@ def main() -> int:
     traduire_resumes(events + expos)
     print(f"[{datetime.now():%H:%M:%S}] écriture du site…", flush=True)
 
+    marquer_fermetures(events, expos, aujourd)
     utilises = {e["lieu"] for e in events} | {x["lieu"] for x in expos}
     noms_sources = conf.get("noms_sources", {})
     data = {

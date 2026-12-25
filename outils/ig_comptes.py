@@ -201,7 +201,11 @@ def main():
         cle = c["nom"]
         anc = etat.get(cle, {})
         neuf_site = c.get("site_trouve") and c["site_trouve"] >= anc.get("verifie", "")
-        if anc.get("verifie") and date.fromisoformat(anc["verifie"]) > auj - timedelta(days=14) and not neuf_site:
+        # (25 déc. 2026) compte inactif : revu une fois par mois ; éliminé après un an sans publication
+        delai = 30 if anc.get("inactif_depuis") else 14
+        if str(anc.get("etat", "")).startswith("éliminé") and not neuf_site:
+            continue
+        if anc.get("verifie") and date.fromisoformat(anc["verifie"]) > auj - timedelta(days=delai) and not neuf_site:
             continue
         fiche = {k: c.get(k) for k in ("source", "url", "quartier") if c.get(k)}
         if c.get("exclu"):
@@ -274,8 +278,26 @@ def main():
         if faits % 25 == 0:
             sauver(etat)
             pousser(f"Comptes Instagram des salles ({faits})")
+    inactifs(etat, auj)
     sauver(etat)
     pousser(f"Comptes Instagram des salles ({faits}, fin de séance)")
+
+
+def inactifs(etat: dict, auj: date) -> None:
+    """(25 déc. 2026, règle d'Alexandre) Compte sans publication depuis 30 jours : « inactif_depuis » noté, revu chaque
+    mois ; de nouveau actif : la marque s'efface. Rien publié depuis un an : éliminé pour de bon (gardé pour mémoire)."""
+    mois, an = (auj - timedelta(days=30)).isoformat(), (auj - timedelta(days=365)).isoformat()
+    for v in etat.values():
+        if v.get("etat") != "ok":
+            continue
+        d = v.get("derniere_pub") or ""
+        if d >= mois:
+            v.pop("inactif_depuis", None)
+            continue
+        v.setdefault("inactif_depuis", d or auj.isoformat())
+        if (d or v["inactif_depuis"]) < an:
+            v["etat"] = "éliminé : aucune publication depuis un an"
+            v["elimine"] = auj.isoformat()
 
 
 if __name__ == "__main__":

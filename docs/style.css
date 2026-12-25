@@ -576,3 +576,7 @@ html[lang="en"] .nav .navlabel,html[lang="en"] .colhead{text-transform:none}
 .signaler a{color:inherit;text-decoration:underline}
 .signaler.tel{display:none}
 @media (max-width:700px){.det-info .signaler{display:none}.ev.det .signaler.tel{display:block;margin:12px 0 0;padding:0}}
+
+/* (25 déc. 2026) fermetures vérifiées */
+.fermex{color:#b3261e;font-weight:700;font-size:13px;margin:3px 0}
+.badge.ferme{background:#b3261e;color:#fff;text-transform:none;letter-spacing:0}

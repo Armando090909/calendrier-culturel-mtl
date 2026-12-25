@@ -114,8 +114,11 @@ function saveIcs(i){const e=byId[i];if(!e)return;
   setTimeout(()=>URL.revokeObjectURL(url),4000);
 }
 
+// (25 déc. 2026) fermetures vérifiées (collecteur/fermetures.yaml) : « Fermé (dates) », rien n'est masqué
+function fermeHTML(x,j){if(!x.ferme)return"";const f=x.ferme,auj=j&&((f.dates||[]).includes(j)||(f.depuis&&f.depuis<=j&&(!f.jusqua||j<=f.jusqua)));
+  return `<div class="fermex">${auj?L("Fermé ce jour-là · ","Closed that day · "):""}${esc(EN?f.en:f.txt)}</div>`}
 function flagsHTML(e){
-  return (e.statut==="reporte"?`<span class="badge">${L("Reporté","Postponed")}</span>`:e.statut==="nouvelle_date"?`<span class="badge">${L("Nouvelle date","New date")}</span>`:"")+(e.complet?`<span class="badge">${L("Complet","Sold out")}</span>`:"")+(e.aConfirmer?`<span class="badge">${L("Date à confirmer","Date to be confirmed")}</span>`:"")+(e.serie?`<span class="badge s">${L("à l'affiche jusqu'au ","running until ")}${fmt(e.serie.fin)}</span>`:"");
+  return (e.ferme?`<span class="badge ferme">${esc(EN?e.ferme.en:e.ferme.txt)}</span>`:"")+(e.statut==="reporte"?`<span class="badge">${L("Reporté","Postponed")}</span>`:e.statut==="nouvelle_date"?`<span class="badge">${L("Nouvelle date","New date")}</span>`:"")+(e.complet?`<span class="badge">${L("Complet","Sold out")}</span>`:"")+(e.aConfirmer?`<span class="badge">${L("Date à confirmer","Date to be confirmed")}</span>`:"")+(e.serie?`<span class="badge s">${L("à l'affiche jusqu'au ","running until ")}${fmt(e.serie.fin)}</span>`:"");
 }
 function lieuHTML(e,grand){
   const c=D.lieux[e.lieu],k=dist(e.lieu);
@@ -252,7 +255,7 @@ function exposJourHTML(j){
   const X=exposDu(j).sort(origin()&&st.sort==="dist"?(a,b)=>{const x=dist(a.lieu),y=dist(b.lieu);return (x===null?1e9:x)-(y===null?1e9:y)}:(a,b)=>a.fin.localeCompare(b.fin));
   if(!X.length)return"";const bientot=addDays(j,7);
   return `<h2 class="label xhead">${LL("Expositions ouvertes ce jour-là","Exhibitions open that day")} · ${X.length}</h2><p class="xnote">${LL("Sans heure de représentation : vérifie les heures d'ouverture du lieu.","No showtimes: check the venue's opening hours.")}</p>
-    <div class="xjour">${X.map(x=>`<article class="xd"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a>${lieuHTML(x)}
+    <div class="xjour">${X.map(x=>`<article class="xd"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a>${lieuHTML(x)}${fermeHTML(x,j)}
       <div class="end${x.fin<=bientot?" soon":""}">${x.fin<=bientot?LL("Se termine le ","Ends "):LL("Jusqu'au ","Until ")}${fmt(x.fin)}</div></article>`).join("")}</div>`}
 /* ---------- Festivals ---------- */
 const MOIS_N=MOIS_L;
@@ -365,7 +368,7 @@ function renderMusees(){
   const nq={};parType.forEach(x=>{const q=quart(x);nq[q]=(nq[q]||0)+1});
   if(st.xq&&!nq[st.xq])st.xq="";
   const XL=parType.filter(x=>!st.xq||quart(x)===st.xq);
-  const carte=(x,avecLieu)=>`<article class="xd mus${x.fin<=bientot?" fin":""}">${avecLieu?`<span class="mlieu">${esc(x.lieu)}</span>`:""}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a>
+  const carte=(x,avecLieu)=>`<article class="xd mus${x.fin<=bientot?" fin":""}">${avecLieu?`<span class="mlieu">${esc(x.lieu)}</span>`:""}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre)}</a>${fermeHTML(x,today)}
     <div class="end${x.fin<=bientot?" soon":""}">${x.debut>today?L(`Ouvre le ${fmt(x.debut)} · `,`Opens ${fmt(x.debut)} · `):""}${x.fin<=bientot?L("Se termine le ","Ends "):L("Jusqu'au ","Until ")}${fmt(x.fin)}${x.fin.slice(0,4)!==today.slice(0,4)?" "+x.fin.slice(0,4):""}</div>
     ${x.festival&&FESTID[x.festival]?`<button type="button" class="fx" data-fest="${x.festival}" style="--f:${FESTID[x.festival].coul};--ft:${FESTID[x.festival].coulTxt}">${esc(FESTID[x.festival].court)}</button>`:""}</article>`;
   const fin=XL.filter(x=>x.fin<=bientot).sort((a,b)=>a.fin.localeCompare(b.fin));
