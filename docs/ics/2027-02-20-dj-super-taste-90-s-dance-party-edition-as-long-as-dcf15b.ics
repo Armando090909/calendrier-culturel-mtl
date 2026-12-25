@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-20-dj-super-taste-90-s-dance-party-edition-as-long-as-dcf15b@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270220T213000
+DTEND;TZID=America/Toronto:20270220T233000
+SUMMARY:DJ SUPER TASTE – 90's DANCE PARTY: ÉDITION AS LONG AS YOU LOVE M
+ E
+LOCATION:Ausgang Plaza\, Montréal
+URL:https://www.ausgangplaza.com/evenements/90s-dance-party-dition-as-long-
+ as-you-love-me
+DESCRIPTION:Soirée dansante rétro sur les succès pop\, R&B et hip-hop de
+ s années 90\, avec performances du drag king Johnny Jones. 18+.\nDétails
+  : https://dice.fm/event/8ver62-90s-dance-party-dition-as-long-as-you-love
+ -me-20th-feb-ausgang-plaza-montreal-tickets?lng=en-US\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
