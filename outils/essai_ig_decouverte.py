@@ -49,7 +49,7 @@ def main():
         if compte:
             noms = [l.strip().lstrip("@") for l in (RACINE / "outils/diag/ig-essai.txt").read_text().splitlines()
                     if l.strip() and not l.startswith("#")]
-            champs = "business_discovery.username({u}){{username,name,media_count,media.limit(8){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_url,media_type}}}}}}"
+            champs = "business_discovery.username({u}){{username,name,biography,website,followers_count,media_count,media.limit(8){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_url,media_type}}}}}}"
             for u in noms:
                 r = requests.get(f"{BASE}/{compte['id']}", params={"fields": champs.format(u=u), "access_token": jeton}, timeout=30)
                 if not r.ok:
@@ -57,12 +57,13 @@ def main():
                     continue
                 bd = r.json().get("business_discovery", {})
                 pubs = [{"date": m.get("timestamp"), "type": m.get("media_type"), "lien": m.get("permalink"),
-                         "texte": (m.get("caption") or "")[:300],
+                         "texte": (m.get("caption") or "")[:1500],
                          # (26 déc. 2026) image de la publication (affiche des sorties), lue par l'API officielle
                          "image": m.get("media_url") if m.get("media_type") != "VIDEO" else m.get("thumbnail_url"),
                          "images": [c.get("media_url") for c in (m.get("children") or {}).get("data", [])
                                     if c.get("media_type") == "IMAGE"][:4]} for m in bd.get("media", {}).get("data", [])]
                 sortie["etapes"].append({"etape": f"lecture @{u}", "ok": True, "nom": bd.get("name"),
+                                         "bio": bd.get("biography"), "site": bd.get("website"), "abonnes": bd.get("followers_count"),
                                          "publications": bd.get("media_count"), "dernieres": pubs})
             sortie["quota"] = r.headers.get("x-business-use-case-usage") or r.headers.get("x-app-usage")
     (RACINE / "outils/diag/ig-essai.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1))
