@@ -52,6 +52,8 @@ def identifiant(e: dict) -> str:
 
 def contenu(e: dict, maintenant: datetime) -> str:
     j = date.fromisoformat(e["date"])
+    if e.get("nuit") and e.get("heure"):  # (26 déc.) sortie après minuit, rangée la veille : vraie date = lendemain
+        j += timedelta(days=1)
     if e.get("heure"):
         h, m = (int(x) for x in e["heure"].split(":"))
         debut = datetime(j.year, j.month, j.day, h, m)

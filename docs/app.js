@@ -79,15 +79,17 @@ const discsFiltre=e=>e.discipline==="jeune"?["jeune"]:e.discipline==="expo"?["ex
 // st.cible : l'événement ouvert depuis la recherche ou un lien partagé reste visible ce jour-là, même si sa catégorie n'est pas cochée,
 // jusqu'à ce qu'on change les disciplines (18 nov. 2026 : il restait affiché quelle que soit la catégorie cochée)
 const visible=()=>D.events.filter(e=>(st.cible===e._i&&e.date===st.day)||(st.seul?e.discipline===st.seul:st.fest?e.festival===st.fest:discsFiltre(e).some(k=>st.on[k]))&&inRadius(e.lieu));
-const byTime=(a,b)=>(a.heure||"99").localeCompare(b.heure||"99");
+// (26 déc. 2026) sortie qui commence après minuit (e.nuit) : rangée à la fin de la soirée de la veille (« 25:00 »)
+const hk=e=>!e.heure?"99":e.nuit?String(24+ +e.heure.slice(0,2))+e.heure.slice(2):e.heure;
+const byTime=(a,b)=>hk(a).localeCompare(hk(b));
 const byDist=(a,b)=>{const x=dist(a.lieu),y=dist(b.lieu);return (x===null?1e9:x)-(y===null?1e9:y)||byTime(a,b)};
 
 // ---- Agenda export (Google link + .ics file)
 const pad=n=>String(n).padStart(2,"0");
 function span(e){ // local start/end "YYYYMMDDTHHMMSS", or all-day "YYYYMMDD"
-  const day=e.date.replace(/-/g,"");
+  const day=(e.nuit&&e.heure?addDays(e.date,1):e.date).replace(/-/g,"");
   if(!e.heure)return{allDay:true,start:day,end:addDays(e.date,1).replace(/-/g,"")};
-  const[h,m]=e.heure.split(":").map(Number);const s=d(e.date);s.setHours(h,m);const t=new Date(s.getTime()+2*3600e3);
+  const[h,m]=e.heure.split(":").map(Number);const s=d(e.date);if(e.nuit)s.setDate(s.getDate()+1);s.setHours(h,m);const t=new Date(s.getTime()+2*3600e3);
   return{allDay:false,start:day+"T"+pad(h)+pad(m)+"00",end:iso(t).replace(/-/g,"")+"T"+pad(t.getHours())+pad(t.getMinutes())+"00"};
 }
 function descr(e){return (e.heure?"":L("Heure à confirmer. ","Time to be confirmed. "))+(resumeDe(e)?resumeDe(e)+"\n":"")+(e.prix?L("Prix : ","Price: ")+prixDe(e.prix)+"\n":"")+L("Détails : ","Details: ")+(e.billets||e.url)+"\n"+L("(Calendrier culturel montréalais)","(Montreal's cultural calendar)")}
@@ -134,7 +136,7 @@ function calHTML(e){
     :`<button type="button" data-ics="${e._i}" title="${L("Fichier .ics pour Apple Calendrier, Outlook, etc.",".ics file for Apple Calendar, Outlook, etc.")}">iCal</button>`;
   return `<div class="cal"><span class="calk">${L("+ mon agenda :","+ my calendar:")}</span><a href="${esc(gcal(e))}" target="_blank" rel="noopener" title="${L("Ajouter à Google Agenda","Add to Google Calendar")}">Google</a>${ical}<a href="${esc(outlook(e))}" target="_blank" rel="noopener" title="${L("Ajouter à Outlook","Add to Outlook")}">Outlook</a><span class="src">source${L(" : ",": ")}${esc(src)}</span></div>`;
 }
-const heureTxt=e=>e.heure?hFmt(e.heure):e.serie?L("voir horaire","see schedule"):L("heure à confirmer","time TBC");
+const heureTxt=e=>e.heure?hFmt(e.heure)+(e.nuit?L(" (dans la nuit)"," (overnight)"):""):e.serie?L("voir horaire","see schedule"):L("heure à confirmer","time TBC");
 const sousTag=e=>e.discipline==="jeune"&&e.sous&&DISC_LABEL[e.sous]?`<span class="sous">${esc(DISC_LABEL[e.sous])}</span>`:"";
 function evHTML(e){
   return `<article class="ev" data-d="${e.discipline}" style="--c:var(--${e.discipline})"><a class="main" href="${esc(e.url)}" target="_blank" rel="noopener" title="${esc(DISC_LABEL[e.discipline]||"")}">
@@ -664,7 +666,7 @@ fetch(BASE+"data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.s
     for(let s=x.debut<D.debut?D.debut:x.debut;s<=x.fin&&s<=D.fin;s=addDays(s,1))
       if(!deja.has(s+"|"+x.lieu+"|"+mot(x.titre)))for(const hh of heuresDu(s))series.push({date:s,heure:hh,discipline:x.discipline,titre:x.titre,lieu:x.lieu,url:x.url,complet:false,jeunePublic:x.discipline==="jeune",sous:x.sous,aussi:x.aussi,festival:x.festival,resume:x.resume,resume_en:x.resume_en,prix:x.prix,billets:x.billets,source:x.source||"salles",serie:{debut:x.debut,fin:x.fin}});
     return false});
-  D.events=D.events.concat(series).sort((a,b)=>(a.date+(a.heure||"99")).localeCompare(b.date+(b.heure||"99")));
+  D.events=D.events.concat(series).sort((a,b)=>(a.date+hk(a)).localeCompare(b.date+hk(b)));
   D.events.forEach((e,i)=>{if(e.jeunePublic&&e.discipline!=="jeune"){e.sous=e.discipline;e.discipline="jeune"}e._i=i;byId[i]=e});
   for(const n in D.lieux){const c=D.lieux[n];if(!c)continue;let best=null;
     for(const s in STN){const k=km(c,{lat:STN[s][0],lon:STN[s][1]});if(!best||k<best.km)best={nom:s,km:k}}

@@ -703,6 +703,21 @@ def marquer_fermetures(events: list, expos: list, auj) -> int:
         connecteurs.DIAG.append(f"fermetures : {n} expositions ou sorties marquées « Fermé »")
     return n
 
+
+def apres_minuit(events: list) -> int:
+    """(26 déc. 2026, règle d'Alexandre) Une sortie qui commence entre minuit et 6 h appartient à la soirée de la
+    veille : elle est rangée à la date de la veille, avec « nuit » (le site l'affiche « (dans la nuit) », en fin de
+    soirée ; les liens d'agenda gardent la vraie date). Testé : tests/test_apres_minuit.py."""
+    n = 0
+    for e in events:
+        h = e.get("heure") or ""
+        if h and "00:00" <= h < "06:00" and not e.get("nuit"):
+            e["date"] = (date.fromisoformat(e["date"]) - timedelta(days=1)).isoformat()
+            e["nuit"] = True
+            n += 1
+    events.sort(key=lambda e: (e["date"], ("2" + e["heure"]) if e.get("nuit") else ("1" + (e.get("heure") or "99"))))
+    return n
+
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     reglages = conf.get("reglages", {})
@@ -2254,6 +2269,7 @@ def main() -> int:
     print(f"[{datetime.now():%H:%M:%S}] écriture du site…", flush=True)
 
     marquer_fermetures(events, expos, aujourd)
+    apres_minuit(events)
     utilises = {e["lieu"] for e in events} | {x["lieu"] for x in expos}
     noms_sources = conf.get("noms_sources", {})
     data = {
