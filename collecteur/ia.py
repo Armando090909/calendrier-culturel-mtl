@@ -24,7 +24,7 @@ Réponds UNIQUEMENT avec un objet JSON, sans texte autour :
 {{"evenements": [{{"titre": "...", "date": "AAAA-MM-JJ", "heure": "HH:MM" ou null, "lieu": "nom de la salle",
    "ville": "ville", "categorie": "catégorie indiquée par la page ou vide", "discipline": "theatre|musique|danse|cirque|humour|cinema|lettres|poesie|conference|atelier|fete|quiz|social|expo|autre",
    "url": "lien absolu de l'événement ou null", "billets": "lien absolu de la billetterie ou null",
-   "prix": "ex. « 25 $ », « 15 à 30 $ », « Gratuit » ou null", "resume": "une phrase de 25 mots maximum ou null",
+   "prix": "ex. « 25 $ », « 15 à 30 $ », « Gratuit » (seulement si la page dit gratuit, entrée libre ou free) ou null", "resume": "une phrase de 25 mots maximum ou null",
    "complet": true/false, "annule": true/false, "jeune_public": true/false}}],
  "series": [{{"titre": "...", "lieu": "...", "ville": "...", "debut": "AAAA-MM-JJ", "fin": "AAAA-MM-JJ",
    "discipline": "theatre|danse|cirque|jeune|expo|autre", "url": "... ou null", "billets": "... ou null",

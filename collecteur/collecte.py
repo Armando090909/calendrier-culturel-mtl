@@ -773,6 +773,25 @@ def reclasser_expos(expos: list) -> list:
         connecteurs.DIAG.append(f"expositions : {n} spectacles ramenés dans leur discipline (ou retirés si génériques)")
     return garde
 
+
+RE_GRATUIT_DIT = re.compile(r"(?i)gratuit|\bfree\b|entr[ée]e libre|contribution volontaire|pay what|sans frais|libre d.acc[eè]s")
+SOURCES_PRIX_SURS = {"ville", "formulaire", "galeries"}
+
+
+def gratuit_douteux(events: list) -> int:
+    """(26 déc. 2026, Alexandre) « Gratuit » faux (Hommage à Vienne, 100 $ et plus) : hors des sources sûres (Ville,
+    formulaire), « Gratuit » n'est gardé que si la fiche le dit (titre ou résumé). Sinon le prix est effacé : mieux
+    vaut pas de prix qu'un faux prix. Testé : tests/test_gratuit.py."""
+    n = 0
+    for e in events:
+        if str(e.get("prix") or "").lower().startswith("gratuit") and e.get("source") not in SOURCES_PRIX_SURS \
+                and not RE_GRATUIT_DIT.search(f"{e.get('titre', '')} {e.get('resume', '')} {e.get('resume_en', '')}"):
+            e.pop("prix", None)
+            n += 1
+    if n:
+        connecteurs.DIAG.append(f"prix : {n} « Gratuit » non confirmés par la fiche, effacés")
+    return n
+
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     reglages = conf.get("reglages", {})
@@ -2326,6 +2345,7 @@ def main() -> int:
     expos[:] = reclasser_expos(expos)
     marquer_fermetures(events, expos, aujourd)
     apres_minuit(events)
+    gratuit_douteux(events)
     utilises = {e["lieu"] for e in events} | {x["lieu"] for x in expos}
     noms_sources = conf.get("noms_sources", {})
     data = {

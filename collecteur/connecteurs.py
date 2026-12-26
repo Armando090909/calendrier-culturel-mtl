@@ -336,7 +336,8 @@ def evenements_jsonld(html: str, page_url: str, cfg: dict, debut: date, fin: dat
         prix = ""
         if offres.get("price") not in (None, ""):
             p = str(offres.get("price"))
-            prix = "Gratuit" if p in ("0", "0.0", "0.00") else f'{p} $'
+            # (26 déc. 2026) prix 0 = souvent « non renseigné » (Hommage à Vienne « Gratuit » à 100 $) : pas de prix
+            prix = "" if p in ("0", "0.0", "0.00") else f'{p} $'
         img = o.get("image") or ""
         if isinstance(img, list):
             img = img[0] if img else ""
