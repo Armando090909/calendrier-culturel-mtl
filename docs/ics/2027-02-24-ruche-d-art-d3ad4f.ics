@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-salon-des-ados-58f928@ccmtl.ca
+UID:2027-02-24-ruche-d-art-d3ad4f@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:Salon des ados
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/salon-des-ados-122056
-DESCRIPTION:Heure à confirmer. Un lieu de rencontre pour les ados à la bi
- bliothèque du Boisé!\nPrix : Gratuit\nDétails : https://montreal.ca/eve
- nements/salon-des-ados-122056\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270224T130000
+DTEND;TZID=America/Toronto:20270224T150000
+SUMMARY:Ruche d'art
+LOCATION:Espace du Cœur-Nomade\, Montréal
+URL:https://montreal.ca/evenements/ruche-dart-125929
+DESCRIPTION:Participez à des ateliers libres en arts visuels dans Montréa
+ l-Nord.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/ruche-d
+ art-125929\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-heure-du-conte-18-mois-a-5-ans-fb40f0@ccmtl.ca
+UID:2027-02-24-heure-du-conte-18-mois-a-5-ans-83fd1d@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART;TZID=America/Toronto:20270224T110000
+DTEND;TZID=America/Toronto:20270224T130000
 SUMMARY:Heure du conte (18 mois à 5 ans)
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque du Boisé\, Montréal
 URL:https://montreal.ca/evenements/heure-du-conte-18-mois-5-ans-122820
-DESCRIPTION:Heure à confirmer. Activité gratuite\, à la bibliothèque du
-  Boisé dans l'arrondissement de Saint-Laurent.\nPrix : Gratuit\nDétails 
- : https://montreal.ca/evenements/heure-du-conte-18-mois-5-ans-122820\n(ccm
- tl.ca)
+DESCRIPTION:Activité gratuite\, à la bibliothèque du Boisé dans l'arron
+ dissement de Saint-Laurent.\nPrix : Gratuit\nDétails : https://montreal.c
+ a/evenements/heure-du-conte-18-mois-5-ans-122820\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

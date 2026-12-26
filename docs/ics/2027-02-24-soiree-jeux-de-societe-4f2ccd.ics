@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-soiree-jeux-de-societe-23e336@ccmtl.ca
+UID:2027-02-24-soiree-jeux-de-societe-4f2ccd@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART;TZID=America/Toronto:20270224T160000
+DTEND;TZID=America/Toronto:20270224T180000
 SUMMARY:Soirée jeux de société
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque de Rivière-des-Prairies\, Montréal
 URL:https://montreal.ca/evenements/soiree-jeux-de-societe-123127
-DESCRIPTION:Heure à confirmer. Profitez d’une soirée amusante autour de
-  jeux de société et de jeux vidéo! Les enfants\, les adultes et les per
- sonnes aînées peuvent participer.\nPrix : Gratuit\nDétails : https://mo
- ntreal.ca/evenements/soiree-jeux-de-societe-123127\n(ccmtl.ca)
+DESCRIPTION:Profitez d’une soirée amusante autour de jeux de société e
+ t de jeux vidéo! Les enfants\, les adultes et les personnes aînées peuv
+ ent participer.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements
+ /soiree-jeux-de-societe-123127\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

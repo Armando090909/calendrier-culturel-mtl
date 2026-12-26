@@ -21,16 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-miniconte-0488a9@ccmtl.ca
+UID:2027-02-24-salon-des-ados-6bc491@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:Miniconte
-LOCATION:Lieu à confirmer\, Montréal
-URL:https://montreal.ca/evenements/miniconte-124002
-DESCRIPTION:Heure à confirmer. La bibliothèque L'Octogone invite les tout
- -petits à écouter de courtes histoires et chanter des comptines. Le tout
-  suivi d’une activité ludique.\nPrix : Gratuit\nDétails : https://mont
- real.ca/evenements/miniconte-124002\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270224T150000
+DTEND;TZID=America/Toronto:20270224T170000
+SUMMARY:Salon des ados
+LOCATION:Bibliothèque du Boisé\, Montréal
+URL:https://montreal.ca/evenements/salon-des-ados-122056
+DESCRIPTION:Un lieu de rencontre pour les ados à la bibliothèque du Bois
+ é!\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/salon-des-a
+ dos-122056\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

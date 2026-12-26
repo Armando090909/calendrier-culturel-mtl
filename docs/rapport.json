@@ -1,26 +1,17 @@
 {
  "date": "2026-12-26",
  "statut": "publié",
- "evenements": 2897,
+ "evenements": 2898,
  "expositions": 221,
- "nouvelles_salles": [
-  "Artexte",
-  "Ciné Starz",
-  "Cinéma Cineplex Odeon Cavendish Mall",
-  "Cinéma Cineplex Odeon Place La Salle",
-  "Cinéma Cineplex Odeon Quartier Latin",
-  "Cité-des-Hospitalières",
-  "Maison de la culture NDG",
-  "Muzique"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 22,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 228,
-   "heures_trouvees": 929,
-   "salles_trouvees": 938
+   "heures_trouvees": 951,
+   "salles_trouvees": 952
   },
   "formulaire": {
    "lignes": 20,
@@ -250,25 +241,80 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Jeremy Young",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Rachel Dara",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Loche Nisse Monster"
+   },
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "Esirena"
+   },
+   {
+    "nom": "Carlos Casique Latin Jazz Quartet"
+   },
+   {
+    "nom": "KNEESPLİNT"
+   },
+   {
+    "nom": "Spexialkxy"
+   },
+   {
+    "nom": "The Custodians Jazz Quartet"
+   },
+   {
+    "nom": "Violette et Jordan"
+   }
+  ],
   "qualite": {
-   "regles": 101,
+   "regles": 155,
    "contreverif": {
-    "non relues (limite)": 218
+    "date absente de la page": 33,
+    "lien mort remplacé": 21,
+    "date confirmée": 119,
+    "page illisible": 46
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 20,
-   "evenements": 2897,
-   "sans_heure": 122,
-   "lieu_a_confirmer": 17,
+   "archives_ajouts": 0,
+   "evenements": 2898,
+   "sans_heure": 99,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1464,
    "liens_salle": {
-    "agregateur": 508,
-    "accueil du site de la salle": 103,
-    "salle introuvable : agrégateur gardé": 248,
-    "page du spectacle chez la salle": 157,
-    "pages lues": 0
+    "agregateur": 509,
+    "page du spectacle chez la salle": 161,
+    "salle introuvable : agrégateur gardé": 246,
+    "accueil du site de la salle": 102,
+    "pages lues": 181
    }
   }
  },

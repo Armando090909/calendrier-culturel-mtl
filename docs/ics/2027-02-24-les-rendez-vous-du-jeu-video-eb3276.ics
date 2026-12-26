@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-louis-jose-houde-et-jusqu-a-la-fin-la-beaute-766f7f@ccmtl.ca
+UID:2027-02-24-les-rendez-vous-du-jeu-video-eb3276@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:Louis-José Houde – Et jusqu'à la fin la beauté
-LOCATION:Théâtre Outremont\, Montréal
-URL:http://www.theatreoutremont.ca/
-DESCRIPTION:Heure à confirmer. Spectacle d'humour solo de Louis-José Houd
- e\, présenté à guichets fermés.\nDétails : https://theatreoutremont.t
- uxedobillet.com/web/louis-jose-houde-3\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270224T160000
+DTEND;TZID=America/Toronto:20270224T180000
+SUMMARY:Les rendez-vous du jeu vidéo
+LOCATION:Benny Fab\, Montréal
+URL:https://montreal.ca/evenements/les-rendez-vous-du-jeu-video-123877
+DESCRIPTION:Jeux vidéos pour les enfants.\nPrix : Gratuit\nDétails : http
+ s://montreal.ca/evenements/les-rendez-vous-du-jeu-video-123877\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

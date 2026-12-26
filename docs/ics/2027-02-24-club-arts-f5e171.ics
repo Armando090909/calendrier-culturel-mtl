@@ -21,15 +21,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-les-rendez-vous-du-jeu-video-260d34@ccmtl.ca
+UID:2027-02-24-club-arts-f5e171@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:Les rendez-vous du jeu vidéo
-LOCATION:Benny Fab\, Montréal
-URL:https://montreal.ca/evenements/les-rendez-vous-du-jeu-video-123877
-DESCRIPTION:Heure à confirmer. Jeux vidéos pour les enfants.\nPrix : Grat
- uit\nDétails : https://montreal.ca/evenements/les-rendez-vous-du-jeu-vide
- o-123877\n(ccmtl.ca)
+DTSTART;TZID=America/Toronto:20270224T183000
+DTEND;TZID=America/Toronto:20270224T203000
+SUMMARY:Club arts
+LOCATION:Bibliothèque de Pierrefonds\, Montréal
+URL:https://montreal.ca/evenements/club-arts-123253
+DESCRIPTION:Participez au Club Arts avec Lori Malépart-Traversy à la Bibl
+ iothèque de Pierrefonds.\nPrix : Gratuit\nDétails : https://forms.office
+ .com/r/qD7TF66zvt\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

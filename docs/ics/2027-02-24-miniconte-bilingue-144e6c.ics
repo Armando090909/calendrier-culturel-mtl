@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-miniconte-bilingue-c9836f@ccmtl.ca
+UID:2027-02-24-miniconte-bilingue-144e6c@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART;TZID=America/Toronto:20270224T110000
+DTEND;TZID=America/Toronto:20270224T130000
 SUMMARY:Miniconte bilingue
-LOCATION:Lieu à confirmer\, Montréal
+LOCATION:Bibliothèque L'Octogone\, Montréal
 URL:https://montreal.ca/evenements/miniconte-bilingue-124019
-DESCRIPTION:Heure à confirmer. La bibliothèque L'Octogone invite les tout
- -petits à écouter de courtes histoires et chanter des comptines. Le tout
-  suivi d’une activité ludique.\nPrix : Gratuit\nDétails : https://mont
- real.ca/evenements/miniconte-bilingue-124019\n(ccmtl.ca)
+DESCRIPTION:La bibliothèque L'Octogone invite les tout-petits à écouter 
+ de courtes histoires et chanter des comptines. Le tout suivi d’une activ
+ ité ludique.\nPrix : Gratuit\nDétails : https://montreal.ca/evenements/m
+ iniconte-bilingue-124019\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR

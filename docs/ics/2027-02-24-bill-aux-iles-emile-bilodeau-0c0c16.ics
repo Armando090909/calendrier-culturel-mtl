@@ -21,16 +21,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-24-bill-aux-iles-emile-bilodeau-9fbe37@ccmtl.ca
+UID:2027-02-24-bill-aux-iles-emile-bilodeau-0c0c16@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART;TZID=America/Toronto:20270224T193000
+DTEND;TZID=America/Toronto:20270224T213000
 SUMMARY:Bill aux Îles - Émile Bilodeau
 LOCATION:Salle Émile-Legault\, Montréal
 URL:https://montreal.ca/evenements/bill-aux-iles-emile-bilodeau-123154
-DESCRIPTION:Heure à confirmer. Maison de la culture Saint-Laurent présent
- e Bill aux Îles d'Émile Bilodeau\, le mercredi 24 février à 19 h 30 à
-  la Salle Émile-Legault\nPrix : Payant\nDétails : https://montreal.ca/ev
- enements/bill-aux-iles-emile-bilodeau-123154\n(ccmtl.ca)
+DESCRIPTION:Maison de la culture Saint-Laurent présente Bill aux Îles d'
+ Émile Bilodeau\, le mercredi 24 février à 19 h 30 à la Salle Émile-Le
+ gault\nPrix : Payant\nDétails : https://st-laurent.tuxedobillet.com/Salle
+ %20Emile-Legault/bill-aux-iles\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
