@@ -14,6 +14,7 @@ import json
 import time
 import os
 import re
+import unicodedata
 import sys
 import signal
 import traceback
@@ -717,6 +718,60 @@ def apres_minuit(events: list) -> int:
             n += 1
     events.sort(key=lambda e: (e["date"], ("2" + e["heure"]) if e.get("nuit") else ("1" + (e.get("heure") or "99"))))
     return n
+
+
+# (26 déc. 2026, demande d'Alexandre) La section Expositions garde l'art visuel, les performances et ce qu'on trouve
+# dans les musées. Un spectacle à l'affiche plusieurs semaines (pièce, humour, danse, cirque) qui arrive classé
+# « expo » retourne dans sa discipline ; le site en fait alors une entrée par jour. Testé : tests/test_expos_scene.py.
+def _plat_expo(s):
+    return unicodedata.normalize("NFD", s or "").encode("ascii","ignore").decode().lower()
+XP_EXPO = re.compile(r"\bexposition|\bexpo\b|oeuvres?\b|artistes? (visuel|contemporain)|art contemporain|galerie|musee|installation|"
+                  r"photograph|peinture|sculpture|video|image contemporaine|artefact|vestiges|collection|patrimoine|parcours|sentier|"
+                  r"lumineu|interacti|immersi|projection architecturale")
+XP_LIEU_EXPO = re.compile(r"musee|museum|galerie|gallery|centre d'art|vox|fonderie darling|phi\b|arsenal|bibliotheque|maison de la culture|"
+                       r"centre d'histoire|chateau ramezay|pointe-a-calliere|biodome|planetarium|jardin botanique|insectarium|parc\b|plage")
+XP_SCENE = [("humour", re.compile(r"spectacle d'humour|stand-up|humoriste|en rodage")),
+         ("cirque", re.compile(r"\bcirque\b|acrobat")),
+         ("danse", re.compile(r"\bdanse\b|choregraph|ballet|riverdance|danza")),
+         ("jeune", re.compile(r"jeune public|pour les \d+ (a|à) \d+ ans|pour enfants|marionnette")),
+         ("theatre", re.compile(r"\bpiece\b|mise en scene|comedie musicale|creation theatrale|dramaturg|recit conte|"
+                                r"interpretee? par|spectacle"))]
+XP_LIEU_SCENE = re.compile(r"theatre|salle |scene|espace go|licorne|maison theatre|centaur|tohu|place des arts|lion d'or|monument-national|"
+                        r"usine c|duceppe|la chapelle|aux ecuries|denise-pelletier|centre pierre-peladeau|maisonneuve|wilfrid-pelletier")
+XP_GENERIQUE = re.compile(r"^(.*\b(programmation|spectacles)\s*)$")
+
+def reclasser_expo(x):
+    """None = reste expo ; 'retirer' = entrée générique ; sinon la discipline de scène."""
+    if x.get("festival") or (x.get("discipline") or "expo") != "expo":
+        return None
+    t = _plat_expo(x["titre"]); r = _plat_expo(x.get("resume") or ""); l = _plat_expo(x["lieu"])
+    if XP_GENERIQUE.match(t) or re.search(r"- spectacles$", t):
+        return "retirer"
+    if XP_EXPO.search(t + " " + r) or XP_LIEU_EXPO.search(l):
+        return None
+    for disc, m in XP_SCENE:
+        if m.search(t + " " + r) if disc != "theatre" else m.search(r):
+            return disc
+    if XP_LIEU_SCENE.search(l):
+        return "theatre"
+    return None
+
+
+def reclasser_expos(expos: list) -> list:
+    garde = []
+    n = 0
+    for x in expos:
+        r = reclasser_expo(x)
+        if r == "retirer":
+            n += 1
+            continue
+        if r:
+            x["discipline"] = r
+            n += 1
+        garde.append(x)
+    if n:
+        connecteurs.DIAG.append(f"expositions : {n} spectacles ramenés dans leur discipline (ou retirés si génériques)")
+    return garde
 
 def main() -> int:
     conf = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
@@ -2268,6 +2323,7 @@ def main() -> int:
     traduire_resumes(events + expos)
     print(f"[{datetime.now():%H:%M:%S}] écriture du site…", flush=True)
 
+    expos[:] = reclasser_expos(expos)
     marquer_fermetures(events, expos, aujourd)
     apres_minuit(events)
     utilises = {e["lieu"] for e in events} | {x["lieu"] for x in expos}
