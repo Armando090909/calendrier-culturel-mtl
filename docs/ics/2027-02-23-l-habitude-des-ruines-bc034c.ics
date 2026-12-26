@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-23-l-habitude-des-ruines-bc034c@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:L'habitude des ruines
+LOCATION:Cité-des-Hospitalières\, Montréal
+URL:https://www.instagram.com/p/DgfO6r8k1uz/
+DESCRIPTION:Heure à confirmer. Création de cie_petrus\, en coproduction a
+ vec le Prospero\, textes de Marie-Hélène Voyer\, adaptation et mise en s
+ cène de Jérémie Niel\, présentée du 23 février au 13 mars 2027.\nDé
+ tails : https://www.instagram.com/p/DgfO6r8k1uz/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

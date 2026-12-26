@@ -1,17 +1,26 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "statut": "publié",
- "evenements": 2866,
- "expositions": 220,
- "nouvelles_salles": [],
+ "evenements": 2897,
+ "expositions": 221,
+ "nouvelles_salles": [
+  "Artexte",
+  "Ciné Starz",
+  "Cinéma Cineplex Odeon Cavendish Mall",
+  "Cinéma Cineplex Odeon Place La Salle",
+  "Cinéma Cineplex Odeon Quartier Latin",
+  "Cité-des-Hospitalières",
+  "Maison de la culture NDG",
+  "Muzique"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
-   "completees_par_mac": 230,
-   "heures_trouvees": 934,
-   "salles_trouvees": 935
+   "completees_par_mac": 228,
+   "heures_trouvees": 929,
+   "salles_trouvees": 938
   },
   "formulaire": {
    "lignes": 20,
@@ -49,12 +58,12 @@
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "05/03/2027",
-     "raison": "après le 2027-02-23"
+     "raison": "après le 2027-02-24"
     },
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "23/04/2027",
-     "raison": "après le 2027-02-23"
+     "raison": "après le 2027-02-24"
     },
     {
      "titre": "Les Fils du Curé en spectacle au Jockey",
@@ -69,7 +78,7 @@
     {
      "titre": "A Little Night Mischief : musique classique, burlesque et humour",
      "date saisie": "13/03/2027",
-     "raison": "après le 2027-02-23"
+     "raison": "après le 2027-02-24"
     }
    ]
   },
@@ -193,10 +202,9 @@
    }
   ],
   "redites_retirees": [
-   "2026-12-25 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
    "2026-12-26 : « Gaëlle Bien-Aimé – Les meetings de Madame Appolon » (Duceppe) = « Gaëlle Bien-Aimé – Les Meetings de Madame Appolon » (Place des Arts)",
    "2026-12-26 : « Saturday Night Comedy » (Deli Planet) = « Saturday After Dusk Comedy » (Estrella)",
-   "2026-12-26 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
+   "2026-12-26 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-27 : « Nicolas Noël – Entre deux mondes » (Duceppe) = « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts)",
    "2026-12-27 : « New Orleans Blues – Édition du temps des fêtes » (Le Studio-Cabaret) = « New Orleans Blues » (Théâtre St-Denis)",
    "2026-12-28 : « Nicolas Noël : Entre deux mondes (2-12 ans) » (Place des Arts) = « Nicolas Noël – Entre deux mondes » (Duceppe)",
@@ -242,51 +250,25 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
-  "catalogues": [
-   {
-    "nom": "KNEESPLİNT"
-   },
-   {
-    "nom": "Spexialkxy"
-   },
-   {
-    "nom": "Dômesicle"
-   },
-   {
-    "nom": "Chloé Chabanole"
-   },
-   {
-    "nom": "Marina Mdivani",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : classique"
-     ],
-     "contre": []
-    }
-   }
-  ],
   "qualite": {
-   "regles": 153,
+   "regles": 101,
    "contreverif": {
-    "date confirmée": 77,
-    "date absente de la page": 51,
-    "page illisible": 46
+    "non relues (limite)": 218
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 0,
-   "evenements": 2866,
-   "sans_heure": 84,
-   "lieu_a_confirmer": 4,
+   "archives_ajouts": 20,
+   "evenements": 2897,
+   "sans_heure": 122,
+   "lieu_a_confirmer": 17,
    "fiches_ville_pi": 1464,
    "liens_salle": {
-    "agregateur": 499,
-    "salle introuvable : agrégateur gardé": 236,
-    "accueil du site de la salle": 99,
-    "page du spectacle chez la salle": 164,
-    "pages lues": 88
+    "agregateur": 508,
+    "accueil du site de la salle": 103,
+    "salle introuvable : agrégateur gardé": 248,
+    "page du spectacle chez la salle": 157,
+    "pages lues": 0
    }
   }
  },
@@ -294,10 +276,10 @@
  "sources": [
   {
    "source": "Ville de Montréal – événements publics",
-   "evenements": 1309,
-   "series": 77,
+   "evenements": 1335,
+   "series": 79,
    "erreur": null,
-   "note": "repris du 2026-12-25",
+   "note": "repris du 2026-12-26",
    "diagnostic": [
     "colonnes du fichier : titre, url_fiche, description, date_debut, date_fin, type_evenement, public_cible, emplacement, inscription, cout, arrondissement, titre_adresse, adresse_principale, adresse_secondaire, code_postal, lat, long, X, Y"
    ]
@@ -307,16 +289,15 @@
    "evenements": 15,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
-   "evenements": 232,
+   "evenements": 245,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25",
+   "note": "repris du 2026-12-26",
    "diagnostic": [
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/25/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/26/?contexte=tous",
     "page longue lue en 8 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/27/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/28/?contexte=tous",
@@ -327,7 +308,8 @@
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/2/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/3/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/4/?contexte=tous",
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/5/?contexte=tous"
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/5/?contexte=tous",
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/6/?contexte=tous"
    ]
   },
   {
@@ -652,12 +634,12 @@
   },
   {
    "source": "Instagram des salles",
-   "evenements": 173,
+   "evenements": 187,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25",
+   "note": "repris du 2026-12-26",
    "diagnostic": [
-    "cumul : 48 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 69 sorties et 0 séries à venir de la lecture du 2026-12-25 gardées"
    ]
   },
   {
@@ -959,7 +941,7 @@
    "evenements": 14,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Le Cinéclub de Montréal / The Film Society",
@@ -1421,41 +1403,41 @@
   },
   {
    "source": "LESPACEMAKER – événements",
-   "evenements": 58,
+   "evenements": 59,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "LESPACEMAKER – formations",
-   "evenements": 84,
+   "evenements": 85,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Montréal centre-ville – événements",
    "evenements": 10,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Cinémathèque québécoise – programmation",
    "evenements": 46,
    "series": 6,
    "erreur": null,
-   "note": "repris du 2026-12-25",
+   "note": "repris du 2026-12-26",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://www.cinematheque.qc.ca/fr/programmation/",
-    "cumul : 2 sorties et 3 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 2 sorties et 3 séries à venir de la lecture du 2026-12-25 gardées"
    ]
   },
   {
@@ -2262,7 +2244,7 @@
    "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25",
+   "note": "repris du 2026-12-26",
    "diagnostic": [
     "lue dans le navigateur (automatique) : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
     "page presque vide (93 caractères ; site en JavaScript ?) : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
@@ -3229,10 +3211,10 @@
   },
   {
    "source": "Soirées quiz (hebdomadaires)",
-   "evenements": 105,
+   "evenements": 107,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Ligues d'improvisation (hebdomadaires)",
@@ -3246,14 +3228,14 @@
    "evenements": 122,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Ateliers hebdomadaires",
    "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "ma.to – communauté (quiz, trivia)",
@@ -3320,14 +3302,14 @@
    "evenements": 11,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-25"
+   "note": "repris du 2026-12-26"
   },
   {
    "source": "Festival · ELEKTRA",

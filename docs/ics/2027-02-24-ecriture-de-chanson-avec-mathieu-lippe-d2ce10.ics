@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-24-ecriture-de-chanson-avec-mathieu-lippe-d2ce10@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Écriture de chanson avec Mathieu Lippé
+LOCATION:Lieu à confirmer\, Montréal
+URL:https://montreal.ca/evenements/ecriture-de-chanson-avec-mathieu-lippe-1
+ 26418
+DESCRIPTION:Heure à confirmer. Le poète et chanteur Mathieu Lippé prése
+ ntera un atelier d'écriture de musique à la bibliothèque Robert-Bourass
+ a\, Outremont\, le 24 février 2027.\nPrix : Gratuit\nDétails : https://m
+ ontreal.ca/evenements/ecriture-de-chanson-avec-mathieu-lippe-126418\n(ccmt
+ l.ca)
+END:VEVENT
+END:VCALENDAR
