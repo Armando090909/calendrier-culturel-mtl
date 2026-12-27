@@ -9,15 +9,21 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | Yves Laroche Galerie d'art | @yveslarochegallery | 2022-10-20 | 2022-10-20 | éliminé : aucune publication depuis un an |
 | Café Cléopâtre | @cafecleo | 2023-05-06 | 2023-05-06 | éliminé : aucune publication depuis un an |
 | Le Social Salsa | @le.social | 2023-10-30 | 2023-10-30 | éliminé : aucune publication depuis un an |
+| Cafe Mercedes | @cafemercedesjazz | 2023-11-14 | 2023-11-14 | éliminé : aucune publication depuis un an |
+| Festival Portugal International de Montréal | @festivalportugalmontreal | 2024-04-16 | 2024-04-16 | éliminé : aucune publication depuis un an |
 | Le Grand Lionel | @le_grand_lionel | 2024-06-16 | 2024-06-16 | éliminé : aucune publication depuis un an |
 | The Wheel Club | @wheelclubndg | 2024-09-05 | 2024-09-05 | éliminé : aucune publication depuis un an |
+| Galerie Roussil | @galerieroussil1 | 2025-05-30 | 2025-05-30 | éliminé : aucune publication depuis un an |
 | NPC | @npc.lounge | 2025-06-26 | 2025-06-26 | éliminé : aucune publication depuis un an |
 | Galerie 2790 | @galerie2790 | 2025-10-17 | 2025-10-17 | éliminé : aucune publication depuis un an |
 | Théâtre Colas | @theatrecolas | 2026-01-16 | 2026-01-16 | ok |
 | Cyberia | @cyberia_mtl | 2026-01-25 | 2026-01-25 | ok |
 | Jet Montréal | @mtlvibe | 2026-02-07 | 2026-02-07 | ok |
 | Notre Dame des Quilles | @ndq_bar_mtl | 2026-02-22 | 2026-02-22 | ok |
+| Le Nombre 110 | @lenombre110 | 2026-03-01 | 2026-03-01 | ok |
+| Aux Angles Ronds | @auxanglesronds | 2026-03-06 | 2026-03-06 | ok |
 | Société d'art de Villeray | @societyart.ca | 2026-03-30 | 2026-03-30 | ok |
+| Annies sur le lac | @annies_sur_le_lac | 2026-04-10 | 2026-04-10 | ok |
 | Théâtre St-James | @theatrestjames | 2026-04-21 | 2026-04-21 | ok |
 | Théâtre Rialto | @theatrerialto | 2026-05-19 | 2026-05-19 | ok |
 | OFFTA | @offtamtl | 2026-06-12 | 2026-06-12 | ok |
@@ -40,6 +46,7 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | MESSY | @thatsmessy | 2026-10-29 | 2026-10-29 | ok |
 | Galerie Hugues Charbonneau | @galerie_hugues_charbonneau | 2026-11-04 | 2026-11-04 | ok |
 | Théâtre MainLine | @mainlinetheatre | 2026-11-06 | 2026-11-06 | ok |
+| Caché | @cachemontreal | 2026-11-07 | 2026-11-07 | ok |
 | The Comedy Nest | @thecomedynest | 2026-11-07 | 2026-11-07 | ok |
 | Qu'en dit Raton? | @quenditraton | 2026-11-10 | 2026-11-10 | ok |
 | La Murga | @murga_mtl | 2026-11-11 | 2026-11-11 | ok |
@@ -55,3 +62,4 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | Tortue Berlue (théâtre jeune public) | @tortue_berlue | 2026-11-20 | 2026-11-20 | ok |
 | Bain Mathieu | @bainmathieu | 2026-11-23 | 2026-11-23 | ok |
 | Les Enfants du Rock | @lesenfantsdurock17 | 2026-11-23 | 2026-11-23 | ok |
+| Church St. Pub | @churchst.pub | 2026-11-26 | 2026-11-26 | ok |
