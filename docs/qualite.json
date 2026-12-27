@@ -3,7 +3,7 @@
  "regles": {
   "titre mal encodé": 24,
   "heure improbable": 3,
-  "date absente de la page officielle": 28,
+  "date absente de la page officielle": 23,
   "page de la sortie disparue": 22,
   "heures différentes selon les sources": 65,
   "heure par défaut d'un agrégateur": 2
@@ -417,15 +417,6 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Noël déplogue!",
-   "date": "2026-12-27",
-   "lieu": "Quai des Brumes",
-   "source": "salles",
-   "url": "https://quaidesbrumes.ca/evenements/57-deplogue-belle-grand-fille-presente-noel-nouvelet/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
    "titre": "The Backstage",
    "date": "2026-12-28",
    "lieu": "Turbo Haüs",
@@ -494,24 +485,6 @@
    "lieu": "Espace Libre",
    "source": "salles",
    "url": "http://espacelibre.qc.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Romacarnivale",
-   "date": "2026-12-28",
-   "lieu": "Quai des Brumes",
-   "source": "salles",
-   "url": "https://quaidesbrumes.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Skattonclub",
-   "date": "2026-12-30",
-   "lieu": "Quai des Brumes",
-   "source": "salles",
-   "url": "https://quaidesbrumes.ca/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -622,15 +595,6 @@
    "url": "https://www.cafecampus.com/soiree/mardis-retro"
   },
   {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Sober is Sexy",
-   "date": "2026-12-29",
-   "lieu": "Quai des Brumes",
-   "source": "salles",
-   "url": "https://quaidesbrumes.ca/evenements/sober-is-sexy/"
-  },
-  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "Le Noël d’Ernest et Célestine — séance",
@@ -692,15 +656,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/the-history-of-concrete-2026-12-30-2015"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Voix de Ville Variety Show (The Love Doctor)",
-   "date": "2026-12-30",
-   "lieu": "Wiggle Room",
-   "source": "salles",
-   "url": "https://www.wiggleroom.ca/event-details/a-very-valentine-voix-de-ville-variety-show"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1307,10 +1262,10 @@
   }
  ],
  "contreverif": {
-  "date absente de la page": 28,
+  "date absente de la page": 23,
   "lien mort remplacé": 22,
   "page illisible": 43,
-  "date confirmée": 93
+  "date confirmée": 92
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1401,14 +1356,14 @@
   {
    "source": "quaidesbrumes.ca",
    "erreurs": 33,
-   "sorties": 279,
-   "taux": 11.8
+   "sorties": 275,
+   "taux": 12.0
   },
   {
    "source": "sorstu.ca",
    "erreurs": 113,
-   "sorties": 1052,
-   "taux": 10.7
+   "sorties": 1046,
+   "taux": 10.8
   },
   {
    "source": "mtl.drawnandquarterly.com",
@@ -1419,8 +1374,8 @@
   {
    "source": "wiggleroom.ca",
    "erreurs": 18,
-   "sorties": 183,
-   "taux": 9.8
+   "sorties": 180,
+   "taux": 10.0
   },
   {
    "source": "duceppe.com",
@@ -1466,7 +1421,7 @@
   }
  ],
  "recoupees": {
-  "total": 2879,
-  "deux_sources_ou_plus": 215
+  "total": 2859,
+  "deux_sources_ou_plus": 214
  }
 }

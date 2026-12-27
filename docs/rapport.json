@@ -1,12 +1,12 @@
 {
  "date": "2026-12-27",
  "statut": "publié",
- "evenements": 2879,
+ "evenements": 2859,
  "expositions": 221,
  "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 26,
+   "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 229,
@@ -242,38 +242,20 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
-  "catalogues": [
-   {
-    "nom": "Mckenzie"
-   },
-   {
-    "nom": "Esirena"
-   }
-  ],
   "qualite": {
-   "regles": 144,
+   "regles": 139,
    "contreverif": {
-    "date absente de la page": 28,
+    "date absente de la page": 23,
     "lien mort remplacé": 22,
     "page illisible": 43,
-    "date confirmée": 93
+    "date confirmée": 92
    },
    "controle": null
   },
-  "decouverte": [
-   "ajoutée : Salle Bourgie → https://www.mbam.qc.ca/salle-bourgie/ (5)",
-   "pistes sans résultat : Basilique Notre-Dame",
-   "sans piste : Deli Planet (10 événements dans les agendas)",
-   "sans piste : Grand Chapiteau, Quays of the Old Port of Montreal (6 événements dans les agendas)",
-   "sans piste : New City Gas (5 événements dans les agendas)",
-   "sans piste : studiobizz (3 événements dans les agendas)",
-   "sans piste : Léo's Taproom (3 événements dans les agendas)",
-   "sans piste : Les Sans Taverne (3 événements dans les agendas)"
-  ],
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2879,
-   "sans_heure": 88,
+   "evenements": 2859,
+   "sans_heure": 77,
    "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1466,
    "liens_salle": {
@@ -281,7 +263,7 @@
     "page du spectacle chez la salle": 154,
     "salle introuvable : agrégateur gardé": 232,
     "accueil du site de la salle": 95,
-    "pages lues": 145
+    "pages lues": 0
    }
   }
  },
@@ -4425,6 +4407,13 @@
     "IA en échec (source abandonnée après 10 minutes sans fin de lecture) : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Btoggle%5D%5Bfree%5D=true",
     "cumul : 14 sorties et 1 séries à venir de la lecture du 2026-12-21 gardées"
    ]
+  },
+  {
+   "source": "Salle Bourgie (découverte)",
+   "evenements": 0,
+   "series": 0,
+   "erreur": null,
+   "note": "pas encore lue"
   }
  ]
 }
