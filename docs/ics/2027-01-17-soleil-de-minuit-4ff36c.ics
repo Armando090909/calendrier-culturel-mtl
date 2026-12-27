@@ -21,15 +21,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-19-l-ame-du-piano-romantique-aaa601@ccmtl.ca
+UID:2027-01-17-soleil-de-minuit-4ff36c@ccmtl.ca
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:L'âme du piano romantique
+DTSTART;TZID=America/Toronto:20270117T143000
+DTEND;TZID=America/Toronto:20270117T163000
+SUMMARY:Soleil de minuit
 LOCATION:Salle Bourgie\, Montréal
-URL:https://www.mbam.qc.ca/fr/activites/lame-du-piano-romantique/
-DESCRIPTION:Heure à confirmer. Récital de piano consacré au répertoire 
- romantique.\nDétails : https://www.mbam.qc.ca/fr/activites/lame-du-piano-
- romantique/\n(ccmtl.ca)
+URL:https://www.mbam.qc.ca/fr/activites/soleil-de-minuit/
+DESCRIPTION:Concert de musique d'ici et d'ailleurs au thème du soleil de m
+ inuit.\nDétails : https://www.mbam.qc.ca/fr/billets/\n(ccmtl.ca)
 END:VEVENT
 END:VCALENDAR
