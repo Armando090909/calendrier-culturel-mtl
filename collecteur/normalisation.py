@@ -342,7 +342,7 @@ PAS_DES_SALLES = {"en salle", "a l exterieur", "en ligne", "nan", "none", "plusi
                   "error 403", "error 404", "erreur 403", "erreur 404", "403 forbidden", "404 not found", "forbidden",
                   "access denied", "page not found", "page introuvable", "just a moment", "attention required",
                   # mentions vagues lues dans les agendas (vu le 6 nov. 2026)
-                  "multiple venues", "non precise", "non indique", "tba", "to be announced", "m for montreal 2026",
+                  "multiple venues", "non precise", "non indique", "tba", "tbd", "to be determined", "to be confirmed", "a confirmer", "a determiner", "to be announced", "m for montreal 2026",
                   "festival triste 2026", "bibliotheques cafes musees et autres lieux du grand montreal", "salle d exposition",
                   "elektra", "pictura triennale de peinture de montreal"}
 
