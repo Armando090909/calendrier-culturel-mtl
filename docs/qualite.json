@@ -5,7 +5,7 @@
   "heure improbable": 3,
   "date absente de la page officielle": 23,
   "page de la sortie disparue": 22,
-  "heures différentes selon les sources": 65,
+  "heures différentes selon les sources": 64,
   "heure par défaut d'un agrégateur": 2
  },
  "journal": [
@@ -902,15 +902,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:30 gardée (espacestdenis.com), 21:00 écartée (theatrestdenis.com)",
-   "titre": "Yves Lambert – 50 ans, de La Bottine à aujourd'hui",
-   "date": "2027-01-03",
-   "lieu": "Théâtre St-Denis",
-   "source": "theatre",
-   "url": "https://espacestdenis.com/fr/programmation/yves-lambert/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (balattou.com), 21:30 écartée (sorstu.ca)",
    "titre": "Tarikuna",
    "date": "2027-01-07",
@@ -1264,8 +1255,9 @@
  "contreverif": {
   "date absente de la page": 23,
   "lien mort remplacé": 22,
-  "page illisible": 43,
-  "date confirmée": 92
+  "page illisible": 37,
+  "date confirmée": 92,
+  "non relues (limite)": 6
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1421,7 +1413,7 @@
   }
  ],
  "recoupees": {
-  "total": 2859,
-  "deux_sources_ou_plus": 214
+  "total": 2872,
+  "deux_sources_ou_plus": 226
  }
 }

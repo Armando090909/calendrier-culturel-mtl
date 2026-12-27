@@ -1,9 +1,13 @@
 {
  "date": "2026-12-27",
  "statut": "publié",
- "evenements": 2859,
+ "evenements": 2872,
  "expositions": 221,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Brasserie Memento",
+  "Clebard",
+  "Pub L'Île Noire"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
@@ -242,37 +246,29 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
-  "catalogues": [
-   {
-    "nom": "Spexialkxy"
-   },
-   {
-    "nom": "Dômesicle"
-   }
-  ],
   "qualite": {
-   "regles": 139,
+   "regles": 138,
    "contreverif": {
     "date absente de la page": 23,
     "lien mort remplacé": 22,
-    "page illisible": 43,
-    "date confirmée": 92
+    "page illisible": 37,
+    "date confirmée": 92,
+    "non relues (limite)": 6
    },
    "controle": null
   },
-  "decouverte": [],
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2859,
-   "sans_heure": 77,
-   "lieu_a_confirmer": 3,
+   "evenements": 2872,
+   "sans_heure": 83,
+   "lieu_a_confirmer": 4,
    "fiches_ville_pi": 1466,
    "liens_salle": {
-    "agregateur": 481,
+    "agregateur": 474,
     "page du spectacle chez la salle": 154,
-    "salle introuvable : agrégateur gardé": 232,
-    "accueil du site de la salle": 95,
-    "pages lues": 84
+    "salle introuvable : agrégateur gardé": 236,
+    "accueil du site de la salle": 84,
+    "pages lues": 0
    }
   }
  },
@@ -594,18 +590,23 @@
   },
   {
    "source": "Espace St-Denis",
-   "evenements": 23,
-   "series": 8,
+   "evenements": 37,
+   "series": 12,
    "erreur": null,
-   "note": "repris du 2026-12-24",
+   "note": "repris du 2026-12-27",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/",
     "pages de programmation lues aussi : https://espacestdenis.com/fr/programmation/, https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/, https://espacestdenis.com/fr/programmation/new-orleans-blues/",
     "annonces à venir dans la page : 6 (https://espacestdenis.com/)",
-    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/",
-    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/",
-    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/new-orleans-blues/",
-    "chute brutale (5 au lieu de 29) : sorties de la lecture du 2026-12-21 conservées"
+    "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/",
+    "annonces à venir dans la page : 122 (https://espacestdenis.com/fr/programmation/)",
+    "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/",
+    "annonces à venir dans la page : 5 (https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/)",
+    "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/new-orleans-blues/",
+    "annonces à venir dans la page : 7 (https://espacestdenis.com/fr/programmation/new-orleans-blues/)",
+    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/le-livre-magique/",
+    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/yves-lambert/",
+    "page illisible (403 Client Error: Forbidden for url: https://espacestdenis.com/fr/programmation/) : https://espacestdenis.com/fr/programmation/decembre/"
    ]
   },
   {
@@ -1424,7 +1425,7 @@
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-26"
+   "note": "repris du 2026-12-27"
   },
   {
    "source": "Montréal centre-ville – événements",
@@ -1533,6 +1534,13 @@
     "annonces à venir dans la page : 9 (https://www.mcgill.ca/channels/category/audience/external)",
     "chute brutale (0 au lieu de 10) : sorties de la lecture du 2026-12-18 conservées"
    ]
+  },
+  {
+   "source": "Lectures After Dark (Eventbrite)",
+   "evenements": 5,
+   "series": 0,
+   "erreur": null,
+   "note": "repris du 2026-12-27"
   },
   {
    "source": "Centre Canadien d'Architecture – événements (Eventbrite)",
@@ -3311,7 +3319,7 @@
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-26"
+   "note": "repris du 2026-12-27"
   },
   {
    "source": "Festival · ELEKTRA",
@@ -4419,10 +4427,13 @@
   },
   {
    "source": "Salle Bourgie (découverte)",
-   "evenements": 0,
+   "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "pas encore lue"
+   "note": "repris du 2026-12-27",
+   "diagnostic": [
+    "annonces à venir dans la page : 6 (https://www.mbam.qc.ca/salle-bourgie/)"
+   ]
   }
  ]
 }
