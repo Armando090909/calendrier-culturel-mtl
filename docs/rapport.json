@@ -1,23 +1,17 @@
 {
  "date": "2026-12-27",
  "statut": "publié",
- "evenements": 2878,
+ "evenements": 2879,
  "expositions": 221,
- "nouvelles_salles": [
-  "Club Unity",
-  "Galerie JANO",
-  "Kirkland Resto Bar",
-  "Léo's Taproom",
-  "Église St-Jax"
- ],
+ "nouvelles_salles": [],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 26,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 229,
-   "heures_trouvees": 956,
-   "salles_trouvees": 969
+   "heures_trouvees": 982,
+   "salles_trouvees": 983
   },
   "formulaire": {
    "lignes": 20,
@@ -248,25 +242,46 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "Esirena"
+   }
+  ],
   "qualite": {
-   "regles": 93,
+   "regles": 144,
    "contreverif": {
-    "non relues (limite)": 186
+    "date absente de la page": 28,
+    "lien mort remplacé": 22,
+    "page illisible": 43,
+    "date confirmée": 93
    },
    "controle": null
   },
+  "decouverte": [
+   "ajoutée : Salle Bourgie → https://www.mbam.qc.ca/salle-bourgie/ (5)",
+   "pistes sans résultat : Basilique Notre-Dame",
+   "sans piste : Deli Planet (10 événements dans les agendas)",
+   "sans piste : Grand Chapiteau, Quays of the Old Port of Montreal (6 événements dans les agendas)",
+   "sans piste : New City Gas (5 événements dans les agendas)",
+   "sans piste : studiobizz (3 événements dans les agendas)",
+   "sans piste : Léo's Taproom (3 événements dans les agendas)",
+   "sans piste : Les Sans Taverne (3 événements dans les agendas)"
+  ],
   "etapes": {
-   "archives_ajouts": 72,
-   "evenements": 2878,
-   "sans_heure": 117,
-   "lieu_a_confirmer": 17,
+   "archives_ajouts": 0,
+   "evenements": 2879,
+   "sans_heure": 88,
+   "lieu_a_confirmer": 3,
    "fiches_ville_pi": 1466,
    "liens_salle": {
-    "agregateur": 482,
-    "page du spectacle chez la salle": 152,
+    "agregateur": 481,
+    "page du spectacle chez la salle": 154,
     "salle introuvable : agrégateur gardé": 232,
-    "accueil du site de la salle": 98,
-    "pages lues": 0
+    "accueil du site de la salle": 95,
+    "pages lues": 145
    }
   }
  },
