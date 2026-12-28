@@ -14,7 +14,7 @@ facebook.com, ra.co, zeffy.com) :
 ## Rappels
 - Répondre en français, précis, structuré, sources citées, limites dites franchement.
 - Ne jamais demander ni afficher de jeton, clé ou mot de passe.
-- Code : branche → « Essai de la collecte » → main. Dimanche 8 h 30–10 h : ne pas pousser.
+- Code : branche → « Essai de la collecte » → main. Dimanche 8 h 30–10 h : plage réservée à la triangulation hebdomadaire (elle seule pousse ; accord d’Alexandre, 28 déc. 2026).
 - Le dépôt est public : jamais de courriel privé de personnes qui proposent des événements.
 
 ## Règle : activités engagées (28 déc. 2026, avec Alexandre)
