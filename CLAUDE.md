@@ -16,3 +16,11 @@ facebook.com, ra.co, zeffy.com) :
 - Ne jamais demander ni afficher de jeton, clé ou mot de passe.
 - Code : branche → « Essai de la collecte » → main. Dimanche 8 h 30–10 h : ne pas pousser.
 - Le dépôt est public : jamais de courriel privé de personnes qui proposent des événements.
+
+## Règle : activités engagées (28 déc. 2026, avec Alexandre)
+- Pas de catégorie à part : ces activités vont dans les disciplines existantes.
+- Inclus : manifestations, marches, rassemblements, vigiles, grèves, piquetage, conférences, débats, projections, boycotts,
+  pétitions, assemblées, flash mobs, actions symboliques ; et la désobéissance civile pacifique annoncée publiquement
+  (sit-in, blocage, occupation, y compris d'un lieu privé), avec la mention « Action de désobéissance civile : » en début de résumé.
+- Exclu : appels à la violence contre des personnes, à la haine, ou à briser ou saboter du matériel (même des caméras de
+  surveillance) ; pas de source dont c'est le but. Limite de Claude, expliquée à Alexandre ; il l'a acceptée.

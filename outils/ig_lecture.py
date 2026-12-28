@@ -42,6 +42,9 @@ Règles :
 - Lieu : « {nom} » sauf si la publication annonce un autre lieu (alors donne ce lieu).
 - « ville » : la ville de l'événement. Seulement les événements sur l'île de Montréal (Montréal, Verdun, Lachine,
   LaSalle, Westmount, Pointe-Claire, etc.) ; ignore ceux ailleurs (Laval, Longueuil, Québec, Toronto, tournée…).
+- Activités engagées (manifestations, rassemblements, grèves, sit-in, blocages, occupations) : garde-les. Une action
+  de désobéissance civile pacifique commence son « resume » par « Action de désobéissance civile : ». Ignore tout appel
+  à la violence contre des personnes, à la haine, ou à briser ou saboter du matériel.
 - « publication » : le numéro de la publication d'où vient l'information.
 - « certitude » : « haute » si date, lieu et titre sont écrits tels quels ; « moyenne » si une déduction a été nécessaire.
 - « deduction » : « aucune » ; « date_relative » (ce soir, demain, samedi, calculé depuis la date de publication) ;

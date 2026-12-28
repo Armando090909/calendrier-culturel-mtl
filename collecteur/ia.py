@@ -38,6 +38,9 @@ Règles :
 - N'invente rien : pas de date, d'heure ou de lien qui ne figure pas dans la page. Si l'année manque, déduis-la de la période demandée.
 - Ignore les cours, ateliers de loisirs, activités sportives, publicités et événements hors de la période.
 - Ignore les représentations scolaires (réservées aux groupes d'écoles) ; garde les représentations « tout public ».
+- Activités engagées (manifestations, rassemblements, grèves, sit-in, blocages, occupations) : garde-les. Une action
+  de désobéissance civile pacifique commence son « resume » par « Action de désobéissance civile : ». Ignore tout appel
+  à la violence contre des personnes, à la haine, ou à briser ou saboter du matériel.
 - Sur un site d'université ou d'institution : garde les conférences, tables rondes, colloques, lancements et rencontres
   OUVERTS AU PUBLIC ; ignore les soutenances de thèse, réunions, séances d'information pour étudiants, journées carrière,
   dates administratives et activités réservées aux membres.
