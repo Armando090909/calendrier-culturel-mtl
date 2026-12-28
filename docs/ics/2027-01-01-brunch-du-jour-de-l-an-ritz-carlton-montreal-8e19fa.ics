@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-01-brunch-du-jour-de-l-an-ritz-carlton-montreal-8e19fa@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270101T143000
+DTEND;TZID=America/Toronto:20270101T163000
+SUMMARY:Brunch du Jour de l'An – Ritz-Carlton Montréal
+LOCATION:Maison Boulud\, Montréal
+URL:https://www.opentable.ca/booking/experiences-availability?rid=85291&res
+ tref=85291&experienceId=846436&utm_source=external&utm_medium=referral&utm
+ _campaign=shared
+DESCRIPTION:Brunch de Jour de l'An en trois services au restaurant Maison B
+ oulud de l'hôtel\, pensé pour les familles et les couples.\nPrix : À pa
+ rtir de 130 $ CA\nDétails : https://www.opentable.ca/booking/experiences-
+ availability?rid=85291&restref=85291&experienceId=846436&utm_source=extern
+ al&utm_medium=referral&utm_campaign=shared\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

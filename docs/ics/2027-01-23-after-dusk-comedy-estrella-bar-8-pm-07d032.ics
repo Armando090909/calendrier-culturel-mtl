@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-23-after-dusk-comedy-estrella-bar-8-pm-07d032@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270123T200000
+DTEND;TZID=America/Toronto:20270123T220000
+SUMMARY:After Dusk Comedy (Estrella Bar @ 8 PM)
+LOCATION:Estrella\, Montréal
+URL:https://www.comedyville.ca/sktevents/estrella-bar-after-dusk-comedy-sho
+ w-near-me-saturday-8-pm/
+DESCRIPTION:Soirée de stand-up en anglais au Estrella Bar\, sur le bouleva
+ rd Saint-Laurent.\nPrix : 15 $\nDétails : https://www.eventbrite.ca/e/com
+ edy-after-dusk-1165-st-laurent-blvd-at-a-montreal-comedy-club-tickets-1105
+ 535920699?aff=oddtdtcreator\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
