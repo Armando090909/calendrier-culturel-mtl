@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "statut": "publié",
- "evenements": 2980,
+ "evenements": 2982,
  "expositions": 231,
  "nouvelles_salles": [],
  "notes": {
@@ -14,10 +14,10 @@
    "salles_trouvees": 992
   },
   "formulaire": {
-   "lignes": 20,
+   "lignes": 23,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 11,
+   "acceptees_auto": 14,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -74,6 +74,11 @@
     {
      "titre": "A Little Night Mischief : musique classique, burlesque et humour",
      "date saisie": "13/03/2027",
+     "raison": "après le 2027-02-26"
+    },
+    {
+     "titre": "Debout·tes/Stand-up",
+     "date saisie": "10/03/2027",
      "raison": "après le 2027-02-26"
     }
    ]
@@ -195,6 +200,33 @@
     "nouveau": false,
     "date": "28/01/2027",
     "lieu": "Fine Fine Fine Café"
+   },
+   {
+    "titre": "Debout·tes/Stand-up",
+    "decision": "publié",
+    "raison": "spectacle d'humour à Montréal, date, lieu et heure cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "21/01/2027",
+    "lieu": "L'Idéal bar et contenus"
+   },
+   {
+    "titre": "Debout·tes/Stand-up",
+    "decision": "publié",
+    "raison": "spectacle d'humour à Montréal, date, lieu et heure cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "19/02/2027",
+    "lieu": "Espace Culturel Kawalees"
+   },
+   {
+    "titre": "Debout·tes/Stand-up",
+    "decision": "publié",
+    "raison": "spectacle d'humour à Montréal, date, lieu et heure cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "10/03/2027",
+    "lieu": "les sans-taverne"
    }
   ],
   "redites_retirees": [
@@ -245,41 +277,6 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
-  "catalogues": [
-   {
-    "nom": "Yves Turgeon"
-   },
-   {
-    "nom": "Project_Media"
-   },
-   {
-    "nom": "justinsaladinoband"
-   },
-   {
-    "nom": "Mckenzie"
-   },
-   {
-    "nom": "Rully Marten",
-    "deezer": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "apple": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    },
-    "tidal": {
-     "ok": false,
-     "pour": [],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Dômesicle"
-   }
-  ],
   "qualite": {
    "regles": 164,
    "contreverif": {
@@ -292,16 +289,16 @@
   },
   "etapes": {
    "archives_ajouts": 0,
-   "evenements": 2980,
+   "evenements": 2982,
    "sans_heure": 95,
    "lieu_a_confirmer": 6,
    "fiches_ville_pi": 1467,
    "liens_salle": {
-    "agregateur": 528,
+    "agregateur": 530,
     "accueil du site de la salle": 98,
-    "salle introuvable : agrégateur gardé": 275,
+    "salle introuvable : agrégateur gardé": 277,
     "page du spectacle chez la salle": 155,
-    "pages lues": 85
+    "pages lues": 0
    }
   }
  },
@@ -3460,7 +3457,7 @@
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 10,
+   "evenements": 12,
    "series": 0,
    "erreur": null,
    "note": "repris du 2026-12-28"
