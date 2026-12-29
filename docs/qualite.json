@@ -1492,7 +1492,37 @@
   "date confirmée": 100,
   "page illisible": 58
  },
- "controle": null,
+ "controle": {
+  "date": "2026-12-28",
+  "verifiees": 20,
+  "exactes": 19,
+  "taux": 95,
+  "champs": {
+   "titre:ok": 13,
+   "date:ok": 10,
+   "heure:ok": 9,
+   "salle:ok": 14,
+   "prix:ok": 8,
+   "heure:absent": 11,
+   "prix:absent": 12,
+   "titre:absent": 7,
+   "date:absent": 9,
+   "salle:absent": 6,
+   "date:faux": 1
+  },
+  "erreurs": [
+   {
+    "titre": "Stephen Barry – PARTY 80e anniversaire, avec The Stephen Barry Band et invités spéciaux",
+    "date": "2027-01-10",
+    "lieu": "La Sala Rossa",
+    "source": "salles",
+    "url": "https://casadelpopolo.com/fr/events/2027-01-10-party-80e-anniversaire-de-stephen-barry-with-the-stephen-barry-band-and-special-guests",
+    "faux": {
+     "date": "9 janvier 2027"
+    }
+   }
+  ]
+ },
  "sources_a_surveiller": [
   {
    "source": "macadam-shop.com",
