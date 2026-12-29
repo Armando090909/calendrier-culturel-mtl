@@ -1,17 +1,20 @@
 {
  "date": "2026-12-29",
  "statut": "publié",
- "evenements": 2954,
+ "evenements": 2956,
  "expositions": 232,
- "nouvelles_salles": [],
+ "nouvelles_salles": [
+  "Centre d'éducation physique et des sports (CEPSUM), aréna du CEPSUM",
+  "Coeur des sciences"
+ ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 37,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 224,
-   "heures_trouvees": 988,
-   "salles_trouvees": 1006
+   "heures_trouvees": 1025,
+   "salles_trouvees": 1026
   },
   "formulaire": {
    "lignes": 23,
@@ -275,25 +278,44 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Orchestra 2"
+   },
+   {
+    "nom": "Camomille",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dômesicle"
+   }
+  ],
   "qualite": {
-   "regles": 94,
+   "regles": 153,
    "contreverif": {
-    "non relues (limite)": 191
+    "lien mort remplacé": 14,
+    "date absente de la page": 45,
+    "date confirmée": 83,
+    "page illisible": 51
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 48,
-   "evenements": 2954,
-   "sans_heure": 122,
-   "lieu_a_confirmer": 23,
+   "archives_ajouts": 0,
+   "evenements": 2956,
+   "sans_heure": 83,
+   "lieu_a_confirmer": 1,
    "fiches_ville_pi": 1468,
    "liens_salle": {
-    "agregateur": 501,
-    "page du spectacle chez la salle": 145,
-    "accueil du site de la salle": 94,
-    "salle introuvable : agrégateur gardé": 262,
-    "pages lues": 0
+    "agregateur": 503,
+    "page du spectacle chez la salle": 156,
+    "accueil du site de la salle": 112,
+    "salle introuvable : agrégateur gardé": 235,
+    "pages lues": 230
    }
   }
  },

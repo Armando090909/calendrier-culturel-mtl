@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-27-le-reve-de-yomande-franck-sylvestre-e00924@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270227T150000
+DTEND;TZID=America/Toronto:20270227T170000
+SUMMARY:Le rêve de Yomandé - Franck Sylvestre
+LOCATION:Bibliothèque de Cartierville\, Montréal
+URL:https://montreal.ca/evenements/le-reve-de-yomande-franck-sylvestre-1003
+ 00
+DESCRIPTION:Yomandé\, jeune héroïne au cœur pur\, se lance dans un voya
+ ge initiatique pour ramener son enfant emporté dans l’au‑delà.\nPrix
+  : Gratuit\nDétails : https://lepointdevente.com/billets/le-reve-de-yoman
+ de\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
