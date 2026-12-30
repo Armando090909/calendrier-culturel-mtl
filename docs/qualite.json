@@ -1,24 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "regles": {
-  "titre mal encodé": 24,
+  "titre mal encodé": 27,
   "heure improbable": 3,
   "annulée": 1,
-  "page de la sortie disparue": 14,
-  "date absente de la page officielle": 45,
-  "heures différentes selon les sources": 65,
-  "heure par défaut d'un agrégateur": 1
+  "heures différentes selon les sources": 66
  },
  "journal": [
-  {
-   "regle": "titre mal encodé",
-   "action": "corrigé",
-   "titre": "Le Noël d’Ernest et Célestine — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-29-945"
-  },
   {
    "regle": "titre mal encodé",
    "action": "corrigé",
@@ -108,6 +96,42 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/journal-dune-femme-de-chambre-2027-01-07-1345"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "La meilleure façon, c’est par accident — séance",
+   "date": "2027-01-08",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/la-meilleure-facon-cest-par-accident-2027-01-08-1500"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Le journal d’une femme de chambre — séance",
+   "date": "2027-01-08",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/journal-dune-femme-de-chambre-2027-01-08-2030"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Le Noël d’Ernest et Célestine — séance",
+   "date": "2027-01-09",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2027-01-09-1100"
+  },
+  {
+   "regle": "titre mal encodé",
+   "action": "corrigé",
+   "titre": "Le voyage de Chihiro — séance",
+   "date": "2027-01-10",
+   "lieu": "Cinéma Public",
+   "source": "salles",
+   "url": "https://cinemapublic.ca/seances/le-voyage-de-chihiro-2027-01-10-1545"
   },
   {
    "regle": "titre mal encodé",
@@ -263,537 +287,6 @@
    "url": "https://casadelpopolo.com/"
   },
   {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Le Noël d’Ernest et Célestine — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-29-945"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jeu de cherche-et-trouve « détectives en herbe »",
-   "date": "2026-12-29",
-   "lieu": "Musée des Hospitalières de l'Hôtel-Dieu de Montréal",
-   "source": "salles",
-   "url": "https://museedeshospitalieres.qc.ca/activites/musee-en-samusant/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jeu de cherche-et-trouve « détectives en herbe »",
-   "date": "2026-12-30",
-   "lieu": "Musée des Hospitalières de l'Hôtel-Dieu de Montréal",
-   "source": "salles",
-   "url": "https://museedeshospitalieres.qc.ca/activites/musee-en-samusant/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Film pour la famille",
-   "date": "2026-12-29",
-   "lieu": "Parc La Fontaine",
-   "source": "salles",
-   "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Film pour la famille",
-   "date": "2026-12-30",
-   "lieu": "Parc La Fontaine",
-   "source": "salles",
-   "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Film pour la famille",
-   "date": "2026-12-31",
-   "lieu": "Parc La Fontaine",
-   "source": "salles",
-   "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Le Petit Chaperon vert (spectacle de marionnettes)",
-   "date": "2026-12-29",
-   "lieu": "Théâtre La Comédie de Montréal",
-   "source": "salles",
-   "url": "https://www.lacomedie.ca/spectacle/lepetitchaperonvert/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "La patrie — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/la-patrie-2026-12-29-1100"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Wildwood — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/wildwood-2026-12-29-1300"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Marie Madeleine — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/marie-madeleine-2026-12-29-1545"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "A Question of Silence — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/a-question-of-silence-2026-12-29-1800"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "A Holiday Episode",
-   "date": "2026-12-29",
-   "lieu": "Théâtre La Comédie de Montréal",
-   "source": "salles",
-   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "A Holiday Episode",
-   "date": "2026-12-30",
-   "lieu": "Théâtre La Comédie de Montréal",
-   "source": "salles",
-   "url": "https://www.lacomedie.ca/spectacle/a-holiday-episode/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Open Mic à La Cabine",
-   "date": "2026-12-29",
-   "lieu": "La Cabine Comédie Club",
-   "source": "salles",
-   "url": "https://lacabinecomedie.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Open Mic à La Cabine",
-   "date": "2026-12-30",
-   "lieu": "La Cabine Comédie Club",
-   "source": "salles",
-   "url": "https://lacabinecomedie.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Nouvel An à La Cabine",
-   "date": "2026-12-31",
-   "lieu": "La Cabine Comédie Club",
-   "source": "salles",
-   "url": "https://lacabinecomedie.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Comédie club",
-   "date": "2026-12-29",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Emile Khoury",
-   "date": "2026-12-29",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Open-Mic",
-   "date": "2026-12-29",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Comédie club",
-   "date": "2026-12-30",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Comédie club",
-   "date": "2026-12-30",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jour de l'an",
-   "date": "2026-12-31",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jour de l'an",
-   "date": "2026-12-31",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Jour de l'an",
-   "date": "2026-12-31",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Mysterious Skin — séance",
-   "date": "2026-12-29",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/mysterious-skin-2026-12-29-2000"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Mardis Rétro du Café Campus",
-   "date": "2026-12-29",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/soiree/mardis-retro"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Le Noël d’Ernest et Célestine — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/le-noel-dernest-et-celestine-2026-12-30-945"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Le corset — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/le-corset-2026-12-30-1100"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Nuisance Bear — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/nuisance-bear-2026-12-30-1300"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Minotaure — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/minotaure-2026-12-30-1500"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Le voyage de Chihiro — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/le-voyage-de-chihiro-2026-12-30-1745"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "These Guys + Black Moon + The Enemy Is a Computer",
-   "date": "2026-12-30",
-   "lieu": "Turbo Haüs",
-   "source": "salles",
-   "url": "https://turbohaus.ca/calendrier/2026/12/30/these-guys--black-moon--the-enemy-is-a-computer"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "The History of Concrete — séance",
-   "date": "2026-12-30",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/the-history-of-concrete-2026-12-30-2015"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "GAYA : le réveil de la nature",
-   "date": "2026-12-30",
-   "lieu": "Arsenal art contemporain",
-   "source": "salles",
-   "url": "https://www.arsenalcontemporary.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "LUMEN 2026 — Maddix (nuit 2)",
-   "date": "2026-12-30",
-   "lieu": "New City Gas",
-   "source": "salles",
-   "url": "https://newcitygas.com/evenements/lumen/"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "L’innocente — séance",
-   "date": "2026-12-31",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/linnocente-2026-12-31-1000"
-  },
-  {
-   "regle": "page de la sortie disparue",
-   "action": "lien remplacé par l'accueil du site",
-   "titre": "Ikiru — séance",
-   "date": "2026-12-31",
-   "lieu": "Cinéma Public",
-   "source": "salles",
-   "url": "https://cinemapublic.ca/seances/ikiru-2026-12-31-1300"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Party du Jour de l'An au Casino",
-   "date": "2026-12-31",
-   "lieu": "Casino de Montréal",
-   "source": "salles",
-   "url": "https://casinos.lotoquebec.com/fr/montreal/evenements/party-jour-de-l-an"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Auberge Saint-Gabriel – Réveillon du Nouvel An",
-   "date": "2026-12-31",
-   "lieu": "Auberge Saint-Gabriel",
-   "source": "festival",
-   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "L'Idéal – Fête du Nouvel An de LezSpreadTheWord",
-   "date": "2026-12-31",
-   "lieu": "l'idéal",
-   "source": "festival",
-   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Hôtel Place d'Armes – Midnight in Montreal",
-   "date": "2026-12-31",
-   "lieu": "Hôtel Place d'Armes",
-   "source": "festival",
-   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "LEZSPREADTHEWORD's NYE Party à L'Idéal",
-   "date": "2026-12-31",
-   "lieu": "l'idéal",
-   "source": "festival",
-   "url": "https://montrealsecret.co/en/campbell-concerts-this-series-of-free-concerts-is-a-must-see-in-montreal-this-summer/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Modèle Vivant",
-   "date": "2026-12-31",
-   "lieu": "Livart",
-   "source": "salles",
-   "url": "https://lelivart.com/produit/atelier-de-modele-vivant-les-jeudis-18h30-a-20h30/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Grand Minuit de Montréal",
-   "date": "2026-12-31",
-   "lieu": "Quai Jacques-Cartier",
-   "source": "salles",
-   "url": "https://igloofest.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Growve – Édition Nouvel An (NYE special edition)",
-   "date": "2026-12-31",
-   "lieu": "Turbo Haüs",
-   "source": "salles",
-   "url": "https://turbohaus.ca/calendrier/2026/12/31/growve--dition-nouvel-an--nye-special-edition"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Orloge Simard – Le Nouvel An d'Orloge Simard",
-   "date": "2026-12-31",
-   "lieu": "Foufounes Électriques",
-   "source": "salles",
-   "url": "https://foufouneselectriques.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Party du Nouvel An au Café Campus",
-   "date": "2026-12-31",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "célébration du réveillon du Nouvel An!",
-   "date": "2026-12-31",
-   "lieu": "Wiggle Room",
-   "source": "salles",
-   "url": "https://www.wiggleroom.ca/fr/shows"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "3,2,1 PARTY !",
-   "date": "2026-12-31",
-   "lieu": "Caf'Conc'",
-   "source": "salles",
-   "url": "https://cafeconcert.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "SAT NYE — ALL NIGHT",
-   "date": "2026-12-31",
-   "lieu": "SAT",
-   "source": "salles",
-   "url": "https://sat.qc.ca/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "a ferias new year: Ferias + Friends w. La Murga (Live)",
-   "date": "2026-12-31",
-   "lieu": "Système",
-   "source": "salles",
-   "url": "https://www.systememtl.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Fondation evenko pour le talent émergent",
-   "date": "2026-12-31",
-   "lieu": "Le Studio TD",
-   "source": "sorstu",
-   "url": "https://lestudiotd.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Guillaume Martineau – Hommage aux Beatles",
-   "date": "2027-01-01",
-   "lieu": "Upstairs Jazz Bar & Grill",
-   "source": "salles",
-   "url": "https://www.upstairsjazz.com/events/guillaume-martineau-quartet-tribute-to-nirvana/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Thursday Night Comedy – Professional-Amateur in English",
-   "date": "2027-01-01",
-   "lieu": "Deli Planet",
-   "source": "salles",
-   "url": "https://www.eventbrite.com/e/comedy-montreal-comedy-show-montreal-at-comedy-club-montreal-830-tickets-158294327595?aff=oddtdtcreator"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Friday Night Comedy – Early Show in English",
-   "date": "2027-01-01",
-   "lieu": "Deli Planet",
-   "source": "salles",
-   "url": "https://www.eventbrite.com/e/friday-night-comedy-montreal-stand-up-at-comedyville-9-pm-tickets-122822231601?aff=oddtdtcreator"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Salamate Gnawa",
-   "date": "2027-01-01",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://www.balattou.com/event-details/salamate-gnawa-montreal-2"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Les Vendredis X-Larges du Café Campus",
-   "date": "2027-01-01",
-   "lieu": "Café Campus",
-   "source": "salles",
-   "url": "https://www.cafecampus.com/soiree/vendredis-x-large"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Friday Late Night Comedy – Late Night Edgy Pro-Am Show in English",
-   "date": "2027-01-01",
-   "lieu": "Estrella",
-   "source": "salles",
-   "url": "https://www.eventbrite.com/e/madmix-late-night-stand-up-comedy-fridays-on-st-laurent-downtown-mtl-tickets-1329084931809?aff=oddtdtcreator"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "GAB RHOME @ Stereobar",
-   "date": "2027-01-01",
-   "lieu": "Stereobar",
-   "source": "songkick",
-   "url": "https://www.songkick.com/concerts/43584551-gab-rhome-at-stereobar?utm_medium=organic&utm_source=microformat"
-  },
-  {
    "regle": "heures différentes selon les sources",
    "action": "14:00 gardée (montreal.ca), 15:00 écartée (montreal.ca)",
    "titre": "Lis avec Poilu",
@@ -801,15 +294,6 @@
    "lieu": "Médialab Maisonneuve",
    "source": "ville",
    "url": "https://montreal.ca/evenements/lis-avec-poilu-124471"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "10:00 gardée (montreal.ca), 11:00 écartée (montreal.ca)",
-   "titre": "Zeph, ode aux vents - Tigouli",
-   "date": "2027-02-06",
-   "lieu": "Benny Fab",
-   "source": "ville",
-   "url": "https://montreal.ca/evenements/zeph-ode-aux-vents-tigouli-122596"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -885,15 +369,6 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (sorstu.ca), 22:00 écartée (sorstu)",
-   "titre": "Josh Baker – avec Jay Pryor et Mezz",
-   "date": "2026-12-29",
-   "lieu": "New City Gas",
-   "source": "sorstu",
-   "url": "https://sorstu.ca/artiste/josh-baker/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
    "action": "20:30 gardée (sorstu), 20:00 écartée (montreal.askapunk.net)",
    "titre": "OTAY:ONII avec HIRS + FED ASH",
    "date": "2027-01-04",
@@ -909,15 +384,6 @@
    "lieu": "Théâtre St-Denis",
    "source": "theatre",
    "url": "https://espacestdenis.com/"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "14:00 gardée (instagram.com), 16:00 écartée (sorstu.ca)",
-   "titre": "Le Magicien d'Oz",
-   "date": "2027-01-02",
-   "lieu": "TOHU",
-   "source": "salles",
-   "url": "https://www.instagram.com/p/DhDIixNPx-0/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -963,15 +429,6 @@
    "lieu": "Deli Planet",
    "source": "salles",
    "url": "https://www.eventbrite.com/e/comedy-show-montreal-7-pm-early-evening-comedy-at-a-montreal-comedy-club-tickets-2005284864009"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "19:15 gardée (lebordel.ca), 19:30 écartée (lebordel.ca)",
-   "titre": "Comédie club",
-   "date": "2026-12-29",
-   "lieu": "Le Bordel Comédie Club",
-   "source": "salles",
-   "url": "https://www.lebordel.ca/"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1083,12 +540,21 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
-   "titre": "Salamate Gnawa",
-   "date": "2027-01-01",
+   "action": "19:00 gardée (upstairsjazz.com), 20:15 écartée (upstairsjazz.com)",
+   "titre": "Trüko Trio – flamenco jazz",
+   "date": "2027-02-28",
+   "lieu": "Upstairs Jazz Bar & Grill",
+   "source": "salles",
+   "url": "https://www.upstairsjazz.com/events/truko-trio-flamenco-jazz/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (sorstu.ca)",
+   "titre": "Tarikuna",
+   "date": "2027-01-07",
    "lieu": "Club Balattou",
    "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270101001?lang=fr"
+   "url": "https://lepointdevente.com/billets/pna270107001?lang=fr"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1137,12 +603,21 @@
   },
   {
    "regle": "heures différentes selon les sources",
-   "action": "20:00 gardée (casadelpopolo.com), 19:30 écartée (sorstu)",
+   "action": "20:00 gardée (casadelpopolo.com), 19:30 écartée (sorstu.ca)",
    "titre": "Zoë Aqua & her Transylvanian String Band",
    "date": "2027-01-07",
    "lieu": "La Sala Rossa",
    "source": "salles",
    "url": "https://casadelpopolo.com/fr/events/2027-01-08-zoe-aqua-her-transylvanian-string-band"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (casadelpopolo.com), 19:30 écartée (montreal.askapunk.net)",
+   "titre": "Oiseau de Proie, Tall Shadows, Widdershins",
+   "date": "2027-01-09",
+   "lieu": "Casa del Popolo",
+   "source": "salles",
+   "url": "https://casadelpopolo.com/fr/events/2027-01-10-oiseau-de-proie-tall-shadows-widdershins"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1173,12 +648,48 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (ausgangplaza.com), 21:00 écartée (lepointdevente.com)",
+   "titre": "Dame Atlas – MODO-LIVE presents Dame Atlas w/ Special Guests",
+   "date": "2027-02-19",
+   "lieu": "Ausgang Plaza",
+   "source": "salles",
+   "url": "https://www.ausgangplaza.com/evenements/modo-live-presents-dame-atlas-w-special-guests"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
    "titre": "Salamate Gnawa",
    "date": "2027-01-01",
    "lieu": "Club Balattou",
    "source": "salles",
    "url": "https://lepointdevente.com/billets/pna270101001?lang=fr"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
+   "titre": "El Ferny de la Salsa",
+   "date": "2027-01-02",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://lepointdevente.com/billets/pna270102001?lang=fr"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
+   "titre": "Guynard and the New Formule",
+   "date": "2027-01-03",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://lepointdevente.com/billets/pna270103001?lang=fr"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "21:00 gardée (lepointdevente.com), 21:30 écartée (lepointdevente.com)",
+   "titre": "Tarikuna",
+   "date": "2027-01-07",
+   "lieu": "Club Balattou",
+   "source": "salles",
+   "url": "https://lepointdevente.com/billets/pna270107001?lang=fr"
   },
   {
    "regle": "heures différentes selon les sources",
@@ -1345,33 +856,6 @@
   {
    "regle": "heures différentes selon les sources",
    "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "El Ferny de la Salsa",
-   "date": "2027-01-02",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270102001?lang=fr"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "Guynard and The New Formule",
-   "date": "2027-01-03",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270103001?lang=fr"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
-   "titre": "Tarikuna",
-   "date": "2027-01-07",
-   "lieu": "Club Balattou",
-   "source": "salles",
-   "url": "https://lepointdevente.com/billets/pna270107001?lang=fr"
-  },
-  {
-   "regle": "heures différentes selon les sources",
-   "action": "21:30 gardée (lepointdevente.com), 21:00 écartée (festivalnuitsdafrique.com)",
    "titre": "Dos Guitarras",
    "date": "2027-01-28",
    "lieu": "Club Balattou",
@@ -1379,27 +863,33 @@
    "url": "https://lepointdevente.com/billets/pna270128001"
   },
   {
-   "regle": "heure par défaut d'un agrégateur",
-   "action": "12:00 écartée, 18:00 gardée",
-   "titre": "Noël des Autres",
-   "date": "2026-12-29",
-   "lieu": "L'Olympia",
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (ma.to), 19:30 écartée (montrealsecret.co)",
+   "titre": "Grand Minuit Montréal 2027",
+   "date": "2026-12-31",
+   "lieu": "Quai Jacques-Cartier",
    "source": "salles",
-   "url": "https://spectaculos.ca/fr/spectacle/noel-des-autres-anas-hassouna-montreal"
+   "url": "https://ma.to/events/montreal/anytime/live-music"
+  },
+  {
+   "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (ma.to), 19:30 écartée (montrealsecret.co)",
+   "titre": "Grand Minuit Montréal 2027",
+   "date": "2026-12-31",
+   "lieu": "Quai Jacques-Cartier",
+   "source": "salles",
+   "url": "https://ma.to/events/montreal/anytime/live-music"
   }
  ],
  "contreverif": {
-  "lien mort remplacé": 14,
-  "date absente de la page": 45,
-  "date confirmée": 83,
-  "page illisible": 51
+  "non relues (limite)": 196
  },
  "controle": null,
  "sources_a_surveiller": [
   {
    "source": "macadam-shop.com",
-   "erreurs": 28,
-   "sorties": 14,
+   "erreurs": 30,
+   "sorties": 15,
    "taux": 200.0
   },
   {
@@ -1410,75 +900,69 @@
   },
   {
    "source": "balattou.com",
-   "erreurs": 430,
-   "sorties": 491,
-   "taux": 87.6
+   "erreurs": 429,
+   "sorties": 498,
+   "taux": 86.1
   },
   {
    "source": "cinemapublic.ca",
-   "erreurs": 652,
-   "sorties": 1091,
-   "taux": 59.8
+   "erreurs": 645,
+   "sorties": 1096,
+   "taux": 58.9
   },
   {
    "source": "lesfoutoukours.com",
-   "erreurs": 28,
-   "sorties": 56,
-   "taux": 50.0
+   "erreurs": 30,
+   "sorties": 59,
+   "taux": 50.8
   },
   {
    "source": "lebelmont.ca",
-   "erreurs": 62,
+   "erreurs": 66,
    "sorties": 173,
-   "taux": 35.8
+   "taux": 38.2
   },
   {
    "source": "legesu.com",
-   "erreurs": 109,
-   "sorties": 332,
-   "taux": 32.8
+   "erreurs": 114,
+   "sorties": 331,
+   "taux": 34.4
   },
   {
    "source": "eventbrite.com",
-   "erreurs": 112,
-   "sorties": 462,
-   "taux": 24.2
+   "erreurs": 118,
+   "sorties": 463,
+   "taux": 25.5
   },
   {
    "source": "lni.ca",
-   "erreurs": 18,
-   "sorties": 90,
-   "taux": 20.0
+   "erreurs": 19,
+   "sorties": 97,
+   "taux": 19.6
   },
   {
    "source": "lepointdevente.com",
-   "erreurs": 240,
-   "sorties": 1298,
-   "taux": 18.5
+   "erreurs": 247,
+   "sorties": 1265,
+   "taux": 19.5
   },
   {
    "source": "fbdm-mcaf.ca",
    "erreurs": 12,
-   "sorties": 68,
-   "taux": 17.6
-  },
-  {
-   "source": "catscorner.ca",
-   "erreurs": 7,
-   "sorties": 44,
-   "taux": 15.9
+   "sorties": 64,
+   "taux": 18.8
   },
   {
    "source": "orchestremetropolitain.com",
    "erreurs": 10,
-   "sorties": 67,
-   "taux": 14.9
+   "sorties": 64,
+   "taux": 15.6
   },
   {
    "source": "quaidesbrumes.ca",
    "erreurs": 33,
-   "sorties": 269,
-   "taux": 12.3
+   "sorties": 267,
+   "taux": 12.4
   },
   {
    "source": "beaconsfield.ca",
@@ -1487,68 +971,62 @@
    "taux": 12.1
   },
   {
-   "source": "mtl.drawnandquarterly.com",
+   "source": "catscorner.ca",
    "erreurs": 5,
    "sorties": 45,
    "taux": 11.1
   },
   {
-   "source": "sorstu.ca",
-   "erreurs": 106,
-   "sorties": 1012,
-   "taux": 10.5
+   "source": "wiggleroom.ca",
+   "erreurs": 21,
+   "sorties": 201,
+   "taux": 10.4
   },
   {
-   "source": "wiggleroom.ca",
-   "erreurs": 20,
-   "sorties": 194,
-   "taux": 10.3
+   "source": "sorstu.ca",
+   "erreurs": 99,
+   "sorties": 978,
+   "taux": 10.1
   },
   {
    "source": "noeldansleparc.com",
-   "erreurs": 89,
-   "sorties": 1000,
-   "taux": 8.9
+   "erreurs": 87,
+   "sorties": 939,
+   "taux": 9.3
   },
   {
    "source": "duceppe.com",
-   "erreurs": 72,
-   "sorties": 860,
-   "taux": 8.4
+   "erreurs": 65,
+   "sorties": 843,
+   "taux": 7.7
   },
   {
    "source": "sat.qc.ca",
-   "erreurs": 19,
-   "sorties": 269,
-   "taux": 7.1
+   "erreurs": 21,
+   "sorties": 281,
+   "taux": 7.5
   },
   {
    "source": "comedyville.ca",
    "erreurs": 7,
-   "sorties": 108,
+   "sorties": 102,
+   "taux": 6.9
+  },
+  {
+   "source": "lebordel.ca",
+   "erreurs": 41,
+   "sorties": 627,
    "taux": 6.5
   },
   {
    "source": "cabaretdecuriosites.com",
    "erreurs": 11,
-   "sorties": 198,
-   "taux": 5.6
-  },
-  {
-   "source": "lebordel.ca",
-   "erreurs": 35,
-   "sorties": 626,
-   "taux": 5.6
-  },
-  {
-   "source": "theatresaintecatherine.com",
-   "erreurs": 32,
-   "sorties": 620,
-   "taux": 5.2
+   "sorties": 203,
+   "taux": 5.4
   }
  ],
  "recoupees": {
-  "total": 2956,
-  "deux_sources_ou_plus": 236
+  "total": 3092,
+  "deux_sources_ou_plus": 213
  }
 }

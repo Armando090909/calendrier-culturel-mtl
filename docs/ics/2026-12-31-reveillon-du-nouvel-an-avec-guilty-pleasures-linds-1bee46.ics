@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-reveillon-du-nouvel-an-avec-guilty-pleasures-linds-1bee46@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20261231T200000
+DTEND;TZID=America/Toronto:20261231T220000
+SUMMARY:Réveillon du Nouvel An avec Guilty Pleasures (Lindsay Alexander) e
+ t DJ Darkstarr662
+LOCATION:Macallan's Pub\, Montréal
+URL:https://www.instagram.com/reel/DhghnoWCsFV/
+DESCRIPTION:Réveillon du Nouvel An avec le groupe Guilty Pleasures\, metta
+ nt en vedette Lindsay Alexander\, et DJ Darkstarr662\, avec cotillons et c
+ hampagne à minuit.\nPrix : 35 $\nDétails : https://www.instagram.com/ree
+ l/DhghnoWCsFV/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

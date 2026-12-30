@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-28-pastorales-beethoven-et-creations-dici-orchestre-m-904f4e@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pastorales : Beethoven et créations d’ici - Orchestre métropoli
+ tain
+LOCATION:Théâtre Mirella et Lino Saputo\, Montréal
+URL:https://montreal.ca/evenements/pastorales-beethoven-et-creations-dici-o
+ rchestre-metropolitain-120518
+DESCRIPTION:Heure à confirmer. Célébrez en musique l’émerveillement h
+ umain devant la joie et la grandeur de la nature. Ce concert met en valeur
+  la création musicale canadienne ...\nPrix : Payant\nDétails : https://m
+ ontreal.ca/evenements/pastorales-beethoven-et-creations-dici-orchestre-met
+ ropolitain-120518\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

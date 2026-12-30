@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-27-jeremy-sandfelder-quintet-stan-getz-centenary-conc-f3b51d@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270227T190000
+DTEND;TZID=America/Toronto:20270227T210000
+SUMMARY:Jeremy Sandfelder Quintet – Stan Getz centenary concert
+LOCATION:Upstairs Jazz Bar & Grill\, Montréal
+URL:https://www.upstairsjazz.com/events/jeremy-sandfelder-plays-stan-getz-c
+ hick-corea-captain-marvel/
+DESCRIPTION:Hommage au saxophoniste Stan Getz pour son centenaire\, joué p
+ ar le quintette de Jeremy Sandfelder.\nPrix : 18\,50 $ + taxes\nDétails :
+  https://www.upstairsjazz.com/events/jeremy-sandfelder-plays-stan-getz-chi
+ ck-corea-captain-marvel/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
