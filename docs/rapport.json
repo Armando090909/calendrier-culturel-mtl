@@ -1,54 +1,19 @@
 {
  "date": "2026-12-30",
  "statut": "publié",
- "evenements": 3092,
+ "evenements": 3090,
  "expositions": 232,
  "nouvelles_salles": [
-  "3 Pierres et 1 feu",
-  "Annette bar à vin",
-  "Au Pied de Cochon",
-  "Bar Blanc bec de l'ITHQ",
-  "Bistrot à Franky",
-  "Brasserie du TNM",
-  "ChevalBlancMTL",
-  "Chez Canton - Maison du Festival",
-  "Chez Victoire",
-  "Damas",
-  "Ferreira Café",
-  "Foxy",
-  "Graziella",
-  "La Chronique",
-  "La Tropicale",
-  "Le Boulevardier",
-  "Le Butterblume",
-  "Lovebird",
-  "Macallan's Pub",
-  "Mastard",
-  "Molenne",
-  "Mon Lapin",
-  "Monème",
-  "Motel Ontario",
-  "Osteria Berto",
-  "Pasta Pooks",
-  "Ratafia",
-  "Renoir",
-  "Restaurant Au Petit Extra",
-  "Restaurant Bivouac",
-  "Restaurant Helena",
-  "Restaurant Les Mômes",
-  "Restaurant Stanley",
-  "Restaurant Toqué!",
-  "Rose Ross",
-  "Rosélys"
+  "Église Saint-Charles"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 44,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 217,
-   "heures_trouvees": 1019,
-   "salles_trouvees": 1033
+   "heures_trouvees": 1063,
+   "salles_trouvees": 1063
   },
   "formulaire": {
    "lignes": 23,
@@ -270,7 +235,6 @@
    "2026-12-30 : « NEON – Back to the 80s » (Le Balcon) = « Back to the 80s with NEON » (Le Balcon)",
    "2026-12-30 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues – Édition du temps des fêtes » (Théâtre St-Denis)",
    "2026-12-31 : « Dawn Tyler Watson – Soirée du Nouvel An » (Upstairs Jazz Bar & Grill) = « Dawn Tyler Watson – New Year's Eve » (Upstairs Jazz Bar & Grill)",
-   "2026-12-31 : « Grand Minuit de Montréal » (Vieux-Port de Montréal) = « Grand Minuit de Montréal » (Quai Jacques-Cartier)",
    "2026-12-31 : « Midnight in Montreal – Hôtel Place d'Armes » (Hôtel Place d'Armes) = « Hôtel Place d'Armes – Midnight in Montreal » (Hôtel Place d'Armes)",
    "2026-12-31 : « Growve – Édition Nouvel An (NYE special edition) » (Turbo Haüs) = « Growve – NYE Special Edition » (Turbo Haüs)",
    "2026-12-31 : « Party du jour de l'an » (Le Cheval Blanc) = « Party du Jour de l'An – L'Orchestre Équestre » (ChevalBlancMTL)",
@@ -313,25 +277,143 @@
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "David Binney Quartet",
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Alex Bellegarde Trio",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "genre concordant : jazz"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "genre concordant : jazz"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "même artiste que sur deezer (album floating)"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "Esirena"
+   },
+   {
+    "nom": "DJ Fred Savard"
+   },
+   {
+    "nom": "Cihan Abla"
+   },
+   {
+    "nom": "Orchestra 2"
+   },
+   {
+    "nom": "US AGAINST THE WORLD",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre rock ≠ monde"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Pier-Luc Funk"
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "Yoann Van Den Berg"
+   },
+   {
+    "nom": "Teresa Guilarte"
+   },
+   {
+    "nom": "GURAFIKU",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Jean-Yves Péron"
+   },
+   {
+    "nom": "Children of Sabbath"
+   },
+   {
+    "nom": "Mile End Tantshoyz"
+   },
+   {
+    "nom": "Glenti"
+   },
+   {
+    "nom": "Lateef Martin"
+   },
+   {
+    "nom": "Franck Sylvestre"
+   },
+   {
+    "nom": "Klezmer Contra"
+   }
+  ],
   "qualite": {
-   "regles": 97,
+   "regles": 157,
    "contreverif": {
-    "non relues (limite)": 196
+    "lien mort remplacé": 12,
+    "date absente de la page": 49,
+    "date confirmée": 78,
+    "page illisible": 57
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 58,
-   "evenements": 3092,
-   "sans_heure": 163,
-   "lieu_a_confirmer": 32,
+   "archives_ajouts": 0,
+   "evenements": 3090,
+   "sans_heure": 119,
+   "lieu_a_confirmer": 2,
    "fiches_ville_pi": 1470,
    "liens_salle": {
-    "agregateur": 526,
-    "page du spectacle chez la salle": 139,
-    "accueil du site de la salle": 128,
+    "agregateur": 524,
+    "page du spectacle chez la salle": 155,
+    "accueil du site de la salle": 110,
     "salle introuvable : agrégateur gardé": 259,
-    "pages lues": 0
+    "pages lues": 209
    }
   }
  },
