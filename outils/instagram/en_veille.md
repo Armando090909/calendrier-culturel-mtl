@@ -14,6 +14,7 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | Le Grand Lionel | @le_grand_lionel | 2024-06-16 | 2024-06-16 | éliminé : aucune publication depuis un an |
 | The Wheel Club | @wheelclubndg | 2024-09-05 | 2024-09-05 | éliminé : aucune publication depuis un an |
 | Galerie Roussil | @galerieroussil1 | 2025-05-30 | 2025-05-30 | éliminé : aucune publication depuis un an |
+| Gallerie Roussil | @galerieroussil1 | 2025-05-30 | 2025-05-30 | éliminé : aucune publication depuis un an |
 | NPC | @npc.lounge | 2025-06-26 | 2025-06-26 | éliminé : aucune publication depuis un an |
 | Galerie 2790 | @galerie2790 | 2025-10-17 | 2025-10-17 | éliminé : aucune publication depuis un an |
 | Théâtre Colas | @theatrecolas | 2026-01-16 | 2026-01-16 | ok |
@@ -29,6 +30,7 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | OFFTA | @offtamtl | 2026-06-12 | 2026-06-12 | ok |
 | Galerie Lacerte art contemporain | @galerie_lacerte | 2026-06-20 | 2026-06-20 | ok |
 | Théâtre de l'Esquisse | @mosaiq_kollectiv | 2026-07-16 | 2026-07-16 | ok |
+| Mardenart | @mardenart.gallery | 2026-07-31 | 2026-07-31 | ok |
 | Unikorn | @unikornparties | 2026-08-26 | 2026-08-26 | ok |
 | Bar Nadia | @lenadiamtl | 2026-08-27 | 2026-08-27 | ok |
 | Entrepôts Dominion | @entrepotsdominion | 2026-09-08 | 2026-09-08 | ok |
@@ -42,9 +44,11 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | Cabaret de Curiosités | @cabaretdecuriosites | 2026-10-16 | 2026-10-16 | ok |
 | btwn.us | @btwnus.studio | 2026-10-20 | 2026-10-20 | ok |
 | Théâtre Mirella et Lino Saputo | @ldv_centre | 2026-10-21 | 2026-10-21 | ok |
+| Cinema Politica Concordia | @cinema.politica | 2026-10-27 | 2026-10-27 | ok |
 | Festival Accès Asie | @festivalaccesasie | 2026-10-28 | 2026-10-28 | ok |
 | MESSY | @thatsmessy | 2026-10-29 | 2026-10-29 | ok |
 | Galerie Hugues Charbonneau | @galerie_hugues_charbonneau | 2026-11-04 | 2026-11-04 | ok |
+| Théâtre de l'Oeil | @theatredeloeil | 2026-11-05 | 2026-11-05 | ok |
 | Théâtre MainLine | @mainlinetheatre | 2026-11-06 | 2026-11-06 | ok |
 | Caché | @cachemontreal | 2026-11-07 | 2026-11-07 | ok |
 | The Comedy Nest | @thecomedynest | 2026-11-07 | 2026-11-07 | ok |
@@ -63,3 +67,5 @@ Revus une fois par mois ; reviennent dans la lecture s'ils publient de nouveau ;
 | Bain Mathieu | @bainmathieu | 2026-11-23 | 2026-11-23 | ok |
 | Les Enfants du Rock | @lesenfantsdurock17 | 2026-11-23 | 2026-11-23 | ok |
 | Church St. Pub | @churchst.pub | 2026-11-26 | 2026-11-26 | ok |
+| Roller Disco Montreal | @roller_disco_montreal | 2026-11-27 | 2026-11-27 | ok |
+| Roma Receptions | @romareceptions | 2026-11-27 | 2026-11-27 | ok |
