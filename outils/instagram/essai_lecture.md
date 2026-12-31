@@ -1,5 +1,5 @@
 # Essai de lecture Instagram — 2026-12-31
-Total : 368 événements, 198 salles.
+Total : 374 événements, 198 salles.
 
 ## Agora de la danse (@agoradanse) — 4 événement(s)
 - 2027-02-24 --:-- · LABOUR (Parts+Labour) · Agora de la danse · danse · certitude moyenne · [publication](https://www.instagram.com/p/Dg8EcBLy1c2/)
@@ -749,18 +749,24 @@ Total : 368 événements, 198 salles.
 
 ## Articule (@articulemtl) — 0 événement(s)
 
-## lastgenerationcanada (@None) — 0 événement(s) — ERREUR : compte inconnu
+## lastgenerationcanada (@lastgenerationcanada) — 1 événement(s)
+- 2027-01-09 14:00 · Manifestation contre le projet de loi C-39 · Square Phillips · autre · certitude moyenne · [publication](https://www.instagram.com/p/Dhi6o6euZ4J/)
 
-## frapru.logement (@None) — 0 événement(s) — ERREUR : compte inconnu
+## frapru.logement (@frapru.logement) — 0 événement(s)
 
-## reseaudaide (@None) — 0 événement(s) — ERREUR : compte inconnu
+## reseaudaide (@reseaudaide) — 0 événement(s)
 
-## meresaufront (@None) — 0 événement(s) — ERREUR : compte inconnu
+## meresaufront (@meresaufront) — 0 événement(s)
 
-## irischercheurs (@None) — 0 événement(s) — ERREUR : compte inconnu
+## irischercheurs (@irischercheurs) — 0 événement(s)
 
-## cdhal.ddhh (@None) — 0 événement(s) — ERREUR : compte inconnu
+## cdhal.ddhh (@cdhal.ddhh) — 0 événement(s)
 
-## lad_mtl (@None) — 0 événement(s) — ERREUR : compte inconnu
+## lad_mtl (@lad_mtl) — 5 événement(s)
+- 2027-01-12 --:-- · Can AI Find the Next Cure? · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
+- 2027-01-19 --:-- · Where Do You Draw the Line at Work? · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
+- 2027-01-25 --:-- · Can Mindfulness Transform How We Experience Life? · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
+- 2027-01-26 --:-- · What the Words You Say Say About You · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
+- 2027-01-28 --:-- · Last Call for the Wild · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
 
-## cpconcordia (@None) — 0 événement(s) — ERREUR : compte inconnu
+## cpconcordia (@cpconcordia) — 0 événement(s)
