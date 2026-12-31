@@ -6,7 +6,7 @@
   "titre vide": 1,
   "annulée": 1,
   "page de la sortie disparue": 13,
-  "date absente de la page officielle": 46,
+  "date absente de la page officielle": 50,
   "heures différentes selon les sources": 70
  },
  "journal": [
@@ -299,6 +299,33 @@
    "url": "https://noeldansleparc.com/"
   },
   {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Visite guidée de l'exposition Foi ou feu (en anglais)",
+   "date": "2026-12-31",
+   "lieu": "Centre PHI",
+   "source": "salles",
+   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Visite guidée de l'exposition Foi ou feu (en français)",
+   "date": "2027-01-02",
+   "lieu": "Centre PHI",
+   "source": "salles",
+   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Visite guidée de l'exposition Foi ou feu (en anglais)",
+   "date": "2027-01-03",
+   "lieu": "Centre PHI",
+   "source": "salles",
+   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
+  },
+  {
    "regle": "page de la sortie disparue",
    "action": "lien remplacé par l'accueil du site",
    "titre": "Ikiru — séance",
@@ -490,6 +517,24 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
+   "titre": "LUMEN — Dernière nuit (Bakermat, Vandelux)",
+   "date": "2026-12-31",
+   "lieu": "New City Gas",
+   "source": "salles",
+   "url": "https://newcitygas.com/evenements/lumen/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Visite guidée de l'exposition HYMNES (en anglais)",
+   "date": "2027-01-01",
+   "lieu": "Centre PHI",
+   "source": "salles",
+   "url": "https://phi.ca/fr/evenements/visite-guidee-de-lexposition-stephanie-comilang-hymnes/"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
    "titre": "Guillaume Martineau – Plays the Beatles",
    "date": "2027-01-01",
    "lieu": "Upstairs Jazz Bar & Grill",
@@ -594,15 +639,6 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/la-bola-negra-2027-01-02-1215"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Visite guidée de l'exposition Foi ou feu (en français)",
-   "date": "2027-01-02",
-   "lieu": "Centre PHI",
-   "source": "salles",
-   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1443,11 +1479,10 @@
   }
  ],
  "contreverif": {
-  "page illisible": 48,
+  "page illisible": 56,
   "lien mort remplacé": 13,
   "date confirmée": 69,
-  "date absente de la page": 46,
-  "non relues (limite)": 12
+  "date absente de la page": 50
  },
  "controle": null,
  "sources_a_surveiller": [
