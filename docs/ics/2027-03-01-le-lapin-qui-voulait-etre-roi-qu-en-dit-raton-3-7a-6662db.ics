@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-01-le-lapin-qui-voulait-etre-roi-qu-en-dit-raton-3-7a-6662db@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270301T100000
+DTEND;TZID=America/Toronto:20270301T120000
+SUMMARY:Le lapin qui voulait être roi - Qu'en dit raton? (3-7ans)
+LOCATION:Espace du Cœur-Nomade\, Montréal
+URL:https://montreal.ca/evenements/le-lapin-qui-voulait-etre-roi-quen-dit-r
+ aton-3-7ans-125025
+DESCRIPTION:Le Lapin qui voulait devenir roi est présenté à l'Espace du 
+ Coeur-Nomade le 1er mars vers 10 h (4-7 ans).\nPrix : Gratuit\nDétails : 
+ https://lepointdevente.com/billets/8zy270301003\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

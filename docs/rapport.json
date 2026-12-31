@@ -1,22 +1,19 @@
 {
  "date": "2026-12-31",
  "statut": "publié",
- "evenements": 3147,
+ "evenements": 3146,
  "expositions": 231,
  "nouvelles_salles": [
-  "Gymnase du CÉDA",
-  "MTL Chango",
-  "Montréal",
-  "Yer'Mad"
+  "Montréal"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 30,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 217,
-   "heures_trouvees": 1055,
-   "salles_trouvees": 1062
+   "heures_trouvees": 1085,
+   "salles_trouvees": 1085
   },
   "formulaire": {
    "lignes": 24,
@@ -238,7 +235,7 @@
     "decision": "publié",
     "raison": "concert plausible à Montréal, titre, date, lieu et lien cohérents",
     "message": "",
-    "nouveau": true,
+    "nouveau": false,
     "date": "09/02/2027",
     "lieu": "Salle Pierre-Mercure, Centre Pierre-Péladeau, Montréal"
    }
@@ -247,7 +244,6 @@
    "2026-12-31 : « Dawn Tyler Watson – Soirée du Nouvel An » (Upstairs Jazz Bar & Grill) = « Dawn Tyler Watson – New Year's Eve » (Upstairs Jazz Bar & Grill)",
    "2026-12-31 : « Chase & Ovation: New Year's Eve, hommage à Prince » (Lakeshore Players Theatre) = « Chase & Ovation – Tribute to Prince (spectacle du  » (Hanifl Performing Arts Centre)",
    "2026-12-31 : « New Year's Eve Early Comedy » (Deli Planet) = « Early New Year's Eve 2026 Comedy Show in Montreal  » (Comedyville)",
-   "2026-12-31 : « Midnight in Montreal – Hôtel Place d'Armes » (Hôtel Place d'Armes) = « Hôtel Place d'Armes – Midnight in Montreal » (Hôtel Place d'Armes)",
    "2026-12-31 : « Growve – Édition Nouvel An (NYE special edition) » (Turbo Haüs) = « Growve – NYE Special Edition » (Turbo Haüs)",
    "2026-12-31 : « New Year's Eve Underground » (Estrella) = « New Year's Eve 2026 Underground Comedy in Montreal » (Comedyville)",
    "2026-12-31 : « PARTY DU JOUR DE L'AN » (Stock Cabaret) = « Party du Jour de l'An – L'Orchestre Équestre » (ChevalBlancMTL)",
@@ -301,25 +297,74 @@
    "2027-02-11 : « Pier-Luc Funk » (Amphithéâtre) = « PIER-LUC FUNK &#8211; SUPPLÉMENTAIRE » (Gesù)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
+  "catalogues": [
+   {
+    "nom": "Electric Street Band"
+   },
+   {
+    "nom": "KNEESPLİNT"
+   },
+   {
+    "nom": "Opéra de Montréal"
+   },
+   {
+    "nom": "O Som Do Fado"
+   },
+   {
+    "nom": "Laura Ouistiti"
+   },
+   {
+    "nom": "Morgan Garrett",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Chloé Chabanole"
+   },
+   {
+    "nom": "Pablo Majlis"
+   },
+   {
+    "nom": "LE ROI EST NUL"
+   },
+   {
+    "nom": "Guillaume Goupil"
+   },
+   {
+    "nom": "Gabrielle Girard"
+   },
+   {
+    "nom": "Monème"
+   },
+   {
+    "nom": "Yohan Lastre"
+   }
+  ],
   "qualite": {
-   "regles": 96,
+   "regles": 162,
    "contreverif": {
-    "non relues (limite)": 187
+    "page illisible": 54,
+    "lien mort remplacé": 13,
+    "date confirmée": 70,
+    "date absente de la page": 50
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 51,
-   "evenements": 3147,
-   "sans_heure": 161,
-   "lieu_a_confirmer": 25,
+   "archives_ajouts": 0,
+   "evenements": 3146,
+   "sans_heure": 120,
+   "lieu_a_confirmer": 2,
    "fiches_ville_pi": 1470,
    "liens_salle": {
-    "agregateur": 545,
-    "salle introuvable : agrégateur gardé": 270,
-    "accueil du site de la salle": 132,
-    "page du spectacle chez la salle": 143,
-    "pages lues": 0
+    "agregateur": 544,
+    "salle introuvable : agrégateur gardé": 269,
+    "accueil du site de la salle": 116,
+    "page du spectacle chez la salle": 159,
+    "pages lues": 208
    }
   }
  },
