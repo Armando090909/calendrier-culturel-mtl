@@ -749,9 +749,6 @@ Total : 374 événements, 198 salles.
 
 ## Articule (@articulemtl) — 0 événement(s)
 
-## lastgenerationcanada (@lastgenerationcanada) — 1 événement(s)
-- 2027-01-09 14:00 · Manifestation contre le projet de loi C-39 · Square Phillips · autre · certitude moyenne · [publication](https://www.instagram.com/p/Dhi6o6euZ4J/)
-
 ## frapru.logement (@frapru.logement) — 0 événement(s)
 
 ## reseaudaide (@reseaudaide) — 0 événement(s)
@@ -770,3 +767,6 @@ Total : 374 événements, 198 salles.
 - 2027-01-28 --:-- · Last Call for the Wild · lad_mtl · autre · certitude moyenne · [publication](https://www.instagram.com/p/DhLY7XODbbd/)
 
 ## cpconcordia (@cpconcordia) — 0 événement(s)
+
+## lastgenerationcanada (@lastgenerationcanada) — 1 événement(s)
+- 2027-01-09 14:00 · Manifestation contre le projet de loi C-39 · Square Phillips · autre · certitude moyenne · [publication](https://www.instagram.com/p/Dhi6o6euZ4J/)
