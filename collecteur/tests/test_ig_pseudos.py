@@ -20,5 +20,18 @@ class TestPseudos(unittest.TestCase):
         self.assertIsNone(pseudo("Beaconsfield – calendrier"))
 
 
+    def test_annee_seule(self):
+        try:
+            from ig_lecture import annee_seule
+        except ImportError as e:
+            self.skipTest(f"ig_lecture non importable : {e}")
+        ev = {"date": "2027-01-09", "publie_le": "2026-12-29", "deduction": "devine"}
+        self.assertEqual(annee_seule(ev, "Rejoignez-nous au Square Phillips le 9 janvier à 14h"), "annee")
+        self.assertEqual(annee_seule(ev, "Bientôt, restez à l'affût"), "devine")
+        loin = {"date": "2027-09-09", "publie_le": "2026-12-29", "deduction": "devine"}
+        self.assertEqual(annee_seule(loin, "le 9 septembre"), "devine")
+        self.assertEqual(annee_seule({"deduction": "aucune"}, "le 9 janvier"), "aucune")
+
+
 if __name__ == "__main__":
     unittest.main()

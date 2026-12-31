@@ -209,6 +209,7 @@ def main():
             if isinstance(i, int) and 0 <= i < len(pubs):
                 ev["lien"] = pubs[i].get("permalink")
                 ev["publie_le"] = pubs[i]["timestamp"][:10]
+                ev["deduction"] = annee_seule(ev, pubs[i].get("caption") or "")
         evs = [e for e in evs if isinstance(e.get("date"), str) and auj.isoformat() <= e["date"] <= fin.isoformat()]
         sortie["salles"][nom] = dict(fiche, evenements=sorted(evs, key=lambda e: (e["date"], e.get("heure") or "")))
         print(f"{nom} (@{compte}) : {len(pubs)} publications, {images} affiches, {len(evs)} événements")
@@ -240,6 +241,20 @@ def pseudo(nom: str) -> str | None:
     if re.fullmatch(r"[a-z0-9_.]{2,30}", n):
         return n
     return None
+
+
+def annee_seule(ev: dict, legende: str) -> str | None:
+    """(31 déc. 2026) « Le 9 janvier à 14 h », publié le 29 déc. : seule l'année est déduite, et elle ne fait aucun doute.
+    Si la publication écrit le jour et le mois et que la date tombe dans les 120 jours qui suivent la publication,
+    la date n'est plus « devinée » (sinon la manifestation du 9 janv. de Last Generation était écartée)."""
+    d = ev.get("deduction")
+    if d != "devine" or not ia_date(legende):
+        return d
+    try:
+        ecart = (date.fromisoformat(ev["date"]) - date.fromisoformat(ev["publie_le"])).days
+    except (KeyError, TypeError, ValueError):
+        return d
+    return "annee" if 0 <= ecart <= 120 else d
 
 
 def publiable(e: dict, auj: date) -> bool:
