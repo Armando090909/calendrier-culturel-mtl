@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-14-ateliers-50-cdaf2b@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270114T100000
+DTEND;TZID=America/Toronto:20270114T120000
+SUMMARY:Ateliers 50 +
+LOCATION:Espace Saint-André – Studio C\, Montréal
+URL:https://www.instagram.com/p/DhGPVwdmT-q/
+DESCRIPTION:Atelier de danse contemporaine adapté aux personnes de 50 ans 
+ et plus\, offert le jeudi de 10 h à 12 h du 14 janvier au 27 mai\, inscri
+ ptions via le site ou info@circuit-est.qc.ca.\nDétails : https://www.inst
+ agram.com/p/DhGPVwdmT-q/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

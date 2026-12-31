@@ -6,8 +6,8 @@
   "titre vide": 1,
   "annulée": 1,
   "page de la sortie disparue": 13,
-  "date absente de la page officielle": 50,
-  "heures différentes selon les sources": 69
+  "date absente de la page officielle": 46,
+  "heures différentes selon les sources": 70
  },
  "journal": [
   {
@@ -292,47 +292,11 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Film pour la famille (matinée cinéma)",
+   "titre": "Film pour la famille",
    "date": "2026-12-31",
    "lieu": "Parc La Fontaine",
    "source": "salles",
    "url": "https://noeldansleparc.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Visite guidée de l'exposition Foi ou feu (in English)",
-   "date": "2026-12-31",
-   "lieu": "Centre PHI",
-   "source": "salles",
-   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Visite guidée de l'exposition ANTHEMS (in English)",
-   "date": "2027-01-01",
-   "lieu": "Centre PHI",
-   "source": "salles",
-   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Visite guidée de l'exposition Foi ou feu (en français)",
-   "date": "2027-01-02",
-   "lieu": "Centre PHI",
-   "source": "salles",
-   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "Visite guidée de l'exposition Foi ou feu (in English)",
-   "date": "2027-01-03",
-   "lieu": "Centre PHI",
-   "source": "salles",
-   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
   },
   {
    "regle": "page de la sortie disparue",
@@ -436,7 +400,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Modèle Vivant",
+   "titre": "Modèle vivant",
    "date": "2026-12-31",
    "lieu": "Livart",
    "source": "salles",
@@ -508,7 +472,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "SAT NYE — ALL NIGHT",
+   "titre": "SAT NYE — All Night",
    "date": "2026-12-31",
    "lieu": "SAT",
    "source": "salles",
@@ -522,15 +486,6 @@
    "lieu": "Le Studio TD",
    "source": "sorstu",
    "url": "https://lestudiotd.com/"
-  },
-  {
-   "regle": "date absente de la page officielle",
-   "action": "observée (rien changé)",
-   "titre": "LUMEN — Bakermat",
-   "date": "2026-12-31",
-   "lieu": "New City Gas",
-   "source": "salles",
-   "url": "https://newcitygas.com/evenements/lumen/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -589,7 +544,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Jeu de cherche-et-trouve « Entre décor et dévotion »",
+   "titre": "Jeu de cherche-et-trouve « Entre décor et dévotion » (détectives en herbe)",
    "date": "2027-01-02",
    "lieu": "Musée des Hospitalières de l'Hôtel-Dieu de Montréal",
    "source": "salles",
@@ -598,7 +553,7 @@
   {
    "regle": "date absente de la page officielle",
    "action": "observée (rien changé)",
-   "titre": "Jeu de cherche-et-trouve « Entre décor et dévotion »",
+   "titre": "Jeu de cherche-et-trouve « Entre décor et dévotion » (détectives en herbe)",
    "date": "2027-01-03",
    "lieu": "Musée des Hospitalières de l'Hôtel-Dieu de Montréal",
    "source": "salles",
@@ -639,6 +594,15 @@
    "lieu": "Cinéma Public",
    "source": "salles",
    "url": "https://cinemapublic.ca/seances/la-bola-negra-2027-01-02-1215"
+  },
+  {
+   "regle": "date absente de la page officielle",
+   "action": "observée (rien changé)",
+   "titre": "Visite guidée de l'exposition Foi ou feu (en français)",
+   "date": "2027-01-02",
+   "lieu": "Centre PHI",
+   "source": "salles",
+   "url": "https://phi.ca/fr/evenements/visites-guidees-williams-lam/"
   },
   {
    "regle": "date absente de la page officielle",
@@ -1155,6 +1119,15 @@
   },
   {
    "regle": "heures différentes selon les sources",
+   "action": "20:00 gardée (instagram.com), 19:00 écartée (wiggleroom.ca)",
+   "titre": "The Slow Burn",
+   "date": "2027-01-07",
+   "lieu": "Wiggle Room",
+   "source": "salles",
+   "url": "https://www.instagram.com/p/DhloZ0dpQqp/"
+  },
+  {
+   "regle": "heures différentes selon les sources",
    "action": "10:15 gardée (beaconsfield.ca), 11:00 écartée (montreal.ca)",
    "titre": "Heure du conte en mouvement",
    "date": "2027-01-13",
@@ -1470,10 +1443,11 @@
   }
  ],
  "contreverif": {
-  "page illisible": 54,
+  "page illisible": 48,
   "lien mort remplacé": 13,
-  "date confirmée": 70,
-  "date absente de la page": 50
+  "date confirmée": 69,
+  "date absente de la page": 46,
+  "non relues (limite)": 12
  },
  "controle": null,
  "sources_a_surveiller": [
@@ -1582,7 +1556,7 @@
   {
    "source": "sat.qc.ca",
    "erreurs": 23,
-   "sorties": 293,
+   "sorties": 294,
    "taux": 7.8
   },
   {
@@ -1617,7 +1591,7 @@
   }
  ],
  "recoupees": {
-  "total": 3146,
-  "deux_sources_ou_plus": 214
+  "total": 3167,
+  "deux_sources_ou_plus": 220
  }
 }
