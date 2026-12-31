@@ -125,23 +125,33 @@ def image_de(m):
 def main():
     # une lecture par jour au plus (le workflow démarre après chaque collecte) ; FORCER=1 pour relire
     sortie_c = RACINE / "collecteur/cache/instagram_lecture.json"
-    if os.environ.get("FORCER") != "1" and sortie_c.exists() and \
+    # (31 déc. 2026) déjà lu aujourd'hui : seulement les comptes ajoutés depuis (ou « compte inconnu »), fusionnés au reste
+    deja = {}
+    f_essai = DOSSIER / "essai_lecture.json"
+    if os.environ.get("FORCER") != "1" and sortie_c.exists() and f_essai.exists() and \
             json.loads(sortie_c.read_text()).get("date") == date.today().isoformat():
-        print("Déjà lu aujourd'hui.")
-        return
+        prec = json.loads(f_essai.read_text())
+        if prec.get("date") == date.today().isoformat():
+            deja = {n: f for n, f in prec.get("salles", {}).items() if f.get("erreur") != "compte inconnu"}
     jeton, page = os.environ["IG_LECTURE_JETON"], os.environ["FACEBOOK_PAGE_ID"]
     ig = requests.get(f"{BASE}/{page}", params={"fields": "instagram_business_account{id}", "access_token": jeton},
                       timeout=30).json()["instagram_business_account"]["id"]
     comptes = {n.strip(): v for n, v in json.loads((DOSSIER / "comptes.json").read_text()).items()}  # (25 déc.) noms à espace final
     liste = DOSSIER / ("lecture.txt" if (DOSSIER / "lecture.txt").exists() else "essai_lecture.txt")
     noms = [l.strip() for l in liste.read_text().splitlines() if l.strip() and not l.startswith("#")]
+    if deja:
+        noms = [n for n in noms if n not in deja]
+        if not noms:
+            print("Déjà lu aujourd'hui.")
+            return
+        print(f"Déjà lu aujourd'hui ; comptes ajoutés depuis : {', '.join(noms)}")
     auj = date.today()
     fin = auj + timedelta(days=FENETRE)
-    sortie = {"date": auj.isoformat(), "salles": {}}
+    sortie = {"date": auj.isoformat(), "salles": dict(deja)}
     f_mentions = DOSSIER / "mentions.json"
     mentions = json.loads(f_mentions.read_text()) if f_mentions.exists() else {}
     for nom in noms:
-        compte = (comptes.get(nom) or {}).get("instagram")
+        compte = (comptes.get(nom) or {}).get("instagram") or pseudo(nom)
         affiche_nom = (comptes.get(nom) or {}).get("nom_ig") or nom.lstrip("@") if nom.startswith("@") else nom
         fiche = {"compte": compte}
         if not compte:
@@ -218,6 +228,18 @@ def main():
     (RACINE / "collecteur/cache/instagram_lecture.json").write_text(json.dumps(
         {"date": auj.isoformat(), "evenements": pour_collecte}, ensure_ascii=False, indent=1))
     (DOSSIER / "essai_lecture.md").write_text(rapport(sortie))
+
+
+def pseudo(nom: str) -> str | None:
+    """(31 déc. 2026) Une ligne de lecture.txt qui est un pseudo Instagram (« @x » ou « x_y.z » tout en minuscules,
+    comme « lastgenerationcanada ») est lue directement, sans passer par le recensement (comptes.json). Un nom de
+    salle (« Barfly », « Bar Datcha ») n'est pas pris pour un pseudo."""
+    n = nom.strip()
+    if re.fullmatch(r"@[A-Za-z0-9_.]{2,30}", n):
+        return n[1:]
+    if re.fullmatch(r"[a-z0-9_.]{2,30}", n):
+        return n
+    return None
 
 
 def publiable(e: dict, auj: date) -> bool:
