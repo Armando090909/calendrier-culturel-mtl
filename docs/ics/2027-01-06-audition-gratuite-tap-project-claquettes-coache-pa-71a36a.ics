@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-06-audition-gratuite-tap-project-claquettes-coache-pa-71a36a@cc
+ mtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270106T203000
+DTEND;TZID=America/Toronto:20270106T223000
+SUMMARY:Audition gratuite Tap Project (claquettes) coaché par Sydney Armit
+ age
+LOCATION:Cat's Corner\, Montréal
+URL:https://www.catscorner.ca/
+DESCRIPTION:Essai et audition gratuits pendant les portes ouvertes pour le 
+ Tap Project\, une troupe de claquettes tous niveaux qui se réunit tous le
+ s mercredis à 20h30.\nPrix : Gratuit\nDétails : https://www.catscorner.c
+ a/\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

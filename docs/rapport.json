@@ -1,23 +1,28 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "statut": "publié",
- "evenements": 3090,
- "expositions": 232,
- "nouvelles_salles": [],
+ "evenements": 3147,
+ "expositions": 231,
+ "nouvelles_salles": [
+  "Gymnase du CÉDA",
+  "MTL Chango",
+  "Montréal",
+  "Yer'Mad"
+ ],
  "notes": {
   "fiches_ville": {
    "lues": 0,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 217,
-   "heures_trouvees": 1063,
-   "salles_trouvees": 1063
+   "heures_trouvees": 1055,
+   "salles_trouvees": 1062
   },
   "formulaire": {
-   "lignes": 23,
+   "lignes": 24,
    "oui": 7,
    "non": 0,
-   "acceptees_auto": 14,
+   "acceptees_auto": 15,
    "ia": true,
    "colonnes": [
     "Horodateur",
@@ -49,12 +54,12 @@
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "05/03/2027",
-     "raison": "après le 2027-02-28"
+     "raison": "après le 2027-03-01"
     },
     {
      "titre": "Soirée de danse swing avec musique live",
      "date saisie": "23/04/2027",
-     "raison": "après le 2027-02-28"
+     "raison": "après le 2027-03-01"
     },
     {
      "titre": "Les Fils du Curé en spectacle au Jockey",
@@ -74,12 +79,12 @@
     {
      "titre": "A Little Night Mischief : musique classique, burlesque et humour",
      "date saisie": "13/03/2027",
-     "raison": "après le 2027-02-28"
+     "raison": "après le 2027-03-01"
     },
     {
      "titre": "Debout·tes/Stand-up",
      "date saisie": "10/03/2027",
-     "raison": "après le 2027-02-28"
+     "raison": "après le 2027-03-01"
     }
    ]
   },
@@ -227,132 +232,94 @@
     "nouveau": false,
     "date": "10/03/2027",
     "lieu": "les sans-taverne"
+   },
+   {
+    "titre": "Orchestre de musique ancienne de Xi'an — Musiques et danses de la cour impériale des Tang",
+    "decision": "publié",
+    "raison": "concert plausible à Montréal, titre, date, lieu et lien cohérents",
+    "message": "",
+    "nouveau": true,
+    "date": "09/02/2027",
+    "lieu": "Salle Pierre-Mercure, Centre Pierre-Péladeau, Montréal"
    }
   ],
   "redites_retirees": [
-   "2026-12-30 : « NEON – Back to the 80s » (Le Balcon) = « Back to the 80s with NEON » (Le Balcon)",
-   "2026-12-30 : « New Orleans Blues » (Le Studio-Cabaret) = « New Orleans Blues – Édition du temps des fêtes » (Théâtre St-Denis)",
    "2026-12-31 : « Dawn Tyler Watson – Soirée du Nouvel An » (Upstairs Jazz Bar & Grill) = « Dawn Tyler Watson – New Year's Eve » (Upstairs Jazz Bar & Grill)",
+   "2026-12-31 : « Chase & Ovation: New Year's Eve, hommage à Prince » (Lakeshore Players Theatre) = « Chase & Ovation – Tribute to Prince (spectacle du  » (Hanifl Performing Arts Centre)",
+   "2026-12-31 : « New Year's Eve Early Comedy » (Deli Planet) = « Early New Year's Eve 2026 Comedy Show in Montreal  » (Comedyville)",
    "2026-12-31 : « Midnight in Montreal – Hôtel Place d'Armes » (Hôtel Place d'Armes) = « Hôtel Place d'Armes – Midnight in Montreal » (Hôtel Place d'Armes)",
    "2026-12-31 : « Growve – Édition Nouvel An (NYE special edition) » (Turbo Haüs) = « Growve – NYE Special Edition » (Turbo Haüs)",
-   "2026-12-31 : « Party du jour de l'an » (Le Cheval Blanc) = « Party du Jour de l'An – L'Orchestre Équestre » (ChevalBlancMTL)",
+   "2026-12-31 : « New Year's Eve Underground » (Estrella) = « New Year's Eve 2026 Underground Comedy in Montreal » (Comedyville)",
    "2026-12-31 : « PARTY DU JOUR DE L'AN » (Stock Cabaret) = « Party du Jour de l'An – L'Orchestre Équestre » (ChevalBlancMTL)",
-   "2027-01-01 : « Salute to Vienna – Concert du Nouvel An » (Salle Wilfrid-Pelletier) = « Hommage à Vienne – Le concert du Nouvel An » (Salle Wilfrid-Pelletier)",
-   "2027-01-02 : « Robert Charlebois – Robert en CharleboisScope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier)",
+   "2026-12-31 : « New Year's Eve Late Comedy » (Deli Planet) = « Late New Year's Eve 2026 Comedy Show in Montreal – » (Comedyville)",
+   "2026-12-31 : « New Orleans Blues – comédie musicale » (Le Studio-Cabaret) = « New Orleans Blues – Soirée du Nouvel An » (Théâtre St-Denis)",
+   "2026-12-31 : « NEW ORLEANS BLUES – Édition du temps des fêtes » (Théâtre St-Denis) = « New Orleans Blues – Soirée du Nouvel An » (Théâtre St-Denis)",
+   "2027-01-01 : « Salute to Vienna – Nouvel An » (Salle Wilfrid-Pelletier) = « Hommage à Vienne | Le concert du Nouvel An » (Salle Wilfrid-Pelletier)",
+   "2027-01-01 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
+   "2027-01-02 : « Robert Charlebois – Robert en Charlebois, Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier)",
    "2027-01-02 : « Saturday Late Night Comedy » (Estrella) = « Saturday Night Comedy » (Deli Planet)",
-   "2027-01-03 : « Robert Charlebois – Robert en CharleboisScope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier)",
+   "2027-01-03 : « Robert Charlebois – Robert en Charlebois, Scope 2 » (Salle Wilfrid-Pelletier) = « Robert Charlebois – Scope 2 » (Salle Wilfrid-Pelletier)",
    "2027-01-03 : « Yves Lambert – 50 ans, de La Bottine à aujourd'hui » (Le Studio-Cabaret) = « Yves Lambert – 50 ans, de La Bottine à aujourd'hui » (Théâtre St-Denis)",
-   "2027-01-04 : « Blair Marshall – Spectacle de magie et d'illusion » (Centre communautaire et aquatique) = « Blair Marshall – Illusionist and Magician show » (Aquatic and Community Centre)",
-   "2027-01-04 : « Illusionist and magician show » (NINI Salon à Cocktails) = « Blair Marshall – Illusionist and Magician show » (Aquatic and Community Centre)",
+   "2027-01-04 : « Blair Marshall – Illusionist and Magician show » (Aquatic and Community Centre) = « Blair Marshall – Spectacle d'illusionnisme et de m » (Aquatic and Community Centre)",
+   "2027-01-04 : « Blair Marshall – Spectacle de magie et d’illusion » (Centre communautaire et aquatique) = « Blair Marshall – Spectacle d'illusionnisme et de m » (Aquatic and Community Centre)",
+   "2027-01-04 : « Spectacle d'illusionnisme et de magie » (NINI Salon à Cocktails) = « Blair Marshall – Spectacle d'illusionnisme et de m » (Aquatic and Community Centre)",
+   "2027-01-08 : « Christine Morency » (Maison Théâtre) = « Christine Morency » (Théâtre Desjardins)",
    "2027-01-08 : « Philippe Laprise – Au Sommet » (Centre Pierre-Peladeau) = « Philippe Laprise – Au sommet » (Salle Pierre-Mercure)",
    "2027-01-08 : « Friday Late Night Comedy » (Estrella) = « Friday Night Comedy » (Deli Planet)",
+   "2027-01-08 : « Friday Late-Night Comedy in Montreal – MADMIX at 1 » (Comedyville) = « Friday Night Comedy » (Deli Planet)",
    "2027-01-09 : « Brico-contes (3 à 6 ans) » (FabricARThèque du Vieux-Saint-Laurent) = « Brico-contes du samedi » (Bibliothèque)",
    "2027-01-09 : « Spring Festival Gala » (Théâtre Maisonneuve) = « Gala de la Fête du Printemps » (Théâtre Maisonneuve)",
+   "2027-01-09 : « UNDERTALE: The Determination Symphony » (Cabaret du Casino de Montréal) = « Sam Breton au Cabaret du Casino de Montréal » (Cabaret du Casino de Montréal)",
    "2027-01-09 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
-   "2027-01-09 : « Saturday Night Comedy » (Deli Planet) = « Saturday After Dusk Comedy » (Estrella)",
+   "2027-01-09 : « Saturday Night Comedy » (Estrella) = « Saturday After Dusk Comedy » (Deli Planet)",
    "2027-01-12 : « Renée Fleming – Voice of Nature » (Maison symphonique) = « Renée Fleming – La voix de la nature » (Maison symphonique)",
    "2027-01-13 : « Renée Fleming – Voice of Nature » (Maison symphonique) = « Renée Fleming – La voix de la nature » (Maison symphonique)",
    "2027-01-15 : « Hallelujah – Timeless melodies for the soul » (Maison symphonique) = « Hallelujah – Mélodies intemporelles pour l'âme » (Maison symphonique)",
    "2027-01-15 : « domlebo – chanson francophone » (La Brassée) = « domlebo – SUPER KARAOKÉ 100% FRANCO » (La Brassée)",
-   "2027-01-16 : « Orchestre symphonique de Montréal – Lalo and Debus » (Maison symphonique) = « OSM – Lalo et Debussy : éclats ibériques » (Maison symphonique)",
+   "2027-01-16 : « Lalo and Debussy: Iberian Brilliance » (Maison symphonique) = « Orchestre symphonique de Montréal – Lalo et Debuss » (Maison symphonique)",
    "2027-01-18 : « @ @ La Sala Rossa » (La Sala Rossa) = « good shows presents: @ avec Wendy Eisenberg » (La Sala Rossa)",
    "2027-01-19 : « Isabel van Gelder @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « Isabel van Gelder » (Petit Campus)",
-   "2027-01-19 : « Metropolis in Cine-Concert » (Maison symphonique) = « Orchestre symphonique de Montréal – Metropolis en  » (Maison symphonique)",
    "2027-01-21 : « Adamo @ Club Soda » (Club Soda) = « Laurence St-Martin – Rentrée montréalaise » (Club Soda)",
    "2027-01-22 : « Guy Nantel – Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel – Bienveillant » (Salle Pierre-Mercure)",
    "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)",
    "2027-01-24 : « Do Phan Hoi + Vías – Programme double » (Tangente) = « Do Phan Hoi + Vías » (Atrium des Grands Ballets (Édifice Wilder))",
+   "2027-01-28 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose – Opéra de Montréal et Orch » (Maison symphonique)",
    "2027-01-28 : « Michel Faubert – 30 ans de contes : La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
    "2027-01-29 : « Mario Tessier – Champion » (Théâtre St-Denis) = « Mario Tessier – Champion » (Salle Pierre-Mercure)",
    "2027-01-29 : « Michel Faubert – 30 ans de contes : La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
    "2027-01-30 : « PUST (MTL) @ Turbo Haüs III » (Turbo Haüs) = « Nüshu + PUST + Goudron » (Turbo Haüs)",
    "2027-01-30 : « Soul Party @ Le Balcon » (Le Balcon) = « Uptown Avenue – Let's Boogie! Le Disco Funk & Soul » (Le Balcon)",
    "2027-01-30 : « Ilesoniq @ MTELUS » (MTELUS) = « ATLiens » (MTELUS)",
-   "2027-01-31 : « Canadian Chinese New Year Phoenix Gala » (Salle Wilfrid-Pelletier) = « Phoenix – Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
+   "2027-01-31 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose – Opéra de Montréal et Orch » (Maison symphonique)",
+   "2027-01-31 : « Le Chevalier à la rose – Richard Strauss » (Maison symphonique) = « Le Chevalier à la rose – Opéra de Montréal et Orch » (Maison symphonique)",
+   "2027-01-31 : « Opéra de Montréal – Le Chevalier à la rose » (Maison symphonique) = « Le Chevalier à la rose – Opéra de Montréal et Orch » (Maison symphonique)",
+   "2027-01-31 : « Chinese New Year Phoenix Gala » (Salle Wilfrid-Pelletier) = « Phoenix – Gala du Nouvel An Chinois au Canada » (Salle Wilfrid-Pelletier)",
    "2027-02-03 : « Lasso Sanou – Voyage au pays des griots » (Centre des musiciens du monde) = « Lasso Sanou – Voyage au pays des griots » (Église Saint-Enfant-Jésus-du-Mile-End)",
    "2027-02-03 : « Théâtre du futur – Les robots se cachent pour mour » (Théâtre de Quat'Sous) = « Théâtre du futur – Les discussions (après la repré » (Théâtre de Quat'Sous)",
    "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Tangente)",
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
+   "2027-02-11 : « Pier-Luc Funk » (Amphithéâtre) = « PIER-LUC FUNK &#8211; SUPPLÉMENTAIRE » (Gesù)",
    "2027-02-18 : « Faculté de musique de l'UdeM – Les profs de l'UdeM » (Église Saint-Viateur) = « Faculté de Musique de l'UdeM – Les Profs de l'UdeM » (Salle Claude-Champagne)"
   ],
-  "catalogues": [
-   {
-    "nom": "L'Orchestre Équestre"
-   },
-   {
-    "nom": "Alex Bellegarde Trio",
-    "deezer": {
-     "ok": true,
-     "pour": [
-      "genre concordant : jazz"
-     ],
-     "contre": []
-    },
-    "apple": {
-     "ok": true,
-     "pour": [
-      "genre concordant : jazz"
-     ],
-     "contre": []
-    },
-    "tidal": {
-     "ok": true,
-     "pour": [
-      "même artiste que sur deezer (album floating)"
-     ],
-     "contre": []
-    }
-   },
-   {
-    "nom": "Jérémie Léon"
-   },
-   {
-    "nom": "Orchestra 2"
-   },
-   {
-    "nom": "Louis Roy Potvin"
-   },
-   {
-    "nom": "Jonny Lake"
-   },
-   {
-    "nom": "Marc-André Jetté"
-   },
-   {
-    "nom": "Domenico Cortese"
-   },
-   {
-    "nom": "Monème"
-   },
-   {
-    "nom": "Viva Coldplay"
-   },
-   {
-    "nom": "KlezKabaret"
-   }
-  ],
   "qualite": {
-   "regles": 157,
+   "regles": 96,
    "contreverif": {
-    "lien mort remplacé": 12,
-    "date absente de la page": 49,
-    "date confirmée": 78,
-    "page illisible": 57
+    "non relues (limite)": 187
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 0,
-   "evenements": 3090,
-   "sans_heure": 119,
-   "lieu_a_confirmer": 2,
+   "archives_ajouts": 51,
+   "evenements": 3147,
+   "sans_heure": 161,
+   "lieu_a_confirmer": 25,
    "fiches_ville_pi": 1470,
    "liens_salle": {
-    "agregateur": 524,
-    "page du spectacle chez la salle": 155,
-    "accueil du site de la salle": 110,
-    "salle introuvable : agrégateur gardé": 259,
-    "pages lues": 92
+    "agregateur": 545,
+    "salle introuvable : agrégateur gardé": 270,
+    "accueil du site de la salle": 132,
+    "page du spectacle chez la salle": 143,
+    "pages lues": 0
    }
   }
  },
@@ -360,29 +327,28 @@
  "sources": [
   {
    "source": "Ville de Montréal – événements publics",
-   "evenements": 1462,
-   "series": 80,
+   "evenements": 1491,
+   "series": 79,
    "erreur": null,
-   "note": "repris du 2026-12-30",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "colonnes du fichier : titre, url_fiche, description, date_debut, date_fin, type_evenement, public_cible, emplacement, inscription, cout, arrondissement, titre_adresse, adresse_principale, adresse_secondaire, code_postal, lat, long, X, Y"
    ]
   },
   {
    "source": "Ask A Punk (DIY, punk, hardcore)",
-   "evenements": 17,
+   "evenements": 18,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Sors-tu? (14 prochains jours)",
-   "evenements": 164,
+   "evenements": 152,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/30/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/decembre-2026/31/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/1/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/2/?contexte=tous",
@@ -393,7 +359,8 @@
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/7/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/8/?contexte=tous",
     "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/9/?contexte=tous",
-    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/10/?contexte=tous"
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/10/?contexte=tous",
+    "page longue lue en 7 morceaux : https://sorstu.ca/calendrier-spectacles/janvier-2027/11/?contexte=tous"
    ]
   },
   {
@@ -401,7 +368,7 @@
    "evenements": 87,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/2) : https://www.songkick.com/metro-areas/27377-canada-montreal/december-2026?page=1",
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/2) : https://www.songkick.com/metro-areas/27377-canada-montreal/december-2026?page=2",
@@ -413,7 +380,7 @@
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/2) : https://www.songkick.com/metro-areas/27377-canada-montreal/january-2027?page=3",
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/2) : https://www.songkick.com/metro-areas/27377-canada-montreal/january-2027?page=4",
     "page illisible (406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/2) : https://www.songkick.com/metro-areas/27377-canada-montreal/january-2027?page=5",
-    "page illisible : données du 2026-12-24 conservées"
+    "page illisible : données du 2026-12-28 conservées"
    ]
   },
   {
@@ -421,9 +388,9 @@
    "evenements": 1,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 5 (https://espacego.com/les-spectacles/)"
+    "annonces à venir dans la page : 6 (https://espacego.com/les-spectacles/)"
    ]
   },
   {
@@ -431,7 +398,7 @@
    "evenements": 0,
    "series": 4,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://tnm.qc.ca/2026-2027, https://tnm.qc.ca/spectacles",
     "annonces à venir dans la page : 6 (https://tnm.qc.ca/)",
@@ -444,7 +411,7 @@
    "evenements": 45,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://duceppe.com/calendrier/, https://duceppe.com/50ans/, https://duceppe.com/calendrier",
     "annonces à venir dans la page : 9 (https://duceppe.com/)",
@@ -459,12 +426,12 @@
    "evenements": 22,
    "series": 5,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://rideauvert.qc.ca/spectacles/",
     "annonces à venir dans la page : 4 (https://www.rideauvert.qc.ca/)",
     "annonces à venir dans la page : 6 (https://rideauvert.qc.ca/spectacles/)",
-    "cumul : 0 sorties et 1 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 0 sorties et 1 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -472,7 +439,7 @@
    "evenements": 16,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://quatsous.com/programmation/saison-2026-2027, https://quatsous.com/programmation/saison-2026-2027/les-robots-se-cachent-pour-mourir, https://quatsous.com/programmation/saison-2026-2027/le-departement-de-la-mort",
     "annonces à venir dans la page : 4 (https://quatsous.com/)",
@@ -484,27 +451,28 @@
   {
    "source": "Théâtre Prospero",
    "evenements": 0,
-   "series": 1,
+   "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://theatreprospero.com/programmation/saisons/saison-2026-2027, https://theatreprospero.com/programmation/calendrier, https://theatreprospero.com/programmation/categories/hors-les-murs",
     "aucun événement trouvé dans 2162 caractères de texte : https://theatreprospero.com/",
     "annonces à venir dans la page : 4 (https://theatreprospero.com/)",
-    "aucun événement trouvé dans 3623 caractères de texte : https://theatreprospero.com/programmation/saisons/saison-2026-2027",
     "annonces à venir dans la page : 4 (https://theatreprospero.com/programmation/saisons/saison-2026-2027)",
     "lue dans le navigateur (automatique) : https://theatreprospero.com/programmation/calendrier",
     "aucun événement trouvé dans 847 caractères de texte : https://theatreprospero.com/programmation/calendrier",
     "annonces à venir dans la page : 0 (https://theatreprospero.com/programmation/calendrier)",
-    "annonces à venir dans la page : 4 (https://theatreprospero.com/programmation/categories/hors-les-murs)"
+    "aucun événement trouvé dans 3646 caractères de texte : https://theatreprospero.com/programmation/categories/hors-les-murs",
+    "annonces à venir dans la page : 4 (https://theatreprospero.com/programmation/categories/hors-les-murs)",
+    "cumul : 0 sorties et 1 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "La Licorne",
    "evenements": 0,
-   "series": 3,
+   "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 14 (https://theatrelalicorne.com/saisons/2026-2027/)"
    ]
@@ -514,7 +482,7 @@
    "evenements": 2,
    "series": 4,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://theatredaujourdhui.qc.ca/spectacles/madeleine, https://theatredaujourdhui.qc.ca/spectacles/ne-priez-pas-pour-nous, https://theatredaujourdhui.qc.ca/spectacles/bimbo",
     "annonces à venir dans la page : 5 (https://theatredaujourdhui.qc.ca/)",
@@ -526,14 +494,14 @@
    "evenements": 16,
    "series": 6,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 2 (https://www.denise-pelletier.qc.ca/calendrier/)",
     "récolte mince (1) : recherche élargie à https://www.denise-pelletier.qc.ca/pieces/, https://www.denise-pelletier.qc.ca/pieces/?axeptio_token=s88oixiomgvum9n27x1xl",
     "annonces à venir dans la page : 16 (https://www.denise-pelletier.qc.ca/pieces/)",
     "annonces à venir dans la page : 15 (https://www.denise-pelletier.qc.ca/pieces/?axeptio_token=s88oixiomgvum9n27x1xl)",
     "chute brutale (8 au lieu de 22) : sorties de la lecture du 2026-12-24 conservées",
-    "cumul : 1 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 1 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -541,7 +509,7 @@
    "evenements": 0,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 15 (https://www.denise-pelletier.qc.ca/pieces/)"
    ]
@@ -551,7 +519,7 @@
    "evenements": 0,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 5 (https://auxecuries.com/programmation/)"
    ]
@@ -561,7 +529,7 @@
    "evenements": 13,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page presque vide (499 caractères ; site en JavaScript ?) : https://auxecuries.tuxedobillet.com/",
     "annonces à venir dans la page : 3 (https://auxecuries.tuxedobillet.com/)",
@@ -573,7 +541,7 @@
    "evenements": 0,
    "series": 4,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://usine-c.com/saison/saison-2026-2027, https://usine-c.com/programmation/evenements/colloque-international-max-et-iris-stern-18-mac-montreal, https://usine-c.com/programmation/evenements/transameriques",
     "annonces à venir dans la page : 10 (https://usine-c.com/)",
@@ -581,7 +549,7 @@
     "aucun événement trouvé dans 9554 caractères de texte : https://usine-c.com/programmation/evenements/colloque-international-max-et-iris-stern-18-mac-montreal",
     "annonces à venir dans la page : 1 (https://usine-c.com/programmation/evenements/colloque-international-max-et-iris-stern-18-mac-montreal)",
     "aucun événement trouvé dans 7820 caractères de texte : https://usine-c.com/programmation/evenements/transameriques",
-    "annonces à venir dans la page : 2 (https://usine-c.com/programmation/evenements/transameriques)"
+    "annonces à venir dans la page : 0 (https://usine-c.com/programmation/evenements/transameriques)"
    ]
   },
   {
@@ -589,10 +557,10 @@
    "evenements": 1,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://centaurtheatre.com/fr/saison-2026-2027/, https://centaurtheatre.com/fr/programmation/",
-    "aucun événement trouvé dans 3186 caractères de texte : https://centaurtheatre.com/fr/",
+    "aucun événement trouvé dans 3096 caractères de texte : https://centaurtheatre.com/fr/",
     "annonces à venir dans la page : 4 (https://centaurtheatre.com/fr/)",
     "aucun événement trouvé dans 4929 caractères de texte : https://centaurtheatre.com/fr/saison-2026-2027/",
     "annonces à venir dans la page : 5 (https://centaurtheatre.com/fr/saison-2026-2027/)",
@@ -604,7 +572,7 @@
    "evenements": 3,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 11 (https://purchase.segalcentre.org/Events)"
    ]
@@ -614,7 +582,7 @@
    "evenements": 0,
    "series": 4,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://espacelibre.qc.ca/programmation/, https://espacelibre.qc.ca/espace-libre-reconstruction/",
     "annonces à venir dans la page : 4 (http://espacelibre.qc.ca/)",
@@ -627,7 +595,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://m-a-i.qc.ca/saison/26-27-fr/, https://www.m-a-i.qc.ca/saison/25-26-fr/, https://m-a-i.qc.ca/evenement/tributo-perro-libre/",
     "aucun événement trouvé dans 1852 caractères de texte : https://m-a-i.qc.ca/",
@@ -645,7 +613,7 @@
    "evenements": 0,
    "series": 13,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.maisontheatre.com/programmation-2026-2027/, https://www.maisontheatre.com/programmation-famille/, https://www.maisontheatre.com/nouvelle-maison-theatre/",
     "annonces à venir dans la page : 8 (https://www.maisontheatre.com/)",
@@ -657,10 +625,10 @@
   },
   {
    "source": "Théâtre Outremont",
-   "evenements": 64,
+   "evenements": 66,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://theatreoutremont.ca/programmation/, https://theatreoutremont.ca/cinema/",
     "page longue lue en 3 morceaux : http://www.theatreoutremont.ca/fr/accueil/",
@@ -673,7 +641,7 @@
    "evenements": 25,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.legesu.com/spectacles, https://legesu.com/spectacles/, https://legesu.com/expositions/",
     "annonces à venir dans la page : 7 (https://www.legesu.com/)",
@@ -682,87 +650,87 @@
   },
   {
    "source": "Espace St-Denis",
-   "evenements": 42,
-   "series": 15,
+   "evenements": 45,
+   "series": 11,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/",
     "pages de programmation lues aussi : https://espacestdenis.com/fr/programmation/, https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/, https://espacestdenis.com/fr/programmation/new-orleans-blues/",
     "annonces à venir dans la page : 6 (https://espacestdenis.com/)",
-    "annonces à venir dans la page : 19 (https://espacestdenis.com/fr/programmation/)",
+    "annonces à venir dans la page : 20 (https://espacestdenis.com/fr/programmation/)",
     "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/",
     "annonces à venir dans la page : 5 (https://espacestdenis.com/fr/programmation/grease-la-comedie-musicale/)",
     "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/new-orleans-blues/",
     "annonces à venir dans la page : 7 (https://espacestdenis.com/fr/programmation/new-orleans-blues/)",
     "page lue depuis Montréal (ordinateur) : https://espacestdenis.com/fr/programmation/yves-lambert/",
     "annonces à venir dans la page : 7 (https://espacestdenis.com/fr/programmation/yves-lambert/)",
-    "cumul : 2 sorties et 11 séries à venir de la lecture du 2026-12-27 gardées"
+    "cumul : 3 sorties et 8 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "Théâtre Sainte-Catherine",
-   "evenements": 20,
+   "evenements": 21,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "TOHU",
    "evenements": 0,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 7 (https://tohu.ca/en/season/shows?type=events)"
    ]
   },
   {
    "source": "Place des Arts",
-   "evenements": 64,
-   "series": 24,
+   "evenements": 59,
+   "series": 22,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 4 morceaux : https://www.placedesarts.com/en/programming",
-    "cumul : 5 sorties et 2 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 2 sorties et 1 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "Instagram des salles",
-   "evenements": 191,
+   "evenements": 197,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "cumul : 44 sorties et 0 séries à venir de la lecture du 2026-12-29 gardées"
+    "cumul : 71 sorties et 0 séries à venir de la lecture du 2026-12-30 gardées"
    ]
   },
   {
    "source": "Place des Arts (programmation complète)",
-   "evenements": 71,
+   "evenements": 67,
    "series": 24,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1797656400%3A1955509140&PDA-production-fr-clone%5Brange%5D%5BpriceLow%5D=0%3A1999&PDA-production-fr-clone%5Brange%5D%5BpriceHigh%5D=0%3A1999",
-    "cumul : 16 sorties et 2 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 14 sorties et 1 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "Place des Arts – destination des Fêtes",
-   "evenements": 225,
-   "series": 92,
+   "evenements": 207,
+   "series": 93,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 3 (https://www.placedesarts.com/destination-du-temps-des-fetes)",
-    "récolte mince (2) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798347600, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798944847, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1796180047%3A1798772047",
+    "récolte mince (2) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799207734, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1796183734%3A1798775734",
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798347600",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798944847",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1796180047%3A1798772047",
-    "cumul : 7 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800",
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799207734",
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1796183734%3A1798775734",
+    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -790,7 +758,7 @@
    "evenements": 3,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://orchestremetropolitain.com/fr/concerts/des-airs-de-fetes-2026/",
     "récolte mince (3) : recherche élargie à https://orchestremetropolitain.com/fr/saisons/2026-2027/, https://orchestremetropolitain.com/fr/programmation/, https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid, https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/",
@@ -799,7 +767,7 @@
     "page longue lue en 2 morceaux : https://orchestremetropolitain.com/fr/programmation/",
     "aucun événement trouvé dans 15459 caractères de texte : https://orchestremetropolitain.com/fr/programmation/",
     "page longue lue en 2 morceaux : https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid",
-    "aucun événement trouvé dans 15531 caractères de texte : https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid",
+    "aucun événement trouvé dans 15515 caractères de texte : https://orchestremetropolitain.com/fr/programmation/?show_type=hors-serie&display_mode=grid",
     "aucun événement trouvé dans 11327 caractères de texte : https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/",
     "annonces à venir dans la page : 0 (https://orchestremetropolitain.com/fr/aide-et-financement/programme-de-reconnaissance/)"
    ]
@@ -809,7 +777,7 @@
    "evenements": 1,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 6 (https://www.dansedanse.ca/fr/spectacles)"
    ]
@@ -819,7 +787,7 @@
    "evenements": 0,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 12 (https://agoradanse.com/programmation/)"
    ]
@@ -829,7 +797,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 1880 caractères de texte : https://tangentedanse.ca/en/event/",
     "annonces à venir dans la page : 10 (https://tangentedanse.ca/en/event/)"
@@ -840,7 +808,7 @@
    "evenements": 0,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 20 (https://www.lachapelle.org/en/programming/season-2026-2027)"
    ]
@@ -850,7 +818,7 @@
    "evenements": 0,
    "series": 2,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 13 (https://usine-c.com/saison/saison-2026-2027)"
    ]
@@ -878,7 +846,7 @@
    "evenements": 27,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 5659 caractères de texte : https://lepointdevente.com/lemonastere",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/lemonastere)",
@@ -887,11 +855,7 @@
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270123001)",
-    "annonces à venir dans la page : 4 (https://lepointdevente.com/billets/r9y270116002)",
-    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270130002)",
-    "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270109001)",
-    "annonces à venir dans la page : 13 (https://lepointdevente.com/billets/lesdesdrolesdemercredisdubam)",
-    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "chute brutale (7 au lieu de 30) : sorties de la lecture du 2026-12-28 conservées"
    ]
   },
   {
@@ -899,23 +863,23 @@
    "evenements": 12,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://funnation.ca/spectacles/spectacles-dhumour/"
    ]
   },
   {
    "source": "Spectaculos (humour, 6 pages)",
-   "evenements": 40,
+   "evenements": 48,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "aucun événement trouvé dans 8107 caractères de texte : https://spectaculos.ca/fr/categorie/humour/montreal?page=3",
-    "annonces à venir dans la page : 151 (https://spectaculos.ca/fr/categorie/humour/montreal?page=3)",
-    "aucun événement trouvé dans 8401 caractères de texte : https://spectaculos.ca/fr/categorie/humour/montreal?page=4",
-    "annonces à venir dans la page : 151 (https://spectaculos.ca/fr/categorie/humour/montreal?page=4)",
-    "cumul : 7 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "aucun événement trouvé dans 8094 caractères de texte : https://spectaculos.ca/fr/categorie/humour/montreal?page=3",
+    "annonces à venir dans la page : 148 (https://spectaculos.ca/fr/categorie/humour/montreal?page=3)",
+    "aucun événement trouvé dans 8446 caractères de texte : https://spectaculos.ca/fr/categorie/humour/montreal?page=4",
+    "annonces à venir dans la page : 148 (https://spectaculos.ca/fr/categorie/humour/montreal?page=4)",
+    "cumul : 11 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -923,25 +887,25 @@
    "evenements": 20,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 89 (https://evenko.ca/fr/evenements/humour)"
    ]
   },
   {
    "source": "Place des Arts (humour)",
-   "evenements": 235,
-   "series": 93,
+   "evenements": 219,
+   "series": 95,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 3 (https://www.placedesarts.com/discipline/humour)",
-    "récolte mince (3) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Humour, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798347600, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798887188",
+    "récolte mince (3) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Humour, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799154504",
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation",
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Humour",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798347600",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798347600%3A1798887188",
-    "cumul : 7 sorties et 1 séries à venir de la lecture du 2026-12-24 gardées"
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800",
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799154504",
+    "cumul : 2 sorties et 2 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -949,7 +913,7 @@
    "evenements": 4,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://centredesmusiciensdumonde.com/nouvelles/la-serie-concerts-intimes-devoile-sa-programmation-2026-2027/, https://centredesmusiciensdumonde.com/programmation/, https://centredesmusiciensdumonde.com/programmation/concerts-intimes/",
     "page longue lue en 4 morceaux : https://centredesmusiciensdumonde.com/",
@@ -1006,25 +970,25 @@
   },
   {
    "source": "The Comedy Nest",
-   "evenements": 75,
+   "evenements": 78,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://comedynest.com/shows/, https://comedynest.com/private-events/, https://www.comedynest.com/shows/",
     "page longue lue en 2 morceaux : https://www.comedynest.com/",
-    "annonces à venir dans la page : 16 (https://comedynest.com/shows/)",
+    "annonces à venir dans la page : 20 (https://comedynest.com/shows/)",
     "aucun événement trouvé dans 1983 caractères de texte : https://comedynest.com/private-events/",
     "annonces à venir dans la page : 0 (https://comedynest.com/private-events/)",
-    "annonces à venir dans la page : 20 (https://www.comedynest.com/shows/)"
+    "annonces à venir dans la page : 19 (https://www.comedynest.com/shows/)"
    ]
   },
   {
    "source": "Comedyville",
-   "evenements": 33,
+   "evenements": 40,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.comedyville.ca/comedy-show-montreal-gift-certificate/, https://www.comedyville.ca/upcoming-shows/, https://www.comedyville.ca/event-management/",
     "page longue lue en 4 morceaux : https://www.comedyville.ca/",
@@ -1047,14 +1011,14 @@
    "evenements": 17,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Montreal Art Center – Film Club",
    "evenements": 14,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Le Cinéclub de Montréal / The Film Society",
@@ -1152,49 +1116,51 @@
   },
   {
    "source": "Le Bordel Comédie Club",
-   "evenements": 41,
+   "evenements": 32,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "pages de programmation lues aussi : https://lebordel.ca/spectacles/open-mic/, https://lebordel.ca/spectacles/emile-khoury/, https://lebordel.ca/spectacles/jour-de-lan/",
+    "pages de programmation lues aussi : https://lebordel.ca/spectacles/jour-de-lan/, https://lebordel.ca/spectacles/open-mic/, https://lebordel.ca/spectacles/jessica-chartrand/",
     "trouvé dans le navigateur (automatique) : https://www.lebordel.ca/",
-    "annonces à venir dans la page : 17 (https://www.lebordel.ca/)",
+    "annonces à venir dans la page : 18 (https://www.lebordel.ca/)",
+    "annonces à venir dans la page : 1 (https://lebordel.ca/spectacles/jour-de-lan/)",
     "annonces à venir dans la page : 1 (https://lebordel.ca/spectacles/open-mic/)",
-    "annonces à venir dans la page : 1 (https://lebordel.ca/spectacles/emile-khoury/)",
-    "annonces à venir dans la page : 4 (https://lebordel.ca/spectacles/jour-de-lan/)",
-    "cumul : 6 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "annonces à venir dans la page : 2 (https://lebordel.ca/spectacles/jessica-chartrand/)",
+    "cumul : 6 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "La Cabine Comédie Club",
-   "evenements": 8,
+   "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 2948 caractères de texte : https://lacabinecomedie.ca/",
     "annonces à venir dans la page : 0 (https://lacabinecomedie.ca/)",
-    "chute brutale (0 au lieu de 8) : sorties de la lecture du 2026-12-24 conservées"
+    "chute brutale (0 au lieu de 6) : sorties de la lecture du 2026-12-24 conservées"
    ]
   },
   {
    "source": "Montreal Comedy Club",
-   "evenements": 17,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://mtlcomedyclub.com/mondays-comedy-shows, https://mtlcomedyclub.com/tuesdays-comedy-shows, https://mtlcomedyclub.com/wednesdays-comedy-shows",
     "page longue lue en 4 morceaux : https://mtlcomedyclub.com/",
-    "annonces à venir dans la page : 2 (https://mtlcomedyclub.com/mondays-comedy-shows)",
-    "annonces à venir dans la page : 2 (https://mtlcomedyclub.com/tuesdays-comedy-shows)",
+    "aucun événement trouvé dans 6180 caractères de texte : https://mtlcomedyclub.com/mondays-comedy-shows",
+    "annonces à venir dans la page : 1 (https://mtlcomedyclub.com/mondays-comedy-shows)",
+    "aucun événement trouvé dans 6201 caractères de texte : https://mtlcomedyclub.com/tuesdays-comedy-shows",
+    "annonces à venir dans la page : 1 (https://mtlcomedyclub.com/tuesdays-comedy-shows)",
     "aucun événement trouvé dans 6127 caractères de texte : https://mtlcomedyclub.com/wednesdays-comedy-shows",
     "annonces à venir dans la page : 1 (https://mtlcomedyclub.com/wednesdays-comedy-shows)",
-    "récolte mince (15) : recherche élargie à https://mtlcomedyclub.com/thursdays-comedy-shows",
+    "récolte mince (14) : recherche élargie à https://mtlcomedyclub.com/thursdays-comedy-shows",
     "aucun événement trouvé dans 6154 caractères de texte : https://mtlcomedyclub.com/thursdays-comedy-shows",
     "annonces à venir dans la page : 1 (https://mtlcomedyclub.com/thursdays-comedy-shows)",
-    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -1310,12 +1276,12 @@
   },
   {
    "source": "La Rocambolesque",
-   "evenements": 8,
+   "evenements": 7,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 8 (https://lepointdevente.com/larocambolesque)"
+    "annonces à venir dans la page : 7 (https://lepointdevente.com/larocambolesque)"
    ]
   },
   {
@@ -1368,14 +1334,14 @@
   },
   {
    "source": "La Brassée (café-concerts)",
-   "evenements": 24,
+   "evenements": 23,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://labrassee.cafe/scene",
     "annonces à venir dans la page : 6 (https://labrassee.cafe/)",
-    "annonces à venir dans la page : 22 (https://labrassee.cafe/scene)"
+    "annonces à venir dans la page : 20 (https://labrassee.cafe/scene)"
    ]
   },
   {
@@ -1411,14 +1377,15 @@
   },
   {
    "source": "Le Red Room",
-   "evenements": 23,
+   "evenements": 25,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://leredroom.com/evenements/",
     "annonces à venir dans la page : 11 (https://www.leredroom.com/)",
-    "annonces à venir dans la page : 11 (https://leredroom.com/evenements/)"
+    "annonces à venir dans la page : 11 (https://leredroom.com/evenements/)",
+    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -1437,7 +1404,7 @@
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 19 (https://www.montrealimprov.com/shows)"
    ]
@@ -1513,41 +1480,41 @@
   },
   {
    "source": "LESPACEMAKER – événements",
-   "evenements": 57,
+   "evenements": 58,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "LESPACEMAKER – formations",
-   "evenements": 88,
+   "evenements": 89,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Montréal centre-ville – événements",
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Cinémathèque québécoise – programmation",
    "evenements": 46,
    "series": 6,
    "erreur": null,
-   "note": "repris du 2026-12-30",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://www.cinematheque.qc.ca/fr/programmation/",
-    "cumul : 2 sorties et 3 séries à venir de la lecture du 2026-12-29 gardées"
+    "cumul : 2 sorties et 3 séries à venir de la lecture du 2026-12-30 gardées"
    ]
   },
   {
@@ -1566,7 +1533,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 6439 caractères de texte : https://www.upopmontreal.com/horaire/",
     "annonces à venir dans la page : 7 (https://www.upopmontreal.com/horaire/)"
@@ -1714,7 +1681,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Lectures After Dark (Eventbrite)",
@@ -1753,12 +1720,13 @@
   },
   {
    "source": "Cabaret Lion d'Or (billetterie)",
-   "evenements": 32,
+   "evenements": 30,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "page longue lue en 2 morceaux : https://lepointdevente.com/liondor"
+    "page longue lue en 2 morceaux : https://lepointdevente.com/liondor",
+    "cumul : 1 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -1766,7 +1734,7 @@
    "evenements": 17,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/lim20262027)",
     "récolte mince (6) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024, https://lepointdevente.com/billets/r9y270123001",
@@ -1774,17 +1742,17 @@
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270123001)",
-    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "Cabaret Lion d'Or (LIM et spectacles)",
-   "evenements": 4,
+   "evenements": 1,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 3 (https://cabaretliondor.com/)"
+    "annonces à venir dans la page : 9 (https://cabaretliondor.com/)"
    ]
   },
   {
@@ -1810,18 +1778,18 @@
   },
   {
    "source": "Place des Arts junior",
-   "evenements": 234,
-   "series": 91,
+   "evenements": 215,
+   "series": 89,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 3 (https://www.placedesarts.com/discipline/jeunes-publics)",
-    "récolte mince (3) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Jeunes publics, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798434000%3A1798434000, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798434000%3A1798960178",
+    "récolte mince (3) : recherche élargie à https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Jeunes publics, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799194882",
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation",
     "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5BrefinementList%5D%5Bdiscipline%5D%5B0%5D=Jeunes publics",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798434000%3A1798434000",
-    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798434000%3A1798960178",
-    "cumul : 12 sorties et 1 séries à venir de la lecture du 2026-12-24 gardées"
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1798606800",
+    "page longue lue en 4 morceaux : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Brange%5D%5BdatesTimestamp%5D=1798606800%3A1799194882",
+    "cumul : 4 sorties et 1 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -1829,10 +1797,10 @@
    "evenements": 7,
    "series": 19,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 5 morceaux : https://www.mtl.org/fr/experience/expositions-musees-montreal",
-    "chute brutale (5 au lieu de 26) : sorties de la lecture du 2026-12-21 conservées"
+    "cumul : 7 sorties et 14 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -1840,7 +1808,7 @@
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 6 (https://macm.org/quoi-faire-au-mac/)",
     "chute brutale (4 au lieu de 9) : sorties de la lecture du 2026-12-24 conservées"
@@ -1861,7 +1829,7 @@
    "evenements": 0,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 7434 caractères de texte : https://ecomusee.qc.ca/programmation/",
     "annonces à venir dans la page : 0 (https://ecomusee.qc.ca/programmation/)",
@@ -1901,10 +1869,10 @@
    "evenements": 0,
    "series": 3,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page illisible (RuntimeError: 403  (navigateur)) : https://espacepourlavie.ca/biosphere",
-    "page illisible : données du 2026-12-24 conservées"
+    "page illisible : données du 2026-12-28 conservées"
    ]
   },
   {
@@ -1912,7 +1880,7 @@
    "evenements": 0,
    "series": 32,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 32 (https://reseauartactuel.org/evenements/page/1/?intervalle=semaine)",
     "annonces à venir dans la page : 8 (https://reseauartactuel.org/evenements/page/2/?intervalle=semaine)",
@@ -2057,10 +2025,10 @@
   },
   {
    "source": "Théâtre St-Denis",
-   "evenements": 8,
-   "series": 25,
+   "evenements": 7,
+   "series": 23,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://theatrestdenis.com/",
     "pages de programmation lues aussi : https://theatrestdenis.com/fr/programmation/, https://theatrestdenis.com/fr/programmation/grease-la-comedie-musicale/, https://theatrestdenis.com/fr/programmation/new-orleans-blues/",
@@ -2071,7 +2039,7 @@
     "annonces à venir dans la page : 6 (https://theatrestdenis.com/fr/programmation/grease-la-comedie-musicale/)",
     "page lue depuis Montréal (ordinateur) : https://theatrestdenis.com/fr/programmation/new-orleans-blues/",
     "annonces à venir dans la page : 6 (https://theatrestdenis.com/fr/programmation/new-orleans-blues/)",
-    "cumul : 0 sorties et 13 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 0 sorties et 15 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -2460,10 +2428,10 @@
    "evenements": 21,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://robindesbois.ca/wp-json/wp/v2/programmation_events?per_page=20&_fields=title,link,content",
-    "cumul : 4 sorties et 0 séries à venir de la lecture du 2026-12-29 gardées"
+    "cumul : 4 sorties et 0 séries à venir de la lecture du 2026-12-30 gardées"
    ]
   },
   {
@@ -2551,7 +2519,7 @@
    "evenements": 6,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 6 morceaux : https://www.theatrerialto.ca/calendrier"
    ]
@@ -2568,26 +2536,27 @@
   },
   {
    "source": "Le Studio TD",
-   "evenements": 16,
+   "evenements": 12,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://lestudiotd.com/fr/evenements, https://lestudiotd.com/fr/evenements?vue=grille",
-    "annonces à venir dans la page : 22 (https://lestudiotd.com/fr)",
+    "annonces à venir dans la page : 3 (https://lestudiotd.com/fr)",
     "aucun événement trouvé dans 770 caractères de texte : https://lestudiotd.com/fr/evenements",
     "annonces à venir dans la page : 0 (https://lestudiotd.com/fr/evenements)",
-    "annonces à venir dans la page : 22 (https://lestudiotd.com/fr/evenements?vue=grille)"
+    "annonces à venir dans la page : 22 (https://lestudiotd.com/fr/evenements?vue=grille)",
+    "cumul : 2 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "MTELUS",
-   "evenements": 19,
+   "evenements": 20,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 92 (https://mtelus.com/fr/evenements?vue=grille)"
+    "annonces à venir dans la page : 13 (https://mtelus.com/fr/evenements?vue=grille)"
    ]
   },
   {
@@ -2595,7 +2564,7 @@
    "evenements": 13,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://casinos.lotoquebec.com/fr/montreal/bars-spectacles/cabaret-du-casino"
    ]
@@ -2717,10 +2686,10 @@
    "evenements": 14,
    "series": 15,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 27 (https://sat.qc.ca/fr/programmation/)",
-    "cumul : 2 sorties et 11 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 2 sorties et 11 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -2728,12 +2697,12 @@
    "evenements": 37,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.laughitoffmtl.ca/fr/spectacles, https://www.laughitoffmtl.ca/fr/spectacles/lundi, https://www.laughitoffmtl.ca/fr/spectacles/mardi",
     "aucun événement trouvé dans 3215 caractères de texte : https://www.laughitoffmtl.ca/fr",
     "annonces à venir dans la page : 0 (https://www.laughitoffmtl.ca/fr)",
-    "annonces à venir dans la page : 172 (https://www.laughitoffmtl.ca/fr/spectacles)",
+    "annonces à venir dans la page : 171 (https://www.laughitoffmtl.ca/fr/spectacles)",
     "annonces à venir dans la page : 3 (https://www.laughitoffmtl.ca/fr/spectacles/lundi)",
     "annonces à venir dans la page : 3 (https://www.laughitoffmtl.ca/fr/spectacles/mardi)"
    ]
@@ -2776,7 +2745,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 5631 caractères de texte : https://www.espacelarisee.com/evenements",
     "annonces à venir dans la page : 2 (https://www.espacelarisee.com/evenements)"
@@ -2838,15 +2807,15 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page presque vide (598 caractères ; site en JavaScript ?) : https://tangolibre.ca/horaires/",
     "annonces à venir dans la page : 0 (https://tangolibre.ca/horaires/)",
     "récolte mince (0) : recherche élargie à https://tangolibre.ca/activites/, https://tangolibre.ca/accueil/sinscrire/",
     "aucun événement trouvé dans 1951 caractères de texte : https://tangolibre.ca/activites/",
     "annonces à venir dans la page : 2 (https://tangolibre.ca/activites/)",
-    "page illisible (HTTPSConnectionPool(host='tangolibre.ca', port=443): Read timed out. (read timeo) : https://tangolibre.ca/accueil/sinscrire/",
-    "page illisible : données du 2026-12-24 conservées"
+    "aucun événement trouvé dans 1269 caractères de texte : https://tangolibre.ca/accueil/sinscrire/",
+    "annonces à venir dans la page : 0 (https://tangolibre.ca/accueil/sinscrire/)"
    ]
   },
   {
@@ -2935,13 +2904,14 @@
   },
   {
    "source": "Monument-National",
-   "evenements": 2,
+   "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page lue depuis Montréal (ordinateur) : https://monumentnational.com/fr",
-    "annonces à venir dans la page : 13 (https://monumentnational.com/fr)"
+    "aucun événement trouvé dans 4139 caractères de texte : https://monumentnational.com/fr",
+    "annonces à venir dans la page : 12 (https://monumentnational.com/fr)"
    ]
   },
   {
@@ -2957,13 +2927,13 @@
   },
   {
    "source": "Le Livart – activités",
-   "evenements": 1,
+   "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 1 (https://lelivart.com/activite/)",
-    "récolte mince (1) : recherche élargie à https://lelivart.com/exposition/",
+    "annonces à venir dans la page : 2 (https://lelivart.com/activite/)",
+    "récolte mince (2) : recherche élargie à https://lelivart.com/exposition/",
     "aucun événement trouvé dans 3046 caractères de texte : https://lelivart.com/exposition/",
     "annonces à venir dans la page : 0 (https://lelivart.com/exposition/)"
    ]
@@ -3025,13 +2995,13 @@
   },
   {
    "source": "Dorval – calendrier",
-   "evenements": 2,
+   "evenements": 6,
    "series": 6,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://www.ville.dorval.qc.ca/fr/evenements",
-    "cumul : 0 sorties et 3 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 0 sorties et 2 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -3039,7 +3009,7 @@
    "evenements": 8,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 4 morceaux : https://www.beaconsfield.ca/fr/evenements"
    ]
@@ -3049,14 +3019,14 @@
    "evenements": 4,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 3 morceaux : https://cotesaintluc.org/events/",
     "récolte mince (1) : recherche élargie à https://cotesaintluc.org/en/calendar/, https://cotesaintluc.org/fr/calendrier/, https://cotesaintluc.org/en/recreation/programming/, https://cotesaintluc.org/en/event/illusionist-and-magician-show/",
     "page longue lue en 3 morceaux : https://cotesaintluc.org/en/calendar/",
     "page longue lue en 3 morceaux : https://cotesaintluc.org/fr/calendrier/",
     "page longue lue en 3 morceaux : https://cotesaintluc.org/en/recreation/programming/",
-    "aucun événement trouvé dans 22655 caractères de texte : https://cotesaintluc.org/en/recreation/programming/",
+    "aucun événement trouvé dans 22873 caractères de texte : https://cotesaintluc.org/en/recreation/programming/",
     "page longue lue en 3 morceaux : https://cotesaintluc.org/en/event/illusionist-and-magician-show/"
    ]
   },
@@ -3065,7 +3035,7 @@
    "evenements": 0,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 5073 caractères de texte : https://montreal-west.ca/en/events/",
     "annonces à venir dans la page : 25 (https://montreal-west.ca/en/events/)"
@@ -3085,20 +3055,19 @@
   },
   {
    "source": "Lakeshore Players (théâtre, Dorval)",
-   "evenements": 0,
-   "series": 0,
+   "evenements": 1,
+   "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.lakeshoreplayers.org/mr-burns-season-74, https://www.lakeshoreplayers.org/come-from-away-season-74, https://www.lakeshoreplayers.org/rumors-season-74",
-    "aucun événement trouvé dans 5428 caractères de texte : https://www.lakeshoreplayers.org/",
     "annonces à venir dans la page : 7 (https://www.lakeshoreplayers.org/)",
-    "aucun événement trouvé dans 5066 caractères de texte : https://www.lakeshoreplayers.org/mr-burns-season-74",
+    "aucun événement trouvé dans 4940 caractères de texte : https://www.lakeshoreplayers.org/mr-burns-season-74",
     "annonces à venir dans la page : 3 (https://www.lakeshoreplayers.org/mr-burns-season-74)",
-    "aucun événement trouvé dans 4218 caractères de texte : https://www.lakeshoreplayers.org/come-from-away-season-74",
+    "aucun événement trouvé dans 4109 caractères de texte : https://www.lakeshoreplayers.org/come-from-away-season-74",
     "annonces à venir dans la page : 1 (https://www.lakeshoreplayers.org/come-from-away-season-74)",
-    "aucun événement trouvé dans 3873 caractères de texte : https://www.lakeshoreplayers.org/rumors-season-74",
-    "annonces à venir dans la page : 3 (https://www.lakeshoreplayers.org/rumors-season-74)"
+    "aucun événement trouvé dans 3764 caractères de texte : https://www.lakeshoreplayers.org/rumors-season-74",
+    "annonces à venir dans la page : 1 (https://www.lakeshoreplayers.org/rumors-season-74)"
    ]
   },
   {
@@ -3205,7 +3174,7 @@
    "evenements": 8,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://lalumierecollective.org/evenements/",
     "annonces à venir dans la page : 9 (https://lalumierecollective.org/)",
@@ -3285,19 +3254,18 @@
   },
   {
    "source": "Espace La Risée (billetterie)",
-   "evenements": 11,
+   "evenements": 12,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "aucun événement trouvé dans 5642 caractères de texte : https://lepointdevente.com/lieux/l-espace-la-risee",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/lieux/l-espace-la-risee)",
-    "récolte mince (0) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024, https://lepointdevente.com/billets/r9y270123001",
+    "récolte mince (1) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024, https://lepointdevente.com/billets/r9y270123001",
     "aucun événement trouvé dans 5448 caractères de texte : https://lepointdevente.com/gestion/",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270123001)",
-    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -3318,10 +3286,10 @@
   },
   {
    "source": "Club Soda (billetterie)",
-   "evenements": 14,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://lepointdevente.com/lieux/club-soda"
    ]
@@ -3347,7 +3315,7 @@
    "evenements": 13,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 2 (https://lepointdevente.com/lieux/o-patro-vys)",
     "récolte mince (2) : recherche élargie à https://lepointdevente.com/gestion/, https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024, https://lepointdevente.com/billets/r9y270123001",
@@ -3355,7 +3323,7 @@
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270123001)",
-    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -3389,7 +3357,7 @@
    "evenements": 11,
    "series": 1,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "aucun événement trouvé dans 5542 caractères de texte : https://lepointdevente.com/lieux/lebalattou",
     "annonces à venir dans la page : 0 (https://lepointdevente.com/lieux/lebalattou)",
@@ -3398,7 +3366,7 @@
     "annonces à venir dans la page : 0 (https://lepointdevente.com/gestion/)",
     "annonces à venir dans la page : 1 (https://lepointdevente.com/billets/tourneemondialedufestivaldufilmdemontagnedebanffauquebec2024)",
     "annonces à venir dans la page : 5 (https://lepointdevente.com/billets/r9y270123001)",
-    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -3423,10 +3391,10 @@
   },
   {
    "source": "Soirées quiz (hebdomadaires)",
-   "evenements": 102,
+   "evenements": 105,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Ligues d'improvisation (hebdomadaires)",
@@ -3440,44 +3408,44 @@
    "evenements": 122,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Ateliers hebdomadaires",
    "evenements": 9,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "ma.to – communauté (quiz, trivia)",
    "evenements": 3,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 0 (https://ma.to/events/montreal/anytime/community)"
+    "annonces à venir dans la page : 18 (https://ma.to/events/montreal/anytime/community)"
    ]
   },
   {
    "source": "Wiggle Room (ma.to)",
-   "evenements": 10,
+   "evenements": 16,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 7 (https://ma.to/venue/wiggleroommtl)",
-    "cumul : 3 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "annonces à venir dans la page : 13 (https://ma.to/venue/wiggleroommtl)",
+    "cumul : 4 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
    "source": "Le Balcon (ma.to)",
-   "evenements": 12,
+   "evenements": 10,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
-    "annonces à venir dans la page : 11 (https://ma.to/venue/lebalconcabaret)"
+    "annonces à venir dans la page : 9 (https://ma.to/venue/lebalconcabaret)"
    ]
   },
   {
@@ -3485,7 +3453,7 @@
    "evenements": 169,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/page/1/",
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/page/2/",
@@ -3493,7 +3461,7 @@
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/page/4/",
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/page/5/",
     "page longue lue en 2 morceaux : https://panm360.com/en/agenda-360/page/6/",
-    "cumul : 18 sorties et 0 séries à venir de la lecture du 2026-12-24 gardées"
+    "cumul : 18 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -3501,21 +3469,24 @@
    "evenements": 18,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28"
+   "note": "repris du 2026-12-31",
+   "diagnostic": [
+    "chute brutale (0 au lieu de 18) : sorties de la lecture du 2026-12-28 conservées"
+   ]
   },
   {
    "source": "Formulaire : événements proposés",
-   "evenements": 12,
+   "evenements": 13,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Cinéma au Cinoche",
    "evenements": 2,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-30"
+   "note": "repris du 2026-12-31"
   },
   {
    "source": "Festival · ELEKTRA",
@@ -4620,18 +4591,18 @@
   },
   {
    "source": "Théâtre Maisonneuve (découverte)",
-   "evenements": 147,
-   "series": 45,
+   "evenements": 143,
+   "series": 49,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "pages de programmation lues aussi : https://www.placedesarts.com/programmation, https://www.placedesarts.com/programmation?displayMode=calendar, https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Btoggle%5D%5Bfree%5D=true",
     "page longue lue en 2 morceaux : https://www.placedesarts.com",
-    "page longue lue en 8 morceaux : https://www.placedesarts.com/programmation",
+    "page longue lue en 7 morceaux : https://www.placedesarts.com/programmation",
     "IA en échec (réponse sans JSON lisible) : https://www.placedesarts.com/programmation?displayMode=calendar",
     "IA en échec (source abandonnée après 10 minutes sans fin de lecture) : https://www.placedesarts.com/programmation?PDA-production-fr-clone%5Btoggle%5D%5Bfree%5D=true",
-    "page en échec (172 au lieu de 159) : sorties de la lecture du 2026-12-24 conservées",
-    "cumul : 3 sorties et 1 séries à venir de la lecture du 2026-12-24 gardées"
+    "page en échec (153 au lieu de 170) : sorties de la lecture du 2026-12-24 conservées",
+    "cumul : 4 sorties et 0 séries à venir de la lecture du 2026-12-28 gardées"
    ]
   },
   {
@@ -4639,7 +4610,7 @@
    "evenements": 5,
    "series": 0,
    "erreur": null,
-   "note": "repris du 2026-12-28",
+   "note": "repris du 2026-12-31",
    "diagnostic": [
     "annonces à venir dans la page : 6 (https://www.mbam.qc.ca/salle-bourgie/)"
    ]
