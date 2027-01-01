@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-21-candlelight-les-annees-90-en-version-acoustique-0a1e90@ccmtl
+ .ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270221T183000
+DTEND;TZID=America/Toronto:20270221T203000
+SUMMARY:Candlelight – Les années 90 en version acoustique
+LOCATION:Théâtre Paradoxe\, Montréal
+URL:https://www.theatreparadoxe.com/fr/calendrier/detail/candlelight-les-an
+ nees-90-en-version-acoustique-18h30/100802
+DESCRIPTION:Concert à la lueur des bougies faisant revivre les grands succ
+ ès des années 90 en version acoustique.\nDétails : https://www.theatrep
+ aradoxe.com/fr/calendrier/detail/candlelight-les-annees-90-en-version-acou
+ stique-18h30/100802\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

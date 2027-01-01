@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-21-candlelight-hommage-a-bad-bunny-5580e9@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270221T203000
+DTEND;TZID=America/Toronto:20270221T223000
+SUMMARY:Candlelight – Hommage à Bad Bunny
+LOCATION:Théâtre Paradoxe\, Montréal
+URL:https://www.theatreparadoxe.com/fr/calendrier/detail/candlelight-hommag
+ e-a-bad-bunny-20h30/100799
+DESCRIPTION:Lecture instrumentale à la lueur des bougies des chansons urba
+ ines de Bad Bunny\, jouées aux cordes.\nDétails : https://www.theatrepar
+ adoxe.com/fr/calendrier/detail/candlelight-hommage-a-bad-bunny-20h30/10079
+ 9\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR

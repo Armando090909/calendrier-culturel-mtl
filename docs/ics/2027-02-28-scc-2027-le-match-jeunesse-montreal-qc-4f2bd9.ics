@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-28-scc-2027-le-match-jeunesse-montreal-qc-4f2bd9@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270228T140000
+DTEND;TZID=America/Toronto:20270228T160000
+SUMMARY:SCC 2027 – Le MATCH JEUNESSE | MONTRÉAL (QC)
+LOCATION:MTELUS\, Montréal
+URL:https://lni.ca/evenement/scc-2027-le-match-jeunesse-montreal-qc/
+DESCRIPTION:Le rendez-vous pour lancer en grand la relâche scolaire! Véri
+ table succès à chaque année\, le Match Jeunesse propose une formule par
+  laquelle une équipe formée de comédien·nes issu·es d’une…\nDéta
+ ils : https://lni.ca/evenement/scc-2027-le-match-jeunesse-montreal-qc/\n(c
+ cmtl.ca)
+END:VEVENT
+END:VCALENDAR
