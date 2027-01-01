@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-07-hear-me-out-hot-takes-powerpoints-69b4fb@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270107T200000
+DTEND;TZID=America/Toronto:20270107T220000
+SUMMARY:Hear me out – Hot takes & powerpoints
+LOCATION:Turbo Haüs\, Montréal
+URL:https://turbohaus.ca/calendrier/2027/1/7/hear-me-out--hot-takes--powerp
+ oints
+DESCRIPTION:Soirée d'opinions tranchées présentées sous forme de powerp
+ oints.\nDétails : https://l.instagram.com/?u=https%3A%2F%2Fwww.eventbrite
+ .com%2Fe%2Fhear-me-out-tickets-2007966549001aff%3Doddtdtcreator%3Futm_sour
+ ce%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh
+ 0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAae-N2uKycoIMLrtN
+ ig-UTklxy7AaDW6CMAyErb9zqQeWMV1UukU-dNQVy2h7g_aem_99ubsHJQwWDfleQfcbIQtw&e
+ =AUAb2LoNeLNSomJN7i6wiLHdK9KGggLqUfe3tlKCLS6qS9N_a_ywgl2CkD23Jmsm4qjzmsTJ8
+ FR-Y9hcr2bVRUvim9MIpavbhLIo25438U-XZY9nIgt2y4_WmBuC-XSgjFMBtHi7u9Ff\n(ccmt
+ l.ca)
+END:VEVENT
+END:VCALENDAR

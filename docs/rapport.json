@@ -1,24 +1,19 @@
 {
  "date": "2027-01-01",
  "statut": "publié",
- "evenements": 3190,
+ "evenements": 3196,
  "expositions": 228,
  "nouvelles_salles": [
-  "Barranco",
-  "Bâtiment J.W. McConnell (LB-2), campus Sir George Williams",
-  "Galerie, pavillon J.W. McConnell (LB-165), campus Sir George Williams",
-  "Montréal",
-  "Pavillon Guy-De Maisonneuve (340.10), campus Sir George Williams",
-  "École secondaire Irma-LeVasseur"
+  "Montréal"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 40,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 213,
-   "heures_trouvees": 1081,
-   "salles_trouvees": 1094
+   "heures_trouvees": 1121,
+   "salles_trouvees": 1121
   },
   "formulaire": {
    "lignes": 24,
@@ -279,7 +274,7 @@
    "2027-01-28 : « Michel Faubert – 30 ans de contes : La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
    "2027-01-29 : « Mario Tessier – Champion » (Théâtre St-Denis) = « Mario Tessier – Champion » (Salle Pierre-Mercure)",
    "2027-01-29 : « Michel Faubert – 30 ans de contes : La nuit des te » (Place des Arts) = « Michel Faubert – La nuit des temps » (Place des Arts)",
-   "2027-01-30 : « PUST (MTL) @ Turbo Haüs III » (Turbo Haüs) = « Nüshu + PUST + Goudron » (Turbo Haüs)",
+   "2027-01-30 : « PUST (MTL) @ Turbo Haüs III » (Turbo Haüs) = « Goudron, NSHU et Pust » (Turbo Haüs)",
    "2027-01-30 : « Soul Party @ Le Balcon » (Le Balcon) = « Uptown Avenue – Let's Boogie! Le Disco Funk & Soul » (Le Balcon)",
    "2027-01-30 : « Ilesoniq @ MTELUS » (MTELUS) = « ATLiens » (MTELUS)",
    "2027-01-31 : « Richard Strauss – Der Rosenkavalier » (Maison symphonique) = « Le Chevalier à la rose – Opéra de Montréal et Orch » (Maison symphonique)",
@@ -297,25 +292,131 @@
    "2027-02-21 : « Candlelight – The '90s, unplugged » (Théâtre Paradoxe) = « Candlelight – Les années 90 en version acoustique » (Théâtre Paradoxe)",
    "2027-02-21 : « Candlelight – Tribute to Bad Bunny » (Théâtre Paradoxe) = « Candlelight – Hommage à Bad Bunny » (Théâtre Paradoxe)"
   ],
+  "catalogues": [
+   {
+    "nom": "Hestiaa",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "McKenna"
+   },
+   {
+    "nom": "Eric Calder",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Sarah Leroux Quartet"
+   },
+   {
+    "nom": "Yoan & Ninon"
+   },
+   {
+    "nom": "Tarcísio Braga Quartet"
+   },
+   {
+    "nom": "Mitchie Rich",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Spexialkxy"
+   },
+   {
+    "nom": "Buhbuhlø"
+   },
+   {
+    "nom": "Ash Lex",
+    "deezer": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : trees bones"
+     ],
+     "contre": []
+    },
+    "apple": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : trees bones"
+     ],
+     "contre": []
+    },
+    "tidal": {
+     "ok": true,
+     "pour": [
+      "album nommé sur la page : trees bones"
+     ],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Dear Brokens"
+   },
+   {
+    "nom": "Hysteria"
+   },
+   {
+    "nom": "Jean-Paul Grappe"
+   },
+   {
+    "nom": "Yohan Lastre"
+   },
+   {
+    "nom": "BabyfxcE",
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   }
+  ],
   "qualite": {
-   "regles": 92,
+   "regles": 154,
    "contreverif": {
-    "non relues (limite)": 138
+    "date absente de la page": 45,
+    "page illisible": 35,
+    "date confirmée": 48,
+    "lien mort remplacé": 14
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 93,
-   "evenements": 3190,
-   "sans_heure": 197,
-   "lieu_a_confirmer": 29,
+   "archives_ajouts": 0,
+   "evenements": 3196,
+   "sans_heure": 127,
+   "lieu_a_confirmer": 1,
    "fiches_ville_pi": 1470,
    "liens_salle": {
     "agregateur": 513,
     "page du spectacle chez la salle": 148,
-    "salle introuvable : agrégateur gardé": 254,
-    "accueil du site de la salle": 111,
-    "pages lues": 0
+    "salle introuvable : agrégateur gardé": 256,
+    "accueil du site de la salle": 109,
+    "pages lues": 165
    }
   }
  },

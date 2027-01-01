@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-24-showman-coole-the-lonesome-ace-brothers-dcfddd@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270124T200000
+DTEND;TZID=America/Toronto:20270124T220000
+SUMMARY:Showman & Coole – The Lonesome Ace Brothers
+LOCATION:Quai des Brumes\, Montréal
+URL:https://lonesomeace.com/event/6814484/788524355/quai-des-brumes-showman
+ -and-coole?fbclid=IwY2xjawWibVtleHRuA2FlbQIxMABwZG9mAWJyaWQRMUw4R1BHMTlDRk
+ 5mTldtbjRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfuAf0IQ1BOi_7GbHWkKgxq-cC
+ nfQNGMVshS_IoWMiTNfiuY8FHlCRjBr-S94_aem__3TfQPfB3S4Z3eN_2m2zCw
+DESCRIPTION:Après vingt-cinq ans et des milliers de concerts au sein de gr
+ oupes comme The Foggy Hogtown Boys et The Lonesome Ace Stringband\, John S
+ howman et Chris Coole ont tissé une complicité musicale profonde…\nDé
+ tails : https://lonesomeace.com/event/6814484/788524355/quai-des-brumes-sh
+ owman-and-coole?fbclid=IwY2xjawWibVtleHRuA2FlbQIxMABwZG9mAWJyaWQRMUw4R1BHM
+ TlDRk5mTldtbjRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfuAf0IQ1BOi_7GbHWkKg
+ xq-cCnfQNGMVshS_IoWMiTNfiuY8FHlCRjBr-S94_aem__3TfQPfB3S4Z3eN_2m2zCw\n(ccmt
+ l.ca)
+END:VEVENT
+END:VCALENDAR

@@ -10,7 +10,6 @@
   "série : les représentations datées à l'heure suffisent": 13,
   "salle inconnue (tournée ou agrégateur) : peut-être hors de l'île": 10,
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": 6,
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": 2,
   "série de film : les séances datées suffisent": 2,
   "Sors-tu sans salle (peut-être hors de Montréal)": 1,
   "annulé selon la source": 1,
@@ -114,9 +113,6 @@
    "Bar Crazy Moon Laval · 223 boul. des laurentides, Laval, Laval, QC, Canada, Quebec Laval · Laval": 1,
    "Le Zénith Promutuel Assurance · 305, ave Mathers, Saint-Eustache St-Eustache · St-Eustache": 1,
    "Place Bell · 1950 Rue Claude-Gagne Laval · Laval": 1
-  },
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": {
-   "https://ma.to/events/montreal/anytime/live-music": 2
   },
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": {
    "6 FÉVRIER 2027 — Bar le Ritz PDB": 2,
@@ -829,24 +825,6 @@
     "lieu": "Club Soda",
     "url": "https://lepointdevente.com/billets/clb261018001",
     "source": "salles"
-   }
-  ],
-  "mis de côté : trop peu d'information (agrégateur sans heure ni fiche)": [
-   {
-    "titre": "Isabella Hallia Trio",
-    "date": "2027-01-01",
-    "lieu": "Magpie Magique",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
-   },
-   {
-    "titre": "The Bedlam Boys",
-    "date": "2027-01-02",
-    "lieu": "Hurleys Irish Pub",
-    "url": "https://ma.to/events/montreal/anytime/live-music",
-    "source": "salles",
-    "detail": "https://ma.to/events/montreal/anytime/live-music"
    }
   ],
   "titre sans le nom du spectacle (date, discipline ou « titre non indiqué »)": [
@@ -1866,7 +1844,7 @@
   ]
  },
  "disparues": {
-  "total": 66,
+  "total": 69,
   "liste": [
    {
     "titre": "No Sugar présente – Chawa",
@@ -2146,6 +2124,27 @@
     "date": "2027-01-29",
     "lieu": "Centre Sanaaq",
     "url": "https://montreal.ca/evenements/nulle-part-leo-hit-coupal-lafleur-122376",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Camomille",
+    "date": "2027-01-29",
+    "lieu": "Turbo Haüs",
+    "url": "https://turbohaus.ca/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Kamilou + Valery Vaughn – Double lancement",
+    "date": "2027-01-29",
+    "lieu": "Quai des Brumes",
+    "url": "https://quaidesbrumes.ca/evenements/valery-vaughn-late/",
+    "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
+   },
+   {
+    "titre": "Nüshu + PUST + Goudron",
+    "date": "2027-01-30",
+    "lieu": "Turbo Haüs",
+    "url": "https://turbohaus.ca/calendrier/2027/1/30/goudron--nshu--pust",
     "raison": "plus annoncée par sa source (ou titre, date ou salle changés)"
    },
    {

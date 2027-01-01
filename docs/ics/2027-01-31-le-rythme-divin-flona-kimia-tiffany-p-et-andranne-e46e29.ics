@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-31-le-rythme-divin-flona-kimia-tiffany-p-et-andranne-e46e29@ccm
+ tl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270131T193000
+DTEND;TZID=America/Toronto:20270131T213000
+SUMMARY:Le rythme divin – Flona Kimia\, Tiffany P et Andranne Simard
+LOCATION:Turbo Haüs\, Montréal
+URL:https://turbohaus.ca/calendrier/2027/1/31/-le-rythme-divin--avec-flona-
+ kimia--tiffany-p--andranne-simard
+DESCRIPTION:Soirée avec Flona Kimia\, Tiffany P et Andranne Simard autour 
+ du projet Le rythme divin.\nPrix : 15 à 20 $\nDétails : https://sundrop.
+ bloomtickets.ca/event/5634?fbclid=IwY2xjawWPbqFleHRuA2FlbQIxMABwZG9mAWJyaW
+ QRMXNTdkk2Ym5Rcjd5OEw5WW1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfhAIDAnGQ
+ qGcuM2iTTjByIm3DzS83n2QGarqTdBjlW7SCDp76S69kaIm3jMo_aem_qZ9-TNqCM-k5nrb8jl
+ 3mpw\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
