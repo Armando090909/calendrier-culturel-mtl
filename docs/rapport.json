@@ -1,26 +1,20 @@
 {
  "date": "2027-01-02",
  "statut": "publié",
- "evenements": 3307,
+ "evenements": 3303,
  "expositions": 226,
  "nouvelles_salles": [
-  "Casteliers",
-  "Dynamo Théâtre",
-  "Gallerie d'art Viva Vida",
-  "Montréal",
-  "Resto-Pub BoulZeye",
-  "Vox",
-  "lad_mtl",
-  "salle de spectacle de l’Entrepôt"
+  "Centre communautaire de Rivière-des-Prairies",
+  "Montréal"
  ],
  "notes": {
   "fiches_ville": {
-   "lues": 0,
+   "lues": 46,
    "erreurs": 0,
    "exemples_erreurs": [],
    "completees_par_mac": 217,
-   "heures_trouvees": 1121,
-   "salles_trouvees": 1138
+   "heures_trouvees": 1167,
+   "salles_trouvees": 1167
   },
   "formulaire": {
    "lignes": 24,
@@ -275,7 +269,7 @@
    "2027-01-19 : « Isabel van Gelder @ Bar le Ritz PDB » (Bar Le Ritz PDB) = « Isabel van Gelder » (Petit Campus)",
    "2027-01-21 : « Adamo @ Club Soda » (Club Soda) = « Laurence St-Martin – Rentrée montréalaise » (Club Soda)",
    "2027-01-22 : « Guy Nantel – Bienveillant » (Centre Pierre-Peladeau) = « Guy Nantel – Bienveillant » (Salle Pierre-Mercure)",
-   "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (L'Entrepôt – maison de la culture de Lachine) = « En attendant la cloche » (Ville de Montréal - Lachine)",
+   "2027-01-24 : « En attendant la cloche - Théâtre Bouches Décousues » (salle de spectacle de l’Entrepôt) = « En attendant la cloche » (Ville de Montréal - Lachine)",
    "2027-01-24 : « Do Phan Hoi + Vías – Programme double » (Tangente) = « Do Phan Hoi + Vías » (Atrium des Grands Ballets (Édifice Wilder))",
    "2027-01-25 : « Can Mindfulness Transform How We Experience Life? » (lad_mtl) = « Can Mindfulness Transform How We Experience Life? » (Espace Culturel Kawalees)",
    "2027-01-26 : « What the Words You Say Say About You » (lad_mtl) = « What the Words You Say Say About You » (Brasserie Memento)",
@@ -295,6 +289,7 @@
    "2027-02-03 : « Théâtre du futur – Les robots se cachent pour mour » (Théâtre de Quat'Sous) = « Théâtre du futur – Les discussions (après la repré » (Théâtre de Quat'Sous)",
    "2027-02-06 : « Morin/Leroux – Euphoric Thresholds » (Agora de la danse) = « Morin/Leroux – Euphoric Thresholds » (Tangente)",
    "2027-02-06 : « Mariana Mazza – Foie Gras » (Centre Pierre-Peladeau) = « Mariana Mazza – Foie Gras » (Salle Pierre-Mercure)",
+   "2027-02-07 : « Ma petite boule d'amour - Théâtre des bouches déco » (salle de spectacle de l’Entrepôt) = « Ma petite boule d'amour » (L'Entrepôt – maison de la culture de Lachine)",
    "2027-02-07 : « Candlelight – Tribute to Olivia Dean » (Théâtre Paradoxe) = « Candlelight – Hommage à Olivia Dean » (Théâtre Paradoxe)",
    "2027-02-07 : « Candlelight – Tribute to Phil Collins » (Théâtre Paradoxe) = « Candlelight – Hommage à Phil Collins » (Théâtre Paradoxe)",
    "2027-02-11 : « Pier-Luc Funk » (Amphithéâtre) = « PIER-LUC FUNK &#8211; SUPPLÉMENTAIRE » (Gesù)",
@@ -302,25 +297,125 @@
    "2027-02-21 : « Candlelight – The '90s, unplugged » (Théâtre Paradoxe) = « Candlelight – Les années 90 en version acoustique » (Théâtre Paradoxe)",
    "2027-02-21 : « Candlelight – Tribute to Bad Bunny » (Théâtre Paradoxe) = « Candlelight – Hommage à Bad Bunny » (Théâtre Paradoxe)"
   ],
+  "catalogues": [
+   {
+    "nom": "Matti Korus",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre hiphop ≠ metal"
+     ]
+    },
+    "apple": {
+     "ok": false,
+     "pour": [],
+     "contre": [
+      "genre hiphop ≠ metal"
+     ]
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Mckenzie"
+   },
+   {
+    "nom": "Hurricane Jane",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "THE BRIGHTSIDE",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    },
+    "tidal": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Orchestra 2"
+   },
+   {
+    "nom": "Le Beatles Story Band"
+   },
+   {
+    "nom": "Camomille",
+    "deezer": {
+     "ok": false,
+     "pour": [],
+     "contre": []
+    }
+   },
+   {
+    "nom": "Camlonne"
+   },
+   {
+    "nom": "CAPITOL BLUE"
+   },
+   {
+    "nom": "Dômesicle"
+   },
+   {
+    "nom": "Opéra de Montréal"
+   },
+   {
+    "nom": "Flona Kimia"
+   },
+   {
+    "nom": "Pablo Majlis"
+   },
+   {
+    "nom": "Alexandre Barrette"
+   },
+   {
+    "nom": "The Staggers and Jaggs"
+   },
+   {
+    "nom": "Henrique Sá Pessoa"
+   },
+   {
+    "nom": "Yohan Lastre"
+   }
+  ],
   "qualite": {
-   "regles": 95,
+   "regles": 145,
    "contreverif": {
-    "non relues (limite)": 171
+    "date absente de la page": 34,
+    "date confirmée": 80,
+    "lien mort remplacé": 16,
+    "page illisible": 41
    },
    "controle": null
   },
   "etapes": {
-   "archives_ajouts": 18,
-   "evenements": 3307,
-   "sans_heure": 211,
-   "lieu_a_confirmer": 30,
+   "archives_ajouts": 0,
+   "evenements": 3303,
+   "sans_heure": 163,
+   "lieu_a_confirmer": 1,
    "fiches_ville_pi": 1471,
    "liens_salle": {
     "agregateur": 590,
-    "page du spectacle chez la salle": 155,
-    "accueil du site de la salle": 138,
-    "salle introuvable : agrégateur gardé": 297,
-    "pages lues": 0
+    "page du spectacle chez la salle": 173,
+    "accueil du site de la salle": 121,
+    "salle introuvable : agrégateur gardé": 296,
+    "pages lues": 266
    }
   }
  },

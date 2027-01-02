@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-03-initiation-au-djing-14-ans-et-bc9259@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270303T140000
+DTEND;TZID=America/Toronto:20270303T160000
+SUMMARY:Initiation au DJing (14 ans et +)
+LOCATION:Bibliothèque Julio-Jean-Pierre\, Montréal
+URL:https://montreal.ca/evenements/initiation-au-djing-14-ans-et-125353
+DESCRIPTION:Apprentissage des bases du Djing. Approche simple\, inclusive e
+ t expérimentale où chacun.e peut explorer le mix comme un moyen d’expr
+ ession personnel.\nPrix : Gratuit\nDétails : https://lepointdevente.com/b
+ illets/8zy270303003\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
