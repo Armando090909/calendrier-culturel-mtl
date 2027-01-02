@@ -2,39 +2,24 @@
  "ouverts": {
   "mince": {
    "depuis": "2026-12-04",
-   "jours": 29,
+   "jours": 30,
    "issue": 34
   },
   "champ:ra.co:heure": {
    "depuis": "2026-12-30",
-   "jours": 3,
+   "jours": 4,
    "issue": 52
   },
   "champ:leredroom.com:heure": {
    "depuis": "2026-12-31",
-   "jours": 2,
-   "issue": null
-  },
-  "source:Cinéma L'Amour (ma.to)": {
-   "depuis": "2027-01-01",
-   "jours": 1,
-   "issue": null
-  },
-  "champ:espacestdenis.com:heure": {
-   "depuis": "2027-01-01",
-   "jours": 1,
-   "issue": null
-  },
-  "champ:turbohaus.ca:heure": {
-   "depuis": "2027-01-01",
-   "jours": 1,
-   "issue": null
+   "jours": 3,
+   "issue": 53
   }
  },
  "sources_ok": {
-  "Ville de Montréal – événements publics": 1614,
+  "Ville de Montréal – événements publics": 1671,
   "Ask A Punk (DIY, punk, hardcore)": 18,
-  "Sors-tu? (14 prochains jours)": 134,
+  "Sors-tu? (14 prochains jours)": 164,
   "Songkick (concerts, 2 mois)": 88,
   "Espace GO": 2,
   "TNM": 4,
@@ -59,7 +44,7 @@
   "Théâtre Sainte-Catherine": 21,
   "TOHU": 2,
   "Place des Arts": 81,
-  "Instagram des salles": 191,
+  "Instagram des salles": 317,
   "Place des Arts (programmation complète)": 91,
   "Place des Arts – destination des Fêtes": 300,
   "Orchestre Métropolitain – Des airs de fêtes": 3,
@@ -102,8 +87,8 @@
   "Together Club (Luma)": 20,
   "Théâtre Paradoxe": 21,
   "Salle Joseph-Rouleau (Jeunesses Musicales)": 3,
-  "LESPACEMAKER – événements": 57,
-  "LESPACEMAKER – formations": 90,
+  "LESPACEMAKER – événements": 58,
+  "LESPACEMAKER – formations": 91,
   "Cinéma au Cinoche": 2,
   "Montréal centre-ville – événements": 10,
   "Cinémathèque québécoise – programmation": 52,
@@ -202,7 +187,7 @@
   "Le Balattou (billetterie, 2e page)": 12,
   "Le Belmont (billetterie)": 5,
   "Maison culturelle et communautaire de Montréal-Nord (billetterie)": 8,
-  "Soirées quiz (hebdomadaires)": 105,
+  "Soirées quiz (hebdomadaires)": 107,
   "Musique live hebdomadaire (Modavie)": 122,
   "Ateliers hebdomadaires": 8,
   "ma.to – communauté (quiz, trivia)": 3,
@@ -230,7 +215,6 @@
   "Salle Bourgie (découverte)": 5
  },
  "totaux": {
-  "2026-12-19": 2576,
   "2026-12-20": 2512,
   "2026-12-21": 2628,
   "2026-12-22": 2715,
@@ -243,9 +227,10 @@
   "2026-12-29": 2954,
   "2026-12-30": 3092,
   "2026-12-31": 3147,
-  "2027-01-01": 3190
+  "2027-01-01": 3190,
+  "2027-01-02": 3307
  },
- "dernier_jour": "2027-01-01",
+ "dernier_jour": "2027-01-02",
  "minces_depuis": {
   "Librairie L'Euguélionne": "2026-11-13",
   "Bain Mathieu": "2026-11-13",
@@ -284,41 +269,41 @@
   "Bar Le Ritz PDB": "2027-01-01",
   "Cinéma Moderne": "2027-01-01"
  },
- "archives_dernier_ajout": "2027-01-01",
+ "archives_dernier_ajout": "2027-01-02",
  "etapes": {
-  "archives_ajouts": 93,
-  "evenements": 3190,
-  "sans_heure": 197,
-  "lieu_a_confirmer": 29,
-  "fiches_ville_pi": 1470,
+  "archives_ajouts": 18,
+  "evenements": 3307,
+  "sans_heure": 211,
+  "lieu_a_confirmer": 30,
+  "fiches_ville_pi": 1471,
   "liens_salle": {
-   "agregateur": 513,
-   "page du spectacle chez la salle": 148,
-   "salle introuvable : agrégateur gardé": 254,
-   "accueil du site de la salle": 111,
+   "agregateur": 590,
+   "page du spectacle chez la salle": 155,
+   "accueil du site de la salle": 138,
+   "salle introuvable : agrégateur gardé": 297,
    "pages lues": 0
   }
  },
  "caches": {
-  "artistes.json": 4166,
-  "champs_ia.json": 1277,
-  "classes_ia.json": 363,
-  "decouverte.json": 15646,
-  "empreintes.json": 9956,
-  "heures.json": 3781,
-  "heures_billetterie.json": 622,
-  "heures_fiches.json": 644,
+  "artistes.json": 4192,
+  "champs_ia.json": 1288,
+  "classes_ia.json": 371,
+  "decouverte.json": 15807,
+  "empreintes.json": 9927,
+  "heures.json": 3840,
+  "heures_billetterie.json": 633,
+  "heures_fiches.json": 663,
   "horaires.json": 422,
   "images_salles.json": 140,
-  "lien_officiel.json": 1086,
-  "qualite_contreverif.json": 300,
-  "resumes_memoire.json": 4028,
-  "resumes_pages.json": 498,
+  "lien_officiel.json": 1093,
+  "qualite_contreverif.json": 261,
+  "resumes_memoire.json": 4193,
+  "resumes_pages.json": 506,
   "sources_de_cote.json": 116,
-  "styles.json": 2149,
-  "traductions_en.json": 1912,
-  "ville_mac.json": 1470,
-  "ville_pages.json": 1361
+  "styles.json": 2162,
+  "traductions_en.json": 1910,
+  "ville_mac.json": 1471,
+  "ville_pages.json": 1401
  },
  "taux": {
   "2026-12-19": {
@@ -415,6 +400,13 @@
   "2027-01-01": {
    "sorties": 3190,
    "resume": 90,
+   "heure": 94,
+   "lien": 86,
+   "recoupees": 7
+  },
+  "2027-01-02": {
+   "sorties": 3307,
+   "resume": 91,
    "heure": 94,
    "lien": 86,
    "recoupees": 7

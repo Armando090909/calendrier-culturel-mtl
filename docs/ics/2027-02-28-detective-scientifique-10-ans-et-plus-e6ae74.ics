@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ccmtl.ca//Calendrier culturel//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-02-28-detective-scientifique-10-ans-et-plus-e6ae74@ccmtl.ca
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Toronto:20270228T140000
+DTEND;TZID=America/Toronto:20270228T160000
+SUMMARY:Détective scientifique (10 ans et plus)
+LOCATION:Centre Sanaaq\, Montréal
+URL:https://montreal.ca/evenements/detective-scientifique-10-ans-et-plus-12
+ 4307
+DESCRIPTION:Résolvez une énigme en analysant des indices comme un détect
+ ive scientifique au centre Sanaaq. Activité gratuite\, sur inscription.\n
+ Prix : Gratuit\nDétails : https://lepointdevente.com/billets/ut9270228001
+ ?lang=fr\n(ccmtl.ca)
+END:VEVENT
+END:VCALENDAR
